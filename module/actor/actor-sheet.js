@@ -1214,7 +1214,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
               action: 'move',
               icon: "fa-item fas fa-share-square",
               label: game.i18n.localize("CYPHERSYSTEM.Move"),
-              callback: (event, target, dialog) =>
+              callback: (event, target, dialog) => 
                 moveItems(dialog.element.querySelector("#quantity").value, originItem),
               default: true,
             },

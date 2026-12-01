@@ -414,7 +414,7 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
 
     // Update data with latest from dialog
     const fd = new foundry.applications.ux.FormDataExtended(this.form);
-    foundry.utils.mergeObject(data, fd.object, {inplace: true});
+    foundry.utils.mergeObject(data, fd.object, {inplace: true});     
 
     data.skipRoll = false;
     if (actor.system.basic.unmaskedForm != "Teen") {
@@ -437,7 +437,7 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
 
     // Update data with latest from dialog
     const fd = new foundry.applications.ux.FormDataExtended(this.form);
-    foundry.utils.mergeObject(data, fd.object, {inplace: true});
+    foundry.utils.mergeObject(data, fd.object, {inplace: true});     
 
     data.skipRoll = true;
     if (actor.system.basic.unmaskedForm != "Teen") {
