@@ -40,7 +40,8 @@ import {
 export class CypherActorSheet extends foundry.applications.api.HandlebarsApplicationMixin(foundry.applications.sheets.ActorSheetV2) {
 
   static DEFAULT_OPTIONS = {
-    classes: ["cyphersystem", "actor"],
+    // The sheet backgrounds are light, so the text has to be dark even if Foundry's interface is dark
+    classes: ["cyphersystem", "actor", "themed", "theme-light"],
     position: {
       width: 650,
       height: 700,

@@ -11,8 +11,8 @@ import {
 import { isExclusiveTagActive } from "../utilities/actor-utilities.js";
 import { rollEngineMain } from "../utilities/roll-engine/roll-engine-main.js";
 import { disableMultiRoll } from "../forms/roll-engine-dialog-sheet.js";
-import { ApplyDamageSheet } from "../forms/apply-damage-sheet.js";
 import { applyWound, clearWounds } from "../utilities/wound-utilities.js";
+import { defenseRoll, poolDamageDialog, rally, takeWound } from "../utilities/new-cypher-actions.js";
 
 export class CypherActorSheetPC extends CypherActorSheet {
 
@@ -41,9 +41,12 @@ export class CypherActorSheetPC extends CypherActorSheet {
       disableMultiRoll: this.#onDisableMultiRoll,
       powerShiftTemporary: this.#onPowerShiftTemporary,
       itemFavorite: this.#onItemFavorite,
-      applyDamage: this.#applyDamageDialog,
+      poolDamage: this.#onPoolDamage,
+      takeWound: this.#onTakeWound,
       clearAllWounds: this.#clearAllWounds,
       toggleWoundBox: this.#toggleWoundBox,
+      defenseRoll: this.#onDefenseRoll,
+      rally: this.#onRally,
     }
   }
 
@@ -290,15 +293,22 @@ export class CypherActorSheetPC extends CypherActorSheet {
     });
   };
 
-  // Open apply damage dialog
-  static async #applyDamageDialog(event, target) {
-    event.preventDefault()
-    new ApplyDamageSheet({document: this.actor}).render(true);
+  // Damage a Pool
+  static async #onPoolDamage(event, target) {
+    if (!this.isEditable) return;
+    poolDamageDialog(this.actor);
+  }
+
+  // Take a wound, which becomes more severe if there are no boxes left
+  static async #onTakeWound(event, target) {
+    if (!this.isEditable) return;
+    takeWound(this.actor, target.dataset.severity);
   }
 
   // Clear all wounds
   static async #clearAllWounds(event, target) {
     event.preventDefault()
+    if (!this.isEditable) return;
     const teen = (this.actor.system.basic.unmaskedForm == "Teen" ? true : false);
     await clearWounds(this.actor, teen);
   }
@@ -307,7 +317,7 @@ export class CypherActorSheetPC extends CypherActorSheet {
   static async #toggleWoundBox(event, target) {
     event.preventDefault()
     const element = target;
-    if (element.classList.contains("disabled")) return;
+    if (!this.isEditable || element.classList.contains("disabled")) return;
     if (element.disabled) return;
     const teen = (this.actor.system.basic.unmaskedForm == "Teen" ? true : false);
     const severity = element.dataset.severity
@@ -326,6 +336,18 @@ export class CypherActorSheetPC extends CypherActorSheet {
         ui.notifications.warn(game.i18n.format("CYPHERSYSTEM.WoundDead", {name: this.actor.name}));
       }
     }
+  }
+
+  // Block or dodge
+  static async #onDefenseRoll(event, target) {
+    if (!this.isEditable) return;
+    defenseRoll(this.actor, target.dataset.defense);
+  }
+
+  // Spend Might points to remove a wound
+  static async #onRally(event, target) {
+    if (!this.isEditable) return;
+    rally(this.actor, target.dataset.severity);
   }
 
   /**

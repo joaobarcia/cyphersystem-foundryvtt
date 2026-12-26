@@ -1,7 +1,8 @@
+// Severity of the wound caused by Pool damage in excess of the Pool
 export function damageToSeverity(damage) {
   if (!damage || damage <= 0) return null;
-  if (damage <= 3) return "minor";
-  if (damage <= 7) return "moderate";
+  if (damage <= 4) return "minor";
+  if (damage <= 8) return "moderate";
   return "major";
 }
 
@@ -52,5 +53,9 @@ export async function applyPoolDamage(actor, pool, amount, teen = false) {
   const path = (teen) ? `system.teen.pools.${poolKey}.value` : `system.pools.${poolKey}.value`;
   const current = (teen) ? actor.system.teen.pools[poolKey].value : actor.system.pools[poolKey].value;
   const newValue = Math.max(current - amount, 0);
-  await actor.update({[path]: newValue})
+  await actor.update({[path]: newValue});
+
+  // Damage in excess of the Pool turns into a wound
+  const severity = damageToSeverity(amount - current);
+  if (severity) return applyWound(actor, severity, teen);
 }

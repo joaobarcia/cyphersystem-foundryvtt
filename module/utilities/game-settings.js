@@ -1,6 +1,21 @@
 import {SheetCustomization} from "../forms/sheet-customization.js";
 
 export async function registerGameSettings() {
+  // Rules edition (first, because it affects everything else)
+  game.settings.register("cyphersystem", "damageRules", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingDamageRules"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingDamageRulesHint"),
+    scope: "world",
+    type: String,
+    default: "classic",
+    choices: {
+      classic: game.i18n.localize("CYPHERSYSTEM.SettingDamageRulesClassic"),
+      c2: game.i18n.localize("CYPHERSYSTEM.SettingDamageRulesC2"),
+    },
+    config: true,
+    requiresReload: true,
+  });
+
   // Roll settings
   game.settings.register("cyphersystem", "effectiveDifficulty", {
     name: game.i18n.localize("CYPHERSYSTEM.SettingRollMacro"),
@@ -102,19 +117,6 @@ export async function registerGameSettings() {
     type: Boolean,
     default: false,
     config: true
-  });
-
-  game.settings.register("cyphersystem", "damageRules", {
-    name: game.i18n.localize("CYPHERSYSTEM.SettingDamageRules"),
-    hint: game.i18n.localize("CYPHERSYSTEM.SettingDamageRulesHint"),
-    scope: "world",
-    type: String,
-    default: "classic",
-    choices: {
-      classic: game.i18n.localize("CYPHERSYSTEM.SettingDamageRulesClassic"),
-      c2: game.i18n.localize("CYPHERSYSTEM.SettingDamageRulesC2"),
-    },
-    config: true,
   });
 
   // Token settings

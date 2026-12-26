@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+### Added
+- Setting to choose the rules edition: Cypher System (2015–2025) or the new Cypher (2026).
+- New Cypher: block and dodge rolls, armor that eases block rolls and hinders dodge rolls, the expert skill level, a third asset, rallying, and recoveries that can be used in any order and remove wounds.
+
+### Changed
+- New Cypher: GM intrusions can’t be refused, and the damage track and the Speed cost of armor no longer apply.
+
+### Fixed
+- Fixed changing values in the All-in-One Roll dialog, and cancelling it.
+- Fixed rolls for teen characters.
+
 ## [3.5.2] - 2026-05-24
 ### Fixed
 - Fixed the combat tab not updating properly.

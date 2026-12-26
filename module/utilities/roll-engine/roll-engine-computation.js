@@ -1,5 +1,6 @@
 import {summaryCheckEffort} from "../../forms/roll-engine-dialog-sheet.js";
 import {payPoolPoints} from "../actor-utilities.js";
+import {armorHindrance, isImpaired, speedEffortCost, woundHindrance} from "../rules-edition.js";
 import {rollEngineForm} from "./roll-engine-form.js";
 import {useEffectiveDifficulty} from "./roll-engine-main.js";
 import {rollEngineOutput} from "./roll-engine-output.js";
@@ -29,31 +30,7 @@ export async function rollEngineComputation(data) {
   }
 
   // Determine impaired & debilitated status
-  if (data.teen) {
-    if (
-      actor.system.teen.combat.damage.damageTrack == "Impaired" &&
-      actor.system.teen.combat.damage.applyImpaired
-    )
-      data.impairedStatus = true;
-    if (
-      actor.system.teen.combat.damage.damageTrack == "Debilitated" &&
-      actor.system.teen.combat.damage.applyDebilitated
-    )
-      data.impairedStatus = true;
-  } else if (!data.teen) {
-    if (
-      actor.system.combat.damageTrack.state == "Impaired" &&
-      actor.system.combat.damageTrack.applyImpaired
-    )
-      data.impairedStatus = true;
-    if (
-      actor.system.combat.damageTrack.state == "Debilitated" &&
-      actor.system.combat.damageTrack.applyDebilitated
-    )
-      data.impairedStatus = true;
-  } else {
-    data.impairedStatus = false;
-  }
+  data.impairedStatus = isImpaired(actor, data.teen);
 
   // Determine stressModifier
   if (actor.system.settings.combat.stress.active && !data.teen) {
@@ -62,17 +39,9 @@ export async function rollEngineComputation(data) {
     data.stressModifier = 0;
   }
 
-  // Determine wound hindrance (c2 damage)
-  data.woundHindered = 0;
-  if (game.settings.get("cyphersystem", "damageRules") == "c2" && actor.type == "pc") {
-    const wounds = (data.teen) ? actor.system.teen.combat.wounds : actor.system.combat.wounds;
-    const majorValue = wounds?.major?.value ?? 0;
-    const majorMax = wounds?.major?.max ?? 3;
-    const moderateValue = wounds?.moderate?.value ?? 0;
-    const moderateMax = wounds?.moderate?.max ?? 3;
-    const hindered = (moderateValue >= moderateMax ? 1 : 0) + (majorMax > majorValue ? majorValue : 0);
-    data.woundHindered = hindered;
-  }
+  // Determine hindrance from wounds and armor (new Cypher)
+  data.woundHindered = woundHindrance(actor, data.teen);
+  data.armorHindered = armorHindrance(actor, data);
 
   // Calculate damage
   data.damageEffort = data.damagePerLOE * data.effortDamage;
@@ -91,7 +60,7 @@ export async function rollEngineComputation(data) {
   let firstLOECosts2Points = game.settings.get("cyphersystem", "FirstLOECosts2Points") ? 0 : 1;
   data.impaired = data.impairedStatus ? data.effortTotal : 0;
   data.armorCost =
-    data.pool == "Speed" ? data.effortTotal * actor.system.combat.armor.costTotal : 0;
+    data.pool == "Speed" ? data.effortTotal * speedEffortCost(actor, data.teen) : 0;
   data.costCalculated =
     data.effortTotal > 0
       ? data.effortTotal * 2 + firstLOECosts2Points + data.poolPointCost + data.armorCost + data.impaired
@@ -112,14 +81,14 @@ export async function rollEngineComputation(data) {
   let difficultyModifier =
     data.easedOrHindered == "hindered" ? data.difficultyModifier * -1 : data.difficultyModifier;
   data.difficultyModifierTotal =
-    data.skillLevel + data.assets + data.effortToEase + difficultyModifier - data.stressModifier - data.woundHindered;
+    data.skillLevel + data.assets + data.effortToEase + difficultyModifier - data.stressModifier - data.woundHindered - data.armorHindered;
 
   // Calculate rollTotal
   data.rollTotal = data.roll.total + data.bonus + data.advantage;
 
   // Calculate difficulty
   data.difficulty =
-    data.rollTotal < 0 ? Math.ceil(data.rolltotal / 3) : Math.floor(data.rollTotal / 3);
+    data.rollTotal < 0 ? Math.ceil(data.rollTotal / 3) : Math.floor(data.rollTotal / 3);
   data.difficultyResult = determineDifficultyResult(
     data.baseDifficulty,
     data.difficulty,

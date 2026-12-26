@@ -3,7 +3,7 @@
     <ol class="items-list">
       <li class="item flexrow item-header">
         <div class="item-name">{{localize 'CYPHERSYSTEM.Armor'}}</div>
-        <div class="item-quantity">{{localize 'CYPHERSYSTEM.Rating/Cost'}}</div>
+        <div class="item-quantity">{{#if sheetSettings.c2Damage}}{{localize 'CYPHERSYSTEM.BlockDodge'}}{{else}}{{localize 'CYPHERSYSTEM.Rating/Cost'}}{{/if}}</div>
         <div class="item-controls flexrow">
           <a class="item-control {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.CreateItem'}}" data-type="armor" data-action="itemCreate">
             <i class="fa-item fas fa-plus"></i>
@@ -15,7 +15,7 @@
       {{else}}
         {{> systems/cyphersystem/templates/item-lists/armor-list.html}}
       {{/if}}
-      {{#if (eq actor.type "pc")}}
+      {{#if (and (eq actor.type "pc") (not sheetSettings.c2Damage))}}
         {{> systems/cyphersystem/templates/item-lists/armor-list-total.html}}
       {{/if}}
     </ol>

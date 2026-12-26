@@ -1,4 +1,5 @@
 import {byNameAscending} from "./sorting.js";
+import {ARMOR_STEPS} from "./rules-edition.js";
 
 export async function registerHandlebars() {
   Handlebars.registerHelper("expanded", function (itemID) {
@@ -43,7 +44,7 @@ export async function registerHandlebars() {
       } else if (severity == "major") {
         marker = (i < max) ? "H" : '<i class="fa-item fas fa-skull"></i>';
       }
-      const markerHtml = (marker) ? `<span class="wound-marker">${marker}</i>` : "";
+      const markerHtml = (marker) ? `<span class="wound-marker">${marker}</span>` : "";
       output += `<a data-action="toggleWoundBox" class="wound-box ${filled} ${disabled}" data-severity="${severity}" data-box="${i}" title="${i}">${markerHtml}</a>`
     }
     return output;
@@ -97,6 +98,12 @@ export async function registerHandlebars() {
     }
 
     return output;
+  });
+
+  // Steps by which armor eases block rolls and hinders dodge rolls
+  Handlebars.registerHelper("armorStepsLabel", function (item) {
+    const steps = ARMOR_STEPS[item.system.basic.type] ?? 0;
+    return (steps) ? "+" + steps + "/−" + steps : "–";
   });
 
   Handlebars.registerHelper("createArmorNotes", function (item) {

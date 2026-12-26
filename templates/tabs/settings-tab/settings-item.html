@@ -70,6 +70,18 @@
           &nbsp;{{localize 'CYPHERSYSTEM.UseAsInitiativeRoll'}}
         </div>
       </li>
+      {{#if sheetSettings.c2Damage}}
+        <li class="item flexrow item-settings">
+          <div class="settings-list">
+            {{localize 'CYPHERSYSTEM.UseForDefense'}}
+          </div>
+          <div class="item-quantity">
+            <select class="auto-margin settings-input" name="system.settings.general.defense">
+              {{selectOptions defenseChoices selected=item.system.settings.general.defense localize=true}}
+            </select>
+          </div>
+        </li>
+      {{/if}}
       {{#if (and (eq actor.system.settings.general.gameMode "Unmasked") (eq actor.type "pc"))}}
         <li class="item flexrow item-settings">
           <div class="settings-list">

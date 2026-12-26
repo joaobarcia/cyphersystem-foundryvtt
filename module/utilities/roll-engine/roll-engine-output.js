@@ -63,7 +63,8 @@ export async function rollEngineOutput(data) {
     "-1": `${game.i18n.localize("CYPHERSYSTEM.SkillLevel")}: ${game.i18n.localize("CYPHERSYSTEM.Inability")}<br>`,
     "0": `${game.i18n.localize("CYPHERSYSTEM.SkillLevel")}: ${game.i18n.localize("CYPHERSYSTEM.Practiced")}<br>`,
     "1": `${game.i18n.localize("CYPHERSYSTEM.SkillLevel")}: ${game.i18n.localize("CYPHERSYSTEM.Trained")}<br>`,
-    "2": `${game.i18n.localize("CYPHERSYSTEM.SkillLevel")}: ${game.i18n.localize("CYPHERSYSTEM.Specialized")}<br>`
+    "2": `${game.i18n.localize("CYPHERSYSTEM.SkillLevel")}: ${game.i18n.localize("CYPHERSYSTEM.Specialized")}<br>`,
+    "3": `${game.i18n.localize("CYPHERSYSTEM.SkillLevel")}: ${game.i18n.localize("CYPHERSYSTEM.Expert")}<br>`
   };
   let skillInfo = (skillRating[data.skillLevel] || skillRating[0]);
 
@@ -108,8 +109,11 @@ export async function rollEngineOutput(data) {
     }
   }
   let woundInfo = "";
-  if (data.woundHindered !== 0) {
+  if (data.woundHindered) {
     woundInfo = `${game.i18n.format("CYPHERSYSTEM.WoundHindered", {amount: data.woundHindered})}<br>`;
+  }
+  if (data.armorHindered) {
+    woundInfo += `${game.i18n.format("CYPHERSYSTEM.ArmorHindered", {amount: data.armorHindered})}<br>`;
   }
 
   // Details style

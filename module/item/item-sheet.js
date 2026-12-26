@@ -5,6 +5,7 @@
 
 import { getBackgroundIcon, getBackgroundIconOpacity, getBackgroundIconPath, getBackgroundImage, getBackgroundImageOverlayOpacity, getBackgroundImagePath } from "../forms/sheet-customization.js";
 import { byNameAscending } from "../utilities/sorting.js";
+import { isNewCypher } from "../utilities/rules-edition.js";
 import { archiveItems } from "../utilities/tagging-engine/tagging-engine-computation.js";
 
 export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicationMixin(foundry.applications.sheets.ItemSheetV2) {
@@ -19,7 +20,8 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
   }
 
   static DEFAULT_OPTIONS = {
-    classes: ["cyphersystem", "item-sheet"],
+    // The sheet backgrounds are light, so the text has to be dark even if Foundry's interface is dark
+    classes: ["cyphersystem", "item-sheet", "themed", "theme-light"],
     position: {
       width: 575,
       height: 675,
@@ -151,6 +153,7 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
     // Sheet settings
     context.sheetSettings = {};
     context.sheetSettings.isGM = game.user.isGM;
+    context.sheetSettings.c2Damage = isNewCypher();
     context.sheetSettings.isObserver = !this.isEditable;
     context.sheetSettings.rollButtons = game.settings.get("cyphersystem", "rollButtons");
     context.sheetSettings.useAllInOne = game.settings.get("cyphersystem", "itemMacrosUseAllInOne");
@@ -330,7 +333,11 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
       "n/a": "CYPHERSYSTEM.n/a"
     };
 
+    // Keep showing Expert on items that already use it, so the rating isn't lost when changing the rules edition
+    const ratings = [this.item.system.basic?.rating, this.item.system.basic?.skillRating, this.item.system.settings?.rollButton?.skill];
+    const showExpert = isNewCypher() || ratings.includes("Expert");
     context.skillRatingChoices = {
+      ...(showExpert ? { "Expert": "CYPHERSYSTEM.Expert" } : {}),
       "Specialized": "CYPHERSYSTEM.Specialized",
       "Trained": "CYPHERSYSTEM.Trained",
       "Practiced": "CYPHERSYSTEM.Practiced",
@@ -370,7 +377,14 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
     context.numberAssetChoices = {
       "0": 0,
       "1": 1,
-      "2": 2
+      "2": 2,
+      ...(isNewCypher() ? { "3": 3 } : {})
+    };
+
+    context.defenseChoices = {
+      "": "CYPHERSYSTEM.None",
+      "block": "CYPHERSYSTEM.Block",
+      "dodge": "CYPHERSYSTEM.Dodge"
     };
 
     context.effortLevelChoices = {

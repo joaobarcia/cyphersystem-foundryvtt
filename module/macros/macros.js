@@ -5,6 +5,8 @@ import { barBrawlData } from "../utilities/token-utilities.js";
 import { rollEngineMain, useEffectiveDifficulty } from "../utilities/roll-engine/roll-engine-main.js";
 import { taggingEngineMain } from "../utilities/tagging-engine/tagging-engine-main.js";
 import { updateRollDifficultyForm } from "../forms/roll-difficulty-sheet.js";
+import { isImpaired, isNewCypher, recoveryFormula, speedEffortCost } from "../utilities/rules-edition.js";
+import { recoveryDialog } from "../utilities/new-cypher-actions.js";
 
 /* -------------------------------------------- */
 /*  Roll Macros                                 */
@@ -544,7 +546,7 @@ export async function recoveryRollMacro(actor, dice, useRecovery) {
       return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.MacroOnlyAppliesToPC"));
 
     // Define dice
-    dice = actor.system.combat.recoveries.roll;
+    dice = recoveryFormula(actor);
   }
 
   // Check if recovery should be used
@@ -553,6 +555,9 @@ export async function recoveryRollMacro(actor, dice, useRecovery) {
   if (game.keyboard.isModifierActive("Alt")) {
     useRecovery = useRecovery ? false : true;
   }
+
+  // In the new Cypher, choose which recovery to use
+  if (useRecovery && isNewCypher()) return recoveryDialog(actor);
 
   // Check for recovery used
   let recoveryUsed = useRecovery ? useRecoveries(actor, false) : "";
@@ -607,39 +612,17 @@ export function spendEffortMacro(actor) {
   // Apply points to pools
   function applyToPool(pool, level) {
     // -- Determine impaired & debilitated status
-    let impairedStatus = false;
-    if (actor.system.basic.unmaskedForm == "Teen") {
-      if (
-        actor.system.teen.combat.damageTrack.state == "Impaired" &&
-        actor.system.teen.combat.damage.applyImpaired
-      )
-        impairedStatus = true;
-      if (
-        actor.system.teen.combat.damageTrack.state == "Debilitated" &&
-        actor.system.teen.combat.damage.applyDebilitated
-      )
-        impairedStatus = true;
-    } else if (actor.system.basic.unmaskedForm == "Mask") {
-      if (
-        actor.system.combat.damageTrack.state == "Impaired" &&
-        actor.system.combat.damageTrack.applyImpaired
-      )
-        impairedStatus = true;
-      if (
-        actor.system.combat.damageTrack.state == "Debilitated" &&
-        actor.system.combat.damageTrack.applyDebilitated
-      )
-        impairedStatus = true;
-    }
+    const teen = actor.system.basic.unmaskedForm == "Teen";
+    const impairedStatus = isImpaired(actor, teen);
 
     // Set penalty when impaired
-    let penalty = impairedStatus ? level : 0;
+    let penalty = impairedStatus ? Number(level) : 0;
 
     // Determine point cost including penalty due to armor
     let firstLOECosts2Points = game.settings.get("cyphersystem", "FirstLOECosts2Points") ? 0 : 1;
     let cost =
       pool == "Speed"
-        ? level * 2 + firstLOECosts2Points + level * actor.system.combat.armor.costTotal + penalty
+        ? level * 2 + firstLOECosts2Points + level * speedEffortCost(actor, teen) + penalty
         : level * 2 + firstLOECosts2Points + penalty;
 
     // Pay pool points

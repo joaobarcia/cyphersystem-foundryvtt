@@ -5,6 +5,7 @@
 
 import { rollEngineComputation } from "../utilities/roll-engine/roll-engine-computation.js";
 import { useEffectiveDifficulty } from "../utilities/roll-engine/roll-engine-main.js";
+import { armorHindrance, isImpaired, isNewCypher, speedEffortCost, woundHindrance } from "../utilities/rules-edition.js";
 import {
   getBackgroundImage,
   getBackgroundImageOverlayOpacity,
@@ -17,7 +18,8 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
 
   static DEFAULT_OPTIONS = {
     tag: "form",
-    classes: ["cyphersystem", "sheet", "dialog"],
+    // The sheet backgrounds are light, so the text has to be dark even if Foundry's interface is dark
+    classes: ["cyphersystem", "sheet", "dialog", "themed", "theme-light"],
     position: {
       width: 745,
     },
@@ -89,31 +91,20 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
 
     // Damage Track
     context.impairedString = "";
-    if (
-      actor.system.combat.damageTrack.state == "Impaired" &&
-      actor.system.combat.damageTrack.applyImpaired
-    ) {
-      context.impairedString = game.i18n.localize("CYPHERSYSTEM.PCIsImpaired");
-    } else if (
-      actor.system.combat.damageTrack.state == "Debilitated" &&
-      actor.system.combat.damageTrack.applyDebilitated
-    ) {
-      context.impairedString = game.i18n.localize("CYPHERSYSTEM.PCIsDebilitated");
+    if (isImpaired(actor, context.teen)) {
+      const track = context.teen ? actor.system.teen.combat.damageTrack : actor.system.combat.damageTrack;
+      context.impairedString = game.i18n.localize(track.state == "Impaired" ? "CYPHERSYSTEM.PCIsImpaired" : "CYPHERSYSTEM.PCIsDebilitated");
     }
 
-    // Wounding hinderance (c2 damage rules)
-    context.woundHinderedString = "";
-    if (game.settings.get("cyphersystem", "damageRules") == "c2" && actor.type == "pc") {
-      const wounds = (data.teen) ? actor.system.teen.combat.wounds : actor.system.combat.wounds;
-      const majorValue = wounds?.major?.value ?? 0;
-      const majorMax = wounds?.major?.max ?? 3;
-      const moderateValue = wounds?.moderate?.value ?? 0;
-      const moderateMax = wounds?.moderate?.max ?? 3;
-      const hindered = (moderateValue >= moderateMax ? 1 : 0) + (majorMax > majorValue ? majorValue : 0);
-      if (hindered > 0) {
-        context.woundHinderedString = game.i18n.format("CYPHERSYSTEM.WoundHindered", {amount: hindered});
-      }
-    }
+    // Hindrance from wounds and armor (new Cypher)
+    context.woundHindered = woundHindrance(actor, context.teen);
+    context.armorHindered = armorHindrance(actor, context);
+    context.woundHinderedString = context.woundHindered
+      ? game.i18n.format("CYPHERSYSTEM.WoundHindered", { amount: context.woundHindered })
+      : "";
+    context.armorHinderedString = context.armorHindered
+      ? game.i18n.format("CYPHERSYSTEM.ArmorHindered", { amount: context.armorHindered })
+      : "";
 
     // Stress
     context.stressModifier = 0;
@@ -122,13 +113,11 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
     }
 
     // Armor
-    context.armorCost = !context.teen
-      ? actor.system.combat.armor.costTotal
-      : actor.system.teen.combat.armor.speedCostTotal;
+    context.armorCost = speedEffortCost(actor, context.teen);
     context.speedCostArmor =
-      context.pool == "Speed" && data.armorCost > 0
+      context.pool == "Speed" && context.armorCost > 0
         ? game.i18n.format("CYPHERSYSTEM.SpeedEffortAdditionalCostPerLevel", {
-          armorCost: data.armorCost
+          armorCost: context.armorCost
         })
         : "";
 
@@ -251,13 +240,15 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
       { key: "-1", label: "CYPHERSYSTEM.Inability" },
       { key: "0", label: "CYPHERSYSTEM.Practiced" },
       { key: "1", label: "CYPHERSYSTEM.Trained" },
-      { key: "2", label: "CYPHERSYSTEM.Specialized" }
+      { key: "2", label: "CYPHERSYSTEM.Specialized" },
+      ...(isNewCypher() || context.skillLevel == 3 ? [{ key: "3", label: "CYPHERSYSTEM.Expert" }] : [])
     ];
 
     context.numberAssetChoices = {
       "0": 0,
       "1": 1,
-      "2": 2
+      "2": 2,
+      ...(isNewCypher() || context.assets == 3 ? { "3": 3 } : {})
     };
 
     context.effortLevelChoices = {
@@ -280,127 +271,8 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
   }
 
   static #onSubmit(event, form, formData) {
-    let data = this.options.data;
-    let actor = fromUuidSync(data.actorUuid);
-
-    formData = formData.object;
-
-    // Basic data
-    data.baseDifficulty = parseInt(formData.baseDifficulty);
-    data.pool = formData.pool;
-    data.skillLevel = parseInt(formData.skillLevel);
-    data.assets = formData.assets ? parseInt(formData.assets) : 0;
-    data.effortToEase = parseInt(formData.effortToEase);
-    data.effortOtherUses = parseInt(formData.effortOtherUses);
-    data.damage = formData.damage ? formData.damage : 0;
-    data.effortDamage = parseInt(formData.effortDamage);
-    data.damagePerLOE = formData.damagePerLOE ? formData.damagePerLOE : 3;
-    data.freeEffort = parseInt(formData.freeEffort);
-    data.easedOrHindered = formData.easedOrHindered;
-    data.difficultyModifier = formData.difficultyModifier ? formData.difficultyModifier : 0;
-    data.bonus = formData.bonus ? formData.bonus : 0;
-    data.poolPointCost = formData.poolPointCost ? formData.poolPointCost : 0;
-
-    // Derived data
-    data.effortTotal = data.effortToEase + data.effortOtherUses + data.effortDamage;
-    data.disabledButton =
-      data.summaryTooMuchEffort || data.summaryNotEnoughPointsString ? "disabled" : "";
-
-    data.mightValue =
-      data.pool == "Might" ? data.mightValue - data.summaryTotalCost : data.mightValue;
-    data.speedValue =
-      data.pool == "speed" ? data.speedValue - data.summaryTotalCost : data.speedValue;
-    data.intellectValue =
-      data.pool == "Intellect" ? data.intellectValue - data.summaryTotalCost : data.intellectValue;
-
-    data.impairedString = "";
-    if (
-      actor.system.combat.damageTrack.state == "Impaired" &&
-      actor.system.combat.damageTrack.applyImpaired
-    ) {
-      data.impairedString = game.i18n.localize("CYPHERSYSTEM.PCIsImpaired");
-    } else if (
-      actor.system.combat.damageTrack.state == "Debilitated" &&
-      actor.system.combat.damageTrack.applyDebilitated
-    ) {
-      data.impairedString = game.i18n.localize("CYPHERSYSTEM.PCIsDebilitated");
-    }
-
-    // Wounding hinderance (c2 damage rules)
-    context.woundHinderedString = "";
-    if (game.settings.get("cyphersystem", "damageRules") == "c2" && actor.type == "pc") {
-      const wounds = (data.teen) ? actor.system.teen.combat.wounds : actor.system.combat.wounds;
-      const majorValue = wounds?.major?.value ?? 0;
-      const majorMax = wounds?.major?.max ?? 3;
-      const moderateValue = wounds?.moderate?.value ?? 0;
-      const moderateMax = wounds?.moderate?.max ?? 3;
-      const hindered = (moderateValue >= moderateMax ? 1 : 0) + (majorMax > majorValue ? majorValue : 0);
-      if (hindered > 0) {
-        context.woundHinderedString = game.i18n.format("CYPHERSYSTEM.WoundHindered", {amount: hindered});
-      }
-    }
-
-    // Stress
-    data.stressModifier = 0;
-    if (actor.system.settings.combat.stress.active && !context.teen) {
-      data.stressModifier = actor.system.combat.stress.levels;
-    }
-
-    data.armorCost = !context.teen
-      ? actor.system.combat.armor.costTotal
-      : actor.system.teen.combat.armor.speedCostTotal;
-    data.speedCostArmor =
-      data.pool == "Speed" && data.armorCost > 0
-        ? game.i18n.format("CYPHERSYSTEM.SpeedEffortAdditionalCostPerLevel", {
-          armorCost: data.armorCost
-        })
-        : "";
-
-    data.exceedEffort = data.summaryTooMuchEffort ? "exceeded" : "";
-    data.exceedMight = data.pool == "Might" && data.summaryNotEnoughPointsString ? "exceeded" : "";
-    data.exceedSpeed = data.pool == "Speed" && data.summaryNotEnoughPointsString ? "exceeded" : "";
-    data.exceedIntellect =
-      data.pool == "Intellect" && data.summaryNotEnoughPointsString ? "exceeded" : "";
-
-    // MultiRoll data
-    data.multiRollActive = actor.getFlag("cyphersystem", "multiRoll.active");
-    data.multiRollEffort =
-      actor.getFlag("cyphersystem", "multiRoll.active") === true &&
-        actor.getFlag("cyphersystem", "multiRoll.modifiers.effort") != 0
-        ? "multi-roll-active"
-        : "";
-    data.multiRollMightEdge =
-      actor.getFlag("cyphersystem", "multiRoll.active") === true &&
-        actor.getFlag("cyphersystem", "multiRoll.modifiers.might.edge") != 0
-        ? "multi-roll-active"
-        : "";
-    data.multiRollSpeedEdge =
-      actor.getFlag("cyphersystem", "multiRoll.active") === true &&
-        actor.getFlag("cyphersystem", "multiRoll.modifiers.speed.edge") != 0
-        ? "multi-roll-active"
-        : "";
-    data.multiRollIntellectEdge =
-      actor.getFlag("cyphersystem", "multiRoll.active") === true &&
-        actor.getFlag("cyphersystem", "multiRoll.modifiers.intellect.edge") != 0
-        ? "multi-roll-active"
-        : "";
-
-    // Summary
-    data.summaryFinalDifficulty = summaryFinalDifficulty(formData);
-    data.summaryTaskModified = summaryTaskModified(formData);
-    data.summaryStressLevels = summaryStressLevels(data);
-    data.summaryTotalDamage = summaryTotalDamage(formData);
-    data.summaryTotalCostArray = summaryTotalCost(actor, formData, context.teen);
-    data.summaryTotalCost = data.summaryTotalCostArray[0];
-    data.summaryTotalCostString = data.summaryTotalCostArray[1];
-    data.summaryTooMuchEffort = summaryCheckEffort(actor, data);
-    data.summaryNotEnoughPointsString = summaryCheckPoints(data);
-    data.summaryAllocatePoints =
-      data.pool == "Pool" ? game.i18n.localize("CYPHERSYSTEM.AllocatePointsYourself") : "";
-    data.summaryMacro = summaryMacro(data);
-    data.summaryUltimateDamage = summaryUltimateDamage(data);
-
-    // Render sheet
+    // Everything that depends on the form is calculated in _prepareContext()
+    readFormData(this.options.data, formData.object);
     this.render();
   }
 
@@ -414,7 +286,7 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
 
     // Update data with latest from dialog
     const fd = new foundry.applications.ux.FormDataExtended(this.form);
-    foundry.utils.mergeObject(data, fd.object, {inplace: true});     
+    readFormData(data, fd.object);
 
     data.skipRoll = false;
     if (actor.system.basic.unmaskedForm != "Teen") {
@@ -437,7 +309,7 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
 
     // Update data with latest from dialog
     const fd = new foundry.applications.ux.FormDataExtended(this.form);
-    foundry.utils.mergeObject(data, fd.object, {inplace: true});     
+    readFormData(data, fd.object);
 
     data.skipRoll = true;
     if (actor.system.basic.unmaskedForm != "Teen") {
@@ -455,7 +327,7 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
   }
 
   static async #onCancel(event, target) {
-    let actor = fromUuidSync(this.options.actorUuid);
+    let actor = fromUuidSync(this.options.data.actorUuid);
     if (actor.system.basic.unmaskedForm !== "Teen" && !event.altKey) {
       await disableMultiRoll(actor);
     }
@@ -464,8 +336,23 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
 }
 
 
+// Update the roll data with the form. Select elements return strings, so numbers have to be parsed.
+function readFormData(data, formData) {
+  const number = (value) => parseInt(value) || 0;
+
+  data.baseDifficulty = Number.isNaN(parseInt(formData.baseDifficulty)) ? -1 : parseInt(formData.baseDifficulty);
+  data.pool = formData.pool;
+  data.easedOrHindered = formData.easedOrHindered;
+  for (const field of ["skillLevel", "assets", "effortToEase", "effortOtherUses", "damage", "effortDamage", "freeEffort", "difficultyModifier", "bonus", "poolPointCost"]) {
+    data[field] = number(formData[field]);
+  }
+  data.damagePerLOE = number(formData.damagePerLOE) || 3;
+  data.effortTotal = data.effortToEase + data.effortOtherUses + data.effortDamage - data.freeEffort;
+}
+
 async function enableMultiRoll(actor, data) {
   let pool = actor.system.pools;
+  let totalCostArray = summaryTotalCost(actor, data, data.teen);
 
   let oldEffortModifier = actor.getFlag("cyphersystem", "multiRoll.modifiers.effort") || 0;
   let oldMightEdgeModifier = actor.getFlag("cyphersystem", "multiRoll.modifiers.might.edge") || 0;
@@ -473,11 +360,11 @@ async function enableMultiRoll(actor, data) {
   let oldIntellectEdgeModifier =
     actor.getFlag("cyphersystem", "multiRoll.modifiers.intellect.edge") || 0;
 
-  let mightCost = data.pool == "Might" ? data.summaryTotalCostArray[2] : 0;
-  let speedCost = data.pool == "Speed" ? data.summaryTotalCostArray[2] : 0;
-  let intellectCost = data.pool == "Intellect" ? data.summaryTotalCostArray[2] : 0;
+  let mightCost = data.pool == "Might" ? totalCostArray[2] : 0;
+  let speedCost = data.pool == "Speed" ? totalCostArray[2] : 0;
+  let intellectCost = data.pool == "Intellect" ? totalCostArray[2] : 0;
 
-  let effortModifier = data.effortTotal * -1;
+  let effortModifier = Math.max(data.effortTotal, 0) * -1;
   let mightEdgeModifier = Math.min(actor.system.pools.might.edge, mightCost) * -1;
   let speedEdgeModifier = Math.min(actor.system.pools.speed.edge, speedCost) * -1;
   let intellectEdgeModifier = Math.min(actor.system.pools.intellect.edge, intellectCost) * -1;
@@ -522,7 +409,7 @@ function summaryFinalDifficulty(data) {
   let difficultyModifier =
     data.easedOrHindered == "hindered" ? data.difficultyModifier * -1 : data.difficultyModifier;
   let sum =
-    data.skillLevel + data.assets + data.effortToEase + difficultyModifier - data.stressModifier;
+    data.skillLevel + data.assets + data.effortToEase + difficultyModifier - data.stressModifier - data.woundHindered - data.armorHindered;
   let finalDifficulty = useEffectiveDifficulty(data.baseDifficulty)
     ? parseInt(data.baseDifficulty)
     : Math.max(parseInt(data.baseDifficulty) - sum, 0);
@@ -564,7 +451,7 @@ function summaryTaskModified(data) {
     data.easedOrHindered == "hindered" ? data.difficultyModifier * -1 : data.difficultyModifier;
 
   let sum =
-    data.skillLevel + data.assets + data.effortToEase + difficultyModifier - data.stressModifier;
+    data.skillLevel + data.assets + data.effortToEase + difficultyModifier - data.stressModifier - data.woundHindered - data.armorHindered;
 
   let taskModifiedString = "";
 
@@ -600,27 +487,8 @@ function summaryTotalDamage(data) {
 }
 
 function summaryTotalCost(actor, data, teen) {
-  let armorCost = 0;
-
-  if (data.pool == "Speed") {
-    armorCost = !teen
-      ? actor.system.combat.armor.costTotal
-      : actor.system.teen.combat.armor.speedCostTotal;
-  }
-
-  let impairedCost = 0;
-  if (
-    actor.system.combat.damageTrack.state == "Impaired" &&
-    actor.system.combat.damageTrack.applyImpaired
-  ) {
-    impairedCost = 1;
-  }
-  if (
-    actor.system.combat.damageTrack.state == "Debilitated" &&
-    actor.system.combat.damageTrack.applyDebilitated
-  ) {
-    impairedCost = 1;
-  }
+  let armorCost = data.pool == "Speed" ? speedEffortCost(actor, teen) : 0;
+  let impairedCost = isImpaired(actor, teen) ? 1 : 0;
 
   let edge = 0;
   if (!teen) {

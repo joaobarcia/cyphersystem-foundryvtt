@@ -19,7 +19,17 @@
           <div class="resource-content flexrow flex-center">
             <input name="name" type="text" value="{{item.name}}" placeholder="{{localize 'CYPHERSYSTEM.Name'}}" />
           </div>
-          <div class="resources grid grid-3col" style="margin-bottom: 0">
+          <div class="resources grid {{#if sheetSettings.c2Damage}}grid-2col{{else}}grid-3col{{/if}}" style="margin-bottom: 0">
+            {{#if sheetSettings.c2Damage}}
+            <div class="resource flex-center">
+              <label class="resource-label-normal">
+                {{localize 'CYPHERSYSTEM.FreelyUsed'}}
+              </label>
+              <div class="resource-content flexrow flex-center">
+                <input type="checkbox" name="system.basic.freelyUsed" title="{{localize 'CYPHERSYSTEM.FreelyUsedHint'}}" {{checked item.system.basic.freelyUsed}} />
+              </div>
+            </div>
+            {{else}}
             <div class="resource flex-center">
               <label class="resource-label-normal">
                 {{localize 'CYPHERSYSTEM.ArmorRating'}}
@@ -36,6 +46,7 @@
                 <input type="number" name="system.basic.cost" value="{{item.system.basic.cost}}" />
               </div>
             </div>
+            {{/if}}
             <div class="resource flex-center">
               <label class="resource-label-normal">
                 {{localize 'CYPHERSYSTEM.Type'}}

@@ -1412,7 +1412,8 @@ select.bar-attribute {
   color: green;
 }
 
-.cyphersystem .Specialized {
+.cyphersystem .Specialized,
+.cyphersystem .Expert {
   color: blue;
 }
 

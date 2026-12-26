@@ -16,7 +16,7 @@
         </a>
       {{/if}}
     </h6>
-    <div class="item-quantity">{{item.system.basic.rating}}/{{item.system.basic.cost}}</div>
+    <div class="item-quantity">{{#if @root.sheetSettings.c2Damage}}{{armorStepsLabel item}}{{else}}{{item.system.basic.rating}}/{{item.system.basic.cost}}{{/if}}</div>
     <div class="item-controls flexrow {{{@root.sheetSettings.showOnHover}}}">
       {{#if (eq ../type "pc")}}
         <a class="item-control {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ArmorActive'}}" data-action="toggleField" data-field="system.active">

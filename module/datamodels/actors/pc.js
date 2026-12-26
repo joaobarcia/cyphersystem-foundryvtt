@@ -49,6 +49,7 @@ export class PCData extends BaseActorData {
       combat: new fields.SchemaField({
         recoveries: new fields.SchemaField({
           roll: new fields.StringField({ initial: "1d6+1" }),
+          bonus: new fields.NumberField({ integer: true, initial: 0 }),  // new Cypher: added to 1d6 + tier
           oneAction: new fields.BooleanField({ initial: false }),
           oneAction2: new fields.BooleanField({ initial: false }),
           oneAction3: new fields.BooleanField({ initial: false }),
@@ -70,17 +71,17 @@ export class PCData extends BaseActorData {
           minor: new fields.SchemaField({
             value: new fields.NumberField({integer: true,  initial: 0, min: 0, max: 6}),
             max:   new fields.NumberField({integer: true,  initial: 3, min: 3, max: 6}),
-            extra: new fields.NumberField({integer: true, iniital: 0, min: 0, max: 3}),
+            extra: new fields.NumberField({integer: true, initial: 0, min: 0, max: 3}),
           }),
           moderate: new fields.SchemaField({
             value: new fields.NumberField({integer: true,  initial: 0, min: 0, max: 6}),
             max:   new fields.NumberField({integer: true,  initial: 3, min: 3, max: 6}),
-            extra: new fields.NumberField({integer: true, iniital: 0, min: 0, max: 3}),
+            extra: new fields.NumberField({integer: true, initial: 0, min: 0, max: 3}),
           }),
           major: new fields.SchemaField({
             value: new fields.NumberField({integer: true,  initial: 0, min: 0, max: 6}),
             max:   new fields.NumberField({integer: true,  initial: 3, min: 3, max: 6 }),
-            extra: new fields.NumberField({integer: true, iniital: 0, min: 0, max: 3}),
+            extra: new fields.NumberField({integer: true, initial: 0, min: 0, max: 3}),
           }),
           hindered: new fields.NumberField({integer: true, initial: 0, min: 0, max: 7}),
           dead: new fields.BooleanField({initial: false})
@@ -259,17 +260,17 @@ export class PCData extends BaseActorData {
             minor: new fields.SchemaField({
               value: new fields.NumberField({integer: true,  initial: 0, min: 0, max: 6}),
               max:   new fields.NumberField({integer: true,  initial: 3, min: 3, max: 6}),
-              extra: new fields.NumberField({integer: true, iniital: 0, min: 0, max: 3}),
+              extra: new fields.NumberField({integer: true, initial: 0, min: 0, max: 3}),
             }),
             moderate: new fields.SchemaField({
               value: new fields.NumberField({integer: true,  initial: 0, min: 0, max: 6}),
               max:   new fields.NumberField({integer: true,  initial: 3, min: 3, max: 6}),
-              extra: new fields.NumberField({integer: true, iniital: 0, min: 0, max: 3}),
+              extra: new fields.NumberField({integer: true, initial: 0, min: 0, max: 3}),
             }),
             major: new fields.SchemaField({
               value: new fields.NumberField({integer: true,  initial: 0, min: 0, max: 6}),
               max:   new fields.NumberField({integer: true,  initial: 3, min: 3, max: 6 }),
-              extra: new fields.NumberField({integer: true, iniital: 0, min: 0, max: 3}),
+              extra: new fields.NumberField({integer: true, initial: 0, min: 0, max: 3}),
             }),
             hindered: new fields.NumberField({integer: true, initial: 0, min: 0, max: 7}),
             dead: new fields.BooleanField({initial: false})

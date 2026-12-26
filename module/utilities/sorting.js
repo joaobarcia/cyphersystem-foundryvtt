@@ -17,12 +17,14 @@ export function bySkillRating(itemA, itemB) {
   let ratingA;
   let ratingB;
 
-  if (itemA.system.basic.rating === 'Specialized') {ratingA = 1;}
+  if (itemA.system.basic.rating === 'Expert') {ratingA = 0;}
+  else if (itemA.system.basic.rating === 'Specialized') {ratingA = 1;}
   else if (itemA.system.basic.rating === 'Trained') {ratingA = 2;}
   else if (itemA.system.basic.rating === 'Practiced') {ratingA = 3;}
   else if (itemA.system.basic.rating === 'Inability') {ratingA = 4;}
 
-  if (itemB.system.basic.rating === 'Specialized') {ratingB = 1;}
+  if (itemB.system.basic.rating === 'Expert') {ratingB = 0;}
+  else if (itemB.system.basic.rating === 'Specialized') {ratingB = 1;}
   else if (itemB.system.basic.rating === 'Trained') {ratingB = 2;}
   else if (itemB.system.basic.rating === 'Practiced') {ratingB = 3;}
   else if (itemB.system.basic.rating === 'Inability') {ratingB = 4;}

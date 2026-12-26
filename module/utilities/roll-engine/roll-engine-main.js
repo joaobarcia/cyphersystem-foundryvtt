@@ -96,6 +96,7 @@ export async function rollEngineMain(data) {
   }
 
   // Set default basic modifiers
+  if (data.skillLevel == "Expert") data.skillLevel = 3;
   if (data.skillLevel == "Specialized") data.skillLevel = 2;
   if (data.skillLevel == "Trained") data.skillLevel = 1;
   if (data.skillLevel == "Practiced") data.skillLevel = 0;
