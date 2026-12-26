@@ -30,6 +30,16 @@ export async function registerGameSettings() {
     config: true
   });
 
+  game.settings.register("cyphersystem", "roundActions", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingRoundActions"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingRoundActionsHint"),
+    scope: "world",
+    type: Boolean,
+    default: true,
+    config: true,
+    requiresReload: true
+  });
+
   game.settings.register("cyphersystem", "useSpecies", {
     name: game.i18n.localize("CYPHERSYSTEM.SettingUseSpecies"),
     hint: game.i18n.localize("CYPHERSYSTEM.SettingUseSpeciesHint"),

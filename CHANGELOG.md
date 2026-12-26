@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - New Cypher: block and dodge rolls, armor that eases block rolls and hinders dodge rolls, the expert skill level, a third asset, rallying, treatment, shields, and recoveries that can be used in any order and remove wounds.
 - New Cypher: weapons with standard damage and easement, settings for the weapons and armor a character can freely use, First and Last action labels, starting Pools of 8, resource points, and species.
 - New Cypher: initiative button on the Combat tab. Rolling a PC’s initiative in the combat tracker makes the same Speed roll, including their initiative skill.
+- New Cypher: buttons and sections for First and Last actions in the combat tracker. They change the order for the current round only.
 
 ### Changed
 - New Cypher: GM intrusions can’t be refused, and the damage track and the Speed cost of armor no longer apply.

@@ -1,7 +1,10 @@
 import {initiativeRoll} from "./new-cypher-actions.js";
+import {compareRoundActions, renderRoundActions, useRoundActions} from "./round-actions.js";
 import {isNewCypher} from "./rules-edition.js";
 
 export async function initiativeSettings() {
+  Hooks.on("renderCombatTracker", renderRoundActions);
+
   // In the new Cypher, PCs make a Speed roll with their skill instead of a plain d20 roll
   CONFIG.Combat.documentClass = class CypherCombat extends CONFIG.Combat.documentClass {
     /** @override */
@@ -22,6 +25,37 @@ export async function initiativeSettings() {
       const rollOptions = (ids.length > 1) ? {skipDialog: true} : {};
       for (const actor of characters.values()) await initiativeRoll(actor, rollOptions);
       return (others.length > 0) ? super.rollInitiative(others, options) : this;
+    }
+
+    // Called without "this" when sorting
+    /** @override */
+    _sortCombatants(a, b) {
+      return compareRoundActions(a, b) || super._sortCombatants(a, b);
+    }
+
+    _sortByInitiative(a, b) {
+      return super._sortCombatants(a, b);
+    }
+
+    /** @override */
+    async nextRound() {
+      if (!useRoundActions()) return super.nextRound();
+      // The first turn of the new round depends on the regular order
+      const turns = this.turns;
+      this.turns = [...turns].sort(this._sortByInitiative);
+      try {
+        return await super.nextRound();
+      } catch (error) {
+        this.turns = turns;
+        throw error;
+      }
+    }
+
+    /** @override */
+    _onUpdate(changed, options, userId) {
+      // First and Last actions only change the order of their own round
+      if ("round" in changed && useRoundActions()) this.turns.sort(this._sortCombatants);
+      super._onUpdate(changed, options, userId);
     }
   };
 

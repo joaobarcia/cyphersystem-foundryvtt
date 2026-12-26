@@ -846,5 +846,10 @@
   "CYPHERSYSTEM.SettingUseSpecies": "Use Species",
   "CYPHERSYSTEM.SettingUseSpeciesHint": "Shows a field for the species on character sheets. Only for the new Cypher.",
   "CYPHERSYSTEM.AdvancementOtherHint": "One of these: +2 to recoveries, another focus ability, freely use all armor, freely use all weapons, or another genre ability (from tier 3).",
-  "CYPHERSYSTEM.InitiativeHint": "Roll Speed for initiative. Uses the best skill that is marked as an initiative roll."
+  "CYPHERSYSTEM.InitiativeHint": "Roll Speed for initiative. Uses the best skill that is marked as an initiative roll.",
+  "CYPHERSYSTEM.SettingRoundActions": "First and Last Actions in the Combat Tracker",
+  "CYPHERSYSTEM.SettingRoundActionsHint": "Adds buttons to move combatants to the start or end of the current round. Only for the new Cypher.",
+  "CYPHERSYSTEM.FirstActions": "First actions",
+  "CYPHERSYSTEM.Actions": "Actions",
+  "CYPHERSYSTEM.LastActions": "Last actions"
 }

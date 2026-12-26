@@ -546,5 +546,78 @@ await T("first and last actions", () => {
   settings.damageRules = "classic";
   assert.equal(E.actionTiming(attack("heavy weapon")), "");
 });
+const Rounds = await import(`${process.argv[2]}/module/utilities/round-actions.js`);
+const fight = (...names) => {
+  // The names are in initiative order
+  const combat = {round: 1, turn: 0, started: true, settings: {skipDefeated: true}, _sortByInitiative: (a, b) => b.initiative - a.initiative};
+  combat.turns = names.map((name, i) => ({name, initiative: 20 - i, parent: combat, flags: {}, isDefeated: false}));
+  combat.choose = (name, action) => {
+    const combatant = combat.turns.find(c => c.name == name);
+    const plan = Rounds.planRoundAction(combat, combatant, action);
+    if (!plan) return false;
+    combatant.flags = {cyphersystem: {roundAction: plan.choice}};
+    combat.sort();
+    combat.turn = plan.turn;
+    return true;
+  };
+  combat.sort = () => combat.turns.sort((a, b) => Rounds.compareRoundActions(a, b) || b.initiative - a.initiative);
+  combat.state = () => combat.turns.map((c, i) => (i == combat.turn) ? `[${c.name}]` : c.name).join(" ");
+  return combat;
+};
+const newCypher = () => {
+  settings.damageRules = "c2";
+  settings.roundActions = true;
+};
+await T("first actions at the start of the round", () => {
+  newCypher();
+  const combat = fight("A", "B", "C", "D");
+  assert.ok(combat.choose("D", "first"));
+  assert.equal(combat.state(), "[D] A B C");
+  assert.ok(combat.choose("B", "first"));
+  assert.equal(combat.state(), "[B] D A C");
+  combat.turn = 1;
+  // Joining later doesn't repeat the turn of B
+  assert.ok(combat.choose("A", "first"));
+  assert.equal(combat.state(), "B [D] A C");
+  combat.turn = 3;
+  assert.equal(combat.choose("B", "last"), false);
+  assert.equal(combat.choose("C", "first"), true);
+});
+await T("first actions are too late after a normal turn", () => {
+  newCypher();
+  const combat = fight("A", "B", "C");
+  combat.turn = 1;
+  assert.equal(combat.choose("B", "first"), false);
+  assert.equal(combat.choose("C", "first"), false);
+  combat.turns[0].isDefeated = true;
+  assert.equal(combat.choose("C", "first"), true);
+  assert.equal(combat.state(), "[C] A B");
+});
+await T("last actions at the end of the round", () => {
+  newCypher();
+  const combat = fight("A", "B", "C", "D");
+  combat.turn = 1;
+  assert.ok(combat.choose("B", "last"));
+  assert.equal(combat.state(), "A [C] D B");
+  assert.ok(combat.choose("B", ""));
+  assert.equal(combat.state(), "A [B] C D");
+  assert.ok(combat.choose("B", "last"));
+  assert.ok(combat.choose("D", "last"));
+  assert.equal(combat.state(), "A [C] B D");
+  combat.turn = 2;
+  // The regular turn of B is over
+  assert.equal(combat.choose("B", ""), false);
+  combat.round = 2;
+  combat.sort();
+  assert.deepEqual(combat.turns.map(c => c.name), ["A", "B", "C", "D"]);
+});
+await T("last action of the last combatant", () => {
+  newCypher();
+  const combat = fight("A", "B");
+  combat.turn = 1;
+  assert.ok(combat.choose("B", "last"));
+  assert.equal(combat.state(), "A [B]");
+  assert.equal(combat.choose("A", "last"), false);
+});
 console.log("logic ok", ok, "fail", fail);
 process.exitCode = fail ? 1 : 0;

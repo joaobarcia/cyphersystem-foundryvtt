@@ -1718,3 +1718,15 @@ section.cypher-note > p {
   background: rgba(0, 0, 0, 0.05);
   font-family: var(--cypher-font);
 }
+
+.combat-tracker .cypher-round-section {
+    padding: 4px 8px;
+    font-size: var(--font-size-12);
+    font-weight: bold;
+    border-bottom: 1px solid currentcolor;
+}
+
+.combat-tracker .cypher-round-section.empty {
+    font-weight: normal;
+    opacity: 0.4;
+}
