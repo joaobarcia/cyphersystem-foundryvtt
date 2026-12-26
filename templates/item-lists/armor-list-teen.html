@@ -18,7 +18,7 @@
     </h6>
     <div class="item-quantity">{{#if @root.sheetSettings.c2Damage}}{{armorStepsLabel item}}{{else}}{{item.system.basic.rating}}/{{item.system.basic.cost}}{{/if}}</div>
     <div class="item-controls flexrow {{{@root.sheetSettings.showOnHover}}}">
-      {{#if (eq ../type "pc")}}
+      {{#if (eq ../actor.type "pc")}}
         <a class="item-control {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ArmorActive'}}" data-action="toggleField" data-field="system.active">
           {{#if item.system.active}}
             <i class="fa-item fa-solid fa-shield"></i>
@@ -39,6 +39,12 @@
       </a>
     </div>
   </li>
+
+  {{#if (and @root.sheetSettings.c2Damage (eq item.system.basic.type "shield") (eq ../actor.type "pc"))}}
+    <li class="item flexrow non-draggable wound-track">
+      <div class="wound-boxes">{{{shieldBoxes item @root.sheetSettings.isObserver}}}</div>
+    </li>
+  {{/if}}
 
   {{#if (expanded item._id)}}
     <li class="item-desc flexrow {{#if item.system.archived}}archived{{/if}}">

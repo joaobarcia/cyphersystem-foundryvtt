@@ -1,5 +1,5 @@
 import {byNameAscending} from "./sorting.js";
-import {ARMOR_STEPS} from "./rules-edition.js";
+import {ARMOR_STEPS, isShieldBroken} from "./rules-edition.js";
 
 export async function registerHandlebars() {
   Handlebars.registerHelper("expanded", function (itemID) {
@@ -100,6 +100,22 @@ export async function registerHandlebars() {
     return output;
   });
 
+  // Wound boxes of a shield, grouped by severity
+  Handlebars.registerHelper("shieldBoxes", function (item, isObserver) {
+    const disabled = (isObserver) ? "disabled" : "";
+    let output = "";
+    for (const severity of ["minor", "moderate", "major"]) {
+      const {value, max} = item.system.shield[severity];
+      const label = game.i18n.localize("CYPHERSYSTEM.Wound" + severity.capitalize());
+      output += `<span class="shield-severity">${label}</span>`;
+      for (let i = 1; i <= max; i++) {
+        output += `<a data-action="toggleShieldBox" class="wound-box ${(i <= value) ? "filled" : ""} ${disabled}" data-item-id="${item._id}" data-severity="${severity}" data-box="${i}" title="${label}"></a>`;
+      }
+    }
+    if (isShieldBroken(item)) output += `<b class="wound-dead">${game.i18n.localize("CYPHERSYSTEM.ShieldBroken")}</b>`;
+    return output;
+  });
+
   // Steps by which armor eases block rolls and hinders dodge rolls
   Handlebars.registerHelper("armorStepsLabel", function (item) {
     const steps = ARMOR_STEPS[item.system.basic.type] ?? 0;
@@ -117,6 +133,8 @@ export async function registerHandlebars() {
       outputArray.push(game.i18n.localize("CYPHERSYSTEM.MediumArmor"));
     } else if (item.system.basic.type == "heavy armor") {
       outputArray.push(game.i18n.localize("CYPHERSYSTEM.HeavyArmor"));
+    } else if (item.system.basic.type == "shield") {
+      outputArray.push(game.i18n.localize("CYPHERSYSTEM.Shield"));
     } else if (item.system.basic.type == "artifact") {
       outputArray.push(game.i18n.localize("CYPHERSYSTEM.Artifact"));
     } else if (item.system.basic.type == "special ability") {

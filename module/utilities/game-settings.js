@@ -16,6 +16,20 @@ export async function registerGameSettings() {
     requiresReload: true,
   });
 
+  game.settings.register("cyphersystem", "treatmentTime", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTime"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTimeHint"),
+    scope: "world",
+    type: String,
+    default: "standard",
+    choices: {
+      realistic: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTimeRealistic"),
+      standard: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTimeStandard"),
+      heroic: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTimeHeroic")
+    },
+    config: true
+  });
+
   // Roll settings
   game.settings.register("cyphersystem", "effectiveDifficulty", {
     name: game.i18n.localize("CYPHERSYSTEM.SettingRollMacro"),

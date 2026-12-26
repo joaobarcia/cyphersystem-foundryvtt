@@ -852,7 +852,10 @@ export async function proposeIntrusion(actor, notification) {
 }
 
 export function notifyAboutGMI(actorId, notification) {
-  if (game.user.character.id === actorId) {
+  // Players without an assigned character are notified about every character they own
+  const character = game.user.character;
+  const isRecipient = (character) ? character.id === actorId : !game.user.isGM && game.actors.get(actorId)?.isOwner;
+  if (isRecipient) {
     ui.notifications.info(notification);
   }
 }

@@ -180,16 +180,18 @@ export function giveAdditionalXP(data) {
 }
 
 export async function addCharacterToCombatTracker(actor) {
-  for (let token of canvas.tokens.objects.children) {
-    if (token.actor.id == actor.id && !token.inCombat) {
-      await token.toggleCombat();
-    }
-  }
+  const scene = game.scenes.viewed ?? game.scenes.active;
+  const tokens = scene?.tokens.filter(token => token.actorId == actor.id && !token.inCombat) ?? [];
+  if (tokens.length == 0) return;
+
+  // Only GMs can start an encounter
+  if (!game.combat && !game.user.isGM) return ui.notifications.warn(game.i18n.localize("COMBAT.NoneActive"));
+  await foundry.utils.getDocumentClass("Token").createCombatants(tokens);
 }
 
 export async function setInitiativeForCharacter(actor, initiative) {
-  for (let combatant of game.combat.combatants) {
-    if (combatant.actor.id == actor.id) {
+  for (const combatant of game.combat?.combatants ?? []) {
+    if (combatant.actorId == actor.id) {
       await game.combat.setInitiative(combatant.id, initiative);
     }
   }

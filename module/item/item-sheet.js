@@ -328,6 +328,7 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
       "light armor": "CYPHERSYSTEM.LightArmor",
       "medium armor": "CYPHERSYSTEM.MediumArmor",
       "heavy armor": "CYPHERSYSTEM.HeavyArmor",
+      ...(isNewCypher() || this.item.system.basic?.type == "shield" ? { "shield": "CYPHERSYSTEM.Shield" } : {}),
       "artifact": "CYPHERSYSTEM.Artifact",
       "special ability": "CYPHERSYSTEM.SpecialAbility",
       "n/a": "CYPHERSYSTEM.n/a"
@@ -384,7 +385,8 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
     context.defenseChoices = {
       "": "CYPHERSYSTEM.None",
       "block": "CYPHERSYSTEM.Block",
-      "dodge": "CYPHERSYSTEM.Dodge"
+      "dodge": "CYPHERSYSTEM.Dodge",
+      "treatment": "CYPHERSYSTEM.Treatment"
     };
 
     context.effortLevelChoices = {

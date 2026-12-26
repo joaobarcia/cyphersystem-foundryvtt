@@ -24,6 +24,12 @@ export const RALLY_COSTS = {
   "major": 10
 };
 
+export const TREATMENT_DIFFICULTIES = {
+  "minor": 0,
+  "moderate": 3,
+  "major": 6
+};
+
 export function isNewCypher() {
   return game.settings.get("cyphersystem", "damageRules") == "c2";
 }
@@ -79,15 +85,27 @@ export function armorHindrance(actor, data) {
   return 0;
 }
 
-// Best rating among the skills marked as being used for this defense
-export function defenseSkillLevel(actor, defense, teen) {
+// Best rating among the skills marked as being used for this kind of roll ("block", "dodge", or "treatment")
+export function markedSkillLevel(actor, use, teen) {
   const levels = [];
   for (const item of actor.items) {
     if (item.type != "skill" || item.system.archived) continue;
     if ((item.system.settings.general.unmaskedForm == "Teen") != Boolean(teen)) continue;
-    if (item.system.settings.general.defense == defense) levels.push(skillLevel(item.system.basic.rating));
+    if (item.system.settings.general.defense == use) levels.push(skillLevel(item.system.basic.rating));
   }
   return (levels.length > 0) ? Math.max(...levels) : 0;
+}
+
+// The active shield, unless it's broken
+export function usableShield(actor, teen) {
+  return actor.items.find(item => item.type == "armor" && item.system.basic.type == "shield"
+    && item.system.active && !item.system.archived
+    && (item.system.settings.general.unmaskedForm == "Teen") == Boolean(teen)
+    && !isShieldBroken(item));
+}
+
+export function isShieldBroken(item) {
+  return item.system.shield.major.value >= item.system.shield.major.max;
 }
 
 export function recoveryFormula(actor, extra = 0) {

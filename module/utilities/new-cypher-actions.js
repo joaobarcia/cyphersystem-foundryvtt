@@ -1,6 +1,6 @@
 import {rollEngineMain} from "./roll-engine/roll-engine-main.js";
-import {armorSteps, defenseSkillLevel, RALLY_COSTS, recoveryFormula, woundsAfterRest} from "./rules-edition.js";
-import {applyPoolDamage, applyWound, getWounds} from "./wound-utilities.js";
+import {armorSteps, isShieldBroken, markedSkillLevel, RALLY_COSTS, recoveryFormula, TREATMENT_DIFFICULTIES, usableShield, woundsAfterRest} from "./rules-edition.js";
+import {applyPoolDamage, applyWound, determineWoundTarget, getWounds} from "./wound-utilities.js";
 
 const RECOVERY_LABELS = {
   oneAction: "CYPHERSYSTEM.RecoveryOneAction",
@@ -22,10 +22,147 @@ export function defenseRoll(actor, defense) {
     defense: defense,
     title: game.i18n.localize((defense == "block") ? "CYPHERSYSTEM.Block" : "CYPHERSYSTEM.Dodge"),
     pool: (defense == "block") ? "Might" : "Speed",
-    skillLevel: defenseSkillLevel(actor, defense, teen),
+    skillLevel: markedSkillLevel(actor, defense, teen),
     easedOrHindered: "eased",
     difficultyModifier: (defense == "block") ? armorSteps(actor, teen).steps : 0
   });
+}
+
+// After a successful block, the character takes a less severe wound or their shield takes the whole wound
+export async function blockedWoundDialog(actor) {
+  const shield = usableShield(actor, isTeen(actor));
+  const localize = (key) => game.i18n.localize(key);
+  const callback = (event, button) => ({target: button.dataset.action, severity: button.form.elements.severity.value});
+  const buttons = [{action: "self", label: localize("CYPHERSYSTEM.TakeReducedWound"), default: true, callback}];
+  if (shield) buttons.push({action: "shield", label: localize("CYPHERSYSTEM.ShieldTakesWound"), callback});
+
+  const choice = await foundry.applications.api.DialogV2.wait({
+    window: {title: localize("CYPHERSYSTEM.BlockedAttack")},
+    content: `<div class="form-group"><label>${localize("CYPHERSYSTEM.AttackSeverity")}</label><select name="severity">${severityOptions()}</select></div>`,
+    rejectClose: false,
+    buttons: buttons
+  });
+  if (!choice) return;
+  if (choice.target == "shield") return shieldTakesWound(actor, shield, choice.severity);
+
+  const reduced = {major: "moderate", moderate: "minor"}[choice.severity];
+  if (!reduced) return ui.notifications.info(localize("CYPHERSYSTEM.WoundNegated"));
+  return takeWound(actor, reduced);
+}
+
+function severityOptions(label = (severity, name) => name) {
+  return ["minor", "moderate", "major"]
+    .map(severity => `<option value="${severity}">${label(severity, game.i18n.localize("CYPHERSYSTEM.Wound" + severity.capitalize()))}</option>`)
+    .join("");
+}
+
+export async function shieldTakesWound(actor, shield, severity) {
+  const target = determineWoundTarget(shield.system.shield, severity);
+  await shield.update({[`system.shield.${target}.value`]: shield.system.shield[target].value + 1});
+  return ChatMessage.create({
+    speaker: ChatMessage.getSpeaker({actor: actor}),
+    content: game.i18n.format((isShieldBroken(shield)) ? "CYPHERSYSTEM.ShieldBroke" : "CYPHERSYSTEM.ShieldTookWound", {
+      shield: foundry.utils.escapeHTML(shield.name),
+      wound: game.i18n.localize("CYPHERSYSTEM.Wound" + target.capitalize())
+    })
+  });
+}
+
+// Treat a wound of this character or another PC. The character treating the wound makes the roll.
+export async function treatmentDialog(actor) {
+  const localize = (key) => game.i18n.localize(key);
+  const pace = game.settings.get("cyphersystem", "treatmentTime");
+  const patients = [actor, ...game.actors.filter(other => other.type == "pc" && other.hasPlayerOwner && other.uuid != actor.uuid)];
+  const patientOptions = patients
+    .map(patient => `<option value="${patient.uuid}">${foundry.utils.escapeHTML(patient.name)}</option>`)
+    .join("");
+  const woundOptions = severityOptions((severity, name) => game.i18n.format("CYPHERSYSTEM.TreatmentOption", {
+    wound: name,
+    difficulty: TREATMENT_DIFFICULTIES[severity],
+    time: localize(`CYPHERSYSTEM.TreatmentTime.${pace}.${severity}`)
+  }));
+
+  const allInOne = game.settings.get("cyphersystem", "itemMacrosUseAllInOne");
+  const callback = (event, button) => ({
+    patient: button.form.elements.patient.value,
+    severity: button.form.elements.severity.value,
+    skipDialog: button.dataset.action == "quick"
+  });
+
+  const choice = await foundry.applications.api.DialogV2.wait({
+    window: {title: localize("CYPHERSYSTEM.Treatment")},
+    position: {width: 480},
+    content: `
+      <div class="form-group"><label>${localize("CYPHERSYSTEM.Patient")}</label><select name="patient">${patientOptions}</select></div>
+      <div class="form-group"><label>${localize("CYPHERSYSTEM.Wound")}</label><select name="severity">${woundOptions}</select></div>`,
+    rejectClose: false,
+    buttons: [
+      {action: "quick", label: localize("CYPHERSYSTEM.Treat"), default: !allInOne, callback},
+      {action: "allInOne", label: localize("CYPHERSYSTEM.AllInOneRoll"), default: allInOne, callback}
+    ]
+  });
+  if (!choice) return;
+  return treatWound(actor, patients.find(patient => patient.uuid == choice.patient), choice.severity, choice.skipDialog);
+}
+
+export async function treatWound(actor, patient, severity, skipDialog = !game.settings.get("cyphersystem", "itemMacrosUseAllInOne")) {
+  // Without ownership, the wounds of the other character might not be visible, so only check when removing the wound
+  if (patient.isOwner && getWounds(patient, isTeen(patient))[severity].value < 1) {
+    return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.NoWoundToRemove"));
+  }
+
+  const treatment = {patientUuid: patient.uuid, severity: severity};
+  const difficulty = TREATMENT_DIFFICULTIES[severity];
+
+  // Routine tasks don't need a roll
+  if (difficulty == 0) {
+    if (patient.isOwner) return removeTreatedWound(patient, severity);
+    return ChatMessage.create({
+      speaker: ChatMessage.getSpeaker({actor: actor}),
+      content: treatmentButton(treatment)
+    });
+  }
+
+  const teen = isTeen(actor);
+  return rollEngineMain({
+    actorUuid: actor.uuid,
+    teen: teen,
+    title: game.i18n.localize("CYPHERSYSTEM.Treatment"),
+    pool: "Intellect",
+    baseDifficulty: difficulty,
+    skillLevel: markedSkillLevel(actor, "treatment", teen),
+    treatment: treatment,
+    skipDialog: skipDialog
+  });
+}
+
+// Chat button to remove the wound after a successful treatment
+export function treatmentButton(treatment) {
+  const patient = fromUuidSync(treatment.patientUuid);
+  const label = game.i18n.format("CYPHERSYSTEM.RemoveTreatedWound", {
+    name: foundry.utils.escapeHTML(patient?.name ?? ""),
+    wound: game.i18n.localize("CYPHERSYSTEM.Wound" + treatment.severity.capitalize())
+  });
+  return `<div class="chat-card-buttons"><a class="remove-treated-wound" data-actor-uuid="${treatment.patientUuid}" data-severity="${treatment.severity}"><i class="fa-item fas fa-kit-medical"></i> ${label}</a></div>`;
+}
+
+export async function removeTreatedWound(patient, severity) {
+  const teen = isTeen(patient);
+  const value = getWounds(patient, teen)[severity].value;
+  if (value < 1) return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.NoWoundToRemove"));
+  await patient.update({[`${(teen) ? "system.teen" : "system"}.combat.wounds.${severity}.value`]: value - 1});
+  return ChatMessage.create({
+    speaker: ChatMessage.getSpeaker({actor: patient}),
+    content: game.i18n.format("CYPHERSYSTEM.WoundTreated", {
+      name: foundry.utils.escapeHTML(patient.name),
+      wound: game.i18n.localize("CYPHERSYSTEM.Wound" + severity.capitalize())
+    })
+  });
+}
+
+// Chat button to resolve a blocked attack
+export function blockedWoundButton(actor) {
+  return `<div class="chat-card-buttons"><a class="blocked-wound" data-actor-uuid="${actor.uuid}"><i class="fa-item fas fa-shield"></i> ${game.i18n.localize("CYPHERSYSTEM.ResolveBlock")}</a></div>`;
 }
 
 // Spend Might points to remove a wound. Might Edge doesn't apply.

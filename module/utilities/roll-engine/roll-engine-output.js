@@ -4,6 +4,7 @@ import {
   setInitiativeForCharacter
 } from "../actor-utilities.js";
 import {htmlEscape} from "../html-escape.js";
+import {blockedWoundButton, treatmentButton} from "../new-cypher-actions.js";
 import {resetDifficulty, useEffectiveDifficulty} from "./roll-engine-main.js";
 
 export async function rollEngineOutput(data) {
@@ -320,9 +321,11 @@ export async function rollEngineOutput(data) {
 
   // Create success info
   let successInfo = "";
+  let success;  // undefined if the difficulty isn't known
   if (data.baseDifficulty >= 0) {
     let difficultyBeaten = (useEffectiveDifficulty(data.baseDifficulty)) ? data.difficulty + data.difficultyModifierTotal : data.difficulty;
-    successInfo = (difficultyBeaten >= data.finalDifficulty) ? "<br><span class='roll-effect effect1920'>" + game.i18n.localize("CYPHERSYSTEM.Success") + "</span>" : "<br><span class='roll-effect intrusion'>" + game.i18n.localize("CYPHERSYSTEM.Failure") + "</span>";
+    success = (difficultyBeaten >= data.finalDifficulty);
+    successInfo = (success) ? "<br><span class='roll-effect effect1920'>" + game.i18n.localize("CYPHERSYSTEM.Success") + "</span>" : "<br><span class='roll-effect intrusion'>" + game.i18n.localize("CYPHERSYSTEM.Failure") + "</span>";
   };
 
   // Create info block
@@ -342,6 +345,10 @@ export async function rollEngineOutput(data) {
 
   // Put buttons together
   let chatButtons = `<div class="chat-card-buttons" data-actor-uuid="${actorUuid}">` + regainPointsButton + reRollButton + `</div>`;
+
+  // Add buttons for the new Cypher
+  if (data.defense == "block" && success !== false) chatButtons += blockedWoundButton(actor);
+  if (data.treatment && success) chatButtons += treatmentButton(data.treatment);
 
   // HR if info
   let infoHR = (info) ? "<hr class='roll-result-hr'>" : "";

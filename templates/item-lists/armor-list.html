@@ -40,6 +40,12 @@
     </div>
   </li>
 
+  {{#if (and @root.sheetSettings.c2Damage (eq item.system.basic.type "shield") (eq ../actor.type "pc"))}}
+    <li class="item flexrow non-draggable wound-track">
+      <div class="wound-boxes">{{{shieldBoxes item @root.sheetSettings.isObserver}}}</div>
+    </li>
+  {{/if}}
+
   {{#if (expanded item._id)}}
     <li class="item-desc flexrow {{#if item.system.archived}}archived{{/if}}">
       <div class="description desc-{{item._id}}">

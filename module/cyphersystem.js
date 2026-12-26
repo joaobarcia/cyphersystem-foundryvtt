@@ -15,6 +15,7 @@ import { CypherActorSheetVehicle } from "./actor/vehicle-sheet.js";
 // Import utility functions
 import { preloadTemplates } from "./utilities/template-paths.js";
 import { applyXPFromIntrusion, regainPoolPoints } from "./utilities/actor-utilities.js";
+import { blockedWoundDialog, removeTreatedWound } from "./utilities/new-cypher-actions.js";
 import { sendWelcomeMessage } from "./utilities/welcome-message.js";
 import { createCyphersystemMacro } from "./utilities/create-macros.js";
 
@@ -606,6 +607,16 @@ Hooks.on("renderChatMessageHTML", function (message, html) {
     diceRollMacro(dice);
   });
 
+  // Event Listener for blocked attacks and treatments
+  html.find(".blocked-wound, .remove-treated-wound").click((clickEvent) => {
+    const button = clickEvent.currentTarget;
+    const actor = fromUuidSync(button.dataset.actorUuid);
+    if (!actor?.isOwner)
+      return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.WarnNotOwner"));
+    if (button.classList.contains("blocked-wound")) blockedWoundDialog(actor);
+    else removeTreatedWound(actor, button.dataset.severity);
+  });
+
   // Event Listener to regain pool points
   html.find(".regain-points").click((clickEvent) => {
     let user = html.find(".regain-points").data("user");
@@ -687,7 +698,7 @@ Hooks.on("renderChatMessageHTML", function (message, html) {
         actor._id != html.find(".accept-intrusion").data("actor") &&
         actor.hasPlayerOwner
       ) {
-        const owners = "";
+        let owners = "";
         for (const user of game.users) {
           if (!user.isGM) {
             let ownerID = user._id;
@@ -744,7 +755,7 @@ Hooks.on("renderChatMessageHTML", function (message, html) {
           actor: actor.name
         })
       );
-    applyXPFromIntrusion(actor, "", data.message._id, -1);
+    applyXPFromIntrusion(actor, "", message.id, -1);
   });
 });
 

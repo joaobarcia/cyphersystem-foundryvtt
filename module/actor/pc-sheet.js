@@ -12,7 +12,7 @@ import { isExclusiveTagActive } from "../utilities/actor-utilities.js";
 import { rollEngineMain } from "../utilities/roll-engine/roll-engine-main.js";
 import { disableMultiRoll } from "../forms/roll-engine-dialog-sheet.js";
 import { applyWound, clearWounds } from "../utilities/wound-utilities.js";
-import { defenseRoll, poolDamageDialog, rally, takeWound } from "../utilities/new-cypher-actions.js";
+import { defenseRoll, poolDamageDialog, rally, takeWound, treatmentDialog } from "../utilities/new-cypher-actions.js";
 
 export class CypherActorSheetPC extends CypherActorSheet {
 
@@ -43,6 +43,8 @@ export class CypherActorSheetPC extends CypherActorSheet {
       itemFavorite: this.#onItemFavorite,
       poolDamage: this.#onPoolDamage,
       takeWound: this.#onTakeWound,
+      treatment: this.#onTreatment,
+      toggleShieldBox: this.#onToggleShieldBox,
       clearAllWounds: this.#clearAllWounds,
       toggleWoundBox: this.#toggleWoundBox,
       defenseRoll: this.#onDefenseRoll,
@@ -303,6 +305,21 @@ export class CypherActorSheetPC extends CypherActorSheet {
   static async #onTakeWound(event, target) {
     if (!this.isEditable) return;
     takeWound(this.actor, target.dataset.severity);
+  }
+
+  // Treat a wound
+  static async #onTreatment(event, target) {
+    if (!this.isEditable) return;
+    treatmentDialog(this.actor);
+  }
+
+  // Mark or remove a wound of a shield
+  static async #onToggleShieldBox(event, target) {
+    if (!this.isEditable) return;
+    const {itemId, severity, box} = target.dataset;
+    const item = this.actor.items.get(itemId);
+    const value = (target.classList.contains("filled")) ? Number(box) - 1 : item.system.shield[severity].value + 1;
+    item.update({[`system.shield.${severity}.value`]: value});
   }
 
   // Clear all wounds
