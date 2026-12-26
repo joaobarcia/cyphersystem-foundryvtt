@@ -11,7 +11,7 @@ export class EquipmentData extends PricedItemData {
       }),
       settings: new fields.SchemaField({
         general: new fields.SchemaField({
-          sorting: new fields.StringField({ initial: "Equipment}" })
+          sorting: new fields.StringField({ initial: "Equipment" })
         })
       })
     }
