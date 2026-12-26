@@ -18,6 +18,7 @@ export class AttackData extends PricedItemData {
       settings: new fields.SchemaField({
         rollButton: rollButtonField(),
         general: new fields.SchemaField({
+          action: new fields.StringField({ initial: "" }),  // new Cypher: "action", "first", or "last" instead of the default of the weapon type
           unmaskedForm: new fields.StringField({ initial: "Mask" })
         })
       })

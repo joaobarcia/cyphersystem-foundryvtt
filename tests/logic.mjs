@@ -142,14 +142,26 @@ const mk = () => {
       pools: p(),
       settings: {
         general: {rollTwoD20: false},
-        combat: {stress: {active: false}, numberOneActionRecoveries: 1, numberTenMinuteRecoveries: 1},
+        combat: {
+          stress: {active: false},
+          numberOneActionRecoveries: 1,
+          numberTenMinuteRecoveries: 1,
+          freelyUse: {heavyArmor: true},
+        },
       },
       combat: {
         wounds: w(),
         stress: {levels: 0},
         damageTrack: {state: "Hale", applyImpaired: true, applyDebilitated: true},
         armor: {costTotal: 2},
-        recoveries: {roll: "1d6+9", bonus: 0},
+        recoveries: {
+          roll: "1d6+9",
+          bonus: 0,
+          oneAction: false,
+          tenMinutes: false,
+          oneHour: false,
+          tenHours: false,
+        },
       },
       teen: {
         pools: p(),
@@ -168,9 +180,9 @@ const mk = () => {
   };
   return a;
 };
-const armor = (type, freelyUsed = true) => ({
+const armor = type => ({
   type: "armor",
-  system: {active: true, archived: false, basic: {type, freelyUsed}, settings: {general: {unmaskedForm: "Mask"}}},
+  system: {active: true, archived: false, basic: {type}, settings: {general: {unmaskedForm: "Mask"}}},
 });
 const skill = (rating, defense) => ({
   type: "skill",
@@ -254,14 +266,15 @@ await T("speed task free/not free", async () => {
   let d = base({});
   await C(d);
   assert.equal(d.armorHindered, 0);
-  actor.items[0].system.basic.freelyUsed = false;
+  actor.system.settings.combat.freelyUse.heavyArmor = false;
   d = base({});
   await C(d);
   assert.equal(d.armorHindered, 3);
 });
 await T("classic unchanged", async () => {
   settings.damageRules = "classic";
-  actor.items.push(armor("heavy armor", false));
+  actor.items.push(armor("heavy armor"));
+  actor.system.settings.combat.freelyUse.heavyArmor = false;
   actor.system.combat.wounds.major.value = 2;
   let d = base({effortToEase: 1});
   await C(d);
@@ -369,6 +382,9 @@ await T("recoveries", async () => {
   await N.takeRecovery(actor, "tenHours", true);
   assert.deepEqual([x.wounds.minor.value, x.wounds.moderate.value, x.wounds.major.value], [0, 1, 1]);
   assert.match(msgs.at(-1).flavor, /difficulty 6/);
+  // A new day starts
+  assert.equal(x.recoveries.tenHours, false);
+  assert.equal(N.availableRecoveries(actor).length, 4);
 });
 await T("pool damage dialog", async () => {
   promptAnswer = {pool: "Speed", damage: 5};
@@ -490,6 +506,45 @@ await T("treatment dialog strings", async () => {
   assert.equal(o.buttons.length, 2);
   assert.match(o.content, /Moderate \(difficulty 3, one minute\)/);
   assert.ok(!/CYPHERSYSTEM/.test(o.content));
+});
+await T("initiative skill", () => {
+  assert.equal(E.markedSkillLevel(actor, "initiative", false), 0);
+  const quick = skill("Trained", "dodge");
+  quick.system.settings.general.initiative = true;
+  actor.items.push(skill("Expert", "dodge"), quick);
+  assert.equal(E.markedSkillLevel(actor, "initiative", false), 1);
+  assert.equal(E.markedSkillLevel(actor, "dodge", false), 3);
+});
+const attack = (type, steps = 0, modifier = "eased", action = "") => ({
+  type: "attack",
+  actor,
+  system: {basic: {type, steps, modifier}, settings: {general: {action}}},
+});
+await T("attacks with weapons that can't be freely used are hindered", () => {
+  assert.equal(E.attackSteps(attack("light weapon", 1)), 1);
+  assert.equal(E.attackSteps(attack("heavy weapon")), -1);
+  assert.equal(E.attackSteps(attack("heavy weapon", 1)), 0);
+  assert.equal(E.attackSteps(attack("special ability", 2, "hindered")), -2);
+  actor.system.settings.combat.freelyUse.heavyWeapon = true;
+  assert.equal(E.attackSteps(attack("heavy weapon")), 0);
+  assert.equal(E.attackSteps(attack("medium weapon")), -1);
+  settings.damageRules = "classic";
+  assert.equal(E.attackSteps(attack("medium weapon")), 0);
+});
+await T("weapon defaults keep changed values", () => {
+  const light = {type: "light weapon", damage: 2, steps: 1, modifier: "eased"};
+  assert.deepEqual(E.weaponDefaults(light, "heavy weapon"), {damage: 6, steps: 0, modifier: "eased"});
+  assert.deepEqual(E.weaponDefaults({...light, damage: 5}, "heavy weapon"), {steps: 0, modifier: "eased"});
+  assert.deepEqual(E.weaponDefaults({...light, steps: 2}, "heavy weapon"), {damage: 6});
+  assert.deepEqual(E.weaponDefaults(light, "special ability"), {});
+});
+await T("first and last actions", () => {
+  assert.equal(E.actionTiming(attack("light weapon")), "first");
+  assert.equal(E.actionTiming(attack("medium weapon")), "");
+  assert.equal(E.actionTiming(attack("heavy weapon")), "last");
+  assert.equal(E.actionTiming(attack("heavy weapon", 0, "eased", "action")), "");
+  settings.damageRules = "classic";
+  assert.equal(E.actionTiming(attack("heavy weapon")), "");
 });
 console.log("logic ok", ok, "fail", fail);
 process.exitCode = fail ? 1 : 0;

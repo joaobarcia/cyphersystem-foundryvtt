@@ -18,6 +18,19 @@ export const ARMOR_STEPS = {
   "heavy armor": 3
 };
 
+// Standard damage and easement, and whether attacking is a First or Last action
+export const WEAPONS = {
+  "light weapon": {damage: 2, steps: 1, action: "first"},
+  "medium weapon": {damage: 4, steps: 0, action: "action", freelyUse: "mediumWeapon"},
+  "heavy weapon": {damage: 6, steps: 0, action: "last", freelyUse: "heavyWeapon"}
+};
+
+const FREELY_USE_ARMOR = {
+  "light armor": "lightArmor",
+  "medium armor": "mediumArmor",
+  "heavy armor": "heavyArmor"
+};
+
 export const RALLY_COSTS = {
   "minor": 2,
   "moderate": 5,
@@ -70,10 +83,51 @@ export function armorSteps(actor, teen) {
     const itemSteps = ARMOR_STEPS[item.system.basic.type] ?? 0;
     if (itemSteps > steps) {
       steps = itemSteps;
-      freelyUsed = item.system.basic.freelyUsed;
+      freelyUsed = canFreelyUse(actor, FREELY_USE_ARMOR[item.system.basic.type]);
     }
   }
   return {steps, freelyUsed};
+}
+
+function canFreelyUse(actor, equipment) {
+  return Boolean(actor.system.settings.combat.freelyUse?.[equipment]);
+}
+
+// Steps by which an attack is eased or hindered (if negative), without the skill
+export function attackSteps(item) {
+  const {type, modifier} = item.system.basic;
+  const steps = parseInt(item.system.basic.steps) || 0;
+  let total = (modifier == "hindered") ? -steps : steps;
+
+  // Attacks with weapons that the character can't freely use are hindered
+  const freelyUse = WEAPONS[type]?.freelyUse;
+  if (isNewCypher() && item.actor?.type == "pc" && freelyUse && !canFreelyUse(item.actor, freelyUse)) total -= 1;
+  return total;
+}
+
+// "first", "last", or "" for abilities and attacks
+export function actionTiming(item) {
+  if (!isNewCypher()) return "";
+  const action = item.system.settings.general.action || WEAPONS[item.system.basic.type]?.action;
+  return (["first", "last"].includes(action)) ? action : "";
+}
+
+/**
+ * Fill in the standard damage and easement of a weapon type. Values that were changed by the user are kept.
+ * Returns the values to change.
+ */
+export function weaponDefaults(basic, newType) {
+  const weapon = WEAPONS[newType];
+  if (!weapon) return {};
+  const old = WEAPONS[basic.type] ?? {damage: 0, steps: 0};
+  const steps = (basic.modifier == "hindered") ? -basic.steps : basic.steps;
+  const defaults = {};
+  if (!basic.damage || basic.damage == old.damage) defaults.damage = weapon.damage;
+  if (!steps || steps == old.steps) {
+    defaults.steps = weapon.steps;
+    defaults.modifier = "eased";
+  }
+  return defaults;
 }
 
 // Armor hinders dodge rolls, or all Speed tasks if the character can't freely use it
@@ -85,13 +139,14 @@ export function armorHindrance(actor, data) {
   return 0;
 }
 
-// Best rating among the skills marked as being used for this kind of roll ("block", "dodge", or "treatment")
+// Best rating among the skills marked as being used for this kind of roll ("block", "dodge", "treatment", or "initiative")
 export function markedSkillLevel(actor, use, teen) {
   const levels = [];
   for (const item of actor.items) {
     if (item.type != "skill" || item.system.archived) continue;
     if ((item.system.settings.general.unmaskedForm == "Teen") != Boolean(teen)) continue;
-    if (item.system.settings.general.defense == use) levels.push(skillLevel(item.system.basic.rating));
+    const {defense, initiative} = item.system.settings.general;
+    if ((use == "initiative") ? initiative : defense == use) levels.push(skillLevel(item.system.basic.rating));
   }
   return (levels.length > 0) ? Math.max(...levels) : 0;
 }

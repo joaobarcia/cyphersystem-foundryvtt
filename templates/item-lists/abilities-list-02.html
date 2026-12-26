@@ -35,6 +35,7 @@
         {{/if ~}}
         {{localize 'CYPHERSYSTEM.CloseParenthesis'}}
       {{/unless}}
+      {{actionLabel item}}
       {{#if (and item.system.favorite (eq ../this.actor.system.settings.general.hideFavoriteButton false))}}
         <a class="item-favorite {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ItemFavorite'}}" data-action="itemFavorite">
           <i class="fa-item fa-solid fa-star"></i>

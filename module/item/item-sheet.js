@@ -382,6 +382,19 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
       ...(isNewCypher() ? { "3": 3 } : {})
     };
 
+    context.abilityActionChoices = {
+      "": "CYPHERSYSTEM.NormalAction",
+      "first": "CYPHERSYSTEM.FirstAction",
+      "last": "CYPHERSYSTEM.LastAction"
+    };
+
+    context.attackActionChoices = {
+      "": "CYPHERSYSTEM.ActionByWeaponType",
+      "action": "CYPHERSYSTEM.NormalAction",
+      "first": "CYPHERSYSTEM.FirstAction",
+      "last": "CYPHERSYSTEM.LastAction"
+    };
+
     context.defenseChoices = {
       "": "CYPHERSYSTEM.None",
       "block": "CYPHERSYSTEM.Block",

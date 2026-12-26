@@ -92,6 +92,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     context.sheetSettings.editor = (game.settings.get("cyphersystem", "sheetEditor") == 1) ? "tinymce" : "prosemirror";
     context.sheetSettings.showOnHover = (game.settings.get("cyphersystem", "showButtonsOnHover")) ? "show-on-hover" : "";
     context.sheetSettings.c2Damage = game.settings.get("cyphersystem", "damageRules") == "c2";
+    context.sheetSettings.useSpecies = context.sheetSettings.c2Damage && game.settings.get("cyphersystem", "useSpecies");
 
     context.woundSeverityChoices = {
       "minor": "CYPHERSYSTEM.WoundMinor",

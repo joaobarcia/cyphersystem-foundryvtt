@@ -416,6 +416,20 @@
         </li>
       {{/unless}}
       {{#if sheetSettings.c2Damage}}
+        <li class="item flexrow item-settings">
+          <div class="settings-list" title="{{localize 'CYPHERSYSTEM.FreelyUseHint'}}">
+            {{localize 'CYPHERSYSTEM.FreelyUse'}}
+          </div>
+        </li>
+        <li class="item flexrow item-settings" style="border-top-style: dashed">
+          <div class="freely-use">
+            <label><input type="checkbox" name="system.settings.combat.freelyUse.mediumWeapon" {{checked actor.system.settings.combat.freelyUse.mediumWeapon}}> {{localize 'CYPHERSYSTEM.MediumWeapon'}}</label>
+            <label><input type="checkbox" name="system.settings.combat.freelyUse.heavyWeapon" {{checked actor.system.settings.combat.freelyUse.heavyWeapon}}> {{localize 'CYPHERSYSTEM.HeavyWeapon'}}</label>
+            <label><input type="checkbox" name="system.settings.combat.freelyUse.lightArmor" {{checked actor.system.settings.combat.freelyUse.lightArmor}}> {{localize 'CYPHERSYSTEM.LightArmor'}}</label>
+            <label><input type="checkbox" name="system.settings.combat.freelyUse.mediumArmor" {{checked actor.system.settings.combat.freelyUse.mediumArmor}}> {{localize 'CYPHERSYSTEM.MediumArmor'}}</label>
+            <label><input type="checkbox" name="system.settings.combat.freelyUse.heavyArmor" {{checked actor.system.settings.combat.freelyUse.heavyArmor}}> {{localize 'CYPHERSYSTEM.HeavyArmor'}}</label>
+          </div>
+        </li>
         {{#if (eq actor.system.basic.unmaskedForm "Teen")}}
           {{> systems/cyphersystem/templates/tabs/settings-tab/settings-wound-extra.html prefix="system.teen.combat.wounds" wounds=actor.system.teen.combat.wounds woundExtraChoices=woundExtraChoices}}
         {{else}}

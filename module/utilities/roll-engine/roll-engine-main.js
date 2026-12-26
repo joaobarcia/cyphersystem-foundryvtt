@@ -67,7 +67,7 @@ export async function rollEngineMain(data) {
     data.teen = actor.system.basic.unmaskedForm == "Teen" ? true : false;
   }
 
-  data.initiativeRoll = item ? item.system.settings.general.initiative : false;
+  if (item) data.initiativeRoll = item.system.settings.general.initiative;
 
   // Fallback for empty data
   if (!data.poolPointCost) {

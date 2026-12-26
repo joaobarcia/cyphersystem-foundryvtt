@@ -16,6 +16,7 @@ import { CypherActorSheetVehicle } from "./actor/vehicle-sheet.js";
 import { preloadTemplates } from "./utilities/template-paths.js";
 import { applyXPFromIntrusion, regainPoolPoints } from "./utilities/actor-utilities.js";
 import { blockedWoundDialog, removeTreatedWound } from "./utilities/new-cypher-actions.js";
+import { isNewCypher } from "./utilities/rules-edition.js";
 import { sendWelcomeMessage } from "./utilities/welcome-message.js";
 import { createCyphersystemMacro } from "./utilities/create-macros.js";
 
@@ -358,7 +359,13 @@ Hooks.on("getSceneControlButtons", (controls) => {
   }
 });
 
-Hooks.on("preCreateActor", async function (actor) {
+Hooks.on("preCreateActor", function (actor, data) {
+  // In the new Cypher, all Pools start at 8
+  if (actor.type == "pc" && isNewCypher() && !data.system?.pools) {
+    const pool = {value: 8, max: 8};
+    actor.updateSource({"system.pools": {might: pool, speed: pool, intellect: pool}});
+  }
+
   if (["pc", "community"].includes(actor.type)) {
     actor.updateSource({
       "prototypeToken.actorLink": true

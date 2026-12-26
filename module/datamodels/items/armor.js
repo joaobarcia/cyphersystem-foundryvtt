@@ -17,7 +17,6 @@ export class ArmorData extends PricedItemData {
         type: new fields.StringField({ initial: "light armor" }),
         rating: new fields.NumberField({ integer: true, initial: 0 }),
         cost: new fields.NumberField({ integer: true, initial: 0 }),  // speed cost
-        freelyUsed: new fields.BooleanField({ initial: true }),  // new Cypher
         notes: new fields.StringField(),
       }),
       shield: new fields.SchemaField({  // new Cypher, only used if the type is "shield"

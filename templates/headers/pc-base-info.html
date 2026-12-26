@@ -56,6 +56,10 @@
       {{else}}
         <input name="system.basic.descriptor" type="text" value="{{actor.system.basic.descriptor}}" placeholder="{{localize 'CYPHERSYSTEM.Descriptor'}}" />
       {{/if}}
+      {{#if (and sheetSettings.useSpecies (ne actor.system.basic.unmaskedForm "Teen"))}}
+        &nbsp;
+        <input name="system.basic.species" type="text" value="{{actor.system.basic.species}}" placeholder="{{localize 'CYPHERSYSTEM.Species'}}" />
+      {{/if}}
       {{#unless (eq actor.system.basic.unmaskedForm "Teen")}}
         &nbsp;
         <input name="system.basic.type" type="text" value="{{actor.system.basic.type}}" placeholder="{{localize 'CYPHERSYSTEM.Type'}}" />
@@ -100,7 +104,7 @@
           <input type="checkbox" name="system.basic.advancement.skill" {{checked actor.system.basic.advancement.skill}} {{sheetSettings.disabledStaticStats}}>
           <label for="system.basic.advancement.skill">{{localize 'CYPHERSYSTEM.AdvancementSkill'}}</label>
           <input type="checkbox" name="system.basic.advancement.other" {{checked actor.system.basic.advancement.other}} {{sheetSettings.disabledStaticStats}}>
-          <label for="system.basic.advancement.other">{{localize 'CYPHERSYSTEM.AdvancementOther'}}</label>
+          <label for="system.basic.advancement.other"{{#if sheetSettings.c2Damage}} title="{{localize 'CYPHERSYSTEM.AdvancementOtherHint'}}"{{/if}}>{{localize 'CYPHERSYSTEM.AdvancementOther'}}</label>
         {{/unless}}
       </div>
       {{#unless sheetSettings.isLimited}}

@@ -8,6 +8,7 @@ export class PCData extends BaseActorData {
       ...super.defineSchema(),
       basic: new fields.SchemaField({
         descriptor: new fields.StringField({ initial: "", textSearch: true}),
+        species: new fields.StringField({ initial: "", textSearch: true }),  // new Cypher
         type:  new fields.StringField({ initial: "", textSearch: true }),
         focus: new fields.StringField({ initial: "", textSearch: true }),
         additionalSentence: new fields.StringField({ initial: "" }),
@@ -100,7 +101,8 @@ export class PCData extends BaseActorData {
         preparedSpells: new fields.NumberField({integer: true,  initial: 0 })
       }),
       equipment: new fields.SchemaField({
-        cypherLimit: new fields.NumberField({integer: true,  initial: 2 })
+        cypherLimit: new fields.NumberField({integer: true,  initial: 2 }),
+        resourcePoints: new fields.NumberField({integer: true, initial: 0 })  // new Cypher
       }),
       notes: new fields.HTMLField({ initial: "", textSearch: true  }),
       gmNotes: new fields.HTMLField({ initial: "", textSearch: true  }),
@@ -177,6 +179,13 @@ export class PCData extends BaseActorData {
           armor: new fields.SchemaField({
             active: new fields.BooleanField({ initial: true }),
           }),
+          freelyUse: new fields.SchemaField({  // new Cypher
+            mediumWeapon: new fields.BooleanField({ initial: false }),
+            heavyWeapon: new fields.BooleanField({ initial: false }),
+            lightArmor: new fields.BooleanField({ initial: false }),
+            mediumArmor: new fields.BooleanField({ initial: false }),
+            heavyArmor: new fields.BooleanField({ initial: false })
+          })
         }),
         abilities: new fields.SchemaField({
           labelCategory1: new fields.StringField({ initial: "" }),

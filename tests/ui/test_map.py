@@ -94,5 +94,52 @@ def test(t):
     t.wait(900)
     t.check("initiative as a player", initiative)
 
+    # The last roll came from this user: Speed roll with the trained skill
+    def rolled():
+        t.wait(1200)
+        message = t.js("(() => { const d = game.messages.contents.at(-1).flags.data; return [d?.pool, d?.skillLevel, d?.initiativeRoll, game.messages.contents.at(-1).rolls[0].total, d?.difficultyModifierTotal]; })()")
+        equal(message[:3], ["Speed", 1, True])
+        equal(dict(combatants())["Tess"], message[3] + 3 * message[4])
+
+    def button():
+        sheet = t.open_sheet("Tess", "combat")
+        t.shot(sheet, "initiative-button")
+        t.new_message(sheet.locator("[data-action=initiativeRoll]").click)
+        rolled()
+    t.check("initiative button", button)
+
+    def tracker():
+        t.new_message(lambda: t.js("async () => { await game.combat.rollInitiative(game.combat.combatants.getName('Tess').id); }"))
+        rolled()
+    t.check("initiative in the combat tracker", tracker)
+
+    def roll_all():
+        gm.evaluate("""async () => {
+            await game.combat.createEmbeddedDocuments('Combatant', [
+                {actorId: game.actors.getName('Friend').id, name: 'Friend'},
+                {actorId: game.actors.getName('Ogre').id, name: 'Ogre', initiative: null}
+            ]);
+            await new Promise(resolve => setTimeout(resolve, 800));  // the system sets the initiative of new NPCs
+            await game.combat.updateEmbeddedDocuments('Combatant', game.combat.combatants.map(c => ({_id: c.id, initiative: null})));
+            await game.combat.rollAll();
+        }""")
+        t.wait(1500)
+        result = dict(combatants())
+        equal(sorted(result), ["Friend", "Ogre", "Tess"])
+        assert None not in result.values(), result
+        equal(result["Ogre"], 11.5)
+    t.check("roll all initiatives", roll_all)
+
+    def npc_bonus():
+        for bonus, expected in ((2, 13.5), (-2, 9.5), (None, 11.5)):
+            gm.evaluate("""async bonus => {
+                const ogre = game.combat.combatants.getName('Ogre');
+                await ogre.actor.update({'system.settings.general.initiativeBonus': bonus});
+                await game.combat.rollInitiative(ogre.id);
+            }""", bonus)
+            t.wait(600)
+            equal(dict(combatants())["Ogre"], expected)
+    t.check("npc initiative bonus in the combat tracker", npc_bonus)
+
 
 run(test)

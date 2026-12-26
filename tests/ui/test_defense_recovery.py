@@ -53,17 +53,24 @@ def test(t):
         t.wait()
         equal((t.wounds(), t.js("game.messages.contents.at(-1).rolls[0].formula")), (after, formula))
 
-    t.check("ten-hour recovery, out of order", lambda: recover("tenHours", [2, 3, 1], [2, 0, 1]))
     t.check("one-hour recovery", lambda: recover("oneHour", [2, 3, 0], [2, 2, 0]))
     t.check("ten-minute recovery", lambda: recover("tenMinutes", [2, 3, 0], [0, 3, 0]))
     t.check("recovery as Last action", lambda: recover("lastAction", [1, 0, 0], [1, 0, 0], "1d6 + 3"))
 
     def none_left():
+        t.js("game.actors.getName('Tess').update({'system.combat.recoveries.tenHours': true})")
+        t.wait()
         sheet.locator("[data-action=recoveryRoll]").click()
         t.wait(500)
         equal(t.page.locator("dialog.application").count(), 0)
         assert "recovery" in t.notifications(), "no warning"
     t.check("no recoveries left", none_left)
+
+    def new_day():
+        t.js("game.actors.getName('Tess').update({'system.combat.recoveries.tenHours': false})")
+        recover("tenHours", [2, 3, 1], [2, 0, 1])
+        equal(t.js("Object.values(game.actors.getName('Tess').system.combat.recoveries).filter(value => value === true).length"), 0)
+    t.check("ten-hour recovery starts a new day", new_day)
 
 
 run(test)

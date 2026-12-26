@@ -12,7 +12,7 @@ import { isExclusiveTagActive } from "../utilities/actor-utilities.js";
 import { rollEngineMain } from "../utilities/roll-engine/roll-engine-main.js";
 import { disableMultiRoll } from "../forms/roll-engine-dialog-sheet.js";
 import { applyWound, clearWounds } from "../utilities/wound-utilities.js";
-import { defenseRoll, poolDamageDialog, rally, takeWound, treatmentDialog } from "../utilities/new-cypher-actions.js";
+import { defenseRoll, initiativeRoll, poolDamageDialog, rally, takeWound, treatmentDialog } from "../utilities/new-cypher-actions.js";
 
 export class CypherActorSheetPC extends CypherActorSheet {
 
@@ -48,6 +48,7 @@ export class CypherActorSheetPC extends CypherActorSheet {
       clearAllWounds: this.#clearAllWounds,
       toggleWoundBox: this.#toggleWoundBox,
       defenseRoll: this.#onDefenseRoll,
+      initiativeRoll: this.#onInitiativeRoll,
       rally: this.#onRally,
     }
   }
@@ -359,6 +360,16 @@ export class CypherActorSheetPC extends CypherActorSheet {
   static async #onDefenseRoll(event, target) {
     if (!this.isEditable) return;
     defenseRoll(this.actor, target.dataset.defense);
+  }
+
+  static async #onInitiativeRoll() {
+    if (!this.isEditable) return;
+    if (!game.combat) return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.NoCombatActive"));
+    const isCombatant = game.combat.combatants.some(combatant => combatant.actorId == this.actor.id);
+    if (!isCombatant && this.actor.getActiveTokens().length == 0) {
+      return ui.notifications.warn(game.i18n.format("CYPHERSYSTEM.NoTokensOnScene", {name: this.actor.name}));
+    }
+    initiativeRoll(this.actor);
   }
 
   // Spend Might points to remove a wound

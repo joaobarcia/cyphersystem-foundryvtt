@@ -5,7 +5,7 @@ import { barBrawlData } from "../utilities/token-utilities.js";
 import { rollEngineMain, useEffectiveDifficulty } from "../utilities/roll-engine/roll-engine-main.js";
 import { taggingEngineMain } from "../utilities/tagging-engine/tagging-engine-main.js";
 import { updateRollDifficultyForm } from "../forms/roll-difficulty-sheet.js";
-import { isImpaired, isNewCypher, recoveryFormula, speedEffortCost } from "../utilities/rules-edition.js";
+import { attackSteps, isImpaired, isNewCypher, recoveryFormula, speedEffortCost } from "../utilities/rules-edition.js";
 import { recoveryDialog } from "../utilities/new-cypher-actions.js";
 
 /* -------------------------------------------- */
@@ -465,8 +465,8 @@ export async function itemRollMacro(
   }
   if (!stepModifier && !additionalSteps) {
     if (item.type == "attack") {
-      additionalSteps = item.system.basic.steps;
-      stepModifier = item.system.basic.modifier;
+      additionalSteps = attackSteps(item);
+      stepModifier = (additionalSteps < 0) ? "hindered" : "eased";
     } else {
       additionalSteps = item.system.settings.rollButton.additionalSteps;
       stepModifier = item.system.settings.rollButton.stepModifier;

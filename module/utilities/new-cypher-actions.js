@@ -28,6 +28,20 @@ export function defenseRoll(actor, defense) {
   });
 }
 
+// Roll for initiative (Speed). The result is added to the combat tracker.
+export function initiativeRoll(actor, options = {}) {
+  const teen = isTeen(actor);
+  return rollEngineMain({
+    actorUuid: actor.uuid,
+    teen: teen,
+    initiativeRoll: true,
+    title: game.i18n.localize("CYPHERSYSTEM.Initiative"),
+    pool: "Speed",
+    skillLevel: markedSkillLevel(actor, "initiative", teen),
+    ...options
+  });
+}
+
 // After a successful block, the character takes a less severe wound or their shield takes the whole wound
 export async function blockedWoundDialog(actor) {
   const shield = usableShield(actor, isTeen(actor));
@@ -300,6 +314,12 @@ export async function takeRecovery(actor, choice, preferMinor) {
   const wounds = getWounds(actor, teen);
   const newWounds = woundsAfterRest(wounds, type, preferMinor);
   const updates = {[`system.combat.recoveries.${recovery.field}`]: true};
+  if (type == "tenHours") {
+    // A new day starts, and all recoveries are available again
+    for (const [name, value] of Object.entries(actor.system.combat.recoveries)) {
+      if (typeof value == "boolean") updates[`system.combat.recoveries.${name}`] = false;
+    }
+  }
   for (const severity of Object.keys(newWounds)) {
     updates[`${path}.${severity}.value`] = newWounds[severity];
   }
@@ -319,6 +339,7 @@ export async function takeRecovery(actor, choice, preferMinor) {
   if (removed.length > 0) {
     flavor += "<br>" + game.i18n.format("CYPHERSYSTEM.WoundsRemoved", {wounds: removed.join(", ")});
   }
+  if (type == "tenHours") flavor += "<br>" + game.i18n.localize("CYPHERSYSTEM.RecoveriesAvailableAgain");
   if (majorWoundLeft) flavor += "<br>" + game.i18n.localize("CYPHERSYSTEM.MajorWoundRestHint");
   flavor += `<div style="text-align: right"><a class="reroll-recovery" data-dice="${dice}" data-user="${game.user.id}" data-actor-uuid="${actor.uuid}"><i class="fa-item fas fa-dice-d20"></i></a></div>`;
 

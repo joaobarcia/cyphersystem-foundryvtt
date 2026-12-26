@@ -30,6 +30,16 @@ export async function registerGameSettings() {
     config: true
   });
 
+  game.settings.register("cyphersystem", "useSpecies", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingUseSpecies"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingUseSpeciesHint"),
+    scope: "world",
+    type: Boolean,
+    default: false,
+    config: true,
+    requiresReload: true
+  });
+
   // Roll settings
   game.settings.register("cyphersystem", "effectiveDifficulty", {
     name: game.i18n.localize("CYPHERSYSTEM.SettingRollMacro"),

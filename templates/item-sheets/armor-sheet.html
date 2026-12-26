@@ -19,7 +19,7 @@
           <div class="resource-content flexrow flex-center">
             <input name="name" type="text" value="{{item.name}}" placeholder="{{localize 'CYPHERSYSTEM.Name'}}" />
           </div>
-          <div class="resources grid {{#if sheetSettings.c2Damage}}grid-2col{{else}}grid-3col{{/if}}" style="margin-bottom: 0">
+          <div class="resources grid {{#unless sheetSettings.c2Damage}}grid-3col{{else}}{{#if (eq item.system.basic.type "shield")}}grid-2col{{/if}}{{/unless}}" style="margin-bottom: 0">
             {{#if sheetSettings.c2Damage}}
             {{#if (eq item.system.basic.type "shield")}}
             <div class="resource flex-center">
@@ -30,15 +30,6 @@
                 <input type="number" name="system.shield.minor.max" min="0" value="{{item.system.shield.minor.max}}" title="{{localize 'CYPHERSYSTEM.WoundMinor'}}" />
                 <input type="number" name="system.shield.moderate.max" min="0" value="{{item.system.shield.moderate.max}}" title="{{localize 'CYPHERSYSTEM.WoundModerate'}}" />
                 <input type="number" name="system.shield.major.max" min="1" value="{{item.system.shield.major.max}}" title="{{localize 'CYPHERSYSTEM.WoundMajor'}}" />
-              </div>
-            </div>
-            {{else}}
-            <div class="resource flex-center">
-              <label class="resource-label-normal">
-                {{localize 'CYPHERSYSTEM.FreelyUsed'}}
-              </label>
-              <div class="resource-content flexrow flex-center">
-                <input type="checkbox" name="system.basic.freelyUsed" title="{{localize 'CYPHERSYSTEM.FreelyUsedHint'}}" {{checked item.system.basic.freelyUsed}} />
               </div>
             </div>
             {{/if}}

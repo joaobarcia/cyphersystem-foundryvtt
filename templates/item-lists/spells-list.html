@@ -37,6 +37,7 @@
         {{#if (eq system.settings.general.spellTier "mid")}}{{localize 'CYPHERSYSTEM.MidTier'}}{{/if~}}
           {{#if (eq system.settings.general.spellTier "high")}}{{localize 'CYPHERSYSTEM.HighTier'}}{{/if~}}
             {{localize 'CYPHERSYSTEM.CloseParenthesis'}}
+            {{actionLabel item}}
             {{#if (and item.system.favorite (eq ../this.actor.system.settings.general.hideFavoriteButton false))}}
               <a class="item-favorite {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ItemFavorite'}}" data-action="itemFavorite">
                 <i class="fa-item fa-solid fa-star"></i>

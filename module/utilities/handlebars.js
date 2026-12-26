@@ -1,5 +1,5 @@
 import {byNameAscending} from "./sorting.js";
-import {ARMOR_STEPS, isShieldBroken} from "./rules-edition.js";
+import {actionTiming, ARMOR_STEPS, isShieldBroken} from "./rules-edition.js";
 
 export async function registerHandlebars() {
   Handlebars.registerHelper("expanded", function (itemID) {
@@ -77,6 +77,10 @@ export async function registerHandlebars() {
       outputArray.push(game.i18n.localize("CYPHERSYSTEM.SpecialAbility"));
     }
 
+    // Add First or Last action
+    const timing = actionTiming(item);
+    if (timing) outputArray.push(game.i18n.localize(`CYPHERSYSTEM.${timing.capitalize()}Action`));
+
     // Add total modified
     if (item.system.totalModified) {
       outputArray.push(item.system.totalModified);
@@ -98,6 +102,12 @@ export async function registerHandlebars() {
     }
 
     return output;
+  });
+
+  // Shows whether an ability is a First or Last action
+  Handlebars.registerHelper("actionLabel", function (item) {
+    const timing = actionTiming(item);
+    return (timing) ? `(${game.i18n.localize(`CYPHERSYSTEM.${timing.capitalize()}Action`)})` : "";
   });
 
   // Wound boxes of a shield, grouped by severity

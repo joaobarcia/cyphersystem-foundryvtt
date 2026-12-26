@@ -1173,6 +1173,17 @@ select.bar-attribute {
     justify-content: center;
 }
 
+.cyphersystem .freely-use {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 12px;
+}
+
+.cyphersystem .freely-use label {
+    display: flex;
+    align-items: center;
+}
+
 .cyphersystem .shield-severity {
     margin: 0 3px 0 8px;
 }

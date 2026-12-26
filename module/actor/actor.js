@@ -57,38 +57,6 @@ export class CypherActor extends Actor {
 
     prepareWounds(systemData.combat.wounds);
     prepareWounds(systemData.teen.combat.wounds);
-
-    // Calculate total modifier of attacks
-    for (let i of actorData.items) {
-      if (i.type == 'attack') {
-
-        let skillRating = 0;
-        // parseInt to correct old error
-        let modifiedBy = parseInt(i.system.basic.steps);
-        let totalModifier = 0;
-        let totalModified = "";
-
-        if (i.system.basic.skillRating == "Inability") skillRating = -1;
-        if (i.system.basic.skillRating == "Trained") skillRating = 1;
-        if (i.system.basic.skillRating == "Specialized") skillRating = 2;
-        if (i.system.basic.skillRating == "Expert") skillRating = 3;
-
-        if (i.system.basic.modifier == "hindered") modifiedBy = modifiedBy * -1;
-
-        totalModifier = skillRating + modifiedBy;
-
-        if (totalModifier == 1) totalModified = game.i18n.localize("CYPHERSYSTEM.eased");
-        if (totalModifier >= 2) totalModified = game.i18n.format("CYPHERSYSTEM.easedBySteps", {amount: totalModifier});
-        if (totalModifier == -1) totalModified = game.i18n.localize("CYPHERSYSTEM.hindered");
-        if (totalModifier <= -2) totalModified = game.i18n.format("CYPHERSYSTEM.hinderedBySteps", {amount: Math.abs(totalModifier)});
-
-        // Assign and return
-        if (i.system.totalModified != totalModified) {
-          i.system.totalModified = totalModified;
-          this.actor.updateEmbeddedDocuments("Item", [i]);
-        }
-      }
-    }
   }
 }
 

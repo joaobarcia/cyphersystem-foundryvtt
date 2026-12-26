@@ -27,11 +27,11 @@ failed=0
 if [ $# -eq 0 ]; then
   echo "== logic"
   run_logic || failed=1
-  set -- gm defense_recovery player map
+  set -- gm defense_recovery player map character
 fi
 
 : "${FOUNDRY_APP:?Set FOUNDRY_APP to the folder that contains the foundryvtt program}"
-printf '%s\n' "$@" | xargs -P 2 -I{} bash -c 'run_ui "$1" "$2"' _ {} "$results"
+printf '%s\n' "$@" | xargs -P 3 -I{} bash -c 'run_ui "$1" "$2"' _ {} "$results"
 for name in "$@"; do
   echo "== $name"
   cat "$results/$name.log"
