@@ -2,7 +2,7 @@
   "_id": "EhfeEVAykIQyCGOR",
   "name": "Contingent Activator",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You create a remote link with a manifest cypher you are touching and specify a condition that will activate the linked cypher. For example, if you create a contingent link with a healing cypher, you could specify that it activates if you take a major wound or if you are knocked unconscious. The linked cypher can still be activated normally (without the contingent trigger). The contingent activator counts against your cypher limit until the linked cypher is used, lost, or discarded.</p><p><strong>Genre Items:</strong> candle of contingent activation (fantasy); remote control (sci-fi)</p><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Contingent Activator",
         "fantasy": "Candle of Contingent Activation",
         "scienceFiction": "Remote Control"
+      },
+      "icons": {
+        "standard": "icons/magic/time/clock-stopwatch-white-blue.webp",
+        "fantasy": "icons/sundries/lights/candle-pillar-lit-yellow.webp",
+        "scienceFiction": "icons/commodities/tech/remote-control-steel-red.webp"
       },
       "power": "low"
     }

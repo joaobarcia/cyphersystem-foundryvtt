@@ -2,7 +2,7 @@
   "_id": "NqoELrffXTJBokE8",
   "name": "Improved Pickpocketing",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/skills/social/theft-pickpocket-bribery-brown.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You have three assets on your pickpocketing task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> Your mark’s pockets are especially loose. Something distracts your mark just as you’re about to steal from them. You’re just the right height to grab what you want from the mark.</p>",

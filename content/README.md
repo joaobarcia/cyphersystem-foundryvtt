@@ -41,4 +41,4 @@ Entries have more data in `flags.cyphersystem`. Nothing uses it yet.
 | `equipmentBundle` | Items of the equipment bundle that are in the compendium. The text can mention more |
 | `other` | Text that has to be applied by hand |
 
-Manifest cyphers also have their `power`, and `names` with their `standard`, `fantasy`, and `scienceFiction` name.
+Manifest cyphers also have their `power`, and `names` with their `standard`, `fantasy`, and `scienceFiction` name, and `icons` with the matching icons.

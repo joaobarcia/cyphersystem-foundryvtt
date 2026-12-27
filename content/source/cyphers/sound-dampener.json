@@ -2,7 +2,7 @@
   "_id": "0eSnb9FxArvtbZaZ",
   "name": "Sound Dampener",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/sonic/projectile-sound-rings-wave.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, sound within immediate range of you is dampened, giving everyone in the area an asset on stealth tasks and hindering sound‑based attacks and effects originating within or entering the area.</p><p><strong>Genre Items:</strong> scroll of silence (fantasy); decibel suppressor (sci-fi)</p><blockquote><p>A deaf creature’s perception tasks to hear are hindered by two to four steps depending on the extent of their hearing loss.</p></blockquote><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Sound Dampener",
         "fantasy": "Scroll of Silence",
         "scienceFiction": "Decibel Suppressor"
+      },
+      "icons": {
+        "standard": "icons/magic/sonic/projectile-sound-rings-wave.webp",
+        "fantasy": "icons/sundries/scrolls/scroll-plain-tan.webp",
+        "scienceFiction": "icons/commodities/tech/exhaust-vent-brass.webp"
       },
       "power": "low"
     }

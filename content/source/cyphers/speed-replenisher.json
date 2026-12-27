@@ -2,7 +2,7 @@
   "_id": "Uidt00MLHMq3Gs8P",
   "name": "Speed Replenisher",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/consumables/fruit/apple-ripe-red.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You restore 4 points to your Speed Pool.</p><p><strong>Explanation:</strong> You took a moment for a really good stretch. You cracked your back or neck and it made a really satisfying noise. That knot in your muscle finally relaxed.</p>",

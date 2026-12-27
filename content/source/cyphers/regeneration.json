@@ -2,7 +2,7 @@
   "_id": "SQ8NOi4HMduafm6m",
   "name": "Regeneration",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/life/heart-hand-gold-green.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you regain 1 point to one of your Pools each round (you choose which Pool each time). If all of your Pools are full, this recovery pauses until at least one of your Pools is no longer full.</p><p><strong>Genre Items:</strong> ring of regeneration (fantasy); healing stimulant (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
@@ -28,6 +28,11 @@
         "standard": "Regeneration",
         "fantasy": "Ring of Regeneration",
         "scienceFiction": "Healing Stimulant"
+      },
+      "icons": {
+        "standard": "icons/magic/life/heart-hand-gold-green.webp",
+        "fantasy": "icons/equipment/finger/ring-cabochon-gold-green.webp",
+        "scienceFiction": "icons/tools/medical/medkit-pills-silver.webp"
       },
       "power": "advanced"
     }

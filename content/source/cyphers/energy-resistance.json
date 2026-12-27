@@ -2,7 +2,7 @@
   "_id": "gWIUC19P0I5sygav",
   "name": "Energy Resistance",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/defensive/shield-barrier-flaming-diamond-orange.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Choose one type of energy or special attack damage, such as acid, cold, electricity, fire, shadow, or thorn. Until you use a one-hour or longer recovery, if you take a wound caused by this sort of attack, reduce the severity of the wound by one step. For example, if mitigating fire damage, a moderate wound from fire becomes a minor wound. Alternatively, you can use this cypher on an object, hindering this kind of energy attack against it by two steps until you use a one-hour or longer recovery.</p><p><strong>Genre Items:</strong> potion of fire resistance (fantasy); countermeasure spray (sci-fi)</p><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Energy Resistance",
         "fantasy": "Potion of Fire Resistance",
         "scienceFiction": "Countermeasure Spray"
+      },
+      "icons": {
+        "standard": "icons/magic/defensive/shield-barrier-flaming-diamond-orange.webp",
+        "fantasy": "icons/consumables/potions/bottle-round-corked-orange.webp",
+        "scienceFiction": "icons/commodities/tech/canister-steel.webp"
       },
       "power": "low"
     }

@@ -51,15 +51,20 @@ def test(t):
 
     def icons():
         equal(t.js("""async () => {
-            const items = await game.packs.get('cyphersystem.new-cypher-equipment').getDocuments();
             const missing = [];
-            for (const item of items) {
-                const response = await fetch(item.img, {method: 'HEAD'});
-                if (!response.ok || !item.img.startsWith('icons/')) missing.push(item.name);
+            for (const pack of ['equipment', 'cyphers']) {
+                const items = await game.packs.get('cyphersystem.new-cypher-' + pack).getDocuments();
+                for (const item of items) {
+                    const icons = Object.values(item.flags.cyphersystem.icons ?? {});
+                    for (const icon of [item.img, ...icons]) {
+                        const response = await fetch(icon, {method: 'HEAD'});
+                        if (!response.ok || !icon.startsWith('icons/')) missing.push(item.name);
+                    }
+                }
             }
             return missing;
         }"""), [])
-    t.check("equipment has icons", icons)
+    t.check("equipment and cyphers have icons", icons)
 
     def data():
         flags = lambda pack, name: t.js("""async ([pack, name]) => {

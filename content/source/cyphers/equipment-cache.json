@@ -2,7 +2,7 @@
   "_id": "6Q4trWO1irbLkyP0",
   "name": "Equipment Cache",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/containers/bags/pack-leather-tan.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You rummage around and create or find one piece of standard equipment (such as a weapon, piece of armor, or rope, but not a cypher or artifact) up to level 4. The piece of equipment persists for up to one day, unless it’s the sort of equipment that is expended after use (such as a box of bullets or a grenade).</p><blockquote><p>An equipment cache cypher probably means you discover a forgotten stash of equipment or find something useful on a fallen foe.</p></blockquote>",

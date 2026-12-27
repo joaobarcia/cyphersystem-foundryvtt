@@ -2,7 +2,7 @@
   "_id": "98bG2wMv9bAtsSUB",
   "name": "Insanity Suppressor",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/holy/meditation-chi-focus-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You ignore the effects and symptoms of a mental disorder, brain injury, or other impairing mental condition until you make a ten-hour recovery. Examples include clinical depression, generalized anxiety disorder, delusions, manias, phobias, dementia, obsessive-compulsive disorder, attention deficit hyperactivity disorder, and schizophrenia, as well as external effects (such as poisons, psychic attacks, or magic) that cause erratic or uncontrolled behaviors (including fear and rage).</p><p><strong>Genre Items:</strong> circlet of mental clarity (fantasy); cortical modulator (sci-fi)</p><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Insanity Suppressor",
         "fantasy": "Circlet of Mental Clarity",
         "scienceFiction": "Cortical Modulator"
+      },
+      "icons": {
+        "standard": "icons/magic/holy/meditation-chi-focus-blue.webp",
+        "fantasy": "icons/commodities/treasure/crown-gold-laurel-wreath.webp",
+        "scienceFiction": "icons/commodities/tech/metal-insert.webp"
       },
       "power": "low"
     }

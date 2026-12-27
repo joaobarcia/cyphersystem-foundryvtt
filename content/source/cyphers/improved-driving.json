@@ -2,7 +2,7 @@
   "_id": "SIwogcdeTHzEff77",
   "name": "Improved Driving",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/commodities/tech/wheel-wooden.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You have three assets on your driving or piloting task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> It’s just like riding a bike. You play a videogame with a vehicle like this. The vehicle has driver-assist technology.</p><blockquote><p>The Improved Driving cypher works for most civilian-level vehicles (bicycles, motorcycles, mopeds, cars, small boats, and small planes) but is less effective when controlling a cruise ship, large passenger aircraft, or military tank.</p></blockquote>",

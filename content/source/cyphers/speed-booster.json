@@ -2,7 +2,7 @@
   "_id": "Q6SuuDyPXwg91zz8",
   "name": "Speed Booster",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/movement/trail-streak-impact-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, your Speed Edge increases by 1.</p><p><strong>Genre Items:</strong> potion of agility (fantasy); nerve stimulator (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
@@ -28,6 +28,11 @@
         "standard": "Speed Booster",
         "fantasy": "Potion of Agility",
         "scienceFiction": "Nerve Stimulator"
+      },
+      "icons": {
+        "standard": "icons/magic/movement/trail-streak-impact-blue.webp",
+        "fantasy": "icons/consumables/potions/potion-tube-corked-blue.webp",
+        "scienceFiction": "icons/tools/laboratory/vial-orange.webp"
       },
       "power": "medium"
     }

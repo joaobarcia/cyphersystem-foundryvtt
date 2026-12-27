@@ -2,7 +2,7 @@
   "_id": "KjgjWOSrDAo8mubM",
   "name": "Weapon Augmentation",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/fire/dagger-rune-enchant-flame-orange.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Choose a physical weapon such as a sword or pistol. Until you use a one-hour or longer recovery, attacks with that weapon inflict an additional 2 damage (a projectile weapon such as a bow, crossbow, or pistol adds this damage to the projectile). The source of this extra damage depends on the cypher; some add a special effect such as cold, electricity, fire, or poison, others release a burst of necromantic energy or cell-disrupting nanites, and others just make the weapon innately more effective (such as by sharpening a blade or increasing the mass of a projectile at the moment of impact). Instead of using the cypher on a manufactured physical weapon, you can use it on a part of your body you make unarmed attacks with, such as a fist or foot.</p><p><strong>Genre Items:</strong> oil of weapon enhancement (fantasy); density modulator (sci-fi)</p><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Weapon Augmentation",
         "fantasy": "Oil of Weapon Enhancement",
         "scienceFiction": "Density Modulator"
+      },
+      "icons": {
+        "standard": "icons/magic/fire/dagger-rune-enchant-flame-orange.webp",
+        "fantasy": "icons/consumables/potions/bottle-round-corked-orante-red.webp",
+        "scienceFiction": "icons/commodities/tech/motor-rotating.webp"
       },
       "power": "low"
     }

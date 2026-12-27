@@ -2,7 +2,7 @@
   "_id": "POkL1wZ3FSafOCaQ",
   "name": "Shift Boost",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/symbols/star-rising-purple.webp",
   "folder": "Power Boost Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You gain one additional power shift for one round. This shift must be a category of shift that you already have. For example, if you have shifts in Dexterity and Resilience, you can gain an additional shift in either Dexterity or Resilience for one round.</p>",

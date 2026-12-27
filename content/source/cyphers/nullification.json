@@ -2,7 +2,7 @@
   "_id": "7uvOwHm60yzHbMTr",
   "name": "Nullification",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/unholy/strike-body-explode-disintegrate.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Choose one ongoing effect within long range, such as an energy wall, illusion, or paralysis effect. If the effect is caused by an artifact, cypher, or creature ability and is level 5 or lower, it ends immediately; you can affect something of level 6 or higher if you succeed at a hindered Intellect attack against it.</p><p>If the effect is caused by a PC ability, you and the other PC both make Intellect rolls. If your roll is better than theirs, the effect ends.</p><p><strong>Genre Items:</strong> dispelling rune (fantasy); omniscrambler (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
@@ -28,6 +28,11 @@
         "standard": "Nullification",
         "fantasy": "Dispelling Rune",
         "scienceFiction": "Omniscrambler"
+      },
+      "icons": {
+        "standard": "icons/magic/unholy/strike-body-explode-disintegrate.webp",
+        "fantasy": "icons/magic/symbols/runes-carved-stone-purple.webp",
+        "scienceFiction": "icons/commodities/tech/smoke-spout-blue.webp"
       },
       "power": "advanced"
     }

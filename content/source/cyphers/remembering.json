@@ -2,7 +2,7 @@
   "_id": "mcV2Gzmhsc4btibW",
   "name": "Remembering",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/sundries/books/book-open-brown.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You remember about a minute’s worth of details from your past, even if at the time it didn’t seem like you were paying attention. For example, you could remember all the details of a person’s outfit, the exact words of an overheard conversation, the license plates of several vehicles leaving a crime scene, or the password you saw someone type on a computer.</p><p>Instead of remembering a past action, you can use this cypher to memorize something that’s happening now or about to happen within one minute.</p><p><strong>Explanation:</strong> You were only pretending that you weren’t observing. What they said became an earworm and it just now clicked. You got an unexpected bit of clarity about what happened.</p>",

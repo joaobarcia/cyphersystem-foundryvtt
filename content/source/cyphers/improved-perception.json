@@ -2,7 +2,7 @@
   "_id": "GO9SE2oPFsQAqqXk",
   "name": "Improved Perception",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/commodities/biological/eye-green-pink.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You have three assets on your perception task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> You happened to be looking in the right direction. You got a hunch that something was out of place. You accidentally nudged the hidden thing.</p>",

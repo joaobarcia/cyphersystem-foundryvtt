@@ -2,7 +2,7 @@
   "_id": "8m7fV9cPwXKxiH6L",
   "name": "Wounded Desperation",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/skills/wounds/injury-triple-slash-bleed.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You gain an asset on your attack, and the attack inflicts an additional 5 damage.</p><p>You can only activate this cypher if you are hindered from wounds.</p><p><strong>Explanation:</strong> It was fight or die. The adrenaline kicked in. They hurt you and you needed to settle the score.</p>",

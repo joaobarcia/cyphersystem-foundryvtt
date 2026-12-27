@@ -2,7 +2,7 @@
   "_id": "et4wdKhXwSCLNzdk",
   "name": "Sonic Bomb",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/sonic/explosion-shock-wave-teal.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Creates an immediate-radius explosion of intense sound up to a short distance away. Make separate Speed attacks against each creature in the area. Success means they take 3 damage and are deafened until you use a ten-minute or longer recovery. Failure means they still take 1 damage but are not deafened.</p><p><strong>Genre Items:</strong> scroll of sonic burst (fantasy); decibel grenade (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
@@ -28,6 +28,11 @@
         "standard": "Sonic Bomb",
         "fantasy": "Scroll of Sonic Burst",
         "scienceFiction": "Decibel Grenade"
+      },
+      "icons": {
+        "standard": "icons/magic/sonic/explosion-shock-wave-teal.webp",
+        "fantasy": "icons/sundries/scrolls/scroll-bound-brown-tan.webp",
+        "scienceFiction": "icons/weapons/thrown/bomb-pressure-black.webp"
       },
       "power": "advanced"
     }

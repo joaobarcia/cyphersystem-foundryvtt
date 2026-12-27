@@ -2,7 +2,7 @@
   "_id": "ht2yxxJUjxH51tnz",
   "name": "Combat Enhancer",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/skills/melee/hand-grip-sword-orange.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You get two assets on a combat or noncombat task. You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> This must be what bullet time feels like. They made a fatal mistake. Two hits—you hitting them, them hitting the floor.</p>",

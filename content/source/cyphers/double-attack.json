@@ -2,7 +2,7 @@
   "_id": "5b6B4FA95Hqsa7yi",
   "name": "Double Attack",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> In place of one attack, you make two hindered attacks with the same weapon.</p><p><strong>Explanation:</strong> You have two fists. The weapon has a sensitive trigger. You had just enough time for a double tap.</p>",

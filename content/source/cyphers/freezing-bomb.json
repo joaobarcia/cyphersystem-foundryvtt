@@ -2,7 +2,7 @@
   "_id": "pG9uUTZ1rtine8zL",
   "name": "Freezing Bomb",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/water/projectiles-ice-explosion.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Creates an immediate-radius explosion of intense cold up to a short distance away. Make separate Speed attacks against each creature in the area. Success means they take 4 damage; failure means they still take 2 damage.</p><p><strong>Genre Items:</strong> scroll of cold burst (fantasy); cryonic grenade (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
@@ -28,6 +28,11 @@
         "standard": "Freezing Bomb",
         "fantasy": "Scroll of Cold Burst",
         "scienceFiction": "Cryonic Grenade"
+      },
+      "icons": {
+        "standard": "icons/magic/water/projectiles-ice-explosion.webp",
+        "fantasy": "icons/sundries/scrolls/scroll-bound-blue-white.webp",
+        "scienceFiction": "icons/weapons/thrown/bomb-fuse-blue.webp"
       },
       "power": "advanced"
     }

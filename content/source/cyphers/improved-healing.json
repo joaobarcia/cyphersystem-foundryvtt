@@ -2,7 +2,7 @@
   "_id": "WTDATrJhvh1w7eSa",
   "name": "Improved Healing",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/tools/medical/bandages-gauze.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You have three assets on your healing, medicine, or surgery task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> They weren’t as badly hurt as it first appeared. You just studied how to treat this kind of injury. Everything easily popped back into place.</p>",

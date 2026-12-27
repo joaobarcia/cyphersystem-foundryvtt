@@ -2,7 +2,7 @@
   "_id": "OTwSuUy0jKbtDfGB",
   "name": "Range Boost",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/skills/ranged/arrows-flying-salvo-blue.webp",
   "folder": "Power Boost Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> The range of your ability increases. If the ability affects only yourself, you can use it on someone you touch. Otherwise, its range increases by one range category (immediate to short, short to long, and so on).</p>",

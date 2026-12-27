@@ -2,7 +2,7 @@
   "_id": "k0V3X43VxyhUxEzX",
   "name": "Remote Mapper",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/tools/navigation/map-marked-red.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You launch a tiny object that moves at great speed, mapping and scanning an area you choose, starting a short distance away. The object travels up to a total of 3,000 feet (900 m), scanning an area 1800 feet (540 m) per level away from it, creating a path that optimizes how much area it can cover. It identifies basic layout, creatures, and major energy sources and either transmits this information back to you (perhaps by telepathy or an electronic signal) or returns to you to show what it saw. Its movement is blocked by any physical or energy barrier.</p><p><strong>Genre Items:</strong> spying crystalline eye (fantasy); infiltration drone (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
@@ -28,6 +28,11 @@
         "standard": "Remote Mapper",
         "fantasy": "Spying Crystalline Eye",
         "scienceFiction": "Infiltration Drone"
+      },
+      "icons": {
+        "standard": "icons/tools/navigation/map-marked-red.webp",
+        "fantasy": "icons/commodities/biological/eye-blue.webp",
+        "scienceFiction": "icons/commodities/tech/sensor-yellow.webp"
       },
       "power": "medium"
     }

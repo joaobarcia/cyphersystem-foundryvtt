@@ -2,7 +2,7 @@
   "_id": "ZBIylIf8zLsp3qF1",
   "name": "Ultimate Enhancement",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/symbols/star-solid-gold.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Until you use a recovery, all your tasks are eased by two steps.</p><p><strong>Genre Items:</strong> potion of superheroism (fantasy); improbability adjuster (sci-fi)</p><p><strong>Power:</strong> Ultra</p>",
@@ -28,6 +28,11 @@
         "standard": "Ultimate Enhancement",
         "fantasy": "Potion of Superheroism",
         "scienceFiction": "Improbability Adjuster"
+      },
+      "icons": {
+        "standard": "icons/magic/symbols/star-solid-gold.webp",
+        "fantasy": "icons/consumables/potions/potion-bottle-corked-fancy-blue.webp",
+        "scienceFiction": "icons/commodities/tech/battery-fuel-cell-teal.webp"
       },
       "power": "ultra"
     }

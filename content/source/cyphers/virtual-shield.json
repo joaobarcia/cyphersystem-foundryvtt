@@ -2,7 +2,7 @@
   "_id": "LJUENieKnq0YU8y1",
   "name": "Virtual Shield",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/defensive/shield-barrier-glowing-triangle-teal.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you are protected as if you were using a shield. The cypher immediately ends if you use this protection to negate a major wound.</p><p><strong>Genre Items:</strong> scroll of shield (fantasy); ablative armor (sci-fi)</p><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Virtual Shield",
         "fantasy": "Scroll of Shield",
         "scienceFiction": "Ablative Armor"
+      },
+      "icons": {
+        "standard": "icons/magic/defensive/shield-barrier-glowing-triangle-teal.webp",
+        "fantasy": "icons/sundries/scrolls/scroll-bound-gold.webp",
+        "scienceFiction": "icons/commodities/tech/plating-metal-armor-tech-blue.webp"
       },
       "power": "low"
     }

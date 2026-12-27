@@ -2,7 +2,7 @@
   "_id": "6qiwJdg6xNcbQteo",
   "name": "Sated",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/consumables/food/bowl-stew-brown.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You can go without food and water for a while, as if you’d just eaten a very filling meal and had plenty of fluids.</p><p><strong>Explanation:</strong> You had a big breakfast. You eat like a bird. You’re basically a camel.</p>",

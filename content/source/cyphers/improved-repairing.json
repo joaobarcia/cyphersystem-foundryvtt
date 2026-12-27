@@ -2,7 +2,7 @@
   "_id": "I7WS9gdxzMEkAni4",
   "name": "Improved Repairing",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> For one repair task, you are trained in an appropriate kind of crafting for that repair, and can repair the device as if you spent 1 resource point on it.</p><p><strong>Explanation:</strong> You used to rebuild this sort of device for fun. There’s a repair manual for the device nearby (or online). The device wasn’t really broken, just jammed or dirty.</p>",

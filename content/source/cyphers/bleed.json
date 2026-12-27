@@ -2,7 +2,7 @@
   "_id": "A61N5kyXy7rDhKTJ",
   "name": "Bleed",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/skills/wounds/blood-drip-droplet-red.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Your successful physical attack gives your foe a bleeding wound that inflicts an additional 3 damage (ignores armor) on your next turn. The foe can prevent this additional damage by using any ability that heals them or using their action to stop the bleeding.</p><p>You can use this cypher before or after you roll. If you use Effort on the attack specifically for this cypher, the bleeding wound lasts an additional round for each level of Effort you use this way.</p><p><strong>Explanation:</strong> You hit a large blood vessel on the surface of their skin. You nicked an artery. Head wounds bleed a lot.</p>",

@@ -2,7 +2,7 @@
   "_id": "JtLmk2EfOp0PGynq",
   "name": "Telepathy",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/control/energy-stream-link-spiral-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Until you use a ten-minute or longer recovery, you can telepathically communicate (sending and receiving) with any number of thinking creatures within long range. You must be able to perceive them to initiate contact, but thereafter, as long as they’re in range you can remain in contact with them.</p><p><strong>Genre Items:</strong> circlet of telepathy (fantasy); telepathy module (sci-fi)</p><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Telepathy",
         "fantasy": "Circlet of Telepathy",
         "scienceFiction": "Telepathy Module"
+      },
+      "icons": {
+        "standard": "icons/magic/control/energy-stream-link-spiral-blue.webp",
+        "fantasy": "icons/commodities/treasure/crown-blue-gold.webp",
+        "scienceFiction": "icons/tools/tech/badge-communicator.webp"
       },
       "power": "low"
     }

@@ -2,7 +2,7 @@
   "_id": "U1H3JfGu1tKp66s6",
   "name": "Water Breathing",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/water/bubbles-air-water-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Until you use a ten-hour recovery, you can breathe water as well as you do air. You can use this cypher on up to six creatures, in which case it lasts until they use a one-hour or longer recovery (one individual ending the cypher doesn’t affect the duration for other creatures).</p><p><strong>Genre Items:</strong> potion of water breathing (fantasy); respiratory fluid (sci-fi)</p><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Water Breathing",
         "fantasy": "Potion of Water Breathing",
         "scienceFiction": "Respiratory Fluid"
+      },
+      "icons": {
+        "standard": "icons/magic/water/bubbles-air-water-blue.webp",
+        "fantasy": "icons/consumables/potions/bottle-round-label-cork-blue.webp",
+        "scienceFiction": "icons/commodities/tech/cylinder-blue.webp"
       },
       "power": "low"
     }

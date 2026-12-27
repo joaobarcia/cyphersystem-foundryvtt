@@ -2,7 +2,7 @@
   "_id": "s6GLOxsCHbHIGHkz",
   "name": "Remote Viewer",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Choose a location within very long range. Until you use a one-hour or longer recovery, you can concentrate to see, hear, and smell through the cypher, no matter how far it is from you. The cypher doesn’t grant you any additional senses; for example, if the location of the cypher is dark, you can’t see anything where it is unless you normally can see in the dark.</p><p><strong>Genre Items:</strong> demon eye crystal (fantasy); microcamera (sci-fi)</p><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Remote Viewer",
         "fantasy": "Demon Eye Crystal",
         "scienceFiction": "Microcamera"
+      },
+      "icons": {
+        "standard": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+        "fantasy": "icons/commodities/gems/gem-rough-cushion-red.webp",
+        "scienceFiction": "icons/tools/tech/camera.webp"
       },
       "power": "low"
     }

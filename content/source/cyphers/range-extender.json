@@ -2,7 +2,7 @@
   "_id": "94ifd4uYNC8mHRjw",
   "name": "Range Extender",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/skills/ranged/arrow-strike-glowing-teal.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, the range of any ranged weapon you use increases by one category (immediate to short, short to long, long to very long, very long to 1,000 feet [300 m]). A weapon with a range greater than very long has its range doubled.</p><p><strong>Genre Items:</strong> oil of far shots (fantasy); sniper scope (sci-fi)</p><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Range Extender",
         "fantasy": "Oil of Far Shots",
         "scienceFiction": "Sniper Scope"
+      },
+      "icons": {
+        "standard": "icons/skills/ranged/arrow-strike-glowing-teal.webp",
+        "fantasy": "icons/consumables/potions/potion-vial-corked-labeled-purple.webp",
+        "scienceFiction": "icons/commodities/tech/pipe-tube-glass-brass.webp"
       },
       "power": "low"
     }

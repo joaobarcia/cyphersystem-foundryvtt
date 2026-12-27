@@ -2,7 +2,7 @@
   "_id": "8zqzOarcnsY9FCJl",
   "name": "Motivated Aid",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/skills/social/diplomacy-unity-alliance.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> If you use your action to help someone, they gain a total of three assets on their task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after they roll.</p><p><strong>Explanation:</strong> You couldn’t stand to see them fail. You remembered when they went out of their way for you. You want them to owe you a favor.</p>",

@@ -651,7 +651,11 @@ def convert_cyphers(document):
                 continue
             text = section(paragraphs, i, ("TypeHeaders",))
             description = to_html(text)
-            flags = {"names": genre_names(p.text, text)} if kind == 2 else {}
+            icons = FOUNDRY_ICONS["cyphers"][p.text]
+            flags = {}
+            if kind == 2:
+                icons = {style: f"icons/{icon}.webp" for style, icon in icons.items()}
+                flags = {"names": genre_names(p.text, text), "icons": icons}
             power = powers.get(p.text.lower())
             # The power of a teleporter depends on its kind, which is part of the text
             if kind == 2 and power:
@@ -661,7 +665,7 @@ def convert_cyphers(document):
             written.add(name)
             write("cyphers", name, {
                 "type": "cypher",
-                "img": ICONS + "cypher.svg",
+                "img": icons["standard"] if kind == 2 else f"icons/{icons}.webp",
                 "folder": folder,
                 "system": {"description": description, "basic": {"level": level, "type": [kind, 0]}},
             }, genres, **flags)

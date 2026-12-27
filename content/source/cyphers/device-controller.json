@@ -2,7 +2,7 @@
   "_id": "LT57lgzKHhXIUsCg",
   "name": "Device Controller",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/control/control-influence-puppet.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Attach one part of this cypher to an unintelligent device or machine. Until you use a one-hour or longer recovery, if you are holding the other part of the cypher, you can mentally control that device at long range, making it do anything it could do normally. For example, you could activate or deactivate a computer, open or close a door, pilot a vehicle, and so on. You can only control one device with this cypher—removing the remote part and reattaching it to a different device has no effect.</p><p><strong>Genre Items:</strong> glove of manipulation (fantasy); ultrapotent remote (sci-fi)</p><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Device Controller",
         "fantasy": "Glove of Manipulation",
         "scienceFiction": "Ultrapotent Remote"
+      },
+      "icons": {
+        "standard": "icons/magic/control/control-influence-puppet.webp",
+        "fantasy": "icons/equipment/hand/glove-simple-leather-gem-blue.webp",
+        "scienceFiction": "icons/commodities/tech/data-pad.webp"
       },
       "power": "low"
     }

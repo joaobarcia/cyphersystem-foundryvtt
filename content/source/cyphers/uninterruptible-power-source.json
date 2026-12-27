@@ -2,7 +2,7 @@
   "_id": "KTYhCSEFsDvswDc8",
   "name": "Uninterruptible Power Source",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/lightning/orb-ball-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You attach the cypher to another device of up to level 6, providing power to it until you use a ten-hour recovery.</p><p><strong>Genre Items:</strong> power stone (fantasy); microgenerator (sci-fi)</p><blockquote><p>Typically a modern or sci-fi uninterruptible power source cypher is providing electrical power, but exotic technology might be able to activate a gasoline engine or a nuclear-powered machine.</p></blockquote><p><strong>Power:</strong> Medium</p>",
@@ -28,6 +28,11 @@
         "standard": "Uninterruptible Power Source",
         "fantasy": "Power Stone",
         "scienceFiction": "Microgenerator"
+      },
+      "icons": {
+        "standard": "icons/magic/lightning/orb-ball-blue.webp",
+        "fantasy": "icons/commodities/treasure/stone-cracked-lightning-blue.webp",
+        "scienceFiction": "icons/commodities/tech/electronics-battery-energy-white-green.webp"
       },
       "power": "medium"
     }

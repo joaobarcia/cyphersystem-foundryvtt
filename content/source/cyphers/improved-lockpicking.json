@@ -2,7 +2,7 @@
   "_id": "J1nkjVQUSoVwibgo",
   "name": "Improved Lockpicking",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/tools/hand/lockpicks-steel-grey.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You have three assets on your lockpicking task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> Whoever locked it didn’t realize that it didn’t fully “click.” You just watched a video about this kind of lock. Your favorite videogame has a realistic lockpicking minigame.</p>",

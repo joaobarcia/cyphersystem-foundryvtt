@@ -2,7 +2,7 @@
   "_id": "GvooxBLo8zOuDH5D",
   "name": "Snap Alert",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/sonic/bell-alarm-red-purple.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You end one effect that is limiting your actions, such as being stunned, unconscious, terrified, or blinded.</p><p><strong>Explanation:</strong> No sleeping on the job. Heroes get things done. Pull yourself together.</p>",

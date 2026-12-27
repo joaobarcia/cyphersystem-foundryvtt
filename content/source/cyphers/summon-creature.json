@@ -2,7 +2,7 @@
   "_id": "kChOqNS9ti9V0p21",
   "name": "Summon Creature",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/creatures/abilities/bear-roar-bite-brown.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> A random level 6 creature from somewhere in the world (or perhaps another world or dimension) appears in a location of your choice within short range. The creature attacks the closest foe (switching to new foes if it defeats the initial one) until you use a ten-minute or longer recovery, after which it returns to where it came from.</p><p><strong>Genre Items:</strong> scroll of monster summoning (fantasy); zoology portal (sci-fi)</p><blockquote><p>In some settings, a summon creature cypher might actually create a single-use combat robot or temporarily clone a creature instead of bringing one from elsewhere.</p></blockquote><p><strong>Power:</strong> Medium</p>",
@@ -28,6 +28,11 @@
         "standard": "Summon Creature",
         "fantasy": "Scroll of Monster Summoning",
         "scienceFiction": "Zoology Portal"
+      },
+      "icons": {
+        "standard": "icons/creatures/abilities/bear-roar-bite-brown.webp",
+        "fantasy": "icons/sundries/scrolls/scroll-bound-skull-brown.webp",
+        "scienceFiction": "icons/commodities/tech/electronics-tech-interface-crystal-yellow.webp"
       },
       "power": "medium"
     }

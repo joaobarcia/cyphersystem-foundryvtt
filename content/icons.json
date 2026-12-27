@@ -202,5 +202,617 @@
     "Wooden club": "weapons/clubs/club-simple-black",
     "Wooden club (Postapocalypse)": "weapons/clubs/club-heavy-barbed-brown",
     "Wrist computer": "commodities/tech/electronics-tech-interface-crystal-yellow"
+  },
+  "cyphers": {
+    "Adhesion Bomb": {
+      "standard": "magic/control/debuff-chains-ropes-net-white",
+      "fantasy": "sundries/scrolls/scroll-bound-white-tan",
+      "scienceFiction": "weapons/thrown/grenade-tech-stun-cannister"
+    },
+    "Amazing Effort": "magic/holy/prayer-hands-glowing-yellow",
+    "Amazing Feat": "commodities/treasure/cup-trophy-gold",
+    "Area Boost": "magic/fire/explosion-fireball-large-blue",
+    "Berserk": "magic/death/mouth-bite-fangs-vampire",
+    "Best Tool": "tools/hand/hammer-and-nail",
+    "Bleed": "skills/wounds/blood-drip-droplet-red",
+    "Burst Boost": "magic/light/explosion-star-glow-blue",
+    "Burst of Speed": "skills/movement/feet-winged-boots-glowing-yellow",
+    "Calm Sniper": "skills/ranged/target-bullseye-arrow-blue",
+    "Cluster Bomb": {
+      "standard": "magic/fire/projectile-embers-orange",
+      "fantasy": "sundries/scrolls/scroll-runed-brown-purple",
+      "scienceFiction": "commodities/tech/smoke-bomb-red-yellow"
+    },
+    "Collateral Damage": "magic/earth/projectile-boulder-debris",
+    "Combat Enhancer": "skills/melee/hand-grip-sword-orange",
+    "Comprehension": {
+      "standard": "skills/social/diplomacy-peace-alliance",
+      "fantasy": "sundries/scrolls/scroll-writing-tan",
+      "scienceFiction": "commodities/tech/electronics-chip-data"
+    },
+    "Contingent Activator": {
+      "standard": "magic/time/clock-stopwatch-white-blue",
+      "fantasy": "sundries/lights/candle-pillar-lit-yellow",
+      "scienceFiction": "commodities/tech/remote-control-steel-red"
+    },
+    "Corrosive Bomb": {
+      "standard": "magic/acid/projectile-faceted-glob",
+      "fantasy": "sundries/scrolls/scroll-bound-green",
+      "scienceFiction": "weapons/thrown/grenade-chemical-gas"
+    },
+    "Counterattack": "skills/melee/shield-block-bash-blue",
+    "Crying Jag": "magic/water/water-drop-swirl-blue",
+    "Damage Boost": "skills/melee/strike-slashes-orange",
+    "Darksight": {
+      "standard": "magic/perception/shadow-stealth-eyes-purple",
+      "fantasy": "consumables/potions/potion-vial-corked-purple",
+      "scienceFiction": "tools/laboratory/vials-blue-pink"
+    },
+    "Decay Metal": {
+      "standard": "magic/acid/dissolve-drip-droplet-smoke",
+      "fantasy": "equipment/hand/gauntlet-iron-riveted-brown",
+      "scienceFiction": "commodities/tech/fuel-tank-tech-red-green"
+    },
+    "Deflect Wound": "skills/melee/shield-block-gray-orange",
+    "Depth Scanner": {
+      "standard": "magic/perception/eye-ringed-glow-angry-teal",
+      "fantasy": "tools/scribal/lens-blue",
+      "scienceFiction": "equipment/head/goggles-brass-glass"
+    },
+    "Device Controller": {
+      "standard": "magic/control/control-influence-puppet",
+      "fantasy": "equipment/hand/glove-simple-leather-gem-blue",
+      "scienceFiction": "commodities/tech/data-pad"
+    },
+    "Disarm": "skills/melee/strike-sword-gray",
+    "Disease Immunity": {
+      "standard": "magic/life/cross-area-circle-green-white",
+      "fantasy": "equipment/neck/amulet-round-engraved-green",
+      "scienceFiction": "tools/medical/medication-pills-red-blue"
+    },
+    "Disease Recovery": "skills/wounds/illness-disease-glowing-green",
+    "Disguise Module": {
+      "standard": "magic/symbols/mask-metal-silver-white",
+      "fantasy": "consumables/potions/bottle-round-corked-pink",
+      "scienceFiction": "commodities/tech/electronics-tech-interface-teal"
+    },
+    "Double Attack": "skills/melee/maneuver-daggers-paired-orange",
+    "Eagleseye": {
+      "standard": "magic/perception/eye-ringed-green",
+      "fantasy": "consumables/potions/potion-flask-corked-green",
+      "scienceFiction": "tools/navigation/spyglass-telescope-brass-blue"
+    },
+    "Efficacy Boost": "magic/symbols/cog-orange-red",
+    "Endure Climate": {
+      "standard": "magic/water/snowflake-ice-blue",
+      "fantasy": "equipment/finger/ring-cabochon-copper-red",
+      "scienceFiction": "commodities/tech/dial-meter-gauge-blue"
+    },
+    "Energy Blast": {
+      "standard": "magic/light/beam-red-orange",
+      "fantasy": "magic/fire/projectile-arrow-fire-orange",
+      "scienceFiction": "weapons/guns/pistol-tech-energy-red-brass"
+    },
+    "Energy Resistance": {
+      "standard": "magic/defensive/shield-barrier-flaming-diamond-orange",
+      "fantasy": "consumables/potions/bottle-round-corked-orange",
+      "scienceFiction": "commodities/tech/canister-steel"
+    },
+    "Enhanced Armor": {
+      "standard": "magic/defensive/armor-shield-barrier-steel",
+      "fantasy": "consumables/potions/bottle-metal-yellow-gray",
+      "scienceFiction": "commodities/tech/plating-metal-armor-piston"
+    },
+    "Enhanced Climbing": {
+      "standard": "magic/control/orb-web-hold",
+      "fantasy": "consumables/potions/potion-flask-corked-teal",
+      "scienceFiction": "equipment/hand/tech-gauntlet-green"
+    },
+    "Enhanced Dodging": {
+      "standard": "magic/defensive/illusion-evasion-echo-purple",
+      "fantasy": "equipment/neck/amulet-round-silver-blue",
+      "scienceFiction": "magic/defensive/barrier-shield-dome-deflect-blue"
+    },
+    "Enhanced Jumping": {
+      "standard": "skills/movement/arrow-upward-yellow",
+      "fantasy": "consumables/potions/potion-tube-corked-green",
+      "scienceFiction": "commodities/tech/spring-coil-steel"
+    },
+    "Enhanced Reflexes": {
+      "standard": "skills/movement/ball-spinning-blue",
+      "fantasy": "consumables/potions/potion-vial-tube-yellow",
+      "scienceFiction": "equipment/hand/tech-gauntlet-blue"
+    },
+    "Enhanced Strength": {
+      "standard": "magic/control/buff-strength-muscle-damage",
+      "fantasy": "equipment/waist/belt-buckle-gold",
+      "scienceFiction": "equipment/hand/tech-gauntlet-red"
+    },
+    "Enhanced Swimming": {
+      "standard": "magic/water/wave-water-blue",
+      "fantasy": "consumables/potions/bottle-conical-corked-cyan",
+      "scienceFiction": "equipment/chest/tech-blue"
+    },
+    "Equipment Cache": "containers/bags/pack-leather-tan",
+    "Extended Breath": "magic/air/air-smoke-casting",
+    "Extra Cyphers": {
+      "standard": "magic/symbols/circled-gem-pink",
+      "fantasy": "containers/bags/pouch-leather-gold-tan",
+      "scienceFiction": "containers/chest/chest-tech-purple"
+    },
+    "Fear": {
+      "standard": "magic/control/fear-fright-monster-red",
+      "fantasy": "magic/symbols/runes-carved-stone-red",
+      "scienceFiction": "commodities/tech/coil-tesla"
+    },
+    "Feat of Strength": "skills/melee/strike-hammer-destructive-orange",
+    "Fiery Bomb": {
+      "standard": "magic/fire/explosion-fireball-medium-orange",
+      "fantasy": "sundries/scrolls/scroll-bound-red",
+      "scienceFiction": "weapons/thrown/bomb-fuse-red-black"
+    },
+    "Flash Bomb": {
+      "standard": "magic/light/explosion-star-large-blue-yellow",
+      "fantasy": "sundries/scrolls/scroll-yellow-teal",
+      "scienceFiction": "weapons/thrown/grenade-energy"
+    },
+    "Flight": {
+      "standard": "magic/control/buff-flight-wings-blue",
+      "fantasy": "equipment/back/cloak-collared-feathers-green",
+      "scienceFiction": "commodities/tech/engine-thrust-jet"
+    },
+    "Focus Fire": "skills/targeting/crosshair-triple-strike-orange",
+    "Force Field": {
+      "standard": "magic/defensive/shield-barrier-blue",
+      "fantasy": "commodities/treasure/glass-cube-teal",
+      "scienceFiction": "commodities/tech/bulb-dome"
+    },
+    "Fortuitous Moment": "magic/control/buff-luck-fortune-rainbow",
+    "Fortunate Fluke": "sundries/gaming/dice-pair-white-green",
+    "Freezing Bomb": {
+      "standard": "magic/water/projectiles-ice-explosion",
+      "fantasy": "sundries/scrolls/scroll-bound-blue-white",
+      "scienceFiction": "weapons/thrown/bomb-fuse-blue"
+    },
+    "Friction Reducer": {
+      "standard": "commodities/materials/slime-thick-green",
+      "fantasy": "consumables/potions/bottle-round-corked-yellow",
+      "scienceFiction": "commodities/tech/fuel-tank-steel"
+    },
+    "Frost Wall": {
+      "standard": "magic/water/barrier-ice-crystal-wall-jagged-blue",
+      "fantasy": "commodities/gems/gem-faceted-diamond-blue",
+      "scienceFiction": "commodities/tech/battery-arcane-crystal-cube"
+    },
+    "Future Potential": {
+      "standard": "magic/time/hourglass-tilted-glowing-gold",
+      "fantasy": "consumables/potions/potion-bottle-corked-stopper-ornate-yellow",
+      "scienceFiction": "commodities/tech/stopwatch"
+    },
+    "Get to the Point": "skills/social/diplomacy-handshake-yellow",
+    "Giant Size": {
+      "standard": "magic/nature/root-vine-beanstolk-green",
+      "fantasy": "consumables/potions/potion-jug-corked-skull-poison-brown-green",
+      "scienceFiction": "commodities/tech/creature-tank-green"
+    },
+    "Gigantic Bomb": {
+      "standard": "magic/fire/explosion-mushroom-nuke-orange",
+      "fantasy": "sundries/scrolls/scroll-bound-orange-tan",
+      "scienceFiction": "commodities/tech/smoke-bomb-yellow"
+    },
+    "Gravity Bomb": {
+      "standard": "magic/unholy/orb-swirling-pink",
+      "fantasy": "commodities/stone/ore-chunk-iron-black",
+      "scienceFiction": "weapons/thrown/grenade-round"
+    },
+    "Hamper Foe": "magic/control/debuff-chains-shackles-movement-purple",
+    "Homing Projectile": {
+      "standard": "skills/targeting/crosshair-pointed-orange",
+      "fantasy": "skills/ranged/arrow-flying-spiral-blue",
+      "scienceFiction": "commodities/tech/robotics-frame-steel-blue"
+    },
+    "Horizon Observer": "tools/navigation/spyglass-telescope-brass",
+    "Ignite": "magic/fire/flame-burning-campfire-orange",
+    "Image Projector": {
+      "standard": "magic/unholy/silhouette-light-fire-blue",
+      "fantasy": "commodities/gems/gem-rough-cushion-violet",
+      "scienceFiction": "tools/tech/projector-film"
+    },
+    "Improved Acrobatics": "skills/movement/feet-winged-sandals-tan",
+    "Improved Blocking": "equipment/shield/heater-steel-grey",
+    "Improved Charm": "magic/life/heart-pink",
+    "Improved Climbing": "sundries/survival/climbing-anchor-steel-grey",
+    "Improved Deception": "magic/control/mouth-smile-deception-purple",
+    "Improved Dexterity": "equipment/hand/glove-simple-leather-green",
+    "Improved Disguising": "equipment/head/mask-carved-wood-white",
+    "Improved Dodging": "magic/air/wind-swirl-gray-blue",
+    "Improved Driving": "commodities/tech/wheel-wooden",
+    "Improved Escaping": "sundries/survival/rope-noose-brown",
+    "Improved Healing": "tools/medical/bandages-gauze",
+    "Improved Initiative": "magic/time/clock-spinning-gold-pink",
+    "Improved Intimidation": "skills/social/intimidation-impressing",
+    "Improved Jumping": "commodities/biological/foot-amphibian-green",
+    "Improved Lockpicking": "tools/hand/lockpicks-steel-grey",
+    "Improved Perception": "commodities/biological/eye-green-pink",
+    "Improved Pickpocketing": "skills/social/theft-pickpocket-bribery-brown",
+    "Improved Repairing": "tools/hand/wrench-steel-grey",
+    "Improved Sneaking": "magic/nature/stealth-hide-eyes-green",
+    "Improved Swimming": "magic/water/waves-water-blue",
+    "Improvised Range": "magic/earth/projectile-stone-boulder-brown",
+    "Improvised Shelter": "magic/nature/barrier-shield-wood-vines",
+    "Improvised Shield": "equipment/shield/buckler-wooden-boss-brown",
+    "Incredible Speed": {
+      "standard": "magic/movement/trail-streak-zigzag-yellow",
+      "fantasy": "consumables/potions/bottle-conical-corked-yellow",
+      "scienceFiction": "commodities/tech/engine-tech-thrust-jet-teal"
+    },
+    "Inferno Wall": {
+      "standard": "magic/fire/barrier-wall-flame-ring-yellow",
+      "fantasy": "commodities/gems/gem-faceted-radiant-red",
+      "scienceFiction": "weapons/guns/flamethrower-spray-fire-orange"
+    },
+    "Information Scanner": {
+      "standard": "tools/scribal/magnifying-glass",
+      "fantasy": "equipment/neck/amulet-carved-stone-eye",
+      "scienceFiction": "commodities/tech/electronics-tech-sensor-blue"
+    },
+    "Inhibit Foe": "magic/control/debuff-energy-snare-purple-pink",
+    "Insanity Suppressor": {
+      "standard": "magic/holy/meditation-chi-focus-blue",
+      "fantasy": "commodities/treasure/crown-gold-laurel-wreath",
+      "scienceFiction": "commodities/tech/metal-insert"
+    },
+    "Inspire Aggression": "creatures/abilities/cougar-roar-rush-orange",
+    "Instant Building": {
+      "standard": "skills/trades/construction-carpentry-hammer",
+      "fantasy": "sundries/scrolls/scroll-bound-leather-tan",
+      "scienceFiction": "containers/boxes/crate-tech-silver"
+    },
+    "Instant Healing": {
+      "standard": "magic/life/heart-cross-green",
+      "fantasy": "consumables/potions/bottle-round-corked-red",
+      "scienceFiction": "tools/medical/medkit-steel"
+    },
+    "Instant Outfit": {
+      "standard": "commodities/cloth/thread-and-needle",
+      "fantasy": "commodities/gems/gem-faceted-octagon-yellow",
+      "scienceFiction": "weapons/guns/pistol-sprayer-chemical-steel"
+    },
+    "Instant Servant": {
+      "standard": "magic/earth/construct-stone",
+      "fantasy": "commodities/stone/stone-chunk-teal",
+      "scienceFiction": "commodities/tech/robotics-steel-jaw"
+    },
+    "Intellect Booster": {
+      "standard": "skills/wounds/anatomy-organ-brain-pink-red",
+      "fantasy": "consumables/potions/bottle-conical-corked-blue",
+      "scienceFiction": "commodities/tech/electronics-tech-battery-energy-blue"
+    },
+    "Intellect Replenisher": "consumables/drinks/coffee",
+    "Intellect Restorer": {
+      "standard": "magic/nature/lotus-glow-pink",
+      "fantasy": "consumables/potions/bottle-pear-corked-blue",
+      "scienceFiction": "tools/laboratory/injector-needle-syringe-plunger"
+    },
+    "Intense Perception": {
+      "standard": "magic/perception/third-eye-blue-red",
+      "fantasy": "tools/scribal/spectacles-glasses",
+      "scienceFiction": "commodities/tech/electronics-sensor-eye"
+    },
+    "Invisibility": {
+      "standard": "magic/perception/silhouette-stealth-shadow",
+      "fantasy": "consumables/potions/bottle-corked-empty",
+      "scienceFiction": "equipment/chest/tech-steel"
+    },
+    "Invulnerability Enhancement": {
+      "standard": "magic/defensive/shield-barrier-deflect-gold",
+      "fantasy": "consumables/potions/flask-corked-yellow-glow",
+      "scienceFiction": "commodities/tech/plating-metal-armor-tech-energy-white"
+    },
+    "Knockout": "skills/wounds/injury-face-impact-orange",
+    "Knowledge Augmentation": {
+      "standard": "skills/trades/academics-book-study-purple",
+      "fantasy": "consumables/potions/bottle-pear-corked-labeled-ornamental-purple",
+      "scienceFiction": "commodities/tech/usb-thumb-drive"
+    },
+    "Lightning Wall": {
+      "standard": "magic/lightning/bolts-forked-large-blue",
+      "fantasy": "commodities/gems/gem-faceted-rough-yellow",
+      "scienceFiction": "commodities/tech/coil-tesla-large"
+    },
+    "Lucid Moment": "magic/nature/symbol-sun-yellow",
+    "Maintain Temperature": "magic/fire/flame-burning-hand-white",
+    "Make Passage": "environment/wilderness/mine-interior-dungeon-door",
+    "Master Password": "sundries/misc/key-round-steel-blue",
+    "Memory Wipe": {
+      "standard": "magic/air/fog-gas-smoke-dense-pink",
+      "fantasy": "sundries/scrolls/scroll-runed-brown-grey",
+      "scienceFiction": "commodities/tech/electronics-button-skull-red"
+    },
+    "Mental Concentration": "magic/perception/hand-eye-pink",
+    "Mental Vigilance": {
+      "standard": "magic/defensive/shield-hex-purple",
+      "fantasy": "equipment/head/crown-gold-blue",
+      "scienceFiction": "commodities/tech/electronics-tech-sensor-steel"
+    },
+    "Might Booster": {
+      "standard": "magic/earth/strike-fist-stone",
+      "fantasy": "consumables/potions/flask-corked-red-glow",
+      "scienceFiction": "consumables/potions/potion-tube-corked-red"
+    },
+    "Might Replenisher": "consumables/food/shank-meat-bone-glazed-brown",
+    "Might Restorer": {
+      "standard": "magic/life/heart-glowing-red",
+      "fantasy": "consumables/potions/potion-flask-stopped-red",
+      "scienceFiction": "tools/medical/medkit-heavy"
+    },
+    "Mind Control": {
+      "standard": "magic/control/hypnosis-mesmerism-swirl",
+      "fantasy": "sundries/scrolls/scroll-symbol-eye-brown",
+      "scienceFiction": "commodities/tech/metal-claws"
+    },
+    "Motion Sensor": {
+      "standard": "magic/perception/hand-eye-fire-blue",
+      "fantasy": "consumables/potions/bottle-circular-corked-labeled-green",
+      "scienceFiction": "commodities/tech/communications-dish-tan"
+    },
+    "Motivated Aid": "skills/social/diplomacy-unity-alliance",
+    "Near-Death Experience": "magic/death/skull-energy-light-white",
+    "Noncombat Enhancer": "skills/trades/academics-merchant-scribe",
+    "Not Me": "magic/symbols/mask-yellow-orange",
+    "Nullification": {
+      "standard": "magic/unholy/strike-body-explode-disintegrate",
+      "fantasy": "magic/symbols/runes-carved-stone-purple",
+      "scienceFiction": "commodities/tech/smoke-spout-blue"
+    },
+    "Object Duplicator": {
+      "standard": "magic/symbols/squares-3d-green",
+      "fantasy": "commodities/stone/clay-orange",
+      "scienceFiction": "commodities/tech/console-steel"
+    },
+    "Obstacle Bomb": {
+      "standard": "magic/nature/root-vine-entwined-thorns",
+      "fantasy": "magic/symbols/runes-carved-stone-green",
+      "scienceFiction": "weapons/thrown/bomb-spiked-purple"
+    },
+    "Offensive Object Break": "skills/melee/shield-damaged-broken-gold",
+    "Overpowered Bomb": {
+      "standard": "magic/light/explosion-star-large-orange",
+      "fantasy": "sundries/scrolls/scroll-runed-brown-blue",
+      "scienceFiction": "weapons/thrown/bomb-timer"
+    },
+    "Pacify Beast": "magic/nature/root-vine-caduceus-healing",
+    "Paralyzer": {
+      "standard": "magic/control/debuff-energy-hold-blue-yellow",
+      "fantasy": "magic/water/projectile-arrow-ice-gray-blue",
+      "scienceFiction": "weapons/guns/pistol-stun-energy-red"
+    },
+    "Penultimate Enhancement": {
+      "standard": "magic/symbols/star-yellow",
+      "fantasy": "consumables/potions/potion-bottle-corked-fancy-orange",
+      "scienceFiction": "commodities/tech/battery-small"
+    },
+    "Penultimate Key": {
+      "standard": "sundries/misc/key-gold",
+      "fantasy": "tools/instruments/bell-gold",
+      "scienceFiction": "commodities/tech/lever"
+    },
+    "Perfect Moment": "magic/light/explosion-star-glow-yellow",
+    "Perfection": {
+      "standard": "magic/control/buff-luck-fortune-clover-green",
+      "fantasy": "consumables/potions/bottle-round-corked-green",
+      "scienceFiction": "commodities/tech/electronics-tech-sensor-gold-blue"
+    },
+    "Phase Changer": {
+      "standard": "magic/death/undead-ghost-strike-white",
+      "fantasy": "consumables/potions/potion-jar-capped-teal",
+      "scienceFiction": "commodities/tech/battery-chemical-blue"
+    },
+    "Phasing Ray": {
+      "standard": "magic/movement/portal-vortex-orange",
+      "fantasy": "consumables/potions/bottle-ornate-bat-teal",
+      "scienceFiction": "commodities/tech/tube-chamber-lightning"
+    },
+    "Pidgin": "commodities/biological/tongue-red",
+    "Poison Bomb": {
+      "standard": "magic/air/fog-gas-smoke-dense-green",
+      "fantasy": "commodities/gems/gem-faceted-large-green",
+      "scienceFiction": "weapons/thrown/bomb-gas-grey-purple"
+    },
+    "Poison Immunity": {
+      "standard": "skills/toxins/poison-bottle-corked-fire-green",
+      "fantasy": "equipment/neck/amulet-geometric-gold-green",
+      "scienceFiction": "tools/laboratory/injector-needle-steel-green"
+    },
+    "Poison Recovery": "consumables/potions/potion-bottle-skull-label-poison-teal",
+    "Press the Advantage": "skills/melee/strike-blade-blood-red",
+    "Push": "magic/air/air-wave-gust-blue",
+    "Question": {
+      "standard": "magic/symbols/question-stone-yellow",
+      "fantasy": "sundries/books/book-tooled-eye-gold-red",
+      "scienceFiction": "commodities/tech/phone-smart-tablet"
+    },
+    "Quick Disable": "commodities/tech/wire-spliced",
+    "Quick Feint": "skills/melee/strike-dagger-white-orange",
+    "Quick Funds": "containers/bags/coinpouch-simple-leather-tan",
+    "Range Boost": "skills/ranged/arrows-flying-salvo-blue",
+    "Range Extender": {
+      "standard": "skills/ranged/arrow-strike-glowing-teal",
+      "fantasy": "consumables/potions/potion-vial-corked-labeled-purple",
+      "scienceFiction": "commodities/tech/pipe-tube-glass-brass"
+    },
+    "Reality Spike": {
+      "standard": "magic/control/debuff-chains-blue",
+      "fantasy": "weapons/staves/staff-simple-gold",
+      "scienceFiction": "commodities/tech/bearing-steel-green"
+    },
+    "Regeneration": {
+      "standard": "magic/life/heart-hand-gold-green",
+      "fantasy": "equipment/finger/ring-cabochon-gold-green",
+      "scienceFiction": "tools/medical/medkit-pills-silver"
+    },
+    "Remembering": "sundries/books/book-open-brown",
+    "Remote Mapper": {
+      "standard": "tools/navigation/map-marked-red",
+      "fantasy": "commodities/biological/eye-blue",
+      "scienceFiction": "commodities/tech/sensor-yellow"
+    },
+    "Remote Viewer": {
+      "standard": "magic/perception/orb-crystal-ball-scrying-blue",
+      "fantasy": "commodities/gems/gem-rough-cushion-red",
+      "scienceFiction": "tools/tech/camera"
+    },
+    "Repair": {
+      "standard": "skills/trades/smithing-anvil-silver-red",
+      "fantasy": "magic/symbols/runes-carved-stone-yellow",
+      "scienceFiction": "commodities/tech/claw-mechanical"
+    },
+    "Repel": "magic/unholy/hand-light-pink",
+    "Restrain": "skills/social/orb-gold-claw-yellow",
+    "Resurrection": {
+      "standard": "magic/life/ankh-gold-blue",
+      "fantasy": "weapons/staves/staff-ornate-gold-jeweled",
+      "scienceFiction": "containers/chest/chest-tech-heavy-blue"
+    },
+    "Retaliation": {
+      "standard": "magic/defensive/shield-barrier-flaming-pentagon-red",
+      "fantasy": "magic/symbols/rune-sigil-red-orange",
+      "scienceFiction": "commodities/tech/electronics-tech-sensor-red"
+    },
+    "Reveal Unseen": "magic/light/light-lantern-lit-white",
+    "Sated": "consumables/food/bowl-stew-brown",
+    "Secret": "sundries/documents/document-sealed-red-tan",
+    "Shift Boost": "magic/symbols/star-rising-purple",
+    "Shock Bomb": {
+      "standard": "magic/lightning/bolt-strike-explosion-blue",
+      "fantasy": "sundries/scrolls/scroll-bound-blue-tan",
+      "scienceFiction": "weapons/thrown/grenade-tech-energy"
+    },
+    "Shrapnel Bomb": {
+      "standard": "magic/earth/barrier-stone-explosion-debris",
+      "fantasy": "weapons/thrown/dagger-simple",
+      "scienceFiction": "weapons/thrown/bomb-metal-brown"
+    },
+    "Silent Message": "sundries/documents/envelope-sealed-red-tan",
+    "Sleep Inducer": {
+      "standard": "magic/control/sleep-bubble-purple",
+      "fantasy": "sundries/scrolls/scroll-symbol-spiral",
+      "scienceFiction": "commodities/tech/antenna-powered-purple"
+    },
+    "Slippery": "commodities/materials/slime-thick-blue",
+    "Snap Alert": "magic/sonic/bell-alarm-red-purple",
+    "Sonic Bomb": {
+      "standard": "magic/sonic/explosion-shock-wave-teal",
+      "fantasy": "sundries/scrolls/scroll-bound-brown-tan",
+      "scienceFiction": "weapons/thrown/bomb-pressure-black"
+    },
+    "Sound Dampener": {
+      "standard": "magic/sonic/projectile-sound-rings-wave",
+      "fantasy": "sundries/scrolls/scroll-plain-tan",
+      "scienceFiction": "commodities/tech/exhaust-vent-brass"
+    },
+    "Source Boost": "magic/symbols/runes-star-blue",
+    "Speed Booster": {
+      "standard": "magic/movement/trail-streak-impact-blue",
+      "fantasy": "consumables/potions/potion-tube-corked-blue",
+      "scienceFiction": "tools/laboratory/vial-orange"
+    },
+    "Speed Replenisher": "consumables/fruit/apple-ripe-red",
+    "Speed Restorer": {
+      "standard": "magic/movement/pinwheel-turning-blue",
+      "fantasy": "consumables/potions/bottle-conical-corked-green",
+      "scienceFiction": "tools/medical/medication-pills-bottle"
+    },
+    "Speeding Bullet": {
+      "standard": "magic/movement/trail-streak-pink",
+      "fantasy": "consumables/potions/potion-flask-corked-yellow",
+      "scienceFiction": "commodities/tech/engine-tech-thrust-green"
+    },
+    "Split Boost": "magic/light/projectiles-trio-pink",
+    "Stamina Enhancer": {
+      "standard": "magic/defensive/armor-stone-skin",
+      "fantasy": "equipment/neck/amulet-round-gold-red",
+      "scienceFiction": "commodities/tech/battery-arcane-crystal-green"
+    },
+    "Summon Creature": {
+      "standard": "creatures/abilities/bear-roar-bite-brown",
+      "fantasy": "sundries/scrolls/scroll-bound-skull-brown",
+      "scienceFiction": "commodities/tech/electronics-tech-interface-crystal-yellow"
+    },
+    "Sustenance": {
+      "standard": "magic/nature/cornucopia-orange",
+      "fantasy": "equipment/neck/amulet-heart",
+      "scienceFiction": "consumables/drinks/drink-can-red"
+    },
+    "Take One for the Team": "skills/melee/shield-block-fire-orange",
+    "Teach Trick": "creatures/abilities/paw-glowing-yellow",
+    "Telekinesis": {
+      "standard": "magic/control/debuff-energy-hold-levitate-teal-blue",
+      "fantasy": "equipment/finger/ring-cabochon-silver-purple",
+      "scienceFiction": "commodities/tech/engine-tech-thrust-teal"
+    },
+    "Telepathy": {
+      "standard": "magic/control/energy-stream-link-spiral-blue",
+      "fantasy": "commodities/treasure/crown-blue-gold",
+      "scienceFiction": "tools/tech/badge-communicator"
+    },
+    "Teleporter": {
+      "standard": "skills/movement/portal-silhouette-pink",
+      "fantasy": "sundries/scrolls/scroll-bound-sealed-blue",
+      "scienceFiction": "weapons/guns/pistol-sci-fi"
+    },
+    "Tiny Size": {
+      "standard": "magic/nature/seed-acorn-glowing-green",
+      "fantasy": "consumables/potions/vial-cork-blue",
+      "scienceFiction": "commodities/tech/metal-pistons"
+    },
+    "Tracer": {
+      "standard": "creatures/abilities/paw-print-orange",
+      "fantasy": "weapons/thrown/dart-feathered",
+      "scienceFiction": "commodities/tech/electronics-tech-sensor-orange"
+    },
+    "Traumatic Amnesia": "skills/wounds/injury-pain-body-orange",
+    "Trick Embedder": {
+      "standard": "creatures/mammals/dog-husky-white-blue",
+      "fantasy": "magic/symbols/rune-sigil-green",
+      "scienceFiction": "commodities/tech/electronics-tech-sensor-teal"
+    },
+    "Ultimate Enhancement": {
+      "standard": "magic/symbols/star-solid-gold",
+      "fantasy": "consumables/potions/potion-bottle-corked-fancy-blue",
+      "scienceFiction": "commodities/tech/battery-fuel-cell-teal"
+    },
+    "Ultimate Healing": {
+      "standard": "magic/life/heart-cross-strong-green",
+      "fantasy": "consumables/potions/potion-bottle-corked-labeled-red",
+      "scienceFiction": "tools/medical/medkit-pills-blue"
+    },
+    "Uninterruptible Power Source": {
+      "standard": "magic/lightning/orb-ball-blue",
+      "fantasy": "commodities/treasure/stone-cracked-lightning-blue",
+      "scienceFiction": "commodities/tech/electronics-battery-energy-white-green"
+    },
+    "Virtual Shield": {
+      "standard": "magic/defensive/shield-barrier-glowing-triangle-teal",
+      "fantasy": "sundries/scrolls/scroll-bound-gold",
+      "scienceFiction": "commodities/tech/plating-metal-armor-tech-blue"
+    },
+    "Water Breathing": {
+      "standard": "magic/water/bubbles-air-water-blue",
+      "fantasy": "consumables/potions/bottle-round-label-cork-blue",
+      "scienceFiction": "commodities/tech/cylinder-blue"
+    },
+    "Weapon Augmentation": {
+      "standard": "magic/fire/dagger-rune-enchant-flame-orange",
+      "fantasy": "consumables/potions/bottle-round-corked-orante-red",
+      "scienceFiction": "commodities/tech/motor-rotating"
+    },
+    "Wound Recovery": "tools/medical/bandage-rough",
+    "Wounded Desperation": "skills/wounds/injury-triple-slash-bleed",
+    "Zone of Privacy": {
+      "standard": "skills/social/wave-halt-stop",
+      "fantasy": "equipment/neck/amulet-round-blue-grey",
+      "scienceFiction": "commodities/tech/transmission"
+    }
   }
 }

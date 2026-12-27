@@ -2,7 +2,7 @@
   "_id": "K6jSMBH4ZJQgBio3",
   "name": "Penultimate Enhancement",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/symbols/star-yellow.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you have the ability to add three assets to one task. (For this task, the asset limit is three instead of two.) The cypher ends after you use this ability one time.</p><p><strong>Genre Items:</strong> potion of heroism (fantasy); probability adjuster (sci-fi)</p><p><strong>Power:</strong> Ultra</p>",
@@ -28,6 +28,11 @@
         "standard": "Penultimate Enhancement",
         "fantasy": "Potion of Heroism",
         "scienceFiction": "Probability Adjuster"
+      },
+      "icons": {
+        "standard": "icons/magic/symbols/star-yellow.webp",
+        "fantasy": "icons/consumables/potions/potion-bottle-corked-fancy-orange.webp",
+        "scienceFiction": "icons/commodities/tech/battery-small.webp"
       },
       "power": "ultra"
     }

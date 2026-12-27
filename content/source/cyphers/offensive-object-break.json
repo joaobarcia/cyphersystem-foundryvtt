@@ -2,7 +2,7 @@
   "_id": "KTGJhXgAj077bnJM",
   "name": "Offensive Object Break",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/skills/melee/shield-damaged-broken-gold.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> A common nearby object (one that is close enough for you to touch) harms a foe within immediate range of it, either by striking them or by breaking and its pieces hitting them. This automatically inflicts 4 damage if the foe’s level is 4 or less, or 1 damage if the foe is of level 5 or higher. This can’t affect objects that are fixed in place or held by another creature.</p><p><strong>Explanation:</strong> You tipped over the vase. You smashed the glass pitcher. You shoved the sculpture.</p>",

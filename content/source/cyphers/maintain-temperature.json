@@ -2,7 +2,7 @@
   "_id": "6KxT9MCtOIr0nRjn",
   "name": "Maintain Temperature",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/fire/flame-burning-hand-white.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you’re resistant to hot or cold temperatures, as if you were wearing appropriate clothing. For example, you could walk through the Sahara Desert without getting heatstroke or a sunburn, or go out in the snow without risking frostbite or hypothermia.</p><p><strong>Explanation:</strong> You grew up with weather like this. You’ve always run a little hot/cold. That extra-large hot/cold drink was exactly what you needed.</p>",

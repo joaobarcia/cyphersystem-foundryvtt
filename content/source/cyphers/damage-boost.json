@@ -2,7 +2,7 @@
   "_id": "Vqni7zAWWnXxh4Ue",
   "name": "Damage Boost",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/skills/melee/strike-slashes-orange.webp",
   "folder": "Power Boost Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Your attack ability inflicts additional damage as if you had applied two levels of Effort to damage.</p>",

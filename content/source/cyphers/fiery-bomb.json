@@ -2,7 +2,7 @@
   "_id": "4lwWxhYOZjrmKjLk",
   "name": "Fiery Bomb",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/fire/explosion-fireball-medium-orange.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Creates an immediate-radius explosion of fire or heat up to a short distance away. Make separate Speed attacks against each creature in the area. Success means they take 4 damage; failure means they still take 2 damage.</p><p><strong>Genre Items:</strong> scroll of fireball (fantasy); incendiary grenade (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
@@ -28,6 +28,11 @@
         "standard": "Fiery Bomb",
         "fantasy": "Scroll of Fireball",
         "scienceFiction": "Incendiary Grenade"
+      },
+      "icons": {
+        "standard": "icons/magic/fire/explosion-fireball-medium-orange.webp",
+        "fantasy": "icons/sundries/scrolls/scroll-bound-red.webp",
+        "scienceFiction": "icons/weapons/thrown/bomb-fuse-red-black.webp"
       },
       "power": "advanced"
     }

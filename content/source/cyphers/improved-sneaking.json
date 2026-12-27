@@ -2,7 +2,7 @@
   "_id": "prLvGLK3C2aaA54p",
   "name": "Improved Sneaking",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/nature/stealth-hide-eyes-green.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You have three assets on your hiding, sneaking, or stealth task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> The people are distracted and not paying attention to you. Your shoes are especially quiet on this kind of floor. Someone just did maintenance on the floor to fix a loud squeak.</p>",

@@ -2,7 +2,7 @@
   "_id": "NoPAwWPerup3ML30",
   "name": "Information Scanner",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/tools/scribal/magnifying-glass.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you gain an exceptional awareness of objects, creatures, and locations you’re viewing. If you use an action to scrutinize a target within short range, you learn relevant details, such as its level, its name, its species (if a creature), if it is magical or technological, and possibly other facts (such as a person’s address and phone number, the general purpose or function of a device or magic item, and so on). After you’ve used this sense six times, the cypher ends.</p><p><strong>Genre Items:</strong> amulet of scrutiny, wand of magic detection (fantasy); facial recognition datalink (sci-fi)</p><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Information Scanner",
         "fantasy": "Amulet of Scrutiny",
         "scienceFiction": "Facial Recognition Datalink"
+      },
+      "icons": {
+        "standard": "icons/tools/scribal/magnifying-glass.webp",
+        "fantasy": "icons/equipment/neck/amulet-carved-stone-eye.webp",
+        "scienceFiction": "icons/commodities/tech/electronics-tech-sensor-blue.webp"
       },
       "power": "low"
     }

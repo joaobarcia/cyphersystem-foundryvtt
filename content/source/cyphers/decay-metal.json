@@ -2,7 +2,7 @@
   "_id": "BmI34kjUENe3YHbR",
   "name": "Decay Metal",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/acid/dissolve-drip-droplet-smoke.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You create a stream of liquid or foam that covers an area about 3 feet by 3 feet (1 m by 1 m) within an immediate distance. Metal in the area of level 6 or less becomes as brittle as thin glass (level 0) to a depth of about 6 inches (15 cm). To affect metal of level 7 or higher, you must succeed at an Intellect attack against it.</p><p><strong>Genre Items:</strong> rusting gauntlet (fantasy); metal metaoxidizer (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
@@ -28,6 +28,11 @@
         "standard": "Decay Metal",
         "fantasy": "Rusting Gauntlet",
         "scienceFiction": "Metal Metaoxidizer"
+      },
+      "icons": {
+        "standard": "icons/magic/acid/dissolve-drip-droplet-smoke.webp",
+        "fantasy": "icons/equipment/hand/gauntlet-iron-riveted-brown.webp",
+        "scienceFiction": "icons/commodities/tech/fuel-tank-tech-red-green.webp"
       },
       "power": "medium"
     }

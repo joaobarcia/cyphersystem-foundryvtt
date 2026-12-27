@@ -2,7 +2,7 @@
   "_id": "skxBeldhmGnjie52",
   "name": "Image Projector",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/unholy/silhouette-light-fire-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Projects a specific illusory or holographic scene in an immediate area up to a short distance away from you. The scene remains in place after it is created, and it includes appropriate movement, sound, and scent. For example, the scene might contain a ferocious wolf that paces back and forth but doesn’t leave the area. The scene lasts until you use a one-hour or longer recovery.</p><p>Roll to determine the image.</p><table><tr><th><strong>d00</strong></th><th><strong>Image</strong></th></tr><tr><td>01–10</td><td>Copy of you that imitates your movements and speech (10-foot [3.5 m] cube)</td></tr><tr><td>11–30</td><td>Terrifying creature, perhaps extinct or fictional (10-foot [3.5 m] cube)</td></tr><tr><td>31–40</td><td>Huge machine or natural feature that obscures sight (30-foot [9 m] cube)</td></tr><tr><td>41–50</td><td>Beautiful pastoral scene (50-foot [16 m] cube)</td></tr><tr><td>51–60</td><td>Food that looks delicious but may not be familiar (10-foot [3.5 m] cube)</td></tr><tr><td>61–80</td><td>Solid color that obscures sight (50‑foot [16 m] cube)</td></tr><tr><td>81–00</td><td>Incomprehensible scene that is disorienting and strange (20-foot [6 m] cube)</td></tr></table><p><strong>Genre Items:</strong> illusion gem (fantasy); hologram projector (sci-fi)</p><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Image Projector",
         "fantasy": "Illusion Gem",
         "scienceFiction": "Hologram Projector"
+      },
+      "icons": {
+        "standard": "icons/magic/unholy/silhouette-light-fire-blue.webp",
+        "fantasy": "icons/commodities/gems/gem-rough-cushion-violet.webp",
+        "scienceFiction": "icons/tools/tech/projector-film.webp"
       },
       "power": "low"
     }

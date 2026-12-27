@@ -2,7 +2,7 @@
   "_id": "cCKjaAH9vk33MuJj",
   "name": "Shock Bomb",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/lightning/bolt-strike-explosion-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Creates an immediate-radius explosion of electricity up to a short distance away. Make separate Speed attacks against each creature in the area. Success means they take 4 damage; failure means they still take 2 damage.</p><p><strong>Genre Items:</strong> scroll of lightning burst (fantasy); amperage grenade (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
@@ -28,6 +28,11 @@
         "standard": "Shock Bomb",
         "fantasy": "Scroll of Lightning Burst",
         "scienceFiction": "Amperage Grenade"
+      },
+      "icons": {
+        "standard": "icons/magic/lightning/bolt-strike-explosion-blue.webp",
+        "fantasy": "icons/sundries/scrolls/scroll-bound-blue-tan.webp",
+        "scienceFiction": "icons/weapons/thrown/grenade-tech-energy.webp"
       },
       "power": "advanced"
     }

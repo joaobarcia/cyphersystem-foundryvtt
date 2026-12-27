@@ -2,7 +2,7 @@
   "_id": "olqvFNh2mZMbq7Lo",
   "name": "Get to the Point",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/skills/social/diplomacy-handshake-yellow.webp",
   "folder": "Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> During a conversation where you’re trying to charm, intimidate, convince, negotiate with, or influence a person, and the conversation is likely to take at least several minutes, make one interaction roll. If you succeed, you and the person wrap things up and come to a reasonable agreement in a matter of seconds.</p><p><strong>Explanation:</strong> Bullet points are enough. They were ready to agree with you anyway. You’re being very intense right now.</p>",

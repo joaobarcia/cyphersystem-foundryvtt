@@ -2,7 +2,7 @@
   "_id": "BURVh8ffsUMO5KpF",
   "name": "Speeding Bullet",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/movement/trail-streak-pink.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Your movement speed increases until you use a one-hour or longer recovery. You can move a short distance as part of another action (instead of an immediate distance) without hindering your tasks, or a long distance as your entire action (instead of a short distance) and only hinder your tasks by one step, or a very long distance as your entire action (instead of a long distance) and hinder your tasks by two steps until the end of your next turn.</p><p><strong>Genre Items:</strong> longstrider potion (fantasy); sprint module (sci-fi)</p><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Speeding Bullet",
         "fantasy": "Longstrider Potion",
         "scienceFiction": "Sprint Module"
+      },
+      "icons": {
+        "standard": "icons/magic/movement/trail-streak-pink.webp",
+        "fantasy": "icons/consumables/potions/potion-flask-corked-yellow.webp",
+        "scienceFiction": "icons/commodities/tech/engine-tech-thrust-green.webp"
       },
       "power": "low"
     }

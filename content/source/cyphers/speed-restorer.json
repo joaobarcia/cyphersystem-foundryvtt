@@ -2,7 +2,7 @@
   "_id": "d7ls5Jo5YLigGIiq",
   "name": "Speed Restorer",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/movement/pinwheel-turning-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> You restore 6 points to your Speed Pool.</p><p><strong>Genre Items:</strong> potion of soothed reflexes (fantasy); primephetamine (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
@@ -28,6 +28,11 @@
         "standard": "Speed Restorer",
         "fantasy": "Potion of Soothed Reflexes",
         "scienceFiction": "Primephetamine"
+      },
+      "icons": {
+        "standard": "icons/magic/movement/pinwheel-turning-blue.webp",
+        "fantasy": "icons/consumables/potions/bottle-conical-corked-green.webp",
+        "scienceFiction": "icons/tools/medical/medication-pills-bottle.webp"
       },
       "power": "medium"
     }

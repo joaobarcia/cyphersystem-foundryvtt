@@ -2,7 +2,7 @@
   "_id": "Ofru59UWQ1B1G6QV",
   "name": "Obstacle Bomb",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/magic/nature/root-vine-entwined-thorns.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Turns a short area within long range into difficult terrain, lasting until you take a one-hour or longer recovery. Most cyphers of this type create something appropriate to the location (ice, heavy snow, mud, rubble, bushes, and so on), but some create strange or fantastic obstacles (giant thorns, shadowy limbs, marbles, and so on).</p><p><strong>Genre Items:</strong> thorn burst rune (fantasy); rubble bomb (sci-fi)</p><p><strong>Power:</strong> Low</p>",
@@ -28,6 +28,11 @@
         "standard": "Obstacle Bomb",
         "fantasy": "Thorn Burst Rune",
         "scienceFiction": "Rubble Bomb"
+      },
+      "icons": {
+        "standard": "icons/magic/nature/root-vine-entwined-thorns.webp",
+        "fantasy": "icons/magic/symbols/runes-carved-stone-green.webp",
+        "scienceFiction": "icons/weapons/thrown/bomb-spiked-purple.webp"
       },
       "power": "low"
     }

@@ -2,7 +2,7 @@
   "_id": "Qk7STdA2RhfGV5R6",
   "name": "Poison Immunity",
   "type": "cypher",
-  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "img": "icons/skills/toxins/poison-bottle-corked-fire-green.webp",
   "folder": "Manifest Cyphers",
   "system": {
     "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you are immune to poison of level 5 and lower, and you get two assets on defense tasks against poisons of level 6 and higher. (For this task, the asset limit is three instead of two.)</p><p><strong>Genre Items:</strong> amulet of fortitude (fantasy); antivenom injection (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
@@ -28,6 +28,11 @@
         "standard": "Poison Immunity",
         "fantasy": "Amulet of Fortitude",
         "scienceFiction": "Antivenom Injection"
+      },
+      "icons": {
+        "standard": "icons/skills/toxins/poison-bottle-corked-fire-green.webp",
+        "fantasy": "icons/equipment/neck/amulet-geometric-gold-green.webp",
+        "scienceFiction": "icons/tools/laboratory/injector-needle-steel-green.webp"
       },
       "power": "medium"
     }
