@@ -584,6 +584,22 @@ def convert_genre_abilities(document):
 
 # Items
 
+# The Pool that is usually used for a skill; Intellect for all skills that aren't listed.
+# The rules only name it for Athletics, Gymnastics, and Defending. The others are suggestions.
+SKILL_POOLS = {
+    "Might": ("Athletics", "Mining", "Woodcutting"),
+    "Speed": (
+        "Driving", "Gymnastics", "Initiative", "Lockpicking", "Pickpocketing", "Piloting", "Piloting spacecraft",
+        "Riding", "Stealth", "Zero-G fluency",
+    ),
+    # Depends on the task, so the player chooses
+    "Pool": (
+        "Attacking", "Crafting", "Defending", "Disarming traps", "Escaping", "Farming", "Firefighting", "Gunnery",
+        "Heavy equipment operation", "Performance", "Skilled trade",
+    ),
+}
+
+
 def convert_skills(document):
     """Write the skills and return their names."""
     genres = list_genres(document, SKILL_LISTS)
@@ -595,6 +611,7 @@ def convert_skills(document):
             skills.append((match[1], match[2], [p]))
         elif skills:
             skills[-1][2].append(p)
+    pools = {name: pool for pool, names in SKILL_POOLS.items() for name in names}
     for name, restricted, text in skills:
         description = re.sub(r"^(?:<[^>]+>)*[^:]*:(?:\s*</[^>]+>)*\s*", "", text[0].html)
         description = f"<p>{description}</p>" + to_html(text[1:])
@@ -609,11 +626,12 @@ def convert_skills(document):
                 "description": description,
                 "basic": {"rating": "Trained"},
                 "settings": {
-                    "rollButton": {"pool": "Speed" if name == "Initiative" else "Pool"},
+                    "rollButton": {"pool": pools.pop(name, "Intellect")},
                     "general": {"initiative": name == "Initiative", "defense": "treatment" if name == "Healing" else ""},
                 },
             },
         }, found or GENRES)
+    assert not pools, f"unknown skills: {list(pools)}"
     return [name for name, *_ in skills]
 
 
@@ -737,6 +755,9 @@ def write_equipment(name, row, genres):
             "type": kind[0] if kind[2] else "special ability",
             "damage": damage, "modifier": "eased", "steps": steps, "range": weapon_range, "notes": ", ".join(details),
         }
+        # Physical ranged attacks are Speed actions. Melee weapons that can be thrown keep the default.
+        if weapon_range and "thrown" not in weapon_range:
+            system["settings"] = {"rollButton": {"pool": "Speed"}}
     elif kind:
         data = {"type": "armor", "folder": "Armor"}
         system["basic"] = {"type": kind[0] if kind[2] else "shield", "notes": ", ".join(details)}

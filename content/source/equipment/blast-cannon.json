@@ -16,6 +16,11 @@
       "steps": 0,
       "range": "very long range",
       "notes": "10 damage, requires a tripod and two people to operate, rapid-fire weapon"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
     }
   },
   "flags": {

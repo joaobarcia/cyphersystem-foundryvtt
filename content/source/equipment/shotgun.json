@@ -16,6 +16,11 @@
       "steps": 0,
       "range": "immediate range",
       "notes": "extreme range extends to short range, attack hindered if fired with one hand"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
     }
   },
   "flags": {

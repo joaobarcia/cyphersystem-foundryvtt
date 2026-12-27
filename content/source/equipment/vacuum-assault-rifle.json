@@ -16,6 +16,11 @@
       "steps": 0,
       "range": "long range",
       "notes": "rapid-fire weapon, can switch to medium weapon configuration as an action"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
     }
   },
   "flags": {
