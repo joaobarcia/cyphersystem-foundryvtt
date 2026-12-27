@@ -5,6 +5,7 @@
 
 import {CypherActorSheet} from "../actor/actor-sheet.js";
 import {CypherItemSheet} from "../item/item-sheet.js";
+import {isNewUI} from "../utilities/ui-style.js";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api
 
@@ -39,6 +40,7 @@ export class SheetCustomization extends HandlebarsApplicationMixin(ApplicationV2
   async _prepareContext(options) {
     const context = await super._prepareContext(options)
     // Basic data
+    context.onlyLogo = isNewUI();
     context.backgroundImage = getBackgroundImage();
     context.backgroundImagePath = getBackgroundImagePath();
     context.backgroundImageOverlayOpacity = getBackgroundImageOverlayOpacity();
@@ -107,12 +109,14 @@ export class SheetCustomization extends HandlebarsApplicationMixin(ApplicationV2
 
   static async #onSubmitForm(event, form, formData) {
     const data = formData.object;
-    await setBackgroundImage(data.backgroundImage);
-    await setBackgroundImagePath(data.backgroundImagePath);
-    await setBackgroundImageOverlayOpacity(data.backgroundImageOverlayOpacity);
-    await setBackgroundIcon(data.backgroundIcon);
-    await setBackgroundIconPath(data.backgroundIconPath);
-    await setBackgroundIconOpacity(data.backgroundIconOpacity);
+    if (!isNewUI()) {
+      await setBackgroundImage(data.backgroundImage);
+      await setBackgroundImagePath(data.backgroundImagePath);
+      await setBackgroundImageOverlayOpacity(data.backgroundImageOverlayOpacity);
+      await setBackgroundIcon(data.backgroundIcon);
+      await setBackgroundIconPath(data.backgroundIconPath);
+      await setBackgroundIconOpacity(data.backgroundIconOpacity);
+    }
     await setLogoImage(data.logoImage);
     await setLogoImagePath(data.logoImagePath);
     await setLogoImageOpacity(data.logoImageOpacity);
@@ -130,8 +134,9 @@ async function rerenderAllActorWindows() {
   }
 }
 
-// Get functions
+// Get functions. The backgrounds of the New UI depend on the Interface Style, so the ones chosen here are only for the Classic UI.
 export function getBackgroundImage() {
+  if (isNewUI()) return "cypher-blue";
   return game.settings.get("cyphersystem", "sheetCustomizationBackgroundImage");
 }
 
@@ -157,6 +162,7 @@ export function getDialogBackground() {
 }
 
 export function getBackgroundIcon() {
+  if (isNewUI()) return "none";
   return game.settings.get("cyphersystem", "sheetCustomizationBackgroundIcon");
 }
 

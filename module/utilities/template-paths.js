@@ -45,6 +45,7 @@ const CLASSIC_TEMPLATES = [
   "tabs/combat-tab/damage-track.html",
   "tabs/equipment-tab/currency.html",
   "tabs/equipment-tab/equipment.html",
+  "tabs/settings-tab/settings-pc.html",
   "tabs/skills-tab/skills.html"
 ];
 

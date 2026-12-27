@@ -23,7 +23,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
   - Cyphers don’t show their level, because it only depends on their type and rarely matters.
   - The notes and descriptions of characters have a title.
   - Showing the description of an item no longer scrolls to the top.
-  - The settings of a character have a title, and descriptions of all options.
+  - The settings of a character are in sections that open and close, and all options have a description. All sheets have the design of the interface style, so the options for custom backgrounds are only for the classic rules.
+  - The option to show prices in item descriptions works.
   - Dropping an item on a character opens its tab, scrolls to it, and lets it glow for a moment.
   - The portrait is bigger and fades into the character sheet.
   - A click on a wound box also fills the boxes before it.

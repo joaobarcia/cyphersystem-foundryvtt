@@ -305,7 +305,7 @@ export async function registerHandlebars() {
   });
 
   Handlebars.registerHelper("itemPrice", function (actor, item) {
-    if (actor.system.settings.general.showPrice === "none") return;
+    if (!["category", "priceTag", "both"].includes(actor.system.settings.general.showPrice)) return;
 
     let priceString = "";
     let priceStringCategory = "";

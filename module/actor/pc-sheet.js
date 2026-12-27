@@ -2,6 +2,7 @@
 * Extend the basic ActorSheet with some very simple modifications
 * @extends {ActorSheet}
 */
+import { settingsSections } from "../utilities/sheet-settings.js";
 import { CypherActorSheet, isClassicAlt } from "./actor-sheet.js";
 import { isNewUI } from "../utilities/ui-style.js";
 
@@ -323,6 +324,8 @@ export class CypherActorSheetPC extends CypherActorSheet {
       "2": 2,
       "3": 3,
     }
+
+    if (context.sheetSettings.isNewUI) context.settingsSections = settingsSections(this.actor, context);
 
     return context;
   }

@@ -245,18 +245,57 @@ def test(t):
 
     def settings():
         t.open_tab(sheet, "settings")
-        equal(sheet.locator(".tab.settings .pc-settings-title").inner_text(), "Settings")
-        t.shot(sheet, "sheet-settings")
-        # Every option has a description, even those that only appear with another option
+        tab = sheet.locator(".tab.settings")
+        equal(tab.locator(".pc-settings-title").inner_text(), "Settings")
+        sections = tab.locator("details")
+        equal(sections.locator("summary").all_inner_texts(), ["Character", "Lists", "Names of Lists", "Display", "Optional Rules"])
+        equal(sections.evaluate_all("list => list.map(e => e.open)"), [True, False, False, False, False])
+        options = tab.locator(".pc-option")
+        few = options.count()
         t.js("""game => globalThis.game.actors.getName('Tess').update({'system.settings': {
-            general: {additionalPool: {active: true}, tags: {active: true}, customSheetDesign: true, background: {image: 'custom', imagePath: 'icons/svg/d20.svg', icon: 'custom', iconPath: 'icons/svg/d20.svg'}, logo: {image: 'custom', imagePath: 'icons/svg/d20.svg'}},
-            combat: {stress: {active: true}}, equipment: {currency: {active: true}, cyphers: {active: true}, materials: {active: true}}
+            general: {additionalPool: {active: true}, tags: {active: true}, customSheetDesign: true, background: {image: 'plain red'}},
+            combat: {stress: {active: true}}, equipment: {currency: {active: true, numberCategories: 3}, cyphers: {active: true}, materials: {active: true}}
         }})""")
+        t.js("game.settings.set('cyphersystem', 'sheetCustomizationBackgroundImage', 'plain red')")
         t.wait()
-        rows = sheet.locator(".tab.settings li.item-settings").evaluate_all("list => list.map(e => [e.innerText.trim(), e.title || e.dataset.tooltipText || ''])")
-        equal(([name for name, hint in rows if not hint or "CYPHERSYSTEM" in hint], len(rows) > 40), ([], True))
+        equal(options.count(), few + 6)
+        equal(sheet.locator("[class*='plain red']").count(), 0)  # only the Classic UI has custom designs
+        equal(sheet.locator(".background-image.cypher-blue").count(), 1)
+        # Every option has a description
+        hints = options.evaluate_all("list => list.map(e => [e.innerText.trim(), e.title || e.dataset.tooltipText || ''])")
+        equal([name for name, hint in hints if len(hint) < 20 or "CYPHERSYSTEM" in hint], [])
+        hints = tab.locator(".pc-option-sort").evaluate_all("list => list.map(e => e.title || e.dataset.tooltipText || '')")
+        equal([len(hint) > 20 and "CYPHERSYSTEM" not in hint for hint in hints], [True] * 3)
+        # Sections stay open while options are changed, and all of them can be changed
+        for number in range(5):
+            section = sections.nth(number)
+            if number > 0: section.locator("summary").click()
+            section.locator("summary").scroll_into_view_if_needed()
+            wide = section.evaluate("e => [...e.querySelectorAll('*')].filter(c => c.getBoundingClientRect().right > e.getBoundingClientRect().right + 1).length")
+            equal(wide, 0)
+            section.locator("summary").evaluate("e => e.scrollIntoView()")
+            move_mouse_away()
+            t.shot(sheet, f"sheet-settings-{number}")
+        tab.locator("[name='system.settings.general.showPrice']").select_option("both")
+        t.wait()
+        tab.locator("[name='system.settings.equipment.currency.labelCategory2']").fill("Marks")
+        tab.locator("[name='system.settings.equipment.currency.labelCategory2']").press("Tab")
+        t.wait()
+        tab.locator("[name='system.settings.combat.stress.active']").uncheck()
+        t.wait()
+        equal(t.js("(({general, equipment, combat}) => [general.showPrice, equipment.currency.labelCategory2, combat.stress.active])(game.actors.getName('Tess').system.settings)"), ["both", "Marks", False])
+        equal(sections.evaluate_all("list => list.map(e => e.open)"), [True] * 5)
+        # The fields that the Classic UI has, except for the design and the damage track
+        t.js("game.actors.getName('Tess').update({'system.settings.combat.stress.active': true, 'system.settings.equipment.currency.numberCategories': 6})")
+        t.wait()
+        names = tab.locator("[name^='system.']").evaluate_all("list => list.map(e => e.name)")
+        equal(len(names), len(set(names)))
+        equal(len(names), 70)
+        cut_off = sheet.locator("nav.sheet-tabs a").evaluate_all("list => list.filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.innerText)")
+        equal(cut_off, [])
+        t.shot(sheet, "sheet-settings-tags")
         t.js("""game => globalThis.game.actors.getName('Tess').update({'system.settings': {
-            general: {additionalPool: {active: false}, tags: {active: false}, customSheetDesign: false, background: {image: 'foundry', icon: 'none'}, logo: {image: 'black'}},
+            general: {additionalPool: {active: false}, tags: {active: false}, customSheetDesign: false, showPrice: 'none'},
             combat: {stress: {active: false}}, equipment: {currency: {active: false}, materials: {active: false}}
         }})""")
         t.wait()

@@ -19,7 +19,6 @@ import {
   byCypherType,
   byPriceCategory
 } from "../utilities/sorting.js";
-import { addSettingHints } from "../utilities/setting-hints.js";
 import { rollHint, useHint, useItem } from "../utilities/item-use.js";
 import { useRecoveries } from "../utilities/actor-utilities.js";
 import { taggingEngineMain } from "../utilities/tagging-engine/tagging-engine-main.js";
@@ -630,8 +629,10 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     // Get root css variables
     let root = document.querySelector(':root');
 
-    let teenCustomSheetDesign = (this.actor.type == "pc") ? actorData.system.teen.settings.general.customSheetDesign : false;
-    let customSheetDesign = (this.actor.type == "pc") ? actorData.system.settings.general.customSheetDesign : false;
+    // The New UI has the same design for all characters. The choice of the character stays saved for the Classic UI.
+    const canCustomize = this.actor.type == "pc" && !isNewUI();
+    let teenCustomSheetDesign = canCustomize ? actorData.system.teen.settings.general.customSheetDesign : false;
+    let customSheetDesign = canCustomize ? actorData.system.settings.general.customSheetDesign : false;
 
     if (game.modules.get("cyphersheets")?.active) {
       context.sheetSettings.backgroundImage = "foundry";
@@ -997,9 +998,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
 
   async _onRender(context, options) {
     await super._onRender(context, options);
-    if (!isNewUI()) return;
-    this.#addRowActions();
-    if (this.actor.type == "pc") addSettingHints(this.element.querySelector(".tab.settings"));
+    if (isNewUI()) this.#addRowActions();
   }
 
   // Classic UI: show what the buttons do while the Alt key is pressed

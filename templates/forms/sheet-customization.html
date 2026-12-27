@@ -4,6 +4,7 @@
   <section class="sheet-body">
     <div>
       <ol class="items-list">
+        {{#unless onlyLogo}}
         <li class="item flexrow item-settings">
           <div class="settings-list">
             {{localize 'CYPHERSYSTEM.BackgroundImage'}}
@@ -56,6 +57,7 @@
             {{rangePicker name="backgroundIconOpacity" value=backgroundIconOpacity min=0 max=1 step=0.05}}
           </li>
         {{/if}}
+        {{/unless}}
         <li class="item flexrow item-settings">
           <div class="settings-list">
             {{localize 'CYPHERSYSTEM.CypherLogo'}}

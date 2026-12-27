@@ -3151,6 +3151,16 @@ section.cypher-note > p {
     line-height: 28px;
   }
 
+  /* With the tab for tags */
+
+  .cyphersystem.pc nav.sheet-tabs:has(.narrow ~ .narrow ~ .narrow ~ .narrow ~ .narrow) {
+    gap: 12px;
+
+    .item {
+      font-size: 15px;
+    }
+  }
+
   /* Long names, such as in German */
 
   .cyphersystem.pc nav.sheet-tabs .item:not(.narrow) {
@@ -3462,9 +3472,109 @@ section.cypher-note > p {
 
   .cyphersystem .pc-settings-title {
     margin: 14px 5px 18px;
+    border: none;
     font-family: var(--cypher-title-font);
     font-size: 24px;
     font-weight: bold;
+  }
+
+  /* Sections of the settings that open and close */
+
+  .cyphersystem .pc-settings {
+    margin-bottom: 14px;
+  }
+
+  .cyphersystem .pc-settings[open] {
+    margin-bottom: 30px;
+  }
+
+  .cyphersystem .pc-settings summary {
+    padding: 8px 5px;
+    border-bottom: 1px solid var(--cypher-line-strong);
+    font-family: var(--cypher-title-font);
+    font-size: 18px;
+    font-weight: bold;
+    list-style: none;
+    cursor: pointer;
+  }
+
+  .cyphersystem .pc-settings summary:hover {
+    background: var(--cypher-row-hover);
+  }
+
+  .cyphersystem .pc-settings summary i {
+    width: 18px;
+    font-size: 14px;
+    transition: transform 150ms ease;
+  }
+
+  .cyphersystem .pc-settings[open] summary i {
+    transform: translateX(-4px) rotate(90deg);
+  }
+
+  .cyphersystem .pc-option {
+    display: flex;
+    align-items: center;
+    gap: 8px 16px;
+    min-height: 40px;
+    padding: 6px 5px 6px 23px;
+    font-size: 14px;
+  }
+
+  .cyphersystem .pc-option.child {
+    padding-left: 48px;
+  }
+
+  .cyphersystem .pc-option.wide {
+    flex-wrap: wrap;
+    padding-bottom: 14px;
+  }
+
+  .cyphersystem .pc-option label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .cyphersystem .pc-option input[type="checkbox"] {
+    flex: 0 0 auto;
+    margin: 0;
+  }
+
+  .cyphersystem .pc-option-label {
+    flex: 1 1 0;
+  }
+
+  .cyphersystem .pc-option.wide .pc-option-label {
+    flex: 1 0 100%;
+  }
+
+  .cyphersystem .pc-option-fields {
+    display: grid;
+    flex: 1 1 100%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px 14px;
+  }
+
+  .cyphersystem .pc-option:not(.child) .pc-option-fields:has(> input) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .cyphersystem .pc-option-fields span::first-letter {
+    text-transform: uppercase;
+  }
+
+  .cyphersystem .pc-option-sort,
+  .cyphersystem .pc-option-select {
+    flex: 0 0 auto;
+    color: var(--cypher-text-muted);
+    white-space: nowrap;
+  }
+
+  .cyphersystem .pc-option .pc-option-text,
+  .cyphersystem .pc-option-label + .pc-option-select:last-child select {
+    flex: 0 0 170px;
+    width: 170px;
   }
 
   /* Tabs with a title and a text that fills the rest */

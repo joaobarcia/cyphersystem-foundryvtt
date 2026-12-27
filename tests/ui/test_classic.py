@@ -64,6 +64,20 @@ def test(t):
         t.js("game.actors.getName('Tess').update({'system.settings.equipment.currency.active': false})")
     t.check("original currencies", currency)
 
+    def design():
+        t.js("game.settings.set('cyphersystem', 'sheetCustomizationBackgroundImage', 'plain blue')")
+        set_design = lambda active: t.js("active => game.actors.getName('Tess').update({'system.settings.general': {customSheetDesign: active, background: {image: 'plain red'}}})", active)
+        for active, background in ((False, "blue"), (True, "red")):
+            set_design(active)
+            t.wait()
+            equal(sheet.locator(f".background-image.plain.{background}").count(), 1)
+        t.open_tab(sheet, "settings")
+        equal((sheet.locator("[name='system.settings.general.customSheetDesign']").count(), sheet.locator(".pc-settings").count()), (1, 0))
+        set_design(False)
+        t.js("game.settings.set('cyphersystem', 'sheetCustomizationBackgroundImage', 'foundry')")
+        t.wait()
+    t.check("original settings and custom designs", design)
+
     def alt_key():
         t.open_tab(sheet, "items")
         alt_click(item("Rope").locator("[data-action=incField]"))

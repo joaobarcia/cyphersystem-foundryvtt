@@ -57,7 +57,7 @@ def test(t):
         t.open_tab(sheet, "settings")
         sheet.locator("input[name='system.settings.combat.freelyUse.heavyWeapon']").check()
         t.wait(600)
-        sheet.locator(".freely-use").scroll_into_view_if_needed()
+        sheet.locator(".pc-settings").first.scroll_into_view_if_needed()
         t.shot(sheet, "character-settings")
         t.open_tab(sheet, "combat")
         attack(0)

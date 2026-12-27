@@ -120,7 +120,7 @@ export class PCData extends BaseActorData {
             label: new fields.StringField({ initial: "" }),
             hasEdge: new fields.BooleanField({ initial: false })
           }),
-          showPrice: new fields.BooleanField({ initial: false }),
+          showPrice: new fields.StringField({ initial: "none" }),
           tags: new fields.SchemaField({
             active: new fields.BooleanField({ initial: false }),
             labelCategory1: new fields.StringField({ initial: "" }),
