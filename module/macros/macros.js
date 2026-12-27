@@ -5,7 +5,7 @@ import { barBrawlData } from "../utilities/token-utilities.js";
 import { rollEngineMain, useEffectiveDifficulty } from "../utilities/roll-engine/roll-engine-main.js";
 import { taggingEngineMain } from "../utilities/tagging-engine/tagging-engine-main.js";
 import { updateRollDifficultyForm } from "../forms/roll-difficulty-sheet.js";
-import { attackSteps, isImpaired, isNewCypher, recoveryFormula, speedEffortCost } from "../utilities/rules-edition.js";
+import { attackPool, attackSteps, isImpaired, isNewCypher, recoveryFormula, speedEffortCost } from "../utilities/rules-edition.js";
 import { recoveryDialog } from "../utilities/new-cypher-actions.js";
 
 /* -------------------------------------------- */
@@ -488,6 +488,8 @@ export async function itemRollMacro(
   if (!pool) {
     if (item.type == "ability") {
       pool = item.system.basic.pool;
+    } else if (item.type == "attack") {
+      pool = attackPool(item);
     } else {
       pool = item.system.settings.rollButton.pool;
     }

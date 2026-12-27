@@ -556,19 +556,6 @@ select.bar-attribute {
   filter: none;
 }
 
-.cyphersystem div.background-image-icon-roll-form {
-  position: absolute;
-  top: 80px;
-  left: 550px;
-  opacity: 25%;
-  z-index: 0;
-}
-
-.cyphersystem img.background-image-icon-roll-form {
-  border: none;
-  filter: drop-shadow(0px 0px 3px rgb(0, 0, 0, 0.5));
-}
-
 .cyphersystem div.background-image-gmi-range-form {
   position: absolute;
   top: 40px;
@@ -623,12 +610,6 @@ select.bar-attribute {
   margin-bottom: 5px;
   border-bottom: 0;
   border-top: 1px solid #999;
-  background-image: none;
-}
-
-.cyphersystem .hr-roll-engine {
-  border: none;
-  border-top: 1px solid #bbb;
   background-image: none;
 }
 
@@ -1525,46 +1506,247 @@ select.settings-input {
 
 /* Roll Engine */
 
-.cyphersystem .roll-engine-left-column {
-  border-right: 1px solid #bbb;
-  padding-right: 4px;
+/* Lets the options scroll if the window is higher than the screen */
+.cyphersystem .background-image:has(> .roll-engine) {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.cyphersystem .roll-engine {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 10px 12px;
+}
+
+.cyphersystem .roll-engine-title {
+  margin: 4px 0 18px;
+  border: none;
+  font-family: var(--cypher-font);
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Characters with a lot of Effort need a wider window */
+.cyphersystem.application:has(.roll-engine) {
+  min-width: min-content;
+}
+
+.cyphersystem .roll-engine-rows > span {
+  font-size: 17px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* The widest row sets the width of the buttons, so that all rows start at the same position */
+.cyphersystem .roll-engine-rows {
+  display: grid;
+  grid-template-columns: 1fr max-content;
+  align-items: center;
+  gap: 10px 12px;
+}
+
+.cyphersystem .roll-engine-numbers {
+  display: flex;
+  gap: 4px;
+}
+
+.cyphersystem .roll-engine-numbers input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cyphersystem .roll-engine-numbers label {
+  flex: none;
+  box-sizing: border-box;
+  width: max-content;
+  min-width: 32px;
+  height: auto;
+  padding: 0 8px;
+  font-size: 15px;
+  line-height: 30px;
+  white-space: nowrap;
+  border: 1px solid #888;
+  border-radius: 4px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.cyphersystem .roll-engine-numbers label:hover {
+  background: rgb(0, 0, 0, 0.1);
+}
+
+.cyphersystem .roll-engine-numbers label.exception {
+  border-style: dashed;
+  opacity: 0.6;
+}
+
+.cyphersystem .roll-engine-numbers input:checked + label {
+  background: #5a5c80;
+  border-color: #5a5c80;
+  color: white;
+  opacity: 1;
+}
+
+.cyphersystem .roll-engine-numbers input:checked + label.none {
+  background: rgb(0, 0, 0, 0.12);
+  border-color: #888;
+  color: inherit;
+}
+
+.cyphersystem .roll-engine-numbers input:disabled + label {
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.cyphersystem .roll-engine-numbers input:focus-visible + label {
+  outline: 2px solid #4a6ea9;
+}
+
+.cyphersystem .roll-engine-result {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 20px 0;
+  padding: 26px 0;
+  border-top: 1px solid #bbb;
+  border-bottom: 1px solid #bbb;
 }
 
 .cyphersystem .roll-engine-heading {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.cyphersystem .roll-engine-modifiers span {
   display: inline-block;
-  width: 100%;
-  text-align: center;
-  margin-bottom: 5px;
+  width: 20px;
 }
 
-.cyphersystem .roll-engine-label {
-  display: inline-block;
-  width: 170px;
-  text-align: right;
-  margin-right: 5px;
+.cyphersystem .roll-engine-modifiers,
+.cyphersystem .roll-engine-points-left {
+  color: #555;
+  font-size: 13px;
 }
 
-.cyphersystem .roll-engine-label-summary {
-  display: inline-block;
-  width: 95%;
-  text-align: left;
-  margin-bottom: 5px;
-}
-
-.cyphersystem .roll-engine-summary-bottom {
-  width: 361px;
-  text-align: center;
-}
-
-.cyphersystem .multi-roll-active {
-  color: blue;
-}
-
-.cyphersystem .roll-engine-label-summary.red {
+.cyphersystem .roll-engine-note.red {
   color: red;
 }
 
-.cyphersystem .roll-engine-label-summary.blue {
+.cyphersystem .roll-engine-note.blue {
+  color: blue;
+}
+
+.cyphersystem .roll-engine-cost .roll-engine-heading,
+.cyphersystem .roll-engine-note.blue {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.cyphersystem .roll-engine-pay,
+.cyphersystem .roll-engine-cancel {
+  margin-left: auto;
+  color: #555;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.cyphersystem .roll-engine-cost {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 20px;
+  padding-bottom: 26px;
+  border-bottom: 1px solid #bbb;
+}
+
+.cyphersystem .roll-engine-roll {
+  flex: none;
+  width: 100%;
+  height: 44px;
+  border: none;
+  border-radius: 6px;
+  background: #5a5c80;
+  box-shadow: none;
+  color: white;
+  font-size: 17px;
+}
+
+.cyphersystem .roll-engine-roll:hover {
+  background: #4b4d6e;
+  color: white;
+}
+
+.cyphersystem .roll-engine-roll.damage {
+  height: 52px;
+  background: #9c1c1c;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.cyphersystem .roll-engine-roll.damage:hover {
+  background: #7d1212;
+}
+
+.cyphersystem .roll-engine-roll:disabled,
+.cyphersystem .roll-engine-roll.damage:disabled {
+  border-color: transparent;
+  background: rgb(0, 0, 0, 0.1);
+  box-shadow: none;
+  color: rgb(0, 0, 0, 0.35);
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+.cyphersystem .roll-engine-pay.disabled {
+  opacity: 0.4;
+}
+
+.cyphersystem .roll-engine-not-enough {
+  color: #b00000;
+  font-weight: bold;
+}
+
+.cyphersystem .roll-engine-more {
+  margin-top: 20px;
+  color: #555;
+}
+
+.cyphersystem .roll-engine-options {
+  display: grid;
+  grid-template-columns: 1fr 180px;
+  align-items: center;
+  gap: 6px 8px;
+}
+
+.cyphersystem .roll-engine-options.hidden {
+  display: none;
+}
+
+.cyphersystem .roll-engine-options hr {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin: 12px 0;
+}
+
+.cyphersystem .roll-engine-options select,
+.cyphersystem .roll-engine-options input:not([type="checkbox"]) {
+  width: 100%;
+  height: 26px;
+  text-align: center;
+  text-align-last: center;
+}
+
+.cyphersystem .roll-engine-pair {
+  display: grid;
+  grid-template-columns: 1fr 44px;
+  gap: 4px;
+}
+
+.cyphersystem .multi-roll-active {
   color: blue;
 }
 
@@ -1572,6 +1754,14 @@ select.settings-input {
   color: red;
 }
 
+.cyphersystem .roll-engine-more-rolls {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Also used by other roll dialogs */
 .cyphersystem .roll-engine-select {
   height: 26px;
   width: 170px;
@@ -1598,10 +1788,6 @@ select.settings-input {
   width: 35px;
   margin-bottom: 5px;
   text-align: center;
-}
-
-.cyphersystem .roll-engine-button {
-  width: 32%;
 }
 
 .cyphersystem .dialog-button {

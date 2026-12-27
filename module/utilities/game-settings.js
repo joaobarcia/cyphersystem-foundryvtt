@@ -1,4 +1,5 @@
 import {SheetCustomization} from "../forms/sheet-customization.js";
+import {isNewCypher} from "./rules-edition.js";
 
 export async function registerGameSettings() {
   // Rules edition (first, because it affects everything else)
@@ -93,7 +94,7 @@ export async function registerGameSettings() {
     hint: game.i18n.localize("CYPHERSYSTEM.SettingMacroAllInOneHint"),
     scope: "world",
     type: Boolean,
-    default: false,
+    default: isNewCypher(),
     config: true
   });
 
@@ -250,6 +251,14 @@ export async function registerGameSettings() {
     type: Number,
     default: 0,
     config: false
+  });
+
+  // Whether the All-in-One Roll shows all options
+  game.settings.register("cyphersystem", "rollMoreOptions", {
+    scope: "client",
+    config: false,
+    type: Boolean,
+    default: false
   });
 
   game.settings.register("cyphersystem", "rollDifficulty", {

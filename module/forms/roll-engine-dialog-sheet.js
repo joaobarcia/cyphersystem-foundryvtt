@@ -21,7 +21,7 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
     // The sheet backgrounds are light, so the text has to be dark even if Foundry's interface is dark
     classes: ["cyphersystem", "sheet", "dialog", "themed", "theme-light"],
     position: {
-      width: 745,
+      width: 390,
     },
     window: {
       title: "All-in-One Roll",
@@ -37,12 +37,14 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
       roll: this.#onRoll,
       pay: this.#onPay,
       cancel: this.#onCancel,
+      toggleMore: this.#onToggleMore
     }
   }
 
   static PARTS = {
     form: {
       template: "systems/cyphersystem/templates/forms/roll-engine-dialog-sheet.html",
+      scrollable: [".roll-engine"],
     }
   }
 
@@ -53,6 +55,11 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
     let data = this.options.data;
     let actor = fromUuidSync(data.actorUuid);
     context.actor = actor;
+    // Most skills and weapons can be used with several Pools. Keep the choice visible after choosing one.
+    if (data.choosePool === undefined) {
+      const hasChoice = ["skill", "attack"].includes(actor.items.get(data.itemID)?.type);
+      data.choosePool = data.pool == "Pool" || (hasChoice && ["Might", "Speed", "Intellect"].includes(data.pool));
+    }
     Object.assign(context, data);
 
     context.title = data.title ?? game.i18n.localize("CYPHERSYSTEM.StatRoll");
@@ -125,13 +132,16 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
     context.summaryFinalDifficulty = summaryFinalDifficulty(context);
     context.summaryTaskModified = summaryTaskModified(context);
     context.summaryStressLevels = summaryStressLevels(context);
-    context.summaryTotalDamage = summaryTotalDamage(context);
+    context.totalDamage = context.damage + context.effortDamage * context.damagePerLOE;
+    context.rollLabel =
+      context.totalDamage > 0
+        ? game.i18n.format("CYPHERSYSTEM.RollForDamage", {amount: context.totalDamage})
+        : game.i18n.localize("CYPHERSYSTEM.Roll");
     context.summaryTotalCostArray = summaryTotalCost(actor, context, context.teen);
     context.summaryTotalCost = context.summaryTotalCostArray[0];
     context.summaryTotalCostString = context.summaryTotalCostArray[1];
     context.summaryTitle = context.title + ".";
     context.summaryTooMuchEffort = summaryCheckEffort(actor, context);
-    context.summaryNotEnoughPointsString = summaryCheckPoints(context);
     context.summaryAllocatePoints =
       context.pool == "Pool" ? game.i18n.localize("CYPHERSYSTEM.AllocatePointsYourself") : "";
     context.summaryGMIRange = game.i18n.format("CYPHERSYSTEM.CurrentGMIRange", {
@@ -141,21 +151,18 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
     context.summaryUltimateDamage = summaryUltimateDamage(context);
 
     // Summary results
-    context.exceedEffort = context.summaryTooMuchEffort ? "exceeded" : "";
-    context.exceedMight = context.pool == "Might" && context.summaryNotEnoughPointsString ? "exceeded" : "";
-    context.exceedSpeed = context.pool == "Speed" && context.summaryNotEnoughPointsString ? "exceeded" : "";
-    context.exceedIntellect = context.pool == "Intellect" && context.summaryNotEnoughPointsString ? "exceeded" : "";
+
+    // Undefined if the Pool isn't decided yet
+    const poolValue = context[context.pool.toLowerCase() + "Value"];
+    context.notEnoughPoints = context.summaryTotalCost > poolValue;
 
     let ruleBreakingRolls = game.settings.get("cyphersystem", "ruleBreakingRolls");
-    context.disabledButton = (context.summaryTooMuchEffort || context.summaryNotEnoughPointsString) && !ruleBreakingRolls ? "disabled" : "";
+    context.disabledButton = (context.summaryTooMuchEffort || context.notEnoughPoints) && !ruleBreakingRolls;
 
-    // Summary stats
-    context.mightValue =
-      context.pool == "Might" ? context.mightValue - context.summaryTotalCost : context.mightValue;
-    context.speedValue =
-      context.pool == "Speed" ? context.speedValue - context.summaryTotalCost : context.speedValue;
-    context.intellectValue =
-      context.pool == "Intellect" ? context.intellectValue - context.summaryTotalCost : context.intellectValue;
+    context.pointsLeft =
+      poolValue >= context.summaryTotalCost && context.summaryTotalCost > 0
+        ? game.i18n.format("CYPHERSYSTEM.PointsLeft", {points: pointsText(poolValue - context.summaryTotalCost, context.pool)})
+        : "";
 
     // MultiRoll data
     context.multiRollActive = actor.getFlag("cyphersystem", "multiRoll.active");
@@ -244,12 +251,19 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
       ...(isNewCypher() || context.skillLevel == 3 ? [{ key: "3", label: "CYPHERSYSTEM.Expert" }] : [])
     ];
 
-    context.numberAssetChoices = {
-      "0": 0,
-      "1": 1,
-      "2": 2,
-      ...(isNewCypher() || context.assets == 3 ? { "3": 3 } : {})
-    };
+    context.mainRows = mainRows(actor, context, ruleBreakingRolls);
+    context.modifiers = modifiers(context);
+    context.notes = [
+      context.gmiRange > 1 ? context.summaryGMIRange : "",
+      context.speedCostArmor,
+      context.impairedString,
+      context.summaryTotalCost > 0 ? context.summaryAllocatePoints : "",
+      context.summaryMacro,
+      context.summaryUltimateDamage
+    ].filter(Boolean);
+    // Teen forms can't make several rolls for one action
+    context.canMultiRoll = actor.system.basic.unmaskedForm != "Teen";
+    context.showMore = game.settings.get("cyphersystem", "rollMoreOptions");
 
     context.effortLevelChoices = {
       "0": game.i18n.localize("CYPHERSYSTEM.None"),
@@ -290,7 +304,7 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
 
     data.skipRoll = false;
     if (actor.system.basic.unmaskedForm != "Teen") {
-      if (event.altKey) {
+      if (data.moreRolls) {
         await enableMultiRoll(actor, data);
         await rollEngineComputation(data);
       } else {
@@ -313,7 +327,7 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
 
     data.skipRoll = true;
     if (actor.system.basic.unmaskedForm != "Teen") {
-      if (event.altKey) {
+      if (data.moreRolls) {
         await enableMultiRoll(actor, data);
         await rollEngineComputation(data);
       } else {
@@ -326,9 +340,15 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
     this.close();
   }
 
+  static async #onToggleMore() {
+    const showMore = game.settings.get("cyphersystem", "rollMoreOptions");
+    await game.settings.set("cyphersystem", "rollMoreOptions", !showMore);
+    this.render();
+  }
+
   static async #onCancel(event, target) {
     let actor = fromUuidSync(this.options.data.actorUuid);
-    if (actor.system.basic.unmaskedForm !== "Teen" && !event.altKey) {
+    if (actor.system.basic.unmaskedForm !== "Teen") {
       await disableMultiRoll(actor);
     }
     this.close();
@@ -336,17 +356,85 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
 }
 
 
+// The options that are always visible, as rows of buttons
+function mainRows(actor, data, ruleBreakingRolls) {
+  const isAttack = actor.items.get(data.itemID)?.type == "attack" || data.damage > 0 || data.effortDamage > 0;
+  const effortLimit = ruleBreakingRolls ? 6 : data.effortValue;
+  const unlimitedDamage = ruleBreakingRolls || data.ultimateDamage;
+  const effortLeft = effortLimit - data.effortToEase - data.effortOtherUses - (unlimitedDamage ? 0 : data.effortDamage);
+
+  const rows = [];
+  if (data.choosePool) rows.push(poolRow(data.pool));
+
+  const assets = numberRow("assets", "CYPHERSYSTEM.Assets", data.assets, isNewCypher() ? 3 : 2);
+  if (assets.choices[3]) {
+    assets.choices[3].class = "exception";
+    assets.choices[3].hint = game.i18n.localize("CYPHERSYSTEM.ThreeAssetsHint");
+  }
+  rows.push(assets);
+
+  rows.push(numberRow("effortToEase", isAttack ? "CYPHERSYSTEM.EffortForTask" : "CYPHERSYSTEM.Effort", data.effortToEase, effortLimit, effortLeft));
+  if (isAttack && unlimitedDamage) {
+    rows.push(numberRow("effortDamage", "CYPHERSYSTEM.EffortForDamage", data.effortDamage, 6));
+  } else if (isAttack) {
+    rows.push(numberRow("effortDamage", "CYPHERSYSTEM.EffortForDamage", data.effortDamage, effortLimit, effortLeft));
+  }
+  return rows;
+}
+
+function poolRow(pool) {
+  const choices = ["Might", "Speed", "Intellect"].map((value) => {
+    return { value, label: "CYPHERSYSTEM." + value, selected: value == pool };
+  });
+  return { name: "pool", label: "CYPHERSYSTEM.Pool", choices };
+}
+
+// Choices that need more than what is left are disabled
+function numberRow(name, label, selected, limit, left = limit) {
+  const choices = [];
+  for (let value = 0; value <= Math.max(limit, selected); value++) {
+    choices.push({
+      value,
+      label: value == 0 ? "CYPHERSYSTEM.None" : String(value),
+      class: value == 0 ? "none" : "",
+      selected: value == selected,
+      disabled: value > selected && value - selected > left
+    });
+  }
+  return { name, label, choices };
+}
+
+// Explains why the task is eased or hindered
+function modifiers(data) {
+  const skill = data.skillRatingChoices.find((choice) => choice.key == data.skillLevel);
+  const situation = data.easedOrHindered == "hindered" ? -data.difficultyModifier : data.difficultyModifier;
+  const list = [
+    [skill?.label ?? "CYPHERSYSTEM.SkillLevel", data.skillLevel],
+    ["CYPHERSYSTEM.Assets", data.assets],
+    ["CYPHERSYSTEM.Effort", data.effortToEase],
+    ["CYPHERSYSTEM.DifficultyModifier", situation],
+    ["CYPHERSYSTEM.Wounds", -data.woundHindered],
+    ["CYPHERSYSTEM.Armor", -data.armorHindered],
+    ["CYPHERSYSTEM.Stress", -data.stressModifier],
+    ["CYPHERSYSTEM.Bonus", data.bonus]
+  ];
+  return list
+    .filter(([label, value]) => value)
+    .map(([label, value]) => ({ label: game.i18n.localize(label), value: value > 0 ? `+${value}` : `−${-value}` }));
+}
+
 // Update the roll data with the form. Select elements return strings, so numbers have to be parsed.
 function readFormData(data, formData) {
   const number = (value) => parseInt(value) || 0;
 
   data.baseDifficulty = Number.isNaN(parseInt(formData.baseDifficulty)) ? -1 : parseInt(formData.baseDifficulty);
-  data.pool = formData.pool;
+  data.pool = formData.pool || "Pool";
   data.easedOrHindered = formData.easedOrHindered;
   for (const field of ["skillLevel", "assets", "effortToEase", "effortOtherUses", "damage", "effortDamage", "freeEffort", "difficultyModifier", "bonus", "poolPointCost"]) {
     data[field] = number(formData[field]);
   }
   data.damagePerLOE = number(formData.damagePerLOE) || 3;
+  data.moreRolls = Boolean(formData.moreRolls);
   data.effortTotal = data.effortToEase + data.effortOtherUses + data.effortDamage - data.freeEffort;
 }
 
@@ -472,20 +560,6 @@ function summaryTaskModified(data) {
   return taskModifiedString;
 }
 
-function summaryTotalDamage(data) {
-  let sum = data.damage + data.effortDamage * data.damagePerLOE;
-
-  let totalDamageString = "";
-
-  if (sum == 1) {
-    totalDamageString = game.i18n.format("CYPHERSYSTEM.AttackDealsPointDamage", { amount: sum });
-  } else if (sum >= 2) {
-    totalDamageString = game.i18n.format("CYPHERSYSTEM.AttackDealsPointsDamage", { amount: sum });
-  }
-
-  return totalDamageString;
-}
-
 function summaryTotalCost(actor, data, teen) {
   let armorCost = data.pool == "Speed" ? speedEffortCost(actor, teen) : 0;
   let impairedCost = isImpaired(actor, teen) ? 1 : 0;
@@ -511,20 +585,13 @@ function summaryTotalCost(actor, data, teen) {
   let totalCost = costWithoutEdge - edge;
   if (totalCost < 0) totalCost = 0;
 
-  let totalCostString = "";
-  if (totalCost == 1) {
-    totalCostString = game.i18n.format("CYPHERSYSTEM.TaskCostsPoint", {
-      amount: totalCost,
-      pool: game.i18n.format("CYPHERSYSTEM." + data.pool)
-    });
-  } else {
-    totalCostString = game.i18n.format("CYPHERSYSTEM.TaskCostsPoints", {
-      amount: totalCost,
-      pool: game.i18n.format("CYPHERSYSTEM." + data.pool)
-    });
-  }
+  return [totalCost, pointsText(totalCost, data.pool), costWithoutEdge];
+}
 
-  return [totalCost, totalCostString, costWithoutEdge];
+// For example "2 Speed points"
+function pointsText(amount, pool) {
+  const name = (pool == "Pool") ? "AnyPool" : pool;
+  return amount + " " + game.i18n.localize(`CYPHERSYSTEM.${name}${amount == 1 ? "Point" : "Points"}`);
 }
 
 export function summaryCheckEffort(actor, data) {
@@ -541,24 +608,6 @@ export function summaryCheckEffort(actor, data) {
   return tooMuchEffortString;
 }
 
-function summaryCheckPoints(data) {
-  let poolPoints = 0;
-  if (data.pool == "Might") poolPoints = data.mightValue;
-  if (data.pool == "Speed") poolPoints = data.speedValue;
-  if (data.pool == "Intellect") poolPoints = data.intellectValue;
-
-  let summaryNotEnoughPointsString = "";
-
-  if (data.summaryTotalCost > poolPoints && data.pool != "Pool") {
-    summaryNotEnoughPointsString = game.i18n.format("CYPHERSYSTEM.NotEnoughPoint", {
-      amount: poolPoints,
-      pool: data.pool
-    });
-  }
-
-  return summaryNotEnoughPointsString;
-}
-
 function summaryMacro(data) {
   let summaryMacroString = "";
 
@@ -573,7 +622,7 @@ function summaryMacro(data) {
 function summaryUltimateDamage(data) {
   let ultimateDamageString = "";
 
-  if (data.ultimateDamage && data.summaryTotalDamage) {
+  if (data.ultimateDamage && data.totalDamage > 0) {
     ultimateDamageString = game.i18n.localize("CYPHERSYSTEM.UltimateDamageUsed");
   }
 

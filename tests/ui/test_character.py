@@ -46,7 +46,8 @@ def test(t):
     t.check("changing the type updates the weapon", heavy_weapon)
 
     def attack(steps):
-        t.new_message(sheet.locator("li.item", has_text="Axe").locator("[data-action=itemRoll]").click)
+        sheet.locator("li.item", has_text="Axe").locator("[data-action=itemRoll]").click()
+        t.new_message(t.roll_dialog().locator("[data-action=roll]").click)
         data = t.roll_data()
         equal((data["difficultyModifierTotal"], data["damage"]), (steps, 6))
     t.check("attack is hindered", lambda: attack(-1))

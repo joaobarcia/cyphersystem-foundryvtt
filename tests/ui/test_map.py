@@ -104,12 +104,14 @@ def test(t):
     def button():
         sheet = t.open_sheet("Tess", "combat")
         t.shot(sheet, "initiative-button")
-        t.new_message(sheet.locator("[data-action=initiativeRoll]").click)
+        sheet.locator("[data-action=initiativeRoll]").click()
+        t.new_message(t.roll_dialog().locator("[data-action=roll]").click)
         rolled()
     t.check("initiative button", button)
 
     def tracker():
-        t.new_message(lambda: t.js("async () => { await game.combat.rollInitiative(game.combat.combatants.getName('Tess').id); }"))
+        t.js("async () => { await game.combat.rollInitiative(game.combat.combatants.getName('Tess').id); }")
+        t.new_message(t.roll_dialog().locator("[data-action=roll]").click)
         rolled()
     t.check("initiative in the combat tracker", tracker)
 

@@ -14,6 +14,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - New Cypher: compendiums with the types, foci, descriptors, species, abilities, skills, cyphers, and equipment from the Cypher Reference Document. They aren’t listed with the classic rules.
 
 ### Changed
+- The All-in-One Roll window is smaller. It shows the options needed for most rolls, why a task is eased or hindered, and what the roll costs. The other options are under “More options”.
+- With the new Cypher, the All-in-One Roll window opens by default. Alt-click for a quick roll.
+- Several rolls for one action are now an option in the All-in-One Roll window (“More rolls in this action”) instead of an alt-click.
+- When rolling a skill or an attack, the All-in-One Roll window shows its Pool, and you can choose another. With the new Cypher, light weapons use Speed by default, and other weapons Might.
 - New Cypher: GM intrusions can’t be refused, and the damage track and the Speed cost of armor no longer apply.
 
 ### Fixed

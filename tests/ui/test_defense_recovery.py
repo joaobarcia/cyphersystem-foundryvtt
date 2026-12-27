@@ -16,14 +16,14 @@ def test(t):
 
     def dodge(expected):
         t.wait()
-        t.new_message(dodge_button.click)
+        t.new_message(lambda: dodge_button.click(modifiers=["Alt"]))
         data = t.roll_data()
         equal((data["pool"], data["difficultyModifierTotal"]), ("Speed", expected))
 
     def dodge_dialog():
-        dodge_button.click(modifiers=["Alt"])
+        dodge_button.click()
         dialog = t.roll_dialog()
-        dialog.locator("select[name=assets]").select_option(index=1)
+        dialog.locator("label[for=roll-assets-1]").click()
         t.wait()
         t.new_message(dialog.locator("[data-action=roll]").first.click)
         equal(t.roll_data()["difficultyModifierTotal"], -1)

@@ -3,150 +3,140 @@
   {{!-- Transparent Overlay --}}
   <div class="background-image-rectangle {{sheetSettings.backgroundImage}}" style="opacity: {{sheetSettings.backgroundOverlayOpacity}};"></div>
 
-  <div class="background-image-icon-roll-form">
-    <img class="background-image-icon-roll-form" src="systems/cyphersystem/icons/macros/d20.svg" width="192" height="192">
-  </div>
+  <section class="sheet-body roll-engine">
+    <h2 class="roll-engine-title">{{this.title}}</h2>
 
-  {{!-- Sheet Body --}}
-  <section class="sheet-body">
-    <div class="grid grid-2col">
-      <div class="roll-engine-left-column" align="center">
-        <label class="roll-engine-heading"><b>{{localize "CYPHERSYSTEM.BasicModifiers"}}</b></label><br>
-        <label class="roll-engine-label">{{localize "CYPHERSYSTEM.BaseDifficulty"}}:</label>
-        {{#if (eq this.useGlobalDifficulty -1)}}
-          <select name="baseDifficulty" id="baseDifficulty" class="dialog-select roll-engine-select">
-            {{selectOptions baseDifficultyChoices selected=this.baseDifficulty valueAttr="key" labelAttr="label"}}
-          </select><br>
+    {{!-- The most common options --}}
+    <div class="roll-engine-rows">
+      {{#each mainRows as |row|}}
+        <span>{{localize row.label}}</span>
+        <div class="roll-engine-numbers" role="radiogroup" aria-label="{{localize row.label}}">
+          {{#each row.choices as |choice|}}
+            <input type="radio" name="{{row.name}}" id="roll-{{row.name}}-{{choice.value}}" value="{{choice.value}}" {{checked choice.selected}} {{disabled choice.disabled}} />
+            <label for="roll-{{row.name}}-{{choice.value}}" class="{{choice.class}}" {{#if choice.hint}}data-tooltip="{{choice.hint}}"{{/if}}>{{localize choice.label}}</label>
+          {{/each}}
+        </div>
+      {{/each}}
+    </div>
+
+    {{!-- Result --}}
+    <div class="roll-engine-result">
+      <div class="roll-engine-heading">{{this.summaryTaskModified}}</div>
+      {{#if this.modifiers}}
+        <div class="roll-engine-modifiers">
+          {{#each modifiers as |modifier|}}<div><span>{{modifier.value}}</span> {{modifier.label}}</div>{{/each}}
+        </div>
+      {{/if}}
+      {{#if this.summaryFinalDifficulty}}<div>{{this.summaryFinalDifficulty}}</div>{{/if}}
+    </div>
+
+    {{!-- Notes --}}
+    {{#each notes as |note|}}
+      <div class="roll-engine-note">{{note}}</div>
+    {{/each}}
+    {{#if this.multiRollActive}}
+      <div class="roll-engine-note blue">
+        {{localize "CYPHERSYSTEM.MultiRoll"}}
+        <a class="roll-engine-cancel" data-tooltip="{{localize 'CYPHERSYSTEM.CancelMultiRollHint'}}" data-action="cancel">
+          <i class="fas fa-times"></i> {{localize "CYPHERSYSTEM.Cancel"}}
+        </a>
+      </div>
+    {{/if}}
+    {{#if this.summaryTooMuchEffort}}<div class="roll-engine-note red">{{this.summaryTooMuchEffort}}</div>{{/if}}
+
+    {{!-- During such an action, the choice is always visible --}}
+    {{#if this.multiRollActive}}
+      <label class="roll-engine-more-rolls" data-tooltip="{{localize 'CYPHERSYSTEM.MoreRollsHint'}}">
+        <input type="checkbox" name="moreRolls" {{checked this.moreRolls}} /> {{localize "CYPHERSYSTEM.MoreRolls"}}
+      </label>
+    {{/if}}
+    <div class="roll-engine-cost">
+      {{#if this.summaryTotalCost}}
+        <div class="roll-engine-heading">
+          {{localize "CYPHERSYSTEM.Cost"}}
+          <a class="roll-engine-pay {{#if this.disabledButton}}disabled{{/if}}" data-tooltip="{{localize 'CYPHERSYSTEM.PayHint'}}" data-action="pay">
+            <i class="fas fa-coins"></i> {{localize "CYPHERSYSTEM.Pay"}}
+          </a>
+        </div>
+        {{#if this.notEnoughPoints}}
+          <div class="roll-engine-not-enough">{{this.summaryTotalCostString}} {{localize "CYPHERSYSTEM.NotEnough"}}</div>
         {{else}}
-          <input name="baseDifficulty" id="baseDifficulty" type="number" value="{{this.baseDifficulty}}" class="roll-engine-input disabled" /><br>
+          <div>{{this.summaryTotalCostString}}</div>
         {{/if}}
-        <label class="roll-engine-label">{{localize "CYPHERSYSTEM.SkillLevel"}}:</label>
-        <select name="skillLevel" id="skillLevel" class="dialog-select roll-engine-select">
-          {{selectOptions skillRatingChoices selected=this.skillLevel valueAttr="key" labelAttr="label" localize=true}}
-        </select><br>
-        <label class="roll-engine-label">{{localize "CYPHERSYSTEM.Assets"}}:</label>
-        <select name="assets" id="assets" class="dialog-select roll-engine-select">
-          {{selectOptions numberAssetChoices selected=this.assets}}
-        </select><br>
-        <label class="roll-engine-label">{{localize "CYPHERSYSTEM.EffortForTask"}}:</label>
-        <select name="effortToEase" id="effortToEase" class="dialog-select roll-engine-select">
-          {{selectOptions effortLevelChoices selected=this.effortToEase}}
-        </select><br>
-        <hr class="hr-roll-engine" style="border-top: 1px dashed #bbb;">
-        <label class="roll-engine-label">{{localize "CYPHERSYSTEM.DifficultyModifier"}}:</label>
-        <select class="roll-engine-select-eased-hindered" name="easedOrHindered" id="easedOrHindered" class="dialog-select">
+        {{#if this.pointsLeft}}<div class="roll-engine-points-left">{{this.pointsLeft}}</div>{{/if}}
+      {{else}}
+        <div class="roll-engine-heading">{{localize "CYPHERSYSTEM.NoCost"}}</div>
+      {{/if}}
+    </div>
+    <button type="button" class="dialog-button roll-engine-roll {{#if (gt this.totalDamage 0)}}damage{{/if}}" {{disabled this.disabledButton}} {{#if this.summaryTotalCost}}data-tooltip="{{localize 'CYPHERSYSTEM.RollAndPayHint'}}"{{/if}} data-button="roll" data-action="roll">
+      <i class="fa-item fas fa-dice-d20"></i> {{this.rollLabel}}
+    </button>
+
+    {{!-- Hidden options stay part of the form --}}
+    <a class="roll-engine-more" data-action="toggleMore" aria-expanded="{{this.showMore}}">
+      <i class="fas {{#if this.showMore}}fa-chevron-down{{else}}fa-chevron-right{{/if}}"></i> {{localize "CYPHERSYSTEM.MoreOptions"}}
+    </a>
+    <div class="roll-engine-options {{#unless this.showMore}}hidden{{/unless}}">
+      <label for="skillLevel">{{localize "CYPHERSYSTEM.SkillLevel"}}</label>
+      <select name="skillLevel" id="skillLevel">
+        {{selectOptions skillRatingChoices selected=this.skillLevel valueAttr="key" labelAttr="label" localize=true}}
+      </select>
+
+      <label for="difficultyModifier">{{localize "CYPHERSYSTEM.DifficultyModifier"}}</label>
+      <div class="roll-engine-pair">
+        <select name="easedOrHindered" id="easedOrHindered">
           {{selectOptions stepModifierChoices selected=this.easedOrHindered localize=true}}
         </select>
-        <input class="roll-engine-input-eased-hindered" name="difficultyModifier" id="difficultyModifier" type="number" value="{{this.difficultyModifier}}" /><br>
-        <label class="roll-engine-label">{{localize "CYPHERSYSTEM.Bonus"}}:</label>
-        <input name="bonus" id="bonus" type="number" value="{{this.bonus}}" class="roll-engine-input" /><br>
-        <hr class="hr-roll-engine">
-
-        <label class="roll-engine-heading"><b>{{localize "CYPHERSYSTEM.CostSettings"}}</b></label><br>
-        <label class="roll-engine-label">{{localize "CYPHERSYSTEM.PoolCost"}}:</label>
-        <input name="poolPointCost" id="poolPointCost" type="number" value="{{this.poolPointCost}}" class="roll-engine-input-pool-point-cost" />
-        <select name="pool" id="pool" class="dialog-select roll-engine-select-pool-point-cost">
-          {{selectOptions poolChoices.withAnyPool selected=this.pool localize=true}}
-        </select><br>
-        <label class="roll-engine-label">{{localize "CYPHERSYSTEM.EffortForOther"}}:</label>
-        <select name="effortOtherUses" id="effortOtherUses" class="dialog-select roll-engine-select">
-          {{selectOptions effortLevelChoices selected=this.effortOtherUses}}
-        </select><br>
-        <label class="roll-engine-label">{{localize "CYPHERSYSTEM.FreeLevelsOfEffort"}}:</label>
-        <select name="freeEffort" id="freeEffort" class="dialog-select roll-engine-select">
-          {{selectOptions effortLevelChoices selected=this.freeEffort}}
-        </select><br>
-        <hr class="hr-roll-engine">
-
-        <label class="roll-engine-heading"><b>{{localize "CYPHERSYSTEM.AttackModifiers"}}</b></label><br>
-        <label class="roll-engine-label">{{localize "CYPHERSYSTEM.Damage"}}:</label>
-        <input name="damage" id="damage" type="number" value="{{this.damage}}" class="roll-engine-input" /><br>
-        <label class="roll-engine-label">{{localize "CYPHERSYSTEM.EffortForDamage"}}:</label>
-        <select name="effortDamage" id="effortDamage" class="dialog-select roll-engine-select">
-          {{selectOptions effortLevelChoices selected=this.effortDamage}}
-        </select> <br>
-        <label class="roll-engine-label">{{localize "CYPHERSYSTEM.DamageLevelEffort"}}:</label>
-        <input name="damagePerLOE" id="damagePerLOE" type="number" value="{{this.damagePerLOE}}" class="roll-engine-input" /><br>
+        <input name="difficultyModifier" id="difficultyModifier" type="number" value="{{this.difficultyModifier}}" />
       </div>
 
+      <label for="baseDifficulty">{{localize "CYPHERSYSTEM.BaseDifficulty"}}</label>
+      {{#if (eq this.useGlobalDifficulty -1)}}
+        <select name="baseDifficulty" id="baseDifficulty">
+          {{selectOptions baseDifficultyChoices selected=this.baseDifficulty valueAttr="key" labelAttr="label"}}
+        </select>
+      {{else}}
+        <input name="baseDifficulty" id="baseDifficulty" type="number" value="{{this.baseDifficulty}}" class="disabled" />
+      {{/if}}
 
-      <div class="flexcol" align="center">
-        <label class="roll-engine-heading"><b>{{localize "CYPHERSYSTEM.Summary"}}</b></label><br>
-        <label class="roll-engine-label-summary">{{this.summaryTitle}}</label>
-        <label class="roll-engine-label-summary">{{this.summaryTaskModified}}</label>
-        {{#if this.summaryFinalDifficulty}}
-          <label class="roll-engine-label-summary">{{this.summaryFinalDifficulty}}</label>
+      <label for="bonus">{{localize "CYPHERSYSTEM.Bonus"}}</label>
+      <input name="bonus" id="bonus" type="number" value="{{this.bonus}}" />
+
+      <hr>
+      <label for="poolPointCost">{{localize "CYPHERSYSTEM.PoolCost"}}</label>
+      <div class="roll-engine-pair">
+        {{#if this.choosePool}}
+          <span></span>
+        {{else}}
+          <select name="pool" id="pool">
+            {{selectOptions poolChoices.withAnyPool selected=this.pool localize=true}}
+          </select>
         {{/if}}
-        {{#if this.summaryTotalDamage}}
-          <label class="roll-engine-label-summary">{{this.summaryTotalDamage}}</label>
-        {{/if}}
-        <label class="roll-engine-label-summary">{{this.summaryTotalCostString}}</label>
-
-        <p class="flex1"></p>
-        <div class="roll-engine-summary-bottom">
-          {{#if (gt this.gmiRange 1)}}
-            <label class="roll-engine-label-summary">{{this.summaryGMIRange}}</label>
-          {{/if}}
-          {{#if this.speedCostArmor}}
-            <label class="roll-engine-label-summary">{{this.speedCostArmor}}</label>
-          {{/if}}
-          {{#if (gt this.stressModifier 0)}}
-            <label class="roll-engine-label-summary">{{this.summaryStressLevels}}</label>
-          {{/if}}
-          {{#if this.impairedString}}
-            <label class="roll-engine-label-summary">{{this.impairedString}}</label>
-          {{/if}}
-          {{#if this.woundHinderedString}}
-            <label class="roll-engine-label-summary">{{this.woundHinderedString}}</label>
-          {{/if}}
-          {{#if this.armorHinderedString}}
-            <label class="roll-engine-label-summary">{{this.armorHinderedString}}</label>
-          {{/if}}
-          {{#if this.summaryAllocatePoints}}
-            <label class="roll-engine-label-summary">{{this.summaryAllocatePoints}}</label>
-          {{/if}}
-          {{#if this.summaryMacro}}
-            <label class="roll-engine-label-summary">{{this.summaryMacro}}</label>
-          {{/if}}
-          {{#if this.summaryUltimateDamage}}
-            <label class="roll-engine-label-summary">{{this.summaryUltimateDamage}}</label>
-          {{/if}}
-          {{#if this.multiRollActive}}
-            <label class="roll-engine-label-summary blue">{{localize "CYPHERSYSTEM.MultiRoll"}}.</label>
-          {{/if}}
-          {{#if this.summaryTooMuchEffort}}
-            <label class="roll-engine-label-summary red">{{this.summaryTooMuchEffort}}</label>
-          {{/if}}
-          {{#if this.summaryNotEnoughPointsString}}
-            <label class="roll-engine-label-summary red">{{this.summaryNotEnoughPointsString}}</label>
-          {{/if}}
-
-          <hr class="hr-roll-engine">
-          <label class="roll-engine-heading"><b>{{localize "CYPHERSYSTEM.CharacterPreview"}}</b></label><br>
-          <label class="roll-engine-label">{{localize "CYPHERSYSTEM.EffortAvailable"}} ({{localize "CYPHERSYSTEM.Default"}}):</label>
-          <input class="roll-engine-input {{this.multiRollEffort}} {{this.exceedEffort}}" name="effort" id="effort" type="text" value="{{this.effortApplied}}/{{this.effortValue}} ({{this.actor.system.basic.effort}})" disabled /><br>
-          <label class="roll-engine-label">{{localize "CYPHERSYSTEM.MightPoolEdge"}}:</label>
-          <input class="roll-engine-input {{this.multiRollMightEdge}} {{this.exceedMight}}" name="might" id="might" type="text" value="{{this.mightValue}}/{{this.mightMax}} ({{this.mightEdge}})" disabled /><br>
-          <label class="roll-engine-label">{{localize "CYPHERSYSTEM.SpeedPoolEdge"}}:</label>
-          <input class="roll-engine-input {{this.multiRollSpeedEdge}} {{this.exceedSpeed}}" name="speed" id="speed" type="text" value="{{this.speedValue}}/{{this.speedMax}} ({{this.speedEdge}})" disabled /><br>
-          <label class="roll-engine-label">{{localize "CYPHERSYSTEM.IntellectPoolEdge"}}:</label>
-          <input class="roll-engine-input {{this.multiRollIntellectEdge}} {{this.exceedIntellect}}" name="intellect" id="intellect" type="text" value="{{this.intellectValue}}/{{this.intellectMax}} ({{this.intellectEdge}})" disabled /><br>
-          <hr class="hr-roll-engine">
-
-          <div class="flexrow dialog-buttons">
-          <button type="button" class="dialog-button roll-engine-roll roll-engine-button {{this.disabledButton}}" title="{{localize 'CYPHERSYSTEM.RollButtonTooltip'}}" data-button="roll" data-action="roll">
-            <i class="fa-item fas fa-dice-d20"></i> {{localize "CYPHERSYSTEM.Roll"}}
-          </button>
-          <button type="button" class="dialog-button roll-engine-pay roll-engine-button {{this.disabledButton}}" title="{{localize 'CYPHERSYSTEM.PayButtonTooltip'}}" data-button="pay" data-action="pay">
-            <i class="fa-item fas fa-coins"></i> {{localize "CYPHERSYSTEM.Pay"}}
-          </button>
-          <button type="button" class="dialog-button roll-engine-cancel roll-engine-button" title="{{localize 'CYPHERSYSTEM.CancelButtonTooltip'}}" data-button="cancel" data-action="cancel">
-            <i class="fa-item fas fa-times"></i> {{localize "CYPHERSYSTEM.Cancel"}}
-          </button>
-          </div>
-        </div>
+        <input name="poolPointCost" id="poolPointCost" type="number" value="{{this.poolPointCost}}" />
       </div>
 
+      <label for="effortOtherUses">{{localize "CYPHERSYSTEM.EffortForOther"}}</label>
+      <select name="effortOtherUses" id="effortOtherUses">
+        {{selectOptions effortLevelChoices selected=this.effortOtherUses}}
+      </select>
+
+      <label for="freeEffort">{{localize "CYPHERSYSTEM.FreeLevelsOfEffort"}}</label>
+      <select name="freeEffort" id="freeEffort">
+        {{selectOptions effortLevelChoices selected=this.freeEffort}}
+      </select>
+
+      <hr>
+      <label for="damage">{{localize "CYPHERSYSTEM.Damage"}}</label>
+      <input name="damage" id="damage" type="number" value="{{this.damage}}" />
+
+      <label for="damagePerLOE">{{localize "CYPHERSYSTEM.DamageLevelEffort"}}</label>
+      <input name="damagePerLOE" id="damagePerLOE" type="number" value="{{this.damagePerLOE}}" />
+      {{#if (and this.canMultiRoll (not this.multiRollActive))}}
+        <hr>
+        <label class="roll-engine-more-rolls" data-tooltip="{{localize 'CYPHERSYSTEM.MoreRollsHint'}}">
+          <input type="checkbox" name="moreRolls" {{checked this.moreRolls}} /> {{localize "CYPHERSYSTEM.MoreRolls"}}
+        </label>
+      {{/if}}
     </div>
   </section>
 </div>

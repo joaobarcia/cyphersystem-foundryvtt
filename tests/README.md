@@ -11,6 +11,12 @@ tests/run.sh map player  # only some of the UI tests
 
 Screenshots are saved to `tests/screenshots`. An uncaught error or an error in the browser console also counts as a failure.
 
+## See changes immediately
+
+`tests/dev.sh` starts a temporary Foundry on http://localhost:30001 with example characters, an encounter, and chat messages. Join as Gamemaster. Changes to the files in `css`, `lang`, `module`, and `templates` show up by themselves. Changes to the compendiums or `system.json` need a restart. Stop it with Ctrl+C.
+
+It needs a copy of your license while it runs, and deletes it together with the world when it stops. Only your own computer can connect to it. Close your own Foundry first.
+
 ## Requirements
 
 - Linux, with `unshare`, `ip`, `curl`, and Node

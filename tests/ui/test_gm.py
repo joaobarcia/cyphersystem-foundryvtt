@@ -48,9 +48,9 @@ def test(t):
     t.js("game.actors.getName('Tess').update({'system.pools.might.value': 10})")
 
     def block():
-        sheet.locator("[data-defense=block]").click(modifiers=["Alt"])
+        sheet.locator("[data-defense=block]").click()
         dialog = t.roll_dialog()
-        dialog.locator("select[name=assets]").select_option(index=1)
+        dialog.locator("label[for=roll-assets-1]").click()
         t.wait()
         t.shot(dialog, "gm-roll-dialog")
         t.new_message(dialog.locator("[data-action=roll]").first.click)

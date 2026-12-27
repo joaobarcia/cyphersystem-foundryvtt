@@ -133,7 +133,7 @@ def test(t):
     t.check("drag a cypher", cypher)
 
     def pay():
-        actor.locator("li.item", has_text="Gentle Warmth").locator("[data-action=itemRollPay]").first.click()
+        actor.locator("li.item", has_text="Gentle Warmth").locator("[data-action=itemRollPay]").first.click(modifiers=["Alt"])
         t.wait(700)
         equal(t.js("game.actors.getName('Tess').system.pools.intellect.value"), 7)
     t.check("pay for an ability", pay)

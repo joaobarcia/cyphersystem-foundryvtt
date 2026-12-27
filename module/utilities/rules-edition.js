@@ -93,6 +93,13 @@ function canFreelyUse(actor, equipment) {
   return Boolean(actor.system.settings.combat.freelyUse?.[equipment]);
 }
 
+// Pool that is selected at first for an attack, unless the item has its own. The player can always choose another.
+export function attackPool(item) {
+  const pool = item.system.settings.rollButton.pool;
+  if (!isNewCypher() || pool != "Pool" || !WEAPONS[item.system.basic.type]) return pool;
+  return (item.system.basic.type == "light weapon") ? "Speed" : "Might";
+}
+
 // Steps by which an attack is eased or hindered (if negative), without the skill
 export function attackSteps(item) {
   const {type, modifier} = item.system.basic;
