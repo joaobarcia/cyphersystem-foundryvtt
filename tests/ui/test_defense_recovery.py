@@ -46,10 +46,13 @@ def test(t):
             'system.combat.wounds.major.value': major
         })""", before)
         t.wait()
+        t.open_tab(sheet, "healing")
         sheet.locator("[data-action=recoveryRoll]").click()
-        dialog = t.dialog()
-        dialog.locator("select").select_option(kind)
-        t.new_message(dialog.locator("button[data-action=ok]").click)
+        dialog = t.roll_dialog()
+        dialog.locator(f"label[for=recovery-{kind}]").click()
+        t.wait()
+        t.shot(dialog, f"recovery-{kind}")
+        t.new_message(dialog.locator("button[type=submit]").click)
         t.wait()
         equal((t.wounds(), t.js("game.messages.contents.at(-1).rolls[0].formula")), (after, formula))
 
@@ -57,12 +60,42 @@ def test(t):
     t.check("ten-minute recovery", lambda: recover("tenMinutes", [2, 3, 0], [0, 3, 0]))
     t.check("recovery as Last action", lambda: recover("lastAction", [1, 0, 0], [1, 0, 0], "1d6 + 3"))
 
+    def prefer_minor():
+        t.js("""game.actors.getName('Tess').update({'system.combat.recoveries.oneHour': false,
+            'system.combat.wounds.minor.value': 2, 'system.combat.wounds.moderate.value': 1})""")
+        t.wait()
+        sheet.locator("[data-action=recoveryRoll]").click()
+        dialog = t.roll_dialog()
+        equal(dialog.locator("[name=recovery]:disabled").evaluate_all("list => list.map(e => e.value)"), ["oneAction", "lastAction", "tenMinutes"])
+        dialog.locator("label[for=recovery-oneHour]").click()
+        t.wait()
+        assert "1 Moderate" in dialog.inner_text(), dialog.inner_text()
+        dialog.locator("label[for=recovery-prefer-minor]").click()
+        t.wait()
+        assert "2 Minor" in dialog.inner_text(), dialog.inner_text()
+        t.shot(dialog, "recovery-prefer-minor")
+        t.new_message(dialog.locator("button[type=submit]").click)
+        equal(t.wounds()[:2], [0, 1])
+    t.check("choose which wounds to remove", prefer_minor)
+
+    def label():
+        used = lambda: t.js("game.actors.getName('Tess').system.combat.recoveries.tenMinutes")
+        before = used()
+        sheet.locator(".pc-recovery", has_text="10 Minutes").locator("small").click()
+        t.wait()
+        equal(used(), not before)
+        sheet.locator(".pc-recovery", has_text="10 Minutes").locator("small").click()
+        t.wait()
+        equal(used(), before)
+    t.check("a click on the text of a recovery changes its box", label)
+
     def none_left():
         t.js("game.actors.getName('Tess').update({'system.combat.recoveries.tenHours': true})")
         t.wait()
+        t.open_tab(sheet, "healing")
         sheet.locator("[data-action=recoveryRoll]").click()
         t.wait(500)
-        equal(t.page.locator("dialog.application").count(), 0)
+        equal(t.page.locator("#cypher-recovery").count(), 0)
         assert "recovery" in t.notifications(), "no warning"
     t.check("no recoveries left", none_left)
 

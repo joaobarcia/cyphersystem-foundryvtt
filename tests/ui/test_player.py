@@ -34,9 +34,10 @@ def test(t):
     t.check("block with a shield", shield)
 
     def treat_self():
-        sheet.locator("[data-action=takeWound][data-severity=minor]").click()
+        sheet.locator("[data-action=takeWound][data-severity=minor] .pc-label").click()
         t.wait()
         equal(t.wounds(), [1, 0, 0])
+        t.open_tab(sheet, "healing")
         sheet.locator("[data-action=treatment]").click()
         t.dialog().locator("button[data-action=quick]").click()
         t.wait(600)
@@ -45,6 +46,7 @@ def test(t):
 
     def treat_other():
         t.js("() => { CONFIG.Dice.randomUniform = () => 0.03; }")  # rolls a 20
+        t.open_tab(sheet, "healing")
         sheet.locator("[data-action=treatment]").click()
         dialog = t.dialog()
         dialog.locator("[name=patient]").select_option(label="Friend")
@@ -63,7 +65,7 @@ def test(t):
         t.js("game.actors.getName('Teena').sheet.render(true)")
         t.wait(800)
         t.open_tab(teena, "combat")
-        teena.locator("[data-action=takeWound][data-severity=minor]").click()
+        teena.locator("[data-action=takeWound][data-severity=minor] .pc-label").click()
         t.wait()
         equal(t.js("game.actors.getName('Teena').system.teen.combat.wounds.minor.value"), 1)
         t.js("game.actors.getName('Teena').sheet.close({animate: false})")

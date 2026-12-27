@@ -12,6 +12,12 @@ export const SKILL_LEVELS = {
   "Expert": 3
 };
 
+const WEAPON_LABELS = {
+  "light weapon": "CYPHERSYSTEM.LightWeapon",
+  "medium weapon": "CYPHERSYSTEM.MediumWeapon",
+  "heavy weapon": "CYPHERSYSTEM.HeavyWeapon"
+};
+
 export const ARMOR_STEPS = {
   "light armor": 1,
   "medium armor": 2,
@@ -106,16 +112,39 @@ export function attackPool(item) {
   return (item.system.basic.type == "light weapon") ? "Speed" : "Might";
 }
 
-// Steps by which an attack is eased or hindered (if negative), without the skill
-export function attackSteps(item) {
+// What eases or hinders (if negative) an attack, without the skill
+export function attackModifiers(item) {
   const {type, modifier} = item.system.basic;
   const steps = parseInt(item.system.basic.steps) || 0;
-  let total = (modifier == "hindered") ? -steps : steps;
+  const total = (modifier == "hindered") ? -steps : steps;
+  const weapon = isNewCypher() ? WEAPONS[type] : undefined;
+  const list = [];
+
+  // Steps that aren't the standard of the weapon type belong to this item
+  if (total) {
+    const label = (total == weapon?.steps) ? game.i18n.localize(WEAPON_LABELS[type]).capitalize() : item.name;
+    list.push({label: label, steps: total});
+  }
 
   // Attacks with weapons that the character can't freely use are hindered
-  const freelyUse = WEAPONS[type]?.freelyUse;
-  if (isNewCypher() && item.actor?.type == "pc" && freelyUse && !canFreelyUse(item.actor, freelyUse)) total -= 1;
-  return total;
+  if (item.actor?.type == "pc" && weapon?.freelyUse && !canFreelyUse(item.actor, weapon.freelyUse)) {
+    list.push({label: game.i18n.localize("CYPHERSYSTEM.NotFreelyUsed"), steps: -1});
+  }
+  return list;
+}
+
+export function attackSteps(item) {
+  return sumSteps(attackModifiers(item));
+}
+
+export function sumSteps(modifiers = []) {
+  return modifiers.reduce((sum, modifier) => sum + modifier.steps, 0);
+}
+
+// What eases a block or dodge roll in addition to skills. For armor that hinders, see armorHindrance().
+export function defenseModifiers(actor, defense, teen) {
+  const steps = (defense == "block") ? armorSteps(actor, teen).steps : 0;
+  return (steps) ? [{label: game.i18n.localize("CYPHERSYSTEM.Armor"), steps: steps}] : [];
 }
 
 // "first", "last", or "" for abilities and attacks

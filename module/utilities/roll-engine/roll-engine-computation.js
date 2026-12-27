@@ -1,6 +1,6 @@
 import {summaryCheckEffort} from "../../forms/roll-engine-dialog-sheet.js";
 import {payPoolPoints} from "../actor-utilities.js";
-import {armorHindrance, isImpaired, speedEffortCost, woundHindrance} from "../rules-edition.js";
+import {armorHindrance, isImpaired, speedEffortCost, sumSteps, woundHindrance} from "../rules-edition.js";
 import {rollEngineForm} from "./roll-engine-form.js";
 import {useEffectiveDifficulty} from "./roll-engine-main.js";
 import {rollEngineOutput} from "./roll-engine-output.js";
@@ -81,7 +81,7 @@ export async function rollEngineComputation(data) {
   let difficultyModifier =
     data.easedOrHindered == "hindered" ? data.difficultyModifier * -1 : data.difficultyModifier;
   data.difficultyModifierTotal =
-    data.skillLevel + data.assets + data.effortToEase + difficultyModifier - data.stressModifier - data.woundHindered - data.armorHindered;
+    data.skillLevel + data.assets + data.effortToEase + difficultyModifier - data.stressModifier - data.woundHindered - data.armorHindered + sumSteps(data.itemModifiers);
 
   // Calculate rollTotal
   data.rollTotal = data.roll.total + data.bonus + data.advantage;

@@ -1,0 +1,36 @@
+<div class="{{sheetSettings.backgroundImageBaseSetting}} {{sheetSettings.backgroundImage}} flexcol" style="background-image: url({{sheetSettings.backgroundImagePath}}" autocomplete="off">
+
+  {{!-- Transparent Overlay --}}
+  <div class="background-image-rectangle {{sheetSettings.backgroundImage}}" style="opacity: {{sheetSettings.backgroundOverlayOpacity}};"></div>
+
+  <section class="sheet-body roll-engine">
+    <h2 class="roll-engine-title"><i class="fas fa-heart"></i> <span>{{localize "CYPHERSYSTEM.Recovery"}}</span></h2>
+
+    <div class="roll-engine-numbers" role="radiogroup" aria-label="{{localize 'CYPHERSYSTEM.Recovery'}}">
+      {{#each recoveries as |recovery|}}
+        <input type="radio" name="recovery" id="recovery-{{recovery.value}}" value="{{recovery.value}}" {{checked recovery.selected}} {{disabled recovery.disabled}} />
+        <label for="recovery-{{recovery.value}}">{{localize recovery.label}}</label>
+      {{/each}}
+    </div>
+
+    <div class="roll-engine-result">
+      <div class="roll-engine-heading">{{wounds}}</div>
+      {{#if newDay}}<div>{{localize "CYPHERSYSTEM.RecoveriesAvailableAgain"}}</div>{{/if}}
+      {{#if canChoose}}
+        <div class="roll-engine-rows">
+          <span>{{localize "CYPHERSYSTEM.RemoveFirst"}}</span>
+          <div class="roll-engine-numbers" role="radiogroup" aria-label="{{localize 'CYPHERSYSTEM.RemoveFirst'}}">
+            <input type="radio" name="prefer" id="recovery-prefer-moderate" value="moderate" {{checked (not preferMinor)}} />
+            <label for="recovery-prefer-moderate">{{localize "CYPHERSYSTEM.WoundModerate"}}</label>
+            <input type="radio" name="prefer" id="recovery-prefer-minor" value="minor" {{checked preferMinor}} />
+            <label for="recovery-prefer-minor">{{localize "CYPHERSYSTEM.WoundMinor"}}</label>
+          </div>
+        </div>
+      {{/if}}
+    </div>
+
+    <button type="submit" class="dialog-button roll-engine-roll">
+      <i class="cypher-die"></i> {{localize "CYPHERSYSTEM.Roll"}} {{formula}}
+    </button>
+  </section>
+</div>

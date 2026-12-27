@@ -4,7 +4,10 @@
   <div class="background-image-rectangle {{sheetSettings.backgroundImage}}" style="opacity: {{sheetSettings.backgroundOverlayOpacity}};"></div>
 
   <section class="sheet-body roll-engine">
-    <h2 class="roll-engine-title">{{this.title}}</h2>
+    <h2 class="roll-engine-title">
+      {{#if this.image}}<img src="{{this.image}}" />{{else if this.icon}}<i class="{{this.icon}}"></i>{{/if}}
+      <span>{{this.title}}</span>
+    </h2>
 
     {{!-- The most common options --}}
     <div class="roll-engine-rows">
@@ -69,7 +72,7 @@
       {{/if}}
     </div>
     <button type="button" class="dialog-button roll-engine-roll {{#if (gt this.totalDamage 0)}}damage{{/if}}" {{disabled this.disabledButton}} {{#if this.summaryTotalCost}}data-tooltip="{{localize 'CYPHERSYSTEM.RollAndPayHint'}}"{{/if}} data-button="roll" data-action="roll">
-      <i class="fa-item fas fa-dice-d20"></i> {{this.rollLabel}}
+      <i class="cypher-die"></i> {{this.rollLabel}}
     </button>
 
     {{!-- Hidden options stay part of the form --}}

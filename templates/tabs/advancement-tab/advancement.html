@@ -1,3 +1,16 @@
+<div class="pc-advancement-numbers">
+  <label title="{{#if sheetSettings.multiRollEffort}}{{localize 'CYPHERSYSTEM.MultiRollValueChanged'}}{{/if}}">{{localize 'CYPHERSYSTEM.Effort'}}
+    <input class="{{sheetSettings.multiRollEffort}}" type="number" name="system.basic.effort" value="{{actor.system.basic.effort}}" {{sheetSettings.disabledStaticStats}} />
+  </label>
+  {{#if sheetSettings.c2Damage}}
+    <label title="{{localize 'CYPHERSYSTEM.ResourcePointsHint'}}">{{localize 'CYPHERSYSTEM.Resources'}}
+      <input type="number" name="system.equipment.resourcePoints" value="{{actor.system.equipment.resourcePoints}}" />
+    </label>
+    <label title="{{localize 'CYPHERSYSTEM.AdditionalRecoveryBonus'}}">{{localize 'CYPHERSYSTEM.RecoveryRollBonus'}}
+      <input type="number" name="system.combat.recoveries.bonus" value="{{actor.system.combat.recoveries.bonus}}" {{sheetSettings.disabledStaticStats}} />
+    </label>
+  {{/if}}
+</div>
 <ol class="items-list">
   <li class="item flexrow item-header">
     <div class="item-name">{{localize 'CYPHERSYSTEM.Advancement'}}</div>
@@ -14,16 +27,3 @@
     </li>
   {{/each}}
 </ol>
-{{#if sheetSettings.c2Damage}}
-  <ol class="items-list">
-    <li class="item flexrow item-header">
-      <div class="item-name">{{localize 'CYPHERSYSTEM.Recovery'}}</div>
-    </li>
-    <li class="item flexrow non-draggable">
-      <div class="item-name">{{localize 'CYPHERSYSTEM.AdditionalRecoveryBonus'}}</div>
-      <div class="item-quantity">
-        <input name="system.combat.recoveries.bonus" type="number" value="{{actor.system.combat.recoveries.bonus}}" {{sheetSettings.disabledStaticStats}} />
-      </div>
-    </li>
-  </ol>
-{{/if}}

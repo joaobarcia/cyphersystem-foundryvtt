@@ -3,6 +3,8 @@ import {
   addCharacterToCombatTracker,
   setInitiativeForCharacter
 } from "../actor-utilities.js";
+import {classicRollCard} from "../classic-chat.js";
+import {isNewUI} from "../ui-style.js";
 import {rollCard} from "./roll-card.js";
 import {resetDifficulty, useEffectiveDifficulty} from "./roll-engine-main.js";
 
@@ -18,7 +20,7 @@ export async function rollEngineOutput(data) {
   }
   const initiative = data.roll.total + (data.difficultyModifierTotal * 3) + data.bonus;
 
-  const card = await rollCard(actor, data, success, initiative);
+  const card = await (isNewUI() ? rollCard : classicRollCard)(actor, data, success, initiative);
   const messageData = {
     speaker: ChatMessage.getSpeaker({actor: actor}),
     flags: {

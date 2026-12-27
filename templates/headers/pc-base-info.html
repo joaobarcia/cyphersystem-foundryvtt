@@ -1,4 +1,17 @@
 <div class="pc-top">
+  <div class="pc-name {{#if longName}}long{{/if}}">
+    {{#if (eq actor.system.basic.unmaskedForm "Teen")}}
+      <textarea name="system.teen.basic.name" rows="1" placeholder="{{localize 'CYPHERSYSTEM.Name'}}">{{actor.system.teen.basic.name}}</textarea>
+    {{else}}
+      <textarea name="name" rows="1" placeholder="{{localize 'CYPHERSYSTEM.Name'}}">{{actor.name}}</textarea>
+    {{/if}}
+    {{#if (eq actor.system.settings.general.gameMode "Unmasked")}}
+      <select name="system.basic.unmaskedForm">
+        {{selectOptions unmaskedFormChoices selected=actor.system.basic.unmaskedForm localize=true}}
+      </select>
+    {{/if}}
+  </div>
+
   <div class="profile-img-container">
     {{#if (eq actor.system.basic.unmaskedForm "Teen")}}
       <img class="profile-img" src="{{actor.system.teen.basic.img}}" data-edit="system.teen.basic.img" title="{{actor.system.teen.basic.name}}" />
@@ -23,21 +36,8 @@
   </div>
 
   <div class="pc-identity">
-    <div class="pc-name">
-      {{#if (eq actor.system.basic.unmaskedForm "Teen")}}
-        <input name="system.teen.basic.name" type="text" value="{{actor.system.teen.basic.name}}" placeholder="{{localize 'CYPHERSYSTEM.Name'}}" />
-      {{else}}
-        <input name="name" type="text" value="{{actor.name}}" placeholder="{{localize 'CYPHERSYSTEM.Name'}}" />
-      {{/if}}
-      {{#if (eq actor.system.settings.general.gameMode "Unmasked")}}
-        <select name="system.basic.unmaskedForm">
-          {{selectOptions unmaskedFormChoices selected=actor.system.basic.unmaskedForm localize=true}}
-        </select>
-      {{/if}}
-    </div>
-
     {{!-- For example "is a Brash Barbarian who Blazes With Fire" --}}
-    <div class="pc-sentence">
+    <div class="pc-sentence {{#if longSentence}}long{{/if}}">
       {{#if (eq actor.system.basic.unmaskedForm "Teen")}}
         <label>{{localize 'CYPHERSYSTEM.Is'}}</label>
         {{sentenceInput "system.teen.basic.descriptor" actor.system.teen.basic.descriptor "CYPHERSYSTEM.Descriptor"}}
@@ -55,23 +55,21 @@
         {{/if}}
       {{/if}}
     </div>
+  </div>
 
+  {{!-- Logo, Tier, and XP --}}
+  <div class="pc-corner">
+    {{#unless (or sheetSettings.isLimited (eq sheetSettings.logoImage "none"))}}
+      <img class="pc-logo" style="opacity: {{sheetSettings.logoImageOpacity}};" src="{{sheetSettings.logoPath}}" />
+    {{/unless}}
     {{#unless sheetSettings.isLimited}}
       <div class="pc-facts">
         <label>{{localize 'CYPHERSYSTEM.Tier'}}
           <input type="number" name="system.basic.tier" value="{{actor.system.basic.tier}}" {{sheetSettings.disabledStaticStats}} />
         </label>
-        <label title="{{#if sheetSettings.multiRollEffort}}{{localize 'CYPHERSYSTEM.MultiRollValueChanged'}}{{/if}}">{{localize 'CYPHERSYSTEM.Effort'}}
-          <input class="{{sheetSettings.multiRollEffort}}" type="number" name="system.basic.effort" value="{{actor.system.basic.effort}}" {{sheetSettings.disabledStaticStats}} />
-        </label>
         <label>{{localize 'CYPHERSYSTEM.XP'}}
           <input type="number" name="system.basic.xp" value="{{actor.system.basic.xp}}" />
         </label>
-        {{#if sheetSettings.c2Damage}}
-          <label title="{{localize 'CYPHERSYSTEM.ResourcePointsHint'}}">{{localize 'CYPHERSYSTEM.Resources'}}
-            <input type="number" name="system.equipment.resourcePoints" value="{{actor.system.equipment.resourcePoints}}" />
-          </label>
-        {{/if}}
       </div>
     {{/unless}}
   </div>

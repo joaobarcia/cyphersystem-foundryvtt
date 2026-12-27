@@ -1,6 +1,8 @@
+import {RecoveryDialogSheet} from "../forms/recovery-dialog-sheet.js";
 import {diceDetails, messageCard} from "./chat-cards.js";
+import {classicRecovery} from "./classic-chat.js";
 import {rollEngineMain} from "./roll-engine/roll-engine-main.js";
-import {armorSteps, isShieldBroken, markedSkillLevel, RALLY_COSTS, recoveryFormula, TREATMENT_DIFFICULTIES, usableShield, woundsAfterRest} from "./rules-edition.js";
+import {defenseModifiers, isShieldBroken, markedSkillLevel, RALLY_COSTS, recoveryFormula, TREATMENT_DIFFICULTIES, usableShield, woundsAfterRest} from "./rules-edition.js";
 import {applyPoolDamage, applyWound, determineWoundTarget, getWounds} from "./wound-utilities.js";
 
 const RECOVERY_LABELS = {
@@ -25,8 +27,7 @@ export function defenseRoll(actor, defense) {
     title: game.i18n.localize((defense == "block") ? "CYPHERSYSTEM.Block" : "CYPHERSYSTEM.Dodge"),
     pool: (defense == "block") ? "Might" : "Speed",
     skillLevel: markedSkillLevel(actor, defense, teen),
-    easedOrHindered: "eased",
-    difficultyModifier: (defense == "block") ? armorSteps(actor, teen).steps : 0
+    itemModifiers: defenseModifiers(actor, defense, teen)
   });
 }
 
@@ -53,6 +54,7 @@ export async function blockedWoundDialog(actor) {
   if (shield) buttons.push({action: "shield", label: localize("CYPHERSYSTEM.ShieldTakesWound"), callback});
 
   const choice = await foundry.applications.api.DialogV2.wait({
+    classes: ["cypher-dialog"],
     window: {title: localize("CYPHERSYSTEM.BlockedAttack")},
     content: `<div class="form-group"><label>${localize("CYPHERSYSTEM.AttackSeverity")}</label><select name="severity">${severityOptions()}</select></div>`,
     rejectClose: false,
@@ -110,6 +112,7 @@ export async function treatmentDialog(actor) {
   });
 
   const choice = await foundry.applications.api.DialogV2.wait({
+    classes: ["cypher-dialog"],
     window: {title: localize("CYPHERSYSTEM.Treatment")},
     position: {width: 480},
     content: `
@@ -242,6 +245,7 @@ export async function poolDamageDialog(actor) {
     <p class="hint">${localize("CYPHERSYSTEM.PoolDamageHint")}</p>`;
 
   const choice = await foundry.applications.api.DialogV2.prompt({
+    classes: ["cypher-dialog"],
     window: {title: localize("CYPHERSYSTEM.PoolDamage")},
     content: content,
     rejectClose: false,
@@ -288,33 +292,15 @@ export async function recoveryDialog(actor) {
     return ui.notifications.warn(game.i18n.format("CYPHERSYSTEM.NoRecoveriesLeft", {name: actor.name}));
   }
 
-  const localize = (key) => game.i18n.localize(key);
-  let options = "";
-  for (const recovery of recoveries) {
-    options += `<option value="${recovery.type}">${localize(RECOVERY_LABELS[recovery.type])}</option>`;
-    if (recovery.type == "oneAction") {
-      options += `<option value="lastAction">${localize("CYPHERSYSTEM.RecoveryLastAction")}</option>`;
-    }
-  }
-  const content = `
-    <div class="form-group"><label>${localize("CYPHERSYSTEM.Recovery")}</label><select name="recovery">${options}</select></div>
-    <div class="form-group"><label>${localize("CYPHERSYSTEM.PreferMinorWounds")}</label><input type="checkbox" name="preferMinor"></div>
-    <p class="hint">${localize("CYPHERSYSTEM.PreferMinorWoundsHint")}</p>`;
+  return new RecoveryDialogSheet({actor: actor}).render(true);
+}
 
-  const choice = await foundry.applications.api.DialogV2.prompt({
-    window: {title: localize("CYPHERSYSTEM.RecoveryRoll")},
-    content: content,
-    rejectClose: false,
-    ok: {
-      label: localize("CYPHERSYSTEM.Roll"),
-      callback: (event, button) => ({
-        recovery: button.form.elements.recovery.value,
-        preferMinor: button.form.elements.preferMinor.checked
-      })
-    }
-  });
-  if (!choice) return;
-  return takeRecovery(actor, choice.recovery, choice.preferMinor);
+// For example "2 Minor, 1 Moderate"
+export function removedWounds(wounds, newWounds) {
+  return Object.keys(newWounds)
+    .filter(severity => newWounds[severity] < wounds[severity].value)
+    .map(severity => (wounds[severity].value - newWounds[severity]) + " " + game.i18n.localize("CYPHERSYSTEM.Wound" + severity.capitalize()))
+    .join(", ");
 }
 
 export async function takeRecovery(actor, choice, preferMinor) {
@@ -338,9 +324,7 @@ export async function takeRecovery(actor, choice, preferMinor) {
   for (const severity of Object.keys(newWounds)) {
     updates[`${path}.${severity}.value`] = newWounds[severity];
   }
-  const removed = Object.keys(newWounds)
-    .filter(severity => newWounds[severity] < wounds[severity].value)
-    .map(severity => (wounds[severity].value - newWounds[severity]) + " " + game.i18n.localize("CYPHERSYSTEM.Wound" + severity.capitalize()));
+  const removed = removedWounds(wounds, newWounds);
   const majorWoundLeft = (type == "tenHours" && newWounds.major > 0);
   await actor.update(updates);
 
@@ -348,7 +332,7 @@ export async function takeRecovery(actor, choice, preferMinor) {
   const dice = recoveryFormula(actor, (lastAction) ? 2 : 0);
   const roll = await new Roll(dice).evaluate();
   const texts = [];
-  if (removed.length > 0) texts.push(game.i18n.format("CYPHERSYSTEM.WoundsRemoved", {wounds: removed.join(", ")}));
+  if (removed) texts.push(game.i18n.format("CYPHERSYSTEM.WoundsRemoved", {wounds: removed}));
   if (type == "tenHours") texts.push(game.i18n.localize("CYPHERSYSTEM.RecoveriesAvailableAgain"));
   if (majorWoundLeft) texts.push(game.i18n.localize("CYPHERSYSTEM.MajorWoundRestHint"));
   const recoveryUsed = game.i18n.localize((lastAction) ? "CYPHERSYSTEM.RecoveryLastAction" : RECOVERY_LABELS[type]);
@@ -362,6 +346,7 @@ export async function takeRecovery(actor, choice, preferMinor) {
 
 export function recoveryCard(actor, roll, dice, recoveryUsed, texts = []) {
   return messageCard({
+    classic: classicRecovery(actor, dice, recoveryUsed),
     icon: "fas fa-heart",
     title: game.i18n.localize("CYPHERSYSTEM.Recovery"),
     note: recoveryUsed.capitalize(),

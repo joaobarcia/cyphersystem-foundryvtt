@@ -14,15 +14,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - New Cypher: compendiums with the types, foci, descriptors, species, abilities, skills, cyphers, and equipment from the Cypher Reference Document. They aren’t listed with the classic rules.
 
 ### Changed
-- The character sheet is redesigned. Name, sentence, Pools, and wounds are always in view. Skills and abilities share a tab, combat is sorted into attacks, defense, and recovery, and advancements have their own tab. Items show their picture. A click on the row of a skill, an ability, or an attack rolls, and a click on the name shows the description.
-- The Alt key no longer changes what buttons on the actor sheets do. Right-click an item to delete it, send it to chat, or make a cypher fantastic.
-- Tooltips on the actor sheets appear without delay.
-- With the new Cypher, buttons on the sheets appear when the mouse is over them. There is a setting for it.
-- Chat messages of rolls show what was rolled, the die, the difficulty beaten, and the damage. Everything else is under “Details”. With the new Cypher, the difficulty beaten includes everything that eases or hinders the task. The other chat messages have the same style. Messages about items show their picture.
-- The All-in-One Roll window is smaller. It shows the options needed for most rolls, why a task is eased or hindered, and what the roll costs. The other options are under “More options”.
-- The All-in-One Roll window opens by default. Alt-click an item macro for a quick roll.
-- Several rolls for one action are now an option in the All-in-One Roll window (“More rolls in this action”) instead of an alt-click.
-- When rolling a skill or an attack, the All-in-One Roll window shows its Pool, and you can choose another. With the new Cypher, light weapons use Speed by default, and other weapons Might.
+- New Cypher: redesigned interface with its own font. The classic rules keep the original interface.
+  - The name, sentence, Pools, and wounds of the character sheet are always in view. Abilities and skills share a tab, and the defense rolls are in one row above the attacks. Healing and advancements have their own tabs, the latter with Effort, Resources, and the recovery bonus. Items show their picture. The list of attacks has columns for the type and for notes, and the list of abilities one for the cost, instead of text in parentheses. A click on a row of the wounds adds one. A click on the row of a skill, an ability, or an attack rolls, and a click on the name shows the description.
+  - Buttons on the sheets appear when the mouse is over them, except for the buttons to add items. There is a setting for it. Tooltips appear without delay everywhere in the system’s interface.
+  - The Alt key no longer changes what buttons on the actor sheets do. Right-click an item to delete it, send it to chat, or make a cypher fantastic.
+  - Chat messages of rolls show what was rolled, the die, the difficulty beaten including everything that eases or hinders the task, and the damage. Everything else is under “Details”. The other chat messages have the same style.
+  - The All-in-One Roll window is smaller and opens by default. It shows the options needed for most rolls, why a task is eased or hindered (such as armor or a light weapon), and what the roll costs. The window has the picture of the skill, ability, or attack. The other options are under “More options”, including several rolls for one action. Alt-click an item macro for a quick roll.
+  - When rolling a skill or an attack, the All-in-One Roll window shows its Pool, and you can choose another. Light weapons use Speed by default, and other weapons Might.
+  - The window for recovery rolls has the same style, and shows which wounds the recovery removes.
+  - The “Compatible with Cypher” logo.
 - New Cypher: GM intrusions can’t be refused, and the damage track and the Speed cost of armor no longer apply.
 
 ### Fixed

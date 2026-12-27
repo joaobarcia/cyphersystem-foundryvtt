@@ -1,7 +1,7 @@
 {{#unless (eq actor.system.basic.unmaskedForm "Teen")}}
   {{#if sheetSettings.showSpells}}
     <div class="flexrow">
-      <ol class="items-list" id="Spell">
+      <ol class="items-list abilities-list spells-list" id="Spell">
         <li class="item flexrow item-header">
           <div class="item-name">
             {{#if (eq actor.system.settings.abilities.labelSpells "")}}
@@ -10,14 +10,17 @@
               {{actor.system.settings.abilities.labelSpells}}
             {{/if}}
           </div>
-          <div class="prepared-spell-label">
-            <label for="actor.system.abilities.preparedSpells" class="resource-label {{disabled (or sheetSettings.isLimited sheetSettings.isObserver)}}">
-              {{localize 'CYPHERSYSTEM.Prepared'}}:&nbsp;
-            </label>
+          <div class="prepared-spells">
+            <div class="prepared-spell-label">
+              <label for="actor.system.abilities.preparedSpells" class="resource-label {{disabled (or sheetSettings.isLimited sheetSettings.isObserver)}}">
+                {{localize 'CYPHERSYSTEM.Prepared'}}:&nbsp;
+              </label>
+            </div>
+            <div class="prepared-spell-quantity">
+              <input class="input-cypher-limit" type="number" name="system.abilities.preparedSpells" value="{{actor.system.abilities.preparedSpells}}" />
+            </div>
           </div>
-          <div class="prepared-spell-quantity">
-            <input class="input-cypher-limit" type="number" name="system.abilities.preparedSpells" value="{{actor.system.abilities.preparedSpells}}" />
-          </div>
+          <div class="ability-cost">{{localize 'CYPHERSYSTEM.Cost'}}</div>
         </li>
         {{> systems/cyphersystem/templates/item-lists/spells-list.html}}
       </ol>

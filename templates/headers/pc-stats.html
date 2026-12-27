@@ -1,10 +1,11 @@
 {{#unless sheetSettings.isLimited}}
+  <div class="pc-stats">
   <div class="pc-pools">
     {{#each pools as |pool|}}
       <div class="pc-pool stat-block">
         {{#if (and pool.canRoll (gte @root.sheetSettings.rollButtons 1))}}
           <a class="pc-label {{disabled @root.sheetSettings.isObserver}}" title="{{localize pool.rollHint}}" data-action="rollPool" data-pool="{{pool.name}}">
-            {{pool.label}}<i class="fas fa-dice-d20 hover-button"></i>
+            {{pool.label}}<i class="cypher-die hover-button"></i>
           </a>
         {{else}}
           <span class="pc-label">{{pool.label}}</span>
@@ -28,22 +29,24 @@
 
   {{#if sheetSettings.c2Damage}}
     <div class="pc-wounds stat-block">
-      <b>{{localize 'CYPHERSYSTEM.Wounds'}}</b>
+      <div class="pc-wounds-title">
+        <b>{{localize 'CYPHERSYSTEM.Wounds'}}</b>
+        <div class="pc-wounds-controls">
+          <a data-action="poolDamage" class="hover-button {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.PoolDamage'}}: {{localize 'CYPHERSYSTEM.PoolDamageHint'}}"><i class="fas fa-heart-crack"></i></a>
+          <a data-action="clearAllWounds" class="hover-button {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ClearWounds'}}"><i class="fas fa-sync-alt"></i></a>
+        </div>
+      </div>
       {{#each woundSeverityList as |severity|}}
-        <div class="pc-wound stat-block">
-          <span class="pc-label">{{localize (lookup ../woundSeverityLocalizations severity)}}</span>
+        {{!-- A click outside the boxes adds a wound --}}
+        <div class="pc-wound stat-block" {{#unless ../sheetSettings.isObserver}}data-action="takeWound" data-severity="{{severity}}"{{/unless}}>
+          <span class="pc-label" title="{{localize 'CYPHERSYSTEM.TakeWoundHint'}}">{{localize (lookup ../woundSeverityLocalizations severity)}}</span>
           <div class="wound-boxes">{{{woundBoxes ../wounds severity ../sheetSettings.isObserver}}}</div>
-          <a data-action="takeWound" data-severity="{{severity}}" class="hover-button {{disabled ../sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.TakeWoundHint'}}"><i class="fas fa-plus"></i></a>
-          {{#unless (eq severity "major")}}
-            <a data-action="rally" data-severity="{{severity}}" class="hover-button {{disabled ../sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.Rally'}}"><i class="fas fa-hand-fist"></i></a>
-          {{/unless}}
         </div>
       {{/each}}
-      <div class="pc-wounds-controls">
-        <a data-action="poolDamage" class="hover-button {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.PoolDamage'}}: {{localize 'CYPHERSYSTEM.PoolDamageHint'}}"><i class="fas fa-heart-crack"></i></a>
-        <a data-action="clearAllWounds" class="hover-button {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ClearWounds'}}"><i class="fas fa-sync-alt"></i></a>
-      </div>
     </div>
+  {{/if}}
+  </div>
+  {{#if sheetSettings.c2Damage}}
     {{#if wounds.dead}}
       <div class="pc-wounds-effect">{{localize 'CYPHERSYSTEM.DeadEffect'}}</div>
     {{else if wounds.hindered}}

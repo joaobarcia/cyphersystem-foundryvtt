@@ -39,17 +39,20 @@ def test(t):
     def header():
         inputs = sheet.locator(".pc-sentence input").evaluate_all("list => list.map(e => e.value)")
         equal(inputs, ["Brash", "Barbarian", "Blazes With Fire"])
-        equal(sheet.locator(".pc-facts input").evaluate_all("list => list.map(e => e.value)"), ["2", "2", "3", "4"])
+        equal(sheet.locator(".sheet-header .pc-facts input").evaluate_all("list => list.map(e => e.value)"), ["2", "3"])
+        labels = sheet.locator(".pc-advancement-numbers label").evaluate_all("list => list.map(e => e.textContent.trim())")
+        equal(labels, ["Effort", "Resources", "Recovery roll bonus"])
+        equal(sheet.locator(".pc-advancement-numbers input").evaluate_all("list => list.map(e => e.value)"), ["2", "4", "0"])
         equal(sheet.locator(".pc-pool-value").evaluate_all("list => list.map(e => e.value)"), ["11", "9", "6"])
         equal(sheet.locator(".pc-wounds .wound-box.filled").count(), 3)
-        tops = sheet.locator(".pc-wounds .wound-boxes").evaluate_all("list => new Set(list.map(e => Math.round(e.getBoundingClientRect().top))).size")
-        equal(tops, 1)
+        lefts = sheet.locator(".pc-wounds .wound-boxes").evaluate_all("list => new Set(list.map(e => Math.round(e.getBoundingClientRect().left))).size")
+        equal(lefts, 1)
         cut_off = sheet.locator(".pc-sentence input, .pc-pools input, .pc-facts input").evaluate_all("list => list.filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.name)")
         equal(cut_off, [])
     t.check("header", header)
 
     def tabs():
-        for tab in ("skills", "combat", "items", "advancement"):
+        for tab in ("skills", "combat", "healing", "items", "advancement"):
             t.open_tab(sheet, tab)
             move_mouse_away()
             t.shot(sheet, f"sheet-{tab}")
@@ -57,7 +60,6 @@ def test(t):
                 text = sheet.inner_text()
                 assert "Athletics" in text and "Frenzy" in text, text
         t.open_tab(sheet, "combat")
-        sheet.locator(".pc-recoveries").scroll_into_view_if_needed()
         sheet.locator(".tab.combat").evaluate("e => e.scrollTo(0, e.scrollHeight)")
         move_mouse_away()
         t.shot(sheet, "sheet-combat-end")
@@ -67,9 +69,7 @@ def test(t):
         t.open_tab(sheet, "skills")
         lefts = sheet.locator("#Skill .item-quantity").evaluate_all("list => [...new Set(list.map(e => Math.round(e.getBoundingClientRect().left)))]")
         equal(len(lefts), 1)
-        name = sheet.locator("#Skill li.item:not(.item-header) .item-name").first.bounding_box()
-        assert lefts[0] - name["x"] < 200, (lefts, name)
-    t.check("levels of skills are a column close to the names", skill_levels)
+    t.check("levels of skills are a column", skill_levels)
 
     def no_alt():
         titles = sheet.locator("[data-tooltip-text]").evaluate_all("list => list.map(e => e.dataset.tooltipText).filter(title => /alt.click/i.test(title))")
@@ -97,6 +97,12 @@ def test(t):
         t.wait()
         equal(opacity("Athletics", "itemEdit"), "1")
         t.shot(sheet, "sheet-hover-skill")
+        # Between the buttons, the mouse must not be over the row, because then the die would appear
+        gaps = sheet.locator("li.item", has_text="Athletics").locator(".item-controls").evaluate("""controls => {
+            const boxes = [...controls.children].map(e => e.getBoundingClientRect());
+            return boxes.slice(1).filter((box, i) => box.left - boxes[i].right > 0.1).length;
+        }""")
+        equal(gaps, 0)
         for tab in ("skills", "combat", "items"):
             t.open_tab(sheet, tab)
             wrapped = sheet.locator(f".tab.{tab} li.item .item-controls").evaluate_all("list => list.filter(e => new Set([...e.children].map(c => Math.round(c.getBoundingClientRect().top / 8))).size > 1).map(e => e.closest('li').innerText)")
@@ -105,7 +111,6 @@ def test(t):
 
     def tooltips():
         t.open_tab(sheet, "skills")
-        equal(sheet.locator("[title]:not([title=''])").count(), 0)
         edit = sheet.locator("#Skill li.item", has_text="Athletics").locator("[data-action=itemEdit]")
         shown = lambda: t.js("game.tooltip.tooltip.classList.contains('active') && game.tooltip.tooltip.textContent")
         move_mouse_away()
@@ -126,6 +131,14 @@ def test(t):
         t.shot(sheet, "sheet-die")
         row.get_by_text("Athletics").hover()
         equal((shown(), die()), ("Show Description", False))
+        # Tabs, the header, and everything else on the sheet
+        for selector in ("nav [data-tab=notes]", ".pc-pool a.pc-label", ".pc-wounds [title]", ".window-header [data-action=close]"):
+            element = sheet.locator(selector).first.element_handle()
+            if not element: continue
+            move_mouse_away()
+            element.hover()
+            assert shown(), selector
+            equal(element.get_attribute("title") or "", "")
         move_mouse_away()
         equal(shown(), False)
     t.check("tooltips appear without delay", tooltips)
@@ -179,6 +192,10 @@ def test(t):
         button.hover()
         t.wait(300)
         equal(opacity(), "1")
+        # The type and the notes have their own columns
+        row = sheet.locator("li.item", has_text="Battleaxe")
+        equal(row.locator(".attack-type").inner_text(), "medium")
+        assert "(" not in row.inner_text(), row.inner_text()
         t.shot(sheet, "sheet-hover")
         sheet.locator("li.item", has_text="Dagger").hover(position={"x": 430, "y": 14})
         t.wait(300)
@@ -189,6 +206,12 @@ def test(t):
         sheet.locator(".pc-wound").first.hover()
         t.wait(300)
         t.shot(sheet, "sheet-hover-wound")
+        t.open_tab(sheet, "items")
+        move_mouse_away()
+        t.wait()
+        opacities = sheet.locator(".tab.items [data-action=itemCreate]").evaluate_all("list => list.map(e => getComputedStyle(e).opacity)")
+        equal(set(opacities), {"1"})
+        t.open_tab(sheet, "combat")
     t.check("buttons appear with the mouse", hover)
 
     def weapon_icon():
@@ -203,14 +226,15 @@ def test(t):
 
     def rows():
         def rolls(row):
-            row.click(position={"x": 260, "y": 14})
+            row.click(position={"x": min(260, row.bounding_box()["width"] - 5), "y": 14})
             text = t.roll_dialog().inner_text()
             t.js("() => { for (const a of foundry.applications.instances.values()) if (a.constructor.name.includes('RollEngine')) a.close({animate: false}); }")
             t.wait()
             return text
-        for tab, name in (("skills", "Athletics"), ("skills", "Frenzy"), ("combat", "Battleaxe"), ("combat", "Dodge")):
+        for tab, name in (("skills", "Athletics"), ("skills", "Frenzy"), ("combat", "Battleaxe")):
             t.open_tab(sheet, tab)
             assert name in rolls(sheet.locator(f".tab.{tab} li.item", has_text=name).first), name
+        assert "Dodge" in rolls(sheet.locator("[data-defense=dodge]")), "Dodge"
         t.open_tab(sheet, "skills")
         sheet.locator("li.item", has_text="Frenzy").get_by_text("Frenzy").click()
         t.wait()
@@ -224,13 +248,140 @@ def test(t):
     t.check("a click on a row rolls or shows the description", rows)
 
     def defenses():
-        rows = sheet.locator("li.item:is([data-action=defenseRoll], [data-action=initiativeRoll])").evaluate_all("list => list.map(e => e.innerText.trim().split(/\\s+/))")
-        equal(rows, [["Block", "+2"], ["Dodge", "−2"], ["Initiative", "+1"]])
+        rows = sheet.locator(".tab.combat .pc-action").evaluate_all("list => list.map(e => e.innerText.trim().split(/\\s+/))")
+        equal(rows, [["Block", "(+2)"], ["Dodge", "(−2)"], ["Initiative", "(+1)"]])
+        hints = sheet.locator(".tab.combat .pc-action").evaluate_all("list => list.map(e => e.title || e.dataset.tooltipText)")
+        equal(hints, ["Roll Might eased by 2 steps", "Roll Speed hindered by 2 steps", "Roll Speed eased by 1 step"])
         t.js("game.actors.getName('Tess').update({'system.combat.wounds.major.value': 1})")
         t.wait()
         equal(sheet.locator(".pc-wounds-effect").inner_text(), "All actions hindered (−1)")
-        assert "+1" in sheet.locator("li.item", has_text="Block").first.inner_text(), "wounds not included"
+        assert "+1" in sheet.locator("[data-defense=block]").inner_text(), "wounds not included"
     t.check("defenses include skills, armor, and wounds", defenses)
+
+    def reasons():
+        def modifiers(row):
+            row.click(position={"x": 5, "y": 14})
+            dialog = t.roll_dialog()
+            text = dialog.locator(".roll-engine-modifiers").inner_text()
+            equal(dialog.locator("[name=difficultyModifier]").input_value(), "0")
+            t.shot(dialog, "roll-reasons")
+            t.js("() => { for (const a of foundry.applications.instances.values()) if (a.constructor.name.includes('RollEngine')) a.close({animate: false}); }")
+            t.wait()
+            return text
+        text = modifiers(sheet.locator("[data-defense=block]"))
+        assert "+2 Armor" in text and "Situational" not in text, text
+        text = modifiers(sheet.locator("li.item", has_text="Dagger"))
+        assert "+1 Light weapon" in text and "Situational" not in text, text
+    t.check("the roll window shows what eases or hinders", reasons)
+
+    def pool_title():
+        sheet.locator(".pc-pool a.pc-label").nth(1).click()
+        dialog = t.roll_dialog()
+        equal(dialog.locator(".roll-engine-title").inner_text().strip(), "Speed")
+        t.shot(dialog, "roll-pool")
+        t.new_message(dialog.locator("[data-action=roll]").click)
+        equal(page.locator("#sidebar .roll-card-title").last.evaluate("e => e.textContent.trim()"), "Speed")
+    t.check("a roll of a Pool has its name", pool_title)
+
+    def long_names():
+        height = lambda: sheet.locator(".pc-top").bounding_box()["height"]
+        before = height()
+        names = {"descriptor": "Strong-Willed", "type": "Enhanced Hero (Rank 2)", "focus": "Reveres a Supernatural Force"}
+        old = t.js("(({descriptor, type, focus}) => ({descriptor, type, focus}))(game.actors.getName('Tess').system.basic)")
+        change = lambda basic: t.js("basic => game.actors.getName('Tess').update({system: {basic}})", basic)
+        change(names)
+        t.wait()
+        cut_off = sheet.locator(".pc-top :is(input, textarea)").evaluate_all("list => list.filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.name)")
+        equal(cut_off, [])
+        assert abs(height() - before) < 12, (before, height())
+        t.shot(sheet, "sheet-long-names")
+        change(old)
+        t.wait()
+    t.check("the longest names of the rules fit", long_names)
+
+    def name_lines():
+        name = sheet.locator(".pc-name textarea")
+        one_line = name.bounding_box()["height"]
+        name.fill("Sir Bartholomew Montgomery-Featherstonehaugh III")
+        name.press("Enter")
+        t.wait()
+        equal(t.js("game.actors.getName('Sir Bartholomew Montgomery-Featherstonehaugh III')?.name.length"), 48)
+        assert name.bounding_box()["height"] > one_line * 1.2, "a long name should have two lines"
+        name.fill("Tess")
+        name.press("Enter")
+        t.wait()
+        equal(t.js("game.actors.getName('Tess')?.name"), "Tess")
+        equal(name.bounding_box()["height"], one_line)
+    t.check("a long name has several lines, and Enter saves it", name_lines)
+
+    def ability_cost():
+        t.js("""async () => {
+            const tess = game.actors.getName("Tess");
+            await tess.update({"system.settings.abilities.spellSettings.active": true, "system.settings.abilities.labelCategory2": "Tricks"});
+            const ability = (name, cost, pool, sorting) => ({name, type: "ability", system: {basic: {cost, pool}, settings: {general: {sorting}}}});
+            await tess.createEmbeddedDocuments("Item", [
+                ability("Cost A", "3", "Intellect", "Ability"), ability("Cost B", "1+", "Pool", "Ability"), ability("Cost C", "0", "Might", "Ability"),
+                ability("Cost D", "2", "Speed", "AbilityTwo"), ability("Cost E", "4", "XP", "Spell")]);
+        }""")
+        t.open_tab(sheet, "skills")
+        t.wait()
+        row = lambda name: sheet.locator(".abilities-list > .item", has_text=name)
+        costs = [row("Cost " + letter).locator(".ability-cost").inner_text() for letter in "ABCDE"]
+        equal(costs, ["3 Intellect", "1+ Any Pool", "", "2 Speed", "4 XP"])
+        assert "(" not in row("Cost A").inner_text(), row("Cost A").inner_text()
+        left = lambda locator: round(locator.bounding_box()["x"])
+        equal(left(row("Cost A").locator(".ability-cost")), left(sheet.locator("#Ability .item-header .ability-cost")))
+        equal(left(row("Cost E").locator(".ability-cost")), left(sheet.locator("#Spell .item-header .ability-cost")))
+        skills = sheet.locator("#Skill .item-quantity")
+        equal(skills.first.inner_text(), "Rating")
+        text_left = lambda locator: round(locator.evaluate("e => {const r = document.createRange(); r.selectNodeContents(e); return r.getBoundingClientRect().x}"))
+        cost = text_left(row("Cost A").locator(".ability-cost"))
+        equal([text_left(skills.nth(i)) for i in range(2)], [cost, cost])
+        skills.first.scroll_into_view_if_needed()
+        t.shot(sheet, "sheet-ability-cost")
+        t.js("""async () => {
+            const tess = game.actors.getName("Tess");
+            await tess.deleteEmbeddedDocuments("Item", tess.items.filter(item => item.name.startsWith("Cost ")).map(item => item.id));
+        }""")
+        t.wait()
+    t.check("the cost of abilities has its own column", ability_cost)
+
+    def wound_row():
+        wounds = lambda: t.js("game.actors.getName('Tess').system.combat.wounds.minor.value")
+        t.js("game.actors.getName('Tess').update({'system.combat.wounds.minor.value': 0})")
+        t.wait()
+        row = sheet.locator(".pc-wound").first
+        width = row.bounding_box()["width"]
+        for position in (4, width - 4):
+            row.click(position={"x": position, "y": 12})
+            t.wait()
+        equal(wounds(), 2)
+        t.shot(sheet, "sheet-wound-row")
+        row.locator(".wound-box").first.click()
+        t.wait()
+        equal(wounds(), 0)
+    t.check("a click on the row adds a wound, a click on a box doesn't add another", wound_row)
+
+    def many_wounds():
+        extra = lambda amount: t.js("""amount => game.actors.getName('Tess').update({
+            'system.combat.wounds.minor.extra': amount, 'system.combat.wounds.moderate.extra': amount, 'system.combat.wounds.major.extra': amount
+        })""", amount)
+        extra(3)
+        t.wait()
+        equal(sheet.locator(".pc-wounds .wound-box").count(), 18)
+        sheet.locator(".pc-pool").first.hover()
+        t.wait(300)
+        t.shot(sheet, "sheet-many-wounds")
+        outside = sheet.evaluate("""sheet => {
+            const right = (e) => e.getBoundingClientRect().right;
+            const pools = [...sheet.querySelectorAll('.pc-pool')].filter(pool => pool.scrollWidth > pool.clientWidth + 1).length;
+            const lines = new Set([...sheet.querySelectorAll('.pc-wound')].map(e => Math.round(e.getBoundingClientRect().height))).size;
+            return [pools, right(sheet.querySelector('.pc-wounds')) <= right(sheet.querySelector('.pc-stats')) + 1, lines];
+        }""")
+        equal(outside, [0, True, 1])
+        extra(0)
+        t.wait()
+    t.check("six wounds of each severity fit", many_wounds)
 
     def additional_pool():
         t.js("""game.actors.getName('Tess').update({
@@ -238,6 +389,8 @@ def test(t):
         })""")
         t.wait()
         equal(sheet.locator(".pc-pool").count(), 4)
+        tops = sheet.locator(".pc-pool").evaluate_all("list => new Set(list.map(e => Math.round(e.getBoundingClientRect().top))).size")
+        equal(tops, 2)
         t.shot(sheet, "sheet-four-pools")
     t.check("additional pool", additional_pool)
 

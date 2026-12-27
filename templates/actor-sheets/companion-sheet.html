@@ -90,7 +90,7 @@
     {{!-- Skills & Abilities Tab --}}
     <div class="tab skills {{tabs.skills.cssClass}}" data-group="{{tabs.skills.group}}" data-tab="{{tabs.skills.id}}">
       <div class="flexrow">
-        <ol class="items-list">
+        <ol class="items-list {{#if sheetSettings.isNewUI}}skills-list{{/if}}">
           <li class="item flexrow item-header">
             <div class="item-name">{{localize 'CYPHERSYSTEM.Skills'}}</div>
             <div class="item-quantity">{{localize 'CYPHERSYSTEM.Rating'}}</div>
@@ -105,9 +105,10 @@
       </div>
 
       <div class="flexrow">
-        <ol class="items-list">
+        <ol class="items-list {{#if sheetSettings.isNewUI}}abilities-list{{/if}}">
           <li class="item flexrow item-header">
             <div class="item-name">{{localize 'CYPHERSYSTEM.Abilities'}}</div>
+            {{#if sheetSettings.isNewUI}}<div class="ability-cost">{{localize 'CYPHERSYSTEM.Cost'}}</div>{{/if}}
             <div class="item-controls flexrow">
               <a class="item-control {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.CreateItem'}}" data-type="ability" data-action="itemCreate">
                 <i class="fa-item fas fa-plus"></i>

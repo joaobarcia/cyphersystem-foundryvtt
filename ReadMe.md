@@ -77,7 +77,8 @@ If the Cypher System for Foundry VTT makes your games more accessible and fun, I
 
 - Cypher System game terms and rules are licensed under the Cypher System Open License.
 - The content of the new Cypher (2026) in `content/source/` and `packs/new-cypher-*` is licensed under the Cypher Open License. See `content/LICENSE.md`.
-- Images present under the `icons/` directory are distributed under the CC BY 3.0 license.
+- Images present under the `icons/` directory are distributed under the CC BY 3.0 license, except for the “Compatible with Cypher” logos (`icons/background/compatible-cypher-*`), which belong to Monte Cook Games, LLC.
+- The font Exo 2 in `assets/fonts/` is licensed under the SIL Open Font License. See `assets/fonts/Exo2-OFL.txt`.
 - The software component of this system is distributed under the MIT license.
 
 ## Cypher System Open License
@@ -85,6 +86,14 @@ If the Cypher System for Foundry VTT makes your games more accessible and fun, I
 This product is an independent production and is not affiliated with Monte Cook Games, LLC. It is published under the Cypher System Open License, found at [http://csol.montecookgames.com](http://csol.montecookgames.com).
 
 CYPHER SYSTEM and its logo are trademarks of Monte Cook Games, LLC in the U.S.A. and other countries. All Monte Cook Games characters and character names, and the distinctive likenesses thereof, are trademarks of Monte Cook Games, LLC. 
+
+## Cypher Open License
+
+The parts for the new Cypher (2026) are compatible with Cypher.
+
+This product is an independent production and is not affiliated with Monte Cook Games, LLC. It is published under the Cypher Open License, found at [https://col.montecookgames.com](https://col.montecookgames.com).
+
+CYPHER and its logo are trademarks of Monte Cook Games, LLC in the U.S.A. and other countries. All Monte Cook Games characters and character names, and the distinctive likenesses thereof, are trademarks of Monte Cook Games, LLC.
 
 ## Credits
 

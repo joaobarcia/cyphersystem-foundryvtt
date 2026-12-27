@@ -6,6 +6,7 @@
 import { getBackgroundIcon, getBackgroundIconOpacity, getBackgroundIconPath, getBackgroundImage, getBackgroundImageOverlayOpacity, getBackgroundImagePath } from "../forms/sheet-customization.js";
 import { byNameAscending } from "../utilities/sorting.js";
 import { isNewCypher } from "../utilities/rules-edition.js";
+import { isNewUI } from "../utilities/ui-style.js";
 import { archiveItems } from "../utilities/tagging-engine/tagging-engine-computation.js";
 
 export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicationMixin(foundry.applications.sheets.ItemSheetV2) {
@@ -195,7 +196,7 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
         title = game.i18n.localize("CYPHERSYSTEM.ManifestFantasticCypher");
       }
 
-      title += "\n" + game.i18n.localize("CYPHERSYSTEM.FantasticCypherHint");
+      if (isNewUI()) title += "\n" + game.i18n.localize("CYPHERSYSTEM.FantasticCypherHint");
 
       if (this.item.system.basic.type[0] == 0) {
         // No type

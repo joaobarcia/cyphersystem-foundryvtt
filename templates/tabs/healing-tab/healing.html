@@ -1,0 +1,43 @@
+{{!-- Recovery --}}
+<div class="pc-actions stat-block">
+  <b title="{{localize 'CYPHERSYSTEM.RecoveryHelp'}}">{{localize 'CYPHERSYSTEM.Recovery'}}</b>
+  <a class="hover-button {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ResetRecovery'}}" data-action="resetRecoveryRolls"><i class="fas fa-sync-alt"></i></a>
+  <a class="pc-action {{disabled sheetSettings.isObserver}}" data-action="recoveryRoll">
+    <span class="pc-action-icon"><i class="fas fa-heart"></i><i class="cypher-die"></i></span>
+    {{localize 'CYPHERSYSTEM.RecoveryRoll'}} <span>({{recoveryFormula}})</span>
+  </a>
+</div>
+<div class="pc-recoveries">
+  {{#each recoveries as |recovery|}}
+    <label class="pc-recovery" for="{{@root.actor.id}}-{{recovery.next}}">
+      <div>
+        {{#each recovery.boxes as |box|}}
+          <input type="checkbox" id="{{@root.actor.id}}-{{box.name}}" name="system.combat.recoveries.{{box.name}}" {{checked box.used}} />
+        {{/each}}
+        {{localize recovery.label}}
+      </div>
+      <small>{{localize recovery.hint}}</small>
+    </label>
+  {{/each}}
+</div>
+
+{{!-- Treatment --}}
+<div class="pc-actions">
+  <b title="{{localize 'CYPHERSYSTEM.TreatmentHelp'}}">{{localize 'CYPHERSYSTEM.Treatment'}}</b>
+  <a class="pc-action {{disabled sheetSettings.isObserver}}" title="{{treatment.hint}}" data-action="treatment">
+    <span class="pc-action-icon"><i class="fas fa-kit-medical"></i><i class="cypher-die"></i></span>
+    {{localize 'CYPHERSYSTEM.TreatWound'}}
+    {{#if treatment.steps}}<span>({{treatment.steps}})</span>{{/if}}
+  </a>
+</div>
+
+{{!-- Rally --}}
+<div class="pc-actions">
+  <b title="{{localize 'CYPHERSYSTEM.RallyHelp'}}">{{localize 'CYPHERSYSTEM.RallyTitle'}}</b>
+  {{#each rallies as |rally|}}
+    <a class="pc-action {{disabled @root.sheetSettings.isObserver}}" title="{{rally.hint}}" data-action="rally" data-severity="{{rally.severity}}">
+      <span class="pc-action-icon"><i class="fas fa-hand-fist"></i></span>
+      {{localize rally.label}} <span>({{rally.cost}})</span>
+    </a>
+  {{/each}}
+</div>

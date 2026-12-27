@@ -2,7 +2,8 @@
 * Extend the basic ActorSheet with some very simple modifications
 * @extends {ActorSheet}
 */
-import { CypherActorSheet } from "./actor-sheet.js";
+import { CypherActorSheet, isClassicAlt } from "./actor-sheet.js";
+import { isNewUI } from "../utilities/ui-style.js";
 
 import {
   recoveryRollMacro,
@@ -11,7 +12,7 @@ import {
 import { isExclusiveTagActive } from "../utilities/actor-utilities.js";
 import { rollEngineMain } from "../utilities/roll-engine/roll-engine-main.js";
 import { disableMultiRoll } from "../forms/roll-engine-dialog-sheet.js";
-import { recoveryFormula, usualSteps } from "../utilities/rules-edition.js";
+import { RALLY_COSTS, recoveryFormula, usualSteps } from "../utilities/rules-edition.js";
 import { applyWound, clearWounds, getWounds } from "../utilities/wound-utilities.js";
 import { defenseRoll, initiativeRoll, poolDamageDialog, rally, takeWound, treatmentDialog } from "../utilities/new-cypher-actions.js";
 
@@ -19,6 +20,20 @@ import { defenseRoll, initiativeRoll, poolDamageDialog, rally, takeWound, treatm
 function signed(steps) {
   if (steps == 0) return "–";
   return (steps > 0) ? `+${steps}` : `−${-steps}`;
+}
+
+// What usually eases or hinders a roll, as a number and as a tooltip
+function rollSteps(actor, use, pool, teen) {
+  const steps = usualSteps(actor, use, teen);
+  return {steps: steps ? signed(steps) : "", hint: rollHint(pool, steps)};
+}
+
+// For example "Roll Might eased by 2 steps"
+function rollHint(pool, steps) {
+  let key = "CYPHERSYSTEM.RollPool";
+  if (steps) key += (steps > 0) ? "Eased" : "Hindered";
+  if (Math.abs(steps) > 1) key += "Steps";
+  return game.i18n.format(key, {pool: game.i18n.localize(`CYPHERSYSTEM.${pool}`), amount: Math.abs(steps)});
 }
 
 export class CypherActorSheetPC extends CypherActorSheet {
@@ -69,8 +84,9 @@ export class CypherActorSheetPC extends CypherActorSheet {
       tabs: [
         { id: 'skills', cssClass: "item", label: "CYPHERSYSTEM.SkillsAndAbilities" }, // not limited
         { id: 'combat', cssClass: "item", label: "CYPHERSYSTEM.Combat" }, // not limited
+        { id: 'healing', cssClass: "item", label: "CYPHERSYSTEM.Healing" }, // not limited
         { id: 'items', cssClass: "item", label: "CYPHERSYSTEM.Equipment" }, // not limited
-        { id: 'advancement', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.Advancement", icon: "fa-item fa-solid fa-arrow-trend-up" }, // not limited
+        { id: 'advancement', cssClass: "item", label: "CYPHERSYSTEM.Advancement" }, // not limited
         { id: 'notes', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.Notes", icon: "fa-item fa-regular fa-file-pen" },
         { id: 'description', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.Description", icon: "fa-item fa-regular fa-file-circle-info" },
         { id: 'tags', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.Tags", icon: "fa-item fa-solid fa-hashtag" }, // might change to Recursions
@@ -82,8 +98,9 @@ export class CypherActorSheetPC extends CypherActorSheet {
       tabs: [
         { id: 'skills', cssClass: "item", label: "CYPHERSYSTEM.SkillsAndAbilities" }, // not limited
         { id: 'combat', cssClass: "item", label: "CYPHERSYSTEM.Combat" }, // not limited
+        { id: 'healing', cssClass: "item", label: "CYPHERSYSTEM.Healing" }, // not limited
         { id: 'items', cssClass: "item", label: "CYPHERSYSTEM.Equipment" }, // not limited
-        { id: 'advancement', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.Advancement", icon: "fa-item fa-solid fa-arrow-trend-up" }, // not limited
+        { id: 'advancement', cssClass: "item", label: "CYPHERSYSTEM.Advancement" }, // not limited
         { id: 'notes', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.Notes", icon: "fa-item fa-regular fa-file-pen" },
         { id: 'gm-notes', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.GMNotes", icon: "fa-item fa-regular fa-file-shield" },
         { id: 'description', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.Description", icon: "fa-item fa-regular fa-file-circle-info" },
@@ -98,6 +115,19 @@ export class CypherActorSheetPC extends CypherActorSheet {
       ],
       initial: "description"
     }
+  }
+
+  /**
+  * In the Classic UI, abilities have their own tab, and there are none for healing and advancements
+  */
+  _getTabsConfig(group) {
+    const config = super._getTabsConfig(group);
+    if (isNewUI() || group == "limited") return config;
+
+    const tabs = config.tabs.filter((tab) => !["healing", "advancement"].includes(tab.id));
+    tabs[0] = { ...tabs[0], label: "CYPHERSYSTEM.Skills" };
+    tabs.splice(2, 0, { id: 'abilities', cssClass: "item", label: "CYPHERSYSTEM.Abilities" });
+    return { ...config, tabs: tabs };
   }
 
   /**
@@ -235,6 +265,10 @@ export class CypherActorSheetPC extends CypherActorSheet {
 
     // Header
     const teen = (this.actor.system.basic.unmaskedForm == "Teen");
+    const basic = this.actor.system.basic;
+    const sentenceParts = [basic.descriptor, basic.species, basic.type, basic.focus, basic.additionalSentence];
+    context.longName = (teen ? this.actor.system.teen.basic.name : this.actor.name).length > 30;
+    context.longSentence = !teen && sentenceParts.join(" ").length > 60;
     context.pools = this.#pools(context, teen);
     context.wounds = getWounds(this.actor, teen);
     const sentence = this.actor.system.settings.general.additionalSentence;
@@ -243,12 +277,18 @@ export class CypherActorSheetPC extends CypherActorSheet {
 
     // Combat and advancement
     context.defenses = [
-      {use: "block", action: "defenseRoll", label: "CYPHERSYSTEM.Block", hint: "CYPHERSYSTEM.BlockHint", icon: "fas fa-shield"},
-      {use: "dodge", action: "defenseRoll", label: "CYPHERSYSTEM.Dodge", hint: "CYPHERSYSTEM.DodgeHint", icon: "fas fa-person-running"},
-      {use: "initiative", action: "initiativeRoll", label: "CYPHERSYSTEM.Initiative", hint: "CYPHERSYSTEM.InitiativeHint", icon: "fas fa-swords"}
+      {use: "block", action: "defenseRoll", label: "CYPHERSYSTEM.Block", pool: "Might", icon: "fas fa-shield"},
+      {use: "dodge", action: "defenseRoll", label: "CYPHERSYSTEM.Dodge", pool: "Speed", icon: "fas fa-person-running"},
+      {use: "initiative", action: "initiativeRoll", label: "CYPHERSYSTEM.Initiative", pool: "Speed", icon: "fas fa-swords"}
     ];
-    for (const defense of context.defenses) defense.steps = signed(usualSteps(this.actor, defense.use, teen));
-    context.treatmentSteps = signed(usualSteps(this.actor, "treatment", teen));
+    for (const defense of context.defenses) Object.assign(defense, rollSteps(this.actor, defense.use, defense.pool, teen));
+    context.treatment = rollSteps(this.actor, "treatment", "Intellect", teen);
+    context.rallies = ["minor", "moderate"].map((severity) => ({
+      severity: severity,
+      label: "CYPHERSYSTEM.Wound" + severity.capitalize(),
+      cost: RALLY_COSTS[severity],
+      hint: game.i18n.format(`CYPHERSYSTEM.RallyHint.${severity}`, {cost: RALLY_COSTS[severity]})
+    }));
     context.recoveryFormula = recoveryFormula(this.actor);
     context.recoveries = this.#recoveries();
     context.advancements = this.#advancements(context.sheetSettings.c2Damage);
@@ -306,7 +346,9 @@ export class CypherActorSheetPC extends CypherActorSheet {
       {label: "CYPHERSYSTEM.RecoveryMinutes", hint: "CYPHERSYSTEM.RecoveryMinutesHint", boxes: boxes("tenMinutes", settings.numberTenMinuteRecoveries)},
       {label: "CYPHERSYSTEM.RecoveryHour", hint: "CYPHERSYSTEM.RecoveryHourHint", boxes: boxes("oneHour", 1)},
       {label: "CYPHERSYSTEM.RecoveryHours", hint: "CYPHERSYSTEM.RecoveryHoursHint", boxes: boxes("tenHours", 1)}
-    ].filter((recovery) => recovery.boxes.length > 0);
+    ].filter((recovery) => recovery.boxes.length > 0)
+      // A click on the text changes the first unused box
+      .map((recovery) => ({...recovery, next: (recovery.boxes.find((box) => !box.used) ?? recovery.boxes.at(-1)).name}));
   }
 
   #advancements(newCypher) {
@@ -324,20 +366,36 @@ export class CypherActorSheetPC extends CypherActorSheet {
   * Additional event listeners for PC sheets
   */
 
+  async _onRender(context, options) {
+    await super._onRender(context, options);
+    const name = this.element.querySelector(".pc-name textarea");
+    if (!name) return;
+
+    // Long names have several lines, but the name itself doesn't
+    name.addEventListener("keydown", (event) => {
+      if (event.key != "Enter") return;
+      event.preventDefault();
+      name.blur();
+    });
+    name.addEventListener("input", () => {
+      if (name.value.includes("\n")) name.value = name.value.replace(/\s*\n\s*/g, " ");
+    });
+  }
+
   /**
   * Combat tab functions
   */
   // Add to stress points
   static async #onIncStress(event, target) {
     if (!this.isEditable) return;
-    let newValue = this.actor.system.combat.stress.quantity + 1;
+    let newValue = this.actor.system.combat.stress.quantity + (isClassicAlt() ? 3 : 1);
     this.actor.update({ "system.combat.stress.quantity": newValue });
   };
 
   // Subtract from stress points
   static async #onDecStress(event, target) {
     if (!this.isEditable) return;
-    let newValue = Math.max(this.actor.system.combat.stress.quantity - 1, 0);
+    let newValue = Math.max(this.actor.system.combat.stress.quantity - (isClassicAlt() ? 3 : 1), 0);
     this.actor.update({ "system.combat.stress.quantity": newValue });
   };
 
@@ -505,14 +563,14 @@ export class CypherActorSheetPC extends CypherActorSheet {
   // Increase XP
   static async #onIncreaseXp(event, target) {
     if (!this.isEditable) return;
-    let newValue = this.actor.system.basic.xp + 1;
+    let newValue = this.actor.system.basic.xp + (isClassicAlt() ? 10 : 1);
     this.actor.update({ "system.basic.xp": newValue });
   };
 
   // Decrease XP
   static async #onDecreaseXp(event, target) {
     if (!this.isEditable) return;
-    let newValue = this.actor.system.basic.xp - 1;
+    let newValue = this.actor.system.basic.xp - (isClassicAlt() ? 10 : 1);
     this.actor.update({ "system.basic.xp": newValue });
   };
 

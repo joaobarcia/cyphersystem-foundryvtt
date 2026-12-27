@@ -30,7 +30,7 @@ def test(t):
         item.locator("input[name=name]").press("Tab")
         t.wait(600)
         equal(basic(), [2, "eased", 1])
-        assert "First action" in sheet.inner_text(), "no First action label"
+        assert "first action" in sheet.inner_text(), "no First action label"
     t.check("new light weapon has standard values", new_weapon)
 
     def heavy_weapon():
@@ -42,7 +42,7 @@ def test(t):
         t.shot(item, "character-heavy-weapon")
         t.js("game.actors.getName('Tess').items.getName('Axe').sheet.close({animate: false})")
         row = sheet.locator("li.item", has_text="Axe").inner_text()
-        assert "Last action" in row and "hindered" in row, row
+        assert "last action" in row and "hindered" in row, row
     t.check("changing the type updates the weapon", heavy_weapon)
 
     def attack(steps):
@@ -65,7 +65,7 @@ def test(t):
 
     def ability():
         t.open_tab(sheet, "skills")
-        assert "Last action" in sheet.locator("li.item", has_text="Slow Spell").inner_text(), "no label"
+        assert "last action" in sheet.locator("li.item", has_text="Slow Spell").inner_text(), "no label"
         t.js("game.actors.getName('Tess').items.getName('Slow Spell').sheet.render(true)")
         item = page.locator(".application.item-sheet").last
         t.wait()
@@ -73,11 +73,11 @@ def test(t):
         item.locator("select[name='system.settings.general.action']").select_option("first")
         t.wait(600)
         t.js("game.actors.getName('Tess').items.getName('Slow Spell').sheet.close({animate: false})")
-        assert "First action" in sheet.locator("li.item", has_text="Slow Spell").inner_text(), "label not updated"
+        assert "first action" in sheet.locator("li.item", has_text="Slow Spell").inner_text(), "label not updated"
     t.check("ability as Last or First action", ability)
 
     def fields():
-        t.open_tab(sheet, "items")
+        t.open_tab(sheet, "advancement")
         points = sheet.locator("input[name='system.equipment.resourcePoints']")
         points.fill("3")
         points.press("Tab")
@@ -87,6 +87,7 @@ def test(t):
         species.press("Tab")
         t.wait(500)
         equal((tess("equipment.resourcePoints"), tess("basic.species")), (3, "Dwarf"))
+        t.open_tab(sheet, "items")
         t.shot(sheet, "character-equipment-tab")
     t.check("resource points and species", fields)
 
@@ -113,7 +114,7 @@ def test(t):
             return [actor.system.pools.might.max, ...actor.items.map(i => [i.system.basic.damage, i.system.basic.steps, i.system.totalModified])];
         })()"""), [10, [0, 0, ""], [0, 0, ""]])
         text = t.open_sheet("Classic", "combat").inner_text()
-        assert "Last action" not in text and "hindered" not in text, "new rules shown"
+        assert "last action" not in text and "hindered" not in text, "new rules shown"
     t.check("classic characters are unchanged", classic)
 
 

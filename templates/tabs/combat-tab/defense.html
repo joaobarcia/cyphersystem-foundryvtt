@@ -1,12 +1,10 @@
-<ol class="items-list">
-  <li class="item flexrow item-header">
-    <div class="item-name">{{localize 'CYPHERSYSTEM.Defense'}}</div>
-  </li>
+<div class="pc-actions">
+  <b>{{localize 'CYPHERSYSTEM.Defense'}}</b>
   {{#each defenses as |defense|}}
-    <li class="item flexrow non-draggable {{disabled @root.sheetSettings.isObserver}}" data-action="{{defense.action}}" data-defense="{{defense.use}}">
-      <div class="item-name pc-roll"><i class="item-icon {{defense.icon}}"></i><span title="{{localize defense.hint}}">{{localize defense.label}}</span></div>
-      <div class="item-quantity" title="{{localize 'CYPHERSYSTEM.DefenseStepsHint'}}">{{defense.steps}}</div>
-      <div class="item-controls"></div>
-    </li>
+    <a class="pc-action {{disabled @root.sheetSettings.isObserver}}" title="{{defense.hint}}" data-action="{{defense.action}}" data-defense="{{defense.use}}">
+      <span class="pc-action-icon"><i class="{{defense.icon}}"></i><i class="cypher-die"></i></span>
+      {{localize defense.label}}
+      {{#if defense.steps}}<span>({{defense.steps}})</span>{{/if}}
+    </a>
   {{/each}}
-</ol>
+</div>

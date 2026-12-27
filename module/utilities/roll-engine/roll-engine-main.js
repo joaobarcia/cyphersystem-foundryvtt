@@ -1,6 +1,7 @@
 import {updateRollDifficultyForm} from "../../forms/roll-difficulty-sheet.js";
 import {rollEngineComputation} from "./roll-engine-computation.js";
 import {rollEngineForm} from "./roll-engine-form.js";
+import {isNewUI} from "../ui-style.js";
 
 export async function rollEngineMain(data) {
   data = Object.assign(
@@ -30,6 +31,7 @@ export async function rollEngineMain(data) {
       damagePerLOE: 3,
       freeEffort: 0,
       difficultyModifier: 0,
+      itemModifiers: [],
       easedOrHindered: "eased",
       bonus: 0,
       poolPointCost: 0
@@ -47,6 +49,9 @@ export async function rollEngineMain(data) {
   // Check for PC actor
   if (!actor || actor.type != "pc")
     return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.MacroOnlyAppliesToPC"));
+
+  // In the Classic UI, the Alt key also works on the sheets
+  if (!isNewUI()) data.ignoreAlt = false;
 
   // Skip dialog?
   if (!data.ignoreAlt && game.keyboard.isModifierActive("Alt")) data.skipDialog = !data.skipDialog;

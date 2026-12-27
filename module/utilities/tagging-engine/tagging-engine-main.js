@@ -1,3 +1,4 @@
+import {isNewUI} from "../ui-style.js";
 import {applyRecursion, changeTagStats, archiveItems} from "./tagging-engine-computation.js";
 
 export async function taggingEngineMain(actor, taggingData) {
@@ -16,7 +17,7 @@ export async function taggingEngineMain(actor, taggingData) {
       itemActive: false
     },
   }, taggingData);
-  taggingData.alt = !taggingData.ignoreAlt && game.keyboard.isModifierActive("Alt");
+  taggingData.alt = !(taggingData.ignoreAlt && isNewUI()) && game.keyboard.isModifierActive("Alt");
 
   // Check for PC
   if (!actor || actor.type != "pc") return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.MacroOnlyAppliesToPC"));

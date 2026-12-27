@@ -82,8 +82,8 @@ class Tester:
         self.page.wait_for_timeout(milliseconds)
 
     def open_sheet(self, name, tab=None):
-        self.js("name => game.actors.getName(name).sheet.render(true)", name)
-        sheet = self.page.locator(".application.actor", has=self.page.locator(f"input[value='{name}']")).last
+        sheet_id = self.js("name => game.actors.getName(name).sheet.render(true).then(sheet => sheet.id)", name)
+        sheet = self.page.locator(f"[id='{sheet_id}']")
         sheet.wait_for()
         self.wait()
         if tab:

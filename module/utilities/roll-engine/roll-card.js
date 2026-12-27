@@ -15,7 +15,7 @@ export async function rollCard(actor, data, success, initiative) {
     description: item ? await enrichDescription(item) : "",
     details: details(data),
     extraButtons: extraButtons(actor, data, success),
-    icon: icon(data),
+    icon: actionIcon(data),
     image: item?.img,
     notes: notes(actor, data),
     numbers: numbers(data, success, initiative),
@@ -24,7 +24,7 @@ export async function rollCard(actor, data, success, initiative) {
     showDescription: game.settings.get("cyphersystem", "alwaysShowDescriptionOnRoll"),
     showDetails: game.settings.get("cyphersystem", "showRollDetails"),
     skipRoll: data.skipRoll,
-    title: data.title || game.i18n.localize("CYPHERSYSTEM.StatRoll"),
+    title: rollTitle(data),
     user: game.user.id
   };
   return foundry.applications.handlebars.renderTemplate("systems/cyphersystem/templates/chat/roll.html", context);
@@ -35,8 +35,15 @@ async function enrichDescription(item) {
   return await foundry.applications.ux.TextEditor.implementation.enrichHTML(item.system.description, options);
 }
 
+// Rolls without a name are named after their Pool
+export function rollTitle(data) {
+  if (data.title) return data.title;
+  const hasPool = ["Might", "Speed", "Intellect"].includes(data.pool);
+  return game.i18n.localize(hasPool ? `CYPHERSYSTEM.${data.pool}` : "CYPHERSYSTEM.StatRoll");
+}
+
 // The icon of the button on the character sheet
-function icon(data) {
+export function actionIcon(data) {
   if (data.initiativeRoll) return "fas fa-swords";
   if (data.treatment) return "fas fa-kit-medical";
   if (data.defense == "block") return "fas fa-shield";
@@ -143,6 +150,7 @@ export function rollModifiers(data) {
     [skillName(data.skillLevel), data.skillLevel],
     ["CYPHERSYSTEM.Assets", data.assets],
     ["CYPHERSYSTEM.Effort", data.effortToEase],
+    ...(data.itemModifiers ?? []).map(({label, steps}) => [label, steps]),
     ["CYPHERSYSTEM.DifficultyModifier", situation],
     ["CYPHERSYSTEM.Wounds", -data.woundHindered],
     ["CYPHERSYSTEM.Armor", -data.armorHindered],

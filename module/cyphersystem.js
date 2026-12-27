@@ -732,6 +732,7 @@ Hooks.on("renderChatMessageHTML", function (message, html) {
 
     // Create dialog
     let d = new foundry.applications.api.DialogV2({
+      classes: ["cypher-dialog"],
       window: { title: game.i18n.localize("CYPHERSYSTEM.GiveAdditionalXP") },
       content: content,
       buttons: [

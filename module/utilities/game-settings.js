@@ -1,5 +1,5 @@
 import {SheetCustomization} from "../forms/sheet-customization.js";
-import {isNewCypher} from "./rules-edition.js";
+import {applyUIStyle, isNewUI} from "./ui-style.js";
 
 export async function registerGameSettings() {
   // Rules edition (first, because it affects everything else)
@@ -16,6 +16,9 @@ export async function registerGameSettings() {
     config: true,
     requiresReload: true,
   });
+
+  // The interface depends on the rules edition
+  applyUIStyle();
 
   game.settings.register("cyphersystem", "treatmentTime", {
     name: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTime"),
@@ -85,7 +88,7 @@ export async function registerGameSettings() {
     hint: game.i18n.localize("CYPHERSYSTEM.SettingShowButtonsOnHoverHint"),
     scope: "world",
     type: Boolean,
-    default: isNewCypher(),
+    default: isNewUI(),
     config: true
   });
 
@@ -94,7 +97,7 @@ export async function registerGameSettings() {
     hint: game.i18n.localize("CYPHERSYSTEM.SettingMacroAllInOneHint"),
     scope: "world",
     type: Boolean,
-    default: true,
+    default: isNewUI(),
     config: true
   });
 

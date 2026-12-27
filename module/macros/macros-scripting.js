@@ -1,4 +1,5 @@
 import {messageCard} from "../utilities/chat-cards.js";
+import {classicAdditionalPoolCost, classicMacro} from "../utilities/classic-chat.js";
 
 export async function useAmmo(ammoUuid, quantity, rollData) {
   if (rollData.reroll) return;
@@ -29,6 +30,7 @@ export async function useAmmo(ammoUuid, quantity, rollData) {
   // Send chat message
   ChatMessage.create({
     content: await messageCard({
+      classic: classicMacro(macro.name, game.i18n.format("CYPHERSYSTEM.AmmoLeft", {name: ammo.name, quantity: ammoQuantity})),
       title: macro.name,
       numbers: [{label: game.i18n.format("CYPHERSYSTEM.ItemLeft", {name: ammo.name}), value: ammoQuantity, class: "main"}]
     }),
@@ -70,6 +72,7 @@ export async function payCostWithAdditionalPool(cost, useEdge, rollData) {
 
   ChatMessage.create({
     content: await messageCard({
+      classic: classicMacro(macro.name, classicAdditionalPoolCost(totalCost, baseCost, (useEdge) ? fourthPool.edge : undefined, fourthPoolLabel)),
       title: macro.name,
       numbers: [{label: game.i18n.format(label, {pool: fourthPoolLabel}), value: totalCost, class: "main"}],
       details: details
@@ -107,6 +110,7 @@ export async function payXP(quantity, rollData) {
   // Send chat message
   ChatMessage.create({
     content: await messageCard({
+      classic: classicMacro(macro.name, game.i18n.format("CYPHERSYSTEM.XPLeft", {quantity: xp})),
       title: macro.name,
       numbers: [{label: game.i18n.format("CYPHERSYSTEM.ItemLeft", {name: game.i18n.localize("CYPHERSYSTEM.XP")}), value: xp, class: "main"}]
     }),

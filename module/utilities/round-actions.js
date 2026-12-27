@@ -113,7 +113,7 @@ function actionButton(combat, combatant, action) {
   button.classList.toggle("active", active);
   button.dataset.roundAction = action;
   button.dataset.tooltip = "";
-  button.ariaLabel = game.i18n.localize(`CYPHERSYSTEM.${action.capitalize()}Action`);
+  button.ariaLabel = game.i18n.localize(`CYPHERSYSTEM.${action.capitalize()}Action`).capitalize();
   button.disabled = !possible;
   button.addEventListener("dblclick", event => event.stopPropagation());
   button.addEventListener("click", event => {

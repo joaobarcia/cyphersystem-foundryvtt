@@ -4,6 +4,13 @@ body {
   --input-height: 26px;
 }
 
+@font-face {
+  font-family: "Exo 2";
+  src: url(../assets/fonts/Exo2.woff2) format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
 :root {
   --cypher-font: "Signika", sans-serif;
   --cypher-background: url(../ui/parchment.jpg) repeat;
@@ -11,7 +18,31 @@ body {
   --input-background-color: rgba(0, 0, 0, 0.1);
 }
 
+/* The body has the class cypher-classic-ui or cypher-new-ui, depending on the rules edition */
+.cypher-new-ui {
+  --cypher-font: "Exo 2", "Signika", sans-serif;
+}
+
 /* Global */
+
+:where(.cypher-new-ui) {
+  /* Foundry's own variables are changed too, because buttons, inputs, and editors use them */
+
+  .cyphersystem.application,
+  .cypher-dialog,
+  .roll-card {
+    --font-h1: var(--cypher-font);
+    --font-h2: var(--cypher-font);
+    --font-h3: var(--cypher-font);
+    --font-h4: var(--cypher-font);
+    --font-h5: var(--cypher-font);
+    --font-h6: var(--cypher-font);
+    --font-sans: var(--cypher-font);
+    --font-body: var(--cypher-font);
+    --font-primary: var(--cypher-font);
+    font-family: var(--cypher-font);
+  }
+}
 
 #logo {
   margin: 12px 0 0 12px;
@@ -143,7 +174,7 @@ ol.chat-log .note-roll-dialog {
   height: 26px;
   margin-bottom: 2px;
   margin-top: 2px;
-  font-family: "Signika", sans-serif;
+  font-family: var(--cypher-font);
   font-size: 14px;
   text-align-last: center;
   padding: 1px 3px;
@@ -154,7 +185,7 @@ ol.chat-log .note-roll-dialog {
   height: 26px;
   margin-bottom: 2px;
   margin-top: 2px;
-  font-family: "Signika", sans-serif;
+  font-family: var(--cypher-font);
   font-size: 14px;
   padding: 1px 3px;
   width: 100%;
@@ -430,166 +461,183 @@ select.bar-attribute {
   padding-bottom: 2px;
 }
 
-/* Chat message of a roll */
+:where(.cypher-new-ui) {
+  /* Chat message of a roll */
 
-/* The card already shows the die */
-.chat-message:has(.roll-card) .dice-roll {
-  display: none;
-}
+  /* The card already shows the die */
 
-.roll-card {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  width: 100%;
-  padding: 10px 2px 12px;
-  color: var(--color-text-dark-primary);
-  font-size: 14px;
-  line-height: 1.3;
-  text-align: center;
-}
+  .chat-message:has(.roll-card) .dice-roll {
+    display: none;
+  }
 
-.roll-card-title {
-  position: relative;
-  padding: 0 24px;
-  font-size: 18px;
-  font-weight: bold;
-}
+  .roll-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    padding: 10px 2px 12px;
+    color: var(--color-text-dark-primary);
+    font-size: 14px;
+    line-height: 1.3;
+    text-align: center;
+  }
 
-.roll-card-title > i {
-  margin-right: 4px;
-  color: #555;
-}
+  /* The icon of everything that rolls, in the color of the text */
+  .cypher-die {
+    display: inline-block;
+    width: 1.25em;
+    height: 1.25em;
+    background: currentColor;
+    mask: url("../../../icons/svg/d20-black.svg") center / contain no-repeat;
+    vertical-align: -0.25em;
+  }
 
-.roll-card-title > img {
-  display: inline-block;
-  width: 28px;
-  height: 28px;
-  margin-right: 6px;
-  border: none;
-  border-radius: 3px;
-  background: #555;
-  object-fit: contain;
-  vertical-align: middle;
-}
+  .roll-card-title {
+    position: relative;
+    padding: 0 24px;
+    font-size: 18px;
+    font-weight: bold;
+  }
 
-.roll-card-title .chat-card-buttons {
-  display: flex;
-  position: absolute;
-  top: 2px;
-  right: 0;
-  flex-direction: column;
-  gap: 8px;
-  color: #555;
-  font-size: 15px;
-}
+  .roll-card-title > i {
+    margin-right: 4px;
+    color: #555;
+  }
 
-.roll-card > .chat-card-buttons:not(.chat-hidden) {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-}
+  .roll-card-title > img {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    margin-right: 6px;
+    border: none;
+    border-radius: 3px;
+    background: #555;
+    object-fit: contain;
+    vertical-align: middle;
+  }
 
-.roll-card > .chat-card-buttons a {
-  display: inline-block;
-  padding: 6px 10px;
-  border: 1px solid #888;
-  border-radius: 6px;
-}
+  .roll-card-title .chat-card-buttons {
+    display: flex;
+    position: absolute;
+    top: 2px;
+    right: 0;
+    flex-direction: column;
+    gap: 8px;
+    color: #555;
+    font-size: 15px;
+  }
 
-.roll-card > .chat-card-buttons a:hover {
-  background: rgb(0, 0, 0, 0.06);
-}
+  .roll-card > .chat-card-buttons:not(.chat-hidden) {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
 
-/* Softer than the colors of other messages */
-.chat-log .roll-card .intrusion {
-  color: #b3201b;
-}
+  .roll-card > .chat-card-buttons a {
+    display: inline-block;
+    padding: 6px 10px;
+    border: 1px solid #888;
+    border-radius: 6px;
+  }
 
-.chat-log .roll-card .effect1718 {
-  color: #2f55a4;
-}
+  .roll-card > .chat-card-buttons a:hover {
+    background: rgb(0, 0, 0, 0.06);
+  }
 
-.chat-log .roll-card .effect1920 {
-  color: #27702b;
-}
+  /* Softer than the colors of other messages */
 
-.roll-card .chat-card-item-description,
-.roll-card-text,
-.roll-card details {
-  text-align: left;
-}
+  .chat-log .roll-card .intrusion {
+    color: #b3201b;
+  }
 
-.roll-card-note {
-  color: #555;
-}
+  .chat-log .roll-card .effect1718 {
+    color: #2f55a4;
+  }
 
-.roll-card-numbers {
-  display: flex;
-  justify-content: space-evenly;
-  gap: 8px;
-  padding: 24px 0;
-  border-top: 1px solid #bbb;
-  border-bottom: 1px solid #bbb;
-}
+  .chat-log .roll-card .effect1920 {
+    color: #27702b;
+  }
 
-/* No line at the end of the message */
-.roll-card-numbers:last-child {
-  padding-bottom: 8px;
-  border-bottom: none;
-}
+  .roll-card .chat-card-item-description,
+  .roll-card-text,
+  .roll-card details {
+    text-align: left;
+  }
 
-.roll-card-numbers > div {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
+  .roll-card-note {
+    color: #555;
+  }
 
-/* Numbers of different sizes are centered on the same line */
-.roll-card-numbers b {
-  margin: auto 0;
-  font-size: 20px;
-  line-height: 1;
-}
+  .roll-card-numbers {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 8px;
+    padding: 24px 0;
+    border-top: 1px solid #bbb;
+    border-bottom: 1px solid #bbb;
+  }
 
-.roll-card-numbers .main b {
-  font-size: 56px;
-}
+  /* No line at the end of the message */
 
-.roll-card-numbers .damage b {
-  color: #9c1c1c;
-}
+  .roll-card-numbers:last-child {
+    padding-bottom: 8px;
+    border-bottom: none;
+  }
 
-/* Only the number has the color of a special result */
-.chat-log .roll-card .roll-card-numbers > div {
-  color: inherit;
-}
+  .roll-card-numbers > div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
 
-.chat-log .roll-card-numbers .intrusion b {
-  color: #b3201b;
-}
+  /* Numbers of different sizes are centered on the same line */
 
-.chat-log .roll-card-numbers .effect1718 b {
-  color: #2f55a4;
-}
+  .roll-card-numbers b {
+    margin: auto 0;
+    font-size: 20px;
+    line-height: 1;
+  }
 
-.chat-log .roll-card-numbers .effect1920 b {
-  color: #27702b;
-}
+  .roll-card-numbers .main b {
+    font-size: 56px;
+  }
 
-.roll-card-result {
-  font-weight: bold;
-}
+  .roll-card-numbers .damage b {
+    color: #9c1c1c;
+  }
 
-.roll-card summary {
-  color: #555;
-  cursor: pointer;
-}
+  /* Only the number has the color of a special result */
 
-.roll-card-detail {
-  display: flex;
-  justify-content: space-between;
-  padding-top: 4px;
+  .chat-log .roll-card .roll-card-numbers > div {
+    color: inherit;
+  }
+
+  .chat-log .roll-card-numbers .intrusion b {
+    color: #b3201b;
+  }
+
+  .chat-log .roll-card-numbers .effect1718 b {
+    color: #2f55a4;
+  }
+
+  .chat-log .roll-card-numbers .effect1920 b {
+    color: #27702b;
+  }
+
+  .roll-card-result {
+    font-weight: bold;
+  }
+
+  .roll-card summary {
+    color: #555;
+    cursor: pointer;
+  }
+
+  .roll-card-detail {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 4px;
+  }
 }
 
 .roll-result-box {
@@ -718,6 +766,21 @@ select.bar-attribute {
   filter: none;
 }
 
+:where(.cypher-classic-ui) {
+  .cyphersystem div.background-image-icon-roll-form {
+    position: absolute;
+    top: 80px;
+    left: 550px;
+    opacity: 25%;
+    z-index: 0;
+  }
+
+  .cyphersystem img.background-image-icon-roll-form {
+    border: none;
+    filter: drop-shadow(0px 0px 3px rgb(0, 0, 0, 0.5));
+  }
+}
+
 .cyphersystem div.background-image-gmi-range-form {
   position: absolute;
   top: 40px;
@@ -773,6 +836,14 @@ select.bar-attribute {
   border-bottom: 0;
   border-top: 1px solid #999;
   background-image: none;
+}
+
+:where(.cypher-classic-ui) {
+  .cyphersystem .hr-roll-engine {
+    border: none;
+    border-top: 1px solid #bbb;
+    background-image: none;
+  }
 }
 
 .cyphersystem .stat-pool {
@@ -1047,36 +1118,85 @@ select.bar-attribute {
   margin-bottom: auto;
 }
 
-.cyphersystem .items-list .item-controls {
-  -webkit-box-flex: 0 0 7.5em;
-  -ms-flex: 0 0 7.5em;
-  flex: 0 0 7.5em;
-  text-align: right;
-  line-height: 1.4;
-  column-gap: 2px;
-  justify-content: right;
+:where(.cypher-classic-ui) {
+  .cyphersystem .items-list .item-controls {
+    -webkit-box-flex: 0 0 6em;
+    -ms-flex: 0 0 6em;
+    flex: 0 0 6em;
+    text-align: right;
+    line-height: 1.4;
+    column-gap: 2px;
+    justify-content: right;
 
-  .item-control {
-    flex-grow: 0;
+    .item-control {
+      flex-grow: 0;
+    }
+  }
+
+  .cyphersystem li.item .item-controls.show-on-hover,
+  .cyphersystem li.item .item-favorite.show-on-hover,
+  .cyphersystem div.stat-block .stat-roll-button.show-on-hover,
+  .cyphersystem div.stat-block .stat-controls.show-on-hover {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 150ms ease, visibility 150ms ease;
+  }
+
+  .cyphersystem li.item:hover .item-controls.show-on-hover,
+  .cyphersystem li.item:focus-within .item-controls.show-on-hover,
+  .cyphersystem li.item:hover .item-favorite.show-on-hover,
+  .cyphersystem li.item:focus-within .item-favorite.show-on-hover,
+  .cyphersystem div.stat-block:hover .stat-roll-button.show-on-hover,
+  .cyphersystem div.stat-block:focus-within .stat-roll-button.show-on-hover,
+  .cyphersystem div.stat-block:hover .stat-controls.show-on-hover,
+  .cyphersystem div.stat-block:focus-within .stat-controls.show-on-hover {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
   }
 }
 
-/* Buttons that only appear with the mouse. Devices without a mouse always show them. */
-@media (hover: hover) {
-  .cyphersystem .show-on-hover:not(.item-controls),
-  .cyphersystem .item-controls.show-on-hover > :not(.starred),
-  .cyphersystem .buttons-on-hover .hover-button,
-  .cyphersystem .buttons-on-hover .item-controls > :not(.starred) {
-    opacity: 0;
-    transition: opacity 150ms ease;
+:where(.cypher-new-ui) {
+  .cyphersystem .items-list .item-controls {
+    -webkit-box-flex: 0 0 7.5em;
+    -ms-flex: 0 0 7.5em;
+    flex: 0 0 7.5em;
+    text-align: right;
+    line-height: 1.4;
+    column-gap: 0;
+    justify-content: right;
+
+    .item-control {
+      flex-grow: 0;
+    }
+
+    /* The space between the buttons is part of them, so that the row doesn't react in between */
+    > * {
+      margin: -5px 0;
+      padding: 5px 1px;
+    }
   }
 
-  .cyphersystem :is(li.item, .stat-block):is(:hover, :focus-within) .show-on-hover:not(.item-controls),
-  .cyphersystem li.item:is(:hover, :focus-within) .item-controls.show-on-hover > :not(.starred),
-  .cyphersystem .buttons-on-hover .stat-block:is(:hover, :focus-within) > .hover-button,
-  .cyphersystem .buttons-on-hover .stat-block:is(:hover, :focus-within) > :not(.stat-block) .hover-button,
-  .cyphersystem .buttons-on-hover li.item:is(:hover, :focus-within) .item-controls > :not(.starred) {
-    opacity: 1;
+  /* Buttons that only appear with the mouse. Devices without a mouse always show them.
+     The button to add an item is always visible. */
+
+  @media (hover: hover) {
+    .cyphersystem .show-on-hover:not(.item-controls),
+    .cyphersystem .item-controls.show-on-hover > :not(.starred, [data-action=itemCreate]),
+    .cyphersystem .buttons-on-hover .hover-button,
+    .cyphersystem .buttons-on-hover .item-controls > :not(.starred, [data-action=itemCreate]) {
+      opacity: 0;
+      transition: opacity 150ms ease;
+    }
+
+    .cyphersystem :is(li.item, .stat-block):is(:hover, :focus-within) .show-on-hover:not(.item-controls),
+    .cyphersystem li.item:is(:hover, :focus-within) .item-controls.show-on-hover > :not(.starred),
+    .cyphersystem .buttons-on-hover .stat-block:is(:hover, :focus-within) > .hover-button,
+    .cyphersystem .buttons-on-hover .stat-block:is(:hover, :focus-within) > :not(.stat-block) .hover-button,
+    .cyphersystem .buttons-on-hover li.item:is(:hover, :focus-within) .item-controls > :not(.starred) {
+      opacity: 1;
+    }
   }
 }
 
@@ -1089,6 +1209,23 @@ select.bar-attribute {
 .cyphersystem .fa-item.stat-roll,
 .cyphersystem .fa-item.aio-pay-pool-points {
   width: 14px;
+}
+
+:where(.cypher-classic-ui) {
+  .cyphersystem .item-favorite,
+  .cyphersystem .item-favorite.alt {
+    text-indent: 0px;
+    font-size: smaller;
+  }
+
+  .cyphersystem .item-favorite.alt {
+    visibility: hidden;
+  }
+
+  /* .cyphersystem .item:hover .item-favorite .fa-regular.fa-star {
+    visibility: visible;
+    opacity: 1;
+  } */
 }
 
 .cyphersystem .items-list .item-quantity {
@@ -1377,6 +1514,13 @@ select.bar-attribute {
   border-radius: 3px;
 }
 
+:where(.cypher-classic-ui) {
+  .description-image-chat {
+    float: right;
+    margin: 0 0 0 5px;
+  }
+}
+
 .cyphersystem .label-basic-info {
   flex: 0 0 45px;
   text-align: right;
@@ -1622,7 +1766,7 @@ select.settings-input {
   text-align: center;
   color: var(--color-text-light-highlight);
   font-size: 22px;
-  font-family: "Signika", sans-serif;
+  font-family: var(--cypher-font);
   /* backdrop-filter: blur(5px); */
 }
 
@@ -1644,262 +1788,334 @@ select.settings-input {
 
 /* Roll Engine */
 
-/* Lets the options scroll if the window is higher than the screen */
-.cyphersystem .background-image:has(> .roll-engine) {
-  flex: 1 1 auto;
-  min-height: 0;
+:where(.cypher-classic-ui) {
+  .cyphersystem .roll-engine-left-column {
+    border-right: 1px solid #bbb;
+    padding-right: 4px;
+  }
+
+  .cyphersystem .roll-engine-heading {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 5px;
+  }
+
+  .cyphersystem .roll-engine-label {
+    display: inline-block;
+    width: 170px;
+    text-align: right;
+    margin-right: 5px;
+  }
+
+  .cyphersystem .roll-engine-label-summary {
+    display: inline-block;
+    width: 95%;
+    text-align: left;
+    margin-bottom: 5px;
+  }
+
+  .cyphersystem .roll-engine-summary-bottom {
+    width: 361px;
+    text-align: center;
+  }
 }
 
-.cyphersystem .roll-engine {
-  min-height: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  padding: 8px 10px 12px;
-}
+:where(.cypher-new-ui) {
+  /* Lets the options scroll if the window is higher than the screen */
 
-.cyphersystem .roll-engine-title {
-  margin: 4px 0 18px;
-  border: none;
-  font-family: var(--cypher-font);
-  font-size: 24px;
-  font-weight: bold;
-}
+  .cyphersystem .background-image:has(> .roll-engine) {
+    flex: 1 1 auto;
+    min-height: 0;
+  }
 
-/* Characters with a lot of Effort need a wider window */
-.cyphersystem.application:has(.roll-engine) {
-  min-width: min-content;
-}
+  .cyphersystem .roll-engine {
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 8px 10px 12px;
+  }
 
-.cyphersystem .roll-engine-rows > span {
-  font-size: 17px;
-  font-weight: bold;
-  white-space: nowrap;
-}
+  .cyphersystem .roll-engine-title {
+    margin: 4px 0 18px;
+    border: none;
+    font-family: var(--cypher-font);
+    font-size: 24px;
+    font-weight: bold;
+  }
 
-/* The widest row sets the width of the buttons, so that all rows start at the same position */
-.cyphersystem .roll-engine-rows {
-  display: grid;
-  grid-template-columns: 1fr max-content;
-  align-items: center;
-  gap: 10px 12px;
-}
+  .cyphersystem .roll-engine-title > i {
+    margin-right: 6px;
+    color: #555;
+  }
 
-.cyphersystem .roll-engine-numbers {
-  display: flex;
-  gap: 4px;
-}
+  .cyphersystem .roll-engine-title > img {
+    display: inline-block;
+    width: 36px;
+    height: 36px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 3px;
+    background: #555;
+    object-fit: contain;
+    vertical-align: middle;
+  }
 
-.cyphersystem .roll-engine-numbers input {
-  position: absolute;
-  opacity: 0;
-  pointer-events: none;
-}
+  /* Characters with a lot of Effort need a wider window */
 
-.cyphersystem .roll-engine-numbers label {
-  flex: none;
-  box-sizing: border-box;
-  width: max-content;
-  min-width: 32px;
-  height: auto;
-  padding: 0 8px;
-  font-size: 15px;
-  line-height: 30px;
-  white-space: nowrap;
-  border: 1px solid #888;
-  border-radius: 4px;
-  text-align: center;
-  cursor: pointer;
-}
+  .cyphersystem.application:has(.roll-engine) {
+    min-width: min-content;
+  }
 
-.cyphersystem .roll-engine-numbers label:hover {
-  background: rgb(0, 0, 0, 0.1);
-}
+  .cyphersystem .roll-engine-rows > span {
+    font-size: 17px;
+    font-weight: bold;
+    white-space: nowrap;
+  }
 
-.cyphersystem .roll-engine-numbers label.exception {
-  border-style: dashed;
-  opacity: 0.6;
-}
+  /* The widest row sets the width of the buttons, so that all rows start at the same position */
 
-.cyphersystem .roll-engine-numbers input:checked + label {
-  background: #5a5c80;
-  border-color: #5a5c80;
-  color: white;
-  opacity: 1;
-}
+  .cyphersystem .roll-engine-rows {
+    display: grid;
+    grid-template-columns: 1fr max-content;
+    align-items: center;
+    gap: 10px 12px;
+  }
 
-.cyphersystem .roll-engine-numbers input:checked + label.none {
-  background: rgb(0, 0, 0, 0.12);
-  border-color: #888;
-  color: inherit;
-}
+  .cyphersystem .roll-engine-numbers {
+    display: flex;
+    gap: 4px;
+  }
 
-.cyphersystem .roll-engine-numbers input:disabled + label {
-  opacity: 0.3;
-  pointer-events: none;
-}
+  .cyphersystem .roll-engine-numbers input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
 
-.cyphersystem .roll-engine-numbers input:focus-visible + label {
-  outline: 2px solid #4a6ea9;
-}
+  .cyphersystem .roll-engine-numbers label {
+    flex: none;
+    box-sizing: border-box;
+    width: max-content;
+    min-width: 32px;
+    height: auto;
+    padding: 0 8px;
+    font-size: 15px;
+    line-height: 30px;
+    white-space: nowrap;
+    border: 1px solid #888;
+    border-radius: 4px;
+    text-align: center;
+    cursor: pointer;
+  }
 
-.cyphersystem .roll-engine-result {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  margin: 20px 0;
-  padding: 26px 0;
-  border-top: 1px solid #bbb;
-  border-bottom: 1px solid #bbb;
-}
+  .cyphersystem .roll-engine-numbers label:hover {
+    background: rgb(0, 0, 0, 0.1);
+  }
 
-.cyphersystem .roll-engine-heading {
-  font-size: 16px;
-  font-weight: bold;
-}
+  .cyphersystem .roll-engine-numbers label.exception {
+    border-style: dashed;
+    opacity: 0.6;
+  }
 
-.cyphersystem .roll-engine-modifiers span {
-  display: inline-block;
-  width: 20px;
-}
+  .cyphersystem .roll-engine-numbers input:checked + label {
+    background: #5a5c80;
+    border-color: #5a5c80;
+    color: white;
+    opacity: 1;
+  }
 
-.cyphersystem .roll-engine-modifiers,
-.cyphersystem .roll-engine-points-left {
-  color: #555;
-  font-size: 13px;
-}
+  .cyphersystem .roll-engine-numbers input:checked + label.none {
+    background: rgb(0, 0, 0, 0.12);
+    border-color: #888;
+    color: inherit;
+  }
 
-.cyphersystem .roll-engine-note.red {
-  color: red;
-}
+  .cyphersystem .roll-engine-numbers input:disabled + label {
+    opacity: 0.3;
+    pointer-events: none;
+  }
 
-.cyphersystem .roll-engine-note.blue {
-  color: blue;
-}
+  .cyphersystem .roll-engine-numbers input:focus-visible + label {
+    outline: 2px solid #4a6ea9;
+  }
 
-.cyphersystem .roll-engine-cost .roll-engine-heading,
-.cyphersystem .roll-engine-note.blue {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-}
+  .cyphersystem .roll-engine-result {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: 20px 0;
+    padding: 26px 0;
+    border-top: 1px solid #bbb;
+    border-bottom: 1px solid #bbb;
+  }
 
-.cyphersystem .roll-engine-pay,
-.cyphersystem .roll-engine-cancel {
-  margin-left: auto;
-  color: #555;
-  font-size: 14px;
-  font-weight: normal;
-}
+  .cyphersystem .roll-engine-result .roll-engine-rows {
+    margin-top: 8px;
+  }
 
-.cyphersystem .roll-engine-cost {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  margin-bottom: 20px;
-  padding-bottom: 26px;
-  border-bottom: 1px solid #bbb;
-}
+  .cyphersystem .roll-engine-heading {
+    font-size: 16px;
+    font-weight: bold;
+  }
 
-.cyphersystem .roll-engine-roll {
-  flex: none;
-  width: 100%;
-  height: 44px;
-  border: none;
-  border-radius: 6px;
-  background: #5a5c80;
-  box-shadow: none;
-  color: white;
-  font-size: 17px;
-}
+  .cyphersystem .roll-engine-modifiers span {
+    display: inline-block;
+    width: 20px;
+  }
 
-.cyphersystem .roll-engine-roll:hover {
-  background: #4b4d6e;
-  color: white;
-}
+  .cyphersystem .roll-engine-modifiers,
+  .cyphersystem .roll-engine-points-left {
+    color: #555;
+    font-size: 13px;
+  }
 
-.cyphersystem .roll-engine-roll.damage {
-  height: 52px;
-  background: #9c1c1c;
-  font-size: 20px;
-  font-weight: bold;
-}
+  .cyphersystem .roll-engine-note.red {
+    color: red;
+  }
 
-.cyphersystem .roll-engine-roll.damage:hover {
-  background: #7d1212;
-}
+  .cyphersystem .roll-engine-note.blue {
+    color: blue;
+  }
 
-.cyphersystem .roll-engine-roll:disabled,
-.cyphersystem .roll-engine-roll.damage:disabled {
-  border-color: transparent;
-  background: rgb(0, 0, 0, 0.1);
-  box-shadow: none;
-  color: rgb(0, 0, 0, 0.35);
-  opacity: 1;
-  cursor: not-allowed;
-}
+  .cyphersystem .roll-engine-cost .roll-engine-heading,
+  .cyphersystem .roll-engine-note.blue {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
 
-.cyphersystem .roll-engine-pay.disabled {
-  opacity: 0.4;
-}
+  .cyphersystem .roll-engine-pay,
+  .cyphersystem .roll-engine-cancel {
+    margin-left: auto;
+    color: #555;
+    font-size: 14px;
+    font-weight: normal;
+  }
 
-.cyphersystem .roll-engine-not-enough {
-  color: #b00000;
-  font-weight: bold;
-}
+  .cyphersystem .roll-engine-cost {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 20px;
+    padding-bottom: 26px;
+    border-bottom: 1px solid #bbb;
+  }
 
-.cyphersystem .roll-engine-more {
-  margin-top: 20px;
-  color: #555;
-}
+  .cyphersystem .roll-engine-roll {
+    flex: none;
+    width: 100%;
+    height: 44px;
+    border: none;
+    border-radius: 6px;
+    background: #5a5c80;
+    box-shadow: none;
+    color: white;
+    font-size: 17px;
+  }
 
-.cyphersystem .roll-engine-options {
-  display: grid;
-  grid-template-columns: 1fr 180px;
-  align-items: center;
-  gap: 6px 8px;
-}
+  .cyphersystem .roll-engine-roll:hover {
+    background: #4b4d6e;
+    color: white;
+  }
 
-.cyphersystem .roll-engine-options.hidden {
-  display: none;
-}
+  .cyphersystem .roll-engine-roll.damage {
+    height: 52px;
+    background: #9c1c1c;
+    font-size: 20px;
+    font-weight: bold;
+  }
 
-.cyphersystem .roll-engine-options hr {
-  grid-column: 1 / -1;
-  width: 100%;
-  margin: 12px 0;
-}
+  .cyphersystem .roll-engine-roll.damage:hover {
+    background: #7d1212;
+  }
 
-.cyphersystem .roll-engine-options select,
-.cyphersystem .roll-engine-options input:not([type="checkbox"]) {
-  width: 100%;
-  height: 26px;
-  text-align: center;
-  text-align-last: center;
-}
+  .cyphersystem .roll-engine-roll:disabled,
+  .cyphersystem .roll-engine-roll.damage:disabled {
+    border-color: transparent;
+    background: rgb(0, 0, 0, 0.1);
+    box-shadow: none;
+    color: rgb(0, 0, 0, 0.35);
+    opacity: 1;
+    cursor: not-allowed;
+  }
 
-.cyphersystem .roll-engine-pair {
-  display: grid;
-  grid-template-columns: 1fr 44px;
-  gap: 4px;
+  .cyphersystem .roll-engine-pay.disabled {
+    opacity: 0.4;
+  }
+
+  .cyphersystem .roll-engine-not-enough {
+    color: #b00000;
+    font-weight: bold;
+  }
+
+  .cyphersystem .roll-engine-more {
+    margin-top: 20px;
+    color: #555;
+  }
+
+  .cyphersystem .roll-engine-options {
+    display: grid;
+    grid-template-columns: 1fr 180px;
+    align-items: center;
+    gap: 6px 8px;
+  }
+
+  .cyphersystem .roll-engine-options.hidden {
+    display: none;
+  }
+
+  .cyphersystem .roll-engine-options hr {
+    grid-column: 1 / -1;
+    width: 100%;
+    margin: 12px 0;
+  }
+
+  .cyphersystem .roll-engine-options select,
+  .cyphersystem .roll-engine-options input:not([type="checkbox"]) {
+    width: 100%;
+    height: 26px;
+    text-align: center;
+    text-align-last: center;
+  }
+
+  .cyphersystem .roll-engine-pair {
+    display: grid;
+    grid-template-columns: 1fr 44px;
+    gap: 4px;
+  }
 }
 
 .cyphersystem .multi-roll-active {
   color: blue;
 }
 
+:where(.cypher-classic-ui) {
+  .cyphersystem .roll-engine-label-summary.red {
+    color: red;
+  }
+
+  .cyphersystem .roll-engine-label-summary.blue {
+    color: blue;
+  }
+}
+
 .cyphersystem .exceeded {
   color: red;
 }
 
-.cyphersystem .roll-engine-more-rolls {
-  display: flex;
-  grid-column: 1 / -1;
-  align-items: center;
-  gap: 4px;
+:where(.cypher-new-ui) {
+  .cyphersystem .roll-engine-more-rolls {
+    display: flex;
+    grid-column: 1 / -1;
+    align-items: center;
+    gap: 4px;
+  }
 }
 
 /* Also used by other roll dialogs */
+
 .cyphersystem .roll-engine-select {
   height: 26px;
   width: 170px;
@@ -1926,6 +2142,12 @@ select.settings-input {
   width: 35px;
   margin-bottom: 5px;
   text-align: center;
+}
+
+:where(.cypher-classic-ui) {
+  .cyphersystem .roll-engine-button {
+    width: 32%;
+  }
 }
 
 .cyphersystem .dialog-button {
@@ -2055,426 +2277,673 @@ section.cypher-note > p {
     opacity: 0.4;
 }
 
-/* Character sheet */
-.cyphersystem.pc .sheet-header {
-  flex: 0 0 auto;
-  padding: 12px 16px 0;
-}
-
-.cyphersystem .pc-top {
-  display: flex;
-  gap: 16px;
-}
-
-.cyphersystem .pc-top .profile-img-container {
-  flex: 0 0 96px;
-  height: 96px;
-  margin: 0;
-}
-
-.cyphersystem .pc-top .profile-img {
-  width: 96px;
-  min-width: 96px;
-  height: 96px;
-  margin: 0;
-}
-
-.cyphersystem .pc-identity {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  justify-content: center;
-  gap: 6px;
-  min-width: 0;
-}
-
-/* Values look like text until the mouse is over them */
-.cyphersystem :is(.pc-identity, .pc-pools) input {
-  height: auto;
-  margin: 0;
-  padding: 0 2px;
-  border: 1px solid transparent;
-  background: none;
-  box-shadow: none;
-  color: inherit;
-  line-height: 1.3;
-}
-
-.cyphersystem :is(.pc-identity, .pc-pools) input:not(:disabled):is(:hover, :focus) {
-  border-color: #999;
-  background: rgb(255, 255, 255, 0.4);
-}
-
-.cyphersystem .pc-name {
-  display: flex;
-  gap: 8px;
-}
-
-.cyphersystem .pc-name input {
-  flex: 1;
-  font-size: 18px;
-  font-weight: bold;
-  text-align: left;
-}
-
-.cyphersystem .pc-name select {
-  width: 90px;
-}
-
-.cyphersystem .pc-sentence {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  column-gap: 2px;
-  font-size: 22px;
-}
-
-.cyphersystem .pc-sentence label {
-  padding: 0 2px;
-  color: #555;
-}
-
-.cyphersystem .pc-sentence input {
-  field-sizing: content;
-  width: auto;
-  max-width: 100%;
-  font-size: inherit;
-  text-align: left;
-}
-
-.cyphersystem .pc-facts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 18px;
-  padding-left: 2px;
-  color: #555;
-  font-size: 12px;
-}
-
-.cyphersystem .pc-facts label {
-  display: flex;
-  align-items: baseline;
-  gap: 2px;
-}
-
-.cyphersystem :is(.pc-facts, .pc-edge) input {
-  width: 28px;
-  color: var(--color-text-dark-primary);
-  font-size: 14px;
-  font-weight: bold;
-  text-align: left;
-}
-
-.cyphersystem .pc-pools {
-  display: flex;
-  margin-top: 16px;
-}
-
-.cyphersystem .pc-pool {
-  display: flex;
-  position: relative;
-  flex: 1 1 0;
-  flex-direction: column;
-  align-items: center;
-  gap: 2px;
-  margin: 0;
-}
-
-.cyphersystem .pc-label {
-  color: #555;
-  font-size: 13px;
-}
-
-.cyphersystem .pc-label .hover-button {
-  margin-left: 6px;
-}
-
-.cyphersystem a.pc-label .hover-button {
-  position: absolute;
-}
-
-.cyphersystem .pc-pool-points {
-  display: flex;
-  align-items: baseline;
-  color: #555;
-}
-
-.cyphersystem .pc-pool-points a {
-  padding: 0 4px;
-}
-
-.cyphersystem .pc-pool-points input.pc-pool-value {
-  width: 52px;
-  color: var(--color-text-dark-primary);
-  font-size: 36px;
-  font-weight: bold;
-  line-height: 1.1;
-  text-align: right;
-}
-
-.cyphersystem .pc-pool-points input.pc-pool-max {
-  width: 34px;
-  font-size: 16px;
-  text-align: left;
-}
-
-.cyphersystem .pc-edge {
-  display: flex;
-  align-items: baseline;
-  color: #555;
-  font-size: 12px;
-}
-
-.cyphersystem .pc-edge input {
-  width: 24px;
-}
-
-.cyphersystem .pc-pool-reset {
-  position: absolute;
-  right: 22px;
-  bottom: 2px;
-  font-size: 12px;
-}
-
-/* One strip with its own background, so that wounds don't look like a part of the Pools */
-.cyphersystem .pc-wounds {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px 14px;
-  margin: 18px 0 4px;
-  padding: 8px 12px;
-  border-radius: 4px;
-  background: rgb(0, 0, 0, 0.06);
-}
-
-.cyphersystem .pc-wound {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  margin: 0;
-}
-
-.cyphersystem .pc-wound .wound-boxes {
-  flex: 0 0 auto;
-}
-
-.cyphersystem .pc-wound .hover-button {
-  font-size: 12px;
-}
-
-.cyphersystem .pc-wounds-controls {
-  display: flex;
-  gap: 8px;
-  margin-left: auto;
-  font-size: 12px;
-}
-
-.cyphersystem .pc-wounds-effect {
-  color: #b3201b;
-  text-align: center;
-}
-
-.cyphersystem.pc nav.sheet-tabs {
-  flex: 0 0 auto;
-  gap: 18px;
-  margin: 12px 16px 0;
-  border-bottom: 1px solid #bbb;
-}
-
-.cyphersystem.pc nav.sheet-tabs .item,
-.cyphersystem.pc nav.sheet-tabs .item ~ .item {
-  flex: 0 0 auto;
-  width: auto;
-  height: 30px;
-  padding: 0;
-  border: none;
-  border-bottom: 3px solid transparent;
-  border-radius: 0;
-  background: none;
-  color: #555;
-  line-height: 28px;
-}
-
-.cyphersystem.pc nav.sheet-tabs .item.active {
-  border-bottom-color: #5a5c80;
-  color: var(--color-text-dark-primary);
-}
-
-/* The first tab with only an icon */
-.cyphersystem.pc nav.sheet-tabs .item:not(.narrow) + .item.narrow {
-  margin-left: auto;
-}
-
-.cyphersystem.pc .sheet-body .tab {
-  padding: 6px 11px;
-  border: none;
-}
-
-.cyphersystem.pc .items-list {
-  margin: 10px 0 20px;
-}
-
-.cyphersystem.pc .tab:not(.settings) .items-list .item {
-  padding: 5px;
-  border-color: rgb(0, 0, 0, 0.1);
-}
-
-.cyphersystem.pc .tab:not(.settings) .items-list .item-header {
-  border-bottom: 1px solid #999;
-}
-
-.cyphersystem.pc .tab:not(.settings) .items-list .item-header .item-name {
-  font-size: 16px;
-}
-
-.cyphersystem.pc .tab:not(.settings) .items-list .item-header .item-quantity {
-  color: #555;
-  font-size: 12px;
-  font-weight: normal;
-}
-
-.cyphersystem.pc .item-icon {
-  flex: 0 0 22px;
-  width: 22px;
-  margin: auto 8px auto 0;
-  text-align: center;
-}
-
-.cyphersystem.pc .items-list .item .item-icon img {
-  width: 22px;
-  height: 22px;
-  margin: 0;
-  border: none;
-  border-radius: 3px;
-  background: #555;
-  object-fit: contain;
-}
-
-/* A click on the row shows the description, so there is no arrow, except in rows that roll */
-.cyphersystem.pc .item[data-action="clickItemDescription"] .item-icon + .item-name .item-angle {
-  display: none;
-}
-
-.cyphersystem.pc .items-list .item-icon + .item-name {
-  align-self: center;
-  padding-left: 0;
-  text-indent: 0;
-}
-
-.cyphersystem.pc .items-list .pc-roll {
-  display: flex;
-  padding-left: 0;
-  text-indent: 0;
-}
-
-.cyphersystem.pc .pc-roll .item-icon {
-  color: #555;
-}
-
-.cyphersystem.pc .tab:not(.settings) .items-list li.item:not(.item-header):hover {
-  background: rgb(0, 0, 0, 0.1);
-}
-
-.cyphersystem.pc .item-icon + .item-name .item-angle {
-  margin: 0 4px 0 0;
-}
-
-.cyphersystem .items-list .item-favorite {
-  flex: 0 0 auto;
-}
-
-.cyphersystem .items-list li.item[data-action] {
-  cursor: pointer;
-}
-
-/* A die in the center of rows that roll, unless the mouse is over the name or a button */
-.cyphersystem .items-list li.item[data-action*="Roll"] {
-  position: relative;
-}
-
-.cyphersystem .items-list .row-die {
-  visibility: hidden;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 30px;
-  height: 30px;
-  transform: translate(-50%, -50%);
-  background: url("../../../icons/svg/d20-black.svg") center / contain no-repeat;
-  filter: drop-shadow(0 0 4px var(--color-shadow-primary));
-}
-
-.cyphersystem .items-list li.item:hover:not(:has([data-action]:hover)) > .row-die {
-  visibility: visible;
-}
-
-/* The levels of skills are a column right after the longest name */
-.cyphersystem.pc .tab.skills .items-list[id^="Skill"] {
-  display: grid;
-  grid-template-columns: fit-content(60%) auto 1fr;
-}
-
-.cyphersystem.pc .tab.skills .items-list[id^="Skill"] > li {
-  grid-column: 1 / -1;
-}
-
-.cyphersystem.pc .tab.skills .items-list[id^="Skill"] > .item:not(.item-header) {
-  display: grid;
-  grid-template-columns: subgrid;
-}
-
-.cyphersystem.pc .tab.skills .items-list[id^="Skill"] .item-quantity {
-  margin-left: 12px;
-  text-align: left;
-}
-
-.cyphersystem.pc .tab.skills .items-list[id^="Skill"] .item-controls {
-  justify-self: end;
-}
-
-.cyphersystem .items-list .item.pc-recoveries {
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: 1fr;
-  gap: 8px;
-  padding: 8px 5px;
-}
-
-.cyphersystem .pc-recovery > div {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
-
-.cyphersystem .pc-recovery input {
-  flex: 0 0 auto;
-  margin: 0;
-}
-
-.cyphersystem :is(.pc-recovery, .pc-advancement) small {
-  display: block;
-  margin-top: 2px;
-  color: #555;
-  font-size: 12px;
-}
-
-.cyphersystem .pc-advancement {
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
-}
-
-.cyphersystem .pc-advancement input {
-  flex: 0 0 auto;
-  margin: 1px 0 0;
-}
-
-.cyphersystem .pc-logo {
-  flex: 0 0 auto;
-  align-self: flex-end;
-  height: 20px;
-  margin: 4px 12px;
-  border: none;
-  object-fit: contain;
+:where(.cypher-new-ui) {
+  /* Character sheet */
+
+  .cyphersystem.pc .sheet-header {
+    flex: 0 0 auto;
+    padding: 12px 16px 0;
+  }
+
+  .cyphersystem .pc-top {
+    display: grid;
+    grid-template: "picture name corner" auto "picture sentence corner" 1fr / 96px 1fr auto;
+    gap: 6px 16px;
+  }
+
+  .cyphersystem .pc-top .profile-img-container {
+    grid-area: picture;
+    height: 96px;
+    margin: 0;
+  }
+
+  .cyphersystem .pc-top .profile-img {
+    width: 96px;
+    min-width: 96px;
+    height: 96px;
+    margin: 0;
+  }
+
+  .cyphersystem .pc-identity {
+    grid-area: sentence;
+    min-width: 0;
+  }
+
+  /* Values look like text until the mouse is over them */
+
+  .cyphersystem :is(.pc-top, .pc-pools) :is(input, textarea),
+  .cyphersystem.pc .tab.advancement input[type="number"],
+  .cyphersystem.pc .items-list input.input-cypher-limit {
+    height: auto;
+    margin: 0;
+    padding: 0 2px;
+    border: 1px solid transparent;
+    background: none;
+    box-shadow: none;
+    color: inherit;
+    line-height: 1.3;
+  }
+
+  .cyphersystem :is(.pc-top, .pc-pools) :is(input, textarea):not(:disabled):is(:hover, :focus),
+  .cyphersystem.pc .tab.advancement input[type="number"]:not(:disabled):is(:hover, :focus),
+  .cyphersystem.pc .items-list input.input-cypher-limit:not(:disabled):is(:hover, :focus) {
+    border-color: #999;
+    background: rgb(255, 255, 255, 0.4);
+  }
+
+  .cyphersystem .pc-name {
+    display: flex;
+    grid-area: name;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+
+  /* A text area, because long names need several lines */
+
+  .cyphersystem .pc-name textarea {
+    field-sizing: content;
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    font-family: inherit;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 1.15;
+    text-align: left;
+    overflow-wrap: anywhere;
+    resize: none;
+  }
+
+  .cyphersystem .pc-name.long textarea {
+    font-size: 18px;
+  }
+
+  .cyphersystem .pc-name select {
+    width: 90px;
+  }
+
+  .cyphersystem .pc-sentence {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 2px;
+    font-size: 22px;
+  }
+
+  .cyphersystem .pc-sentence.long {
+    font-size: 18px;
+  }
+
+  .cyphersystem .pc-sentence label {
+    padding: 0 2px;
+    color: #555;
+  }
+
+  .cyphersystem .pc-sentence input {
+    field-sizing: content;
+    width: auto;
+    max-width: 100%;
+    text-overflow: ellipsis;
+    font-size: inherit;
+    text-align: left;
+  }
+
+  .cyphersystem .pc-corner {
+    display: flex;
+    grid-area: corner;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .cyphersystem .pc-facts {
+    color: #555;
+    font-size: 13px;
+  }
+
+  .cyphersystem .pc-advancement-numbers {
+    display: flex;
+    margin: 16px 0 24px;
+  }
+
+  .cyphersystem .pc-advancement-numbers label {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    align-items: center;
+    color: #555;
+    font-size: 14px;
+  }
+
+  .cyphersystem .pc-facts label {
+    display: grid;
+    grid-template-columns: 30px 32px;
+    align-items: baseline;
+    margin-top: 4px;
+  }
+
+  .cyphersystem :is(.pc-facts, .pc-edge) input {
+    width: 28px;
+    color: var(--color-text-dark-primary);
+    font-size: 14px;
+    font-weight: bold;
+    text-align: left;
+  }
+
+  .cyphersystem .pc-pools {
+    display: grid;
+    flex: 1 1 0;
+    grid-template-columns: repeat(3, 1fr);
+    align-content: center;
+    row-gap: 10px;
+    padding: 8px 0;
+    border-radius: 4px;
+    background: rgb(0, 0, 0, 0.06);
+  }
+
+  .cyphersystem .pc-pools .pc-pool {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    margin: 0;
+  }
+
+  /* Two rows for four Pools */
+
+  .cyphersystem .pc-pools:has(> :nth-child(4)) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cyphersystem .pc-label {
+    color: #555;
+    font-size: 13px;
+  }
+
+  .cyphersystem .pc-label .hover-button {
+    margin-left: 6px;
+  }
+
+  .cyphersystem a.pc-label .hover-button {
+    position: absolute;
+  }
+
+  .cyphersystem .pc-pool-points {
+    display: flex;
+    align-items: baseline;
+    color: #555;
+  }
+
+  .cyphersystem .pc-pool-points a {
+    padding: 0 2px;
+  }
+
+  .cyphersystem .pc-pool-points input.pc-pool-value {
+    width: 48px;
+    color: var(--color-text-dark-primary);
+    font-size: 36px;
+    font-weight: bold;
+    line-height: 1.1;
+    text-align: right;
+  }
+
+  .cyphersystem .pc-pool-points input.pc-pool-max {
+    width: 28px;
+    font-size: 16px;
+    text-align: left;
+  }
+
+  .cyphersystem .pc-edge {
+    display: flex;
+    align-items: baseline;
+    color: #555;
+    font-size: 12px;
+  }
+
+  .cyphersystem .pc-edge input {
+    width: 24px;
+  }
+
+  .cyphersystem .pc-pool-reset {
+    position: absolute;
+    right: 14px;
+    bottom: 2px;
+    font-size: 12px;
+  }
+
+  /* Pools and wounds have their own boxes, so that wounds don't look like a part of the Pools */
+
+  .cyphersystem .pc-stats {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
+    margin-top: 16px;
+  }
+
+  .cyphersystem .pc-wounds {
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 8px 12px 5px;
+    border-radius: 4px;
+    background: rgb(0, 0, 0, 0.06);
+  }
+
+  .cyphersystem .pc-wounds-title,
+  .cyphersystem .pc-wound {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+  }
+
+  /* The whole row can be clicked, up to the edges of the box */
+
+  .cyphersystem .pc-wounds .pc-wound {
+    margin: 0 -12px;
+    padding: 3px 12px;
+  }
+
+  .cyphersystem .pc-wound[data-action] {
+    cursor: pointer;
+  }
+
+  .cyphersystem .pc-wound[data-action]:hover:not(:has(.wound-box:hover)) {
+    background: rgb(0, 0, 0, 0.08);
+  }
+
+  .cyphersystem .pc-wound .pc-label {
+    flex: 0 0 62px;
+  }
+
+  .cyphersystem .pc-wound .wound-boxes {
+    flex: 0 0 auto;
+  }
+
+  .cyphersystem .wound-box.filled {
+    background-color: #b0605c;
+  }
+
+  /* Characters with more wounds need a wider box, so everything is closer together */
+
+  .cyphersystem .pc-wounds:has(.wound-box:nth-child(5)) .wound-boxes {
+    gap: 2px;
+  }
+
+  .cyphersystem .pc-wounds:has(.wound-box:nth-child(5)) .wound-box {
+    width: 16px;
+    height: 16px;
+  }
+
+  .cyphersystem .pc-stats:has(.wound-box:nth-child(5)) .pc-pool-points input.pc-pool-value {
+    width: 42px;
+    font-size: 30px;
+  }
+
+  .cyphersystem .pc-stats:has(.wound-box:nth-child(5)) .pc-pool-points input.pc-pool-max {
+    width: 24px;
+    font-size: 14px;
+  }
+
+  .cyphersystem .pc-stats:has(.wound-box:nth-child(5)) .pc-pool-reset {
+    right: 6px;
+  }
+
+  .cyphersystem .pc-wounds-controls {
+    display: flex;
+    gap: 8px;
+    margin-left: auto;
+    font-size: 12px;
+  }
+
+  .cyphersystem .pc-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 14px;
+    margin: 14px 0 20px;
+    padding: 0 5px 0 10px;
+  }
+
+  .cyphersystem .tab.healing .pc-actions ~ .pc-actions {
+    margin-top: 48px;
+  }
+
+  .cyphersystem .pc-actions > b {
+    margin-right: auto;
+    font-size: 18px;
+  }
+
+  .cyphersystem .pc-action {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    background: rgb(0, 0, 0, 0.06);
+  }
+
+  .cyphersystem .pc-action:hover {
+    background: rgb(0, 0, 0, 0.12);
+  }
+
+  /* The icon turns into the die, because a click rolls */
+
+  .cyphersystem .pc-action-icon {
+    width: 20px;
+    color: #555;
+    text-align: center;
+  }
+
+  .cyphersystem .pc-action:not(:hover) .cypher-die,
+  .cyphersystem .pc-action:hover .pc-action-icon > :not(.cypher-die):not(:only-child) {
+    display: none;
+  }
+
+  .cyphersystem .pc-wounds-effect {
+    color: #b3201b;
+    text-align: center;
+  }
+
+  .cyphersystem.pc nav.sheet-tabs {
+    flex: 0 0 auto;
+    gap: 14px;
+    margin: 40px 16px 0;
+    border-bottom: 1px solid #bbb;
+  }
+
+  .cyphersystem.pc nav.sheet-tabs .item,
+  .cyphersystem.pc nav.sheet-tabs .item ~ .item {
+    flex: 0 0 auto;
+    width: auto;
+    height: 30px;
+    padding: 0;
+    border: none;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+    background: none;
+    color: #555;
+    line-height: 28px;
+  }
+
+  /* Long names, such as in German */
+
+  .cyphersystem.pc nav.sheet-tabs .item:not(.narrow) {
+    flex: 0 1 auto;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .cyphersystem.pc nav.sheet-tabs .item.active {
+    border-bottom-color: #5a5c80;
+    color: var(--color-text-dark-primary);
+  }
+
+  /* The first tab with only an icon */
+
+  .cyphersystem.pc nav.sheet-tabs .item:not(.narrow) + .item.narrow {
+    margin-left: auto;
+  }
+
+  .cyphersystem.pc .sheet-body .tab {
+    padding: 6px 11px;
+    border: none;
+  }
+
+  .cyphersystem.pc .items-list {
+    margin: 10px 0 20px;
+  }
+
+  .cyphersystem.pc .tab:not(.settings) .items-list .item {
+    padding: 5px;
+    border-color: rgb(0, 0, 0, 0.1);
+  }
+
+  .cyphersystem.pc .tab:not(.settings) .items-list .item-header {
+    border-bottom: 1px solid #999;
+  }
+
+  .cyphersystem.pc .tab:not(.settings) .items-list .item-header .item-name {
+    font-size: 18px;
+  }
+
+  .cyphersystem.pc .tab:not(.settings) .items-list .item-header .item-quantity {
+    color: #555;
+    font-size: 12px;
+    font-weight: normal;
+  }
+
+  .cyphersystem.pc .item-icon {
+    flex: 0 0 22px;
+    width: 22px;
+    margin: auto 8px auto 0;
+    text-align: center;
+  }
+
+  .cyphersystem.pc .items-list .item .item-icon img {
+    width: 22px;
+    height: 22px;
+    margin: 0;
+    border: none;
+    border-radius: 3px;
+    background: #555;
+    object-fit: contain;
+  }
+
+  /* A click on the row shows the description, so there is no arrow, except in rows that roll */
+
+  .cyphersystem.pc .item[data-action="clickItemDescription"] .item-icon + .item-name .item-angle {
+    display: none;
+  }
+
+  .cyphersystem.pc .items-list .item-icon + .item-name {
+    align-self: center;
+    padding-left: 0;
+    text-indent: 0;
+  }
+
+  .cyphersystem.pc .items-list .pc-roll {
+    display: flex;
+    padding-left: 0;
+    text-indent: 0;
+  }
+
+  .cyphersystem.pc .pc-roll .item-icon {
+    color: #555;
+  }
+
+  .cyphersystem.pc .tab:not(.settings) .items-list li.item:not(.item-header):hover {
+    background: rgb(0, 0, 0, 0.1);
+  }
+
+  .cyphersystem.pc .item-icon + .item-name .item-angle {
+    margin: 0 4px 0 0;
+  }
+
+  .cyphersystem .items-list .item-favorite {
+    flex: 0 0 auto;
+  }
+
+  .cyphersystem .items-list li.item[data-action] {
+    cursor: pointer;
+  }
+
+  /* A die in the center of rows that roll, unless the mouse is over the name or a button */
+
+  .cyphersystem .items-list li.item[data-action*="Roll"] {
+    position: relative;
+  }
+
+  .cyphersystem .items-list .row-die {
+    visibility: hidden;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 30px;
+    height: 30px;
+    transform: translate(-50%, -50%);
+    background: url("../../../icons/svg/d20-black.svg") center / contain no-repeat;
+    filter: drop-shadow(0 0 4px var(--color-shadow-primary));
+  }
+
+  .cyphersystem .items-list li.item:hover:not(:has([data-action]:hover)) > .row-die {
+    visibility: visible;
+  }
+
+  /* The cypher limit and similar numbers look like the numbers at the top of the sheet */
+
+  .cyphersystem.pc .pc-advancement-numbers input[type="number"] {
+    width: 64px;
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  .cyphersystem.pc .items-list .item-cypher-limit-label .resource-label {
+    color: #555;
+    font-size: 12px;
+    font-weight: normal;
+  }
+
+  .cyphersystem.pc .items-list input.input-cypher-limit {
+    width: 28px;
+    height: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: left;
+  }
+
+  /* Abilities come before skills */
+
+  .cyphersystem .companion .tab.skills.active {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .cyphersystem .companion .tab.skills > .flexrow {
+    flex: 0 0 auto;
+  }
+
+  .cyphersystem .companion .tab.skills > .flexrow:first-child {
+    order: 1;
+  }
+
+  /* Attacks have columns for the type and for notes */
+
+  .cyphersystem .attacks-list > .item {
+    display: grid;
+    grid-template-columns: 22px minmax(0, 5fr) 64px minmax(0, 6fr) 56px 84px;
+    align-items: center;
+    column-gap: 8px;
+  }
+
+  .cyphersystem .attacks-list .item-name {
+    grid-column: 1 / 3;
+  }
+
+  .cyphersystem .attacks-list .item-icon {
+    margin: 0;
+  }
+
+  .cyphersystem .attacks-list .item-icon + .item-name {
+    grid-column: 2;
+  }
+
+  .cyphersystem .attacks-list .attack-notes {
+    overflow-wrap: anywhere;
+  }
+
+  .cyphersystem .attacks-list .item-header :is(.attack-type, .attack-notes) {
+    color: #555;
+    font-size: 12px;
+    font-weight: normal;
+  }
+
+  /* Skills have a column for the rating, abilities and spells for the cost */
+
+  .cyphersystem :is(.skills-list, .abilities-list) > .item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 100px 84px;
+    align-items: center;
+    column-gap: 8px;
+  }
+
+  .cyphersystem .spells-list > .item {
+    grid-template-columns: minmax(0, 1fr) auto 100px 84px;
+  }
+
+  .cyphersystem .spells-list > .item:not(.item-header) .item-name {
+    grid-column: 1 / 3;
+  }
+
+  .cyphersystem .prepared-spells {
+    display: flex;
+    align-items: center;
+  }
+
+  .cyphersystem .skills-list .item-quantity {
+    text-align: left;
+  }
+
+  .cyphersystem :is(.skills-list .item-header .item-quantity, .abilities-list .item-header .ability-cost) {
+    color: #555;
+    font-size: 12px;
+    font-weight: normal;
+  }
+
+  .cyphersystem .pc-recoveries {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 8px;
+    margin-bottom: 24px;
+    padding: 0 5px 0 10px;
+  }
+
+  .cyphersystem .pc-recovery {
+    cursor: pointer;
+  }
+
+  .cyphersystem .pc-recovery > div {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .cyphersystem .pc-recovery input {
+    flex: 0 0 auto;
+    margin: 0;
+  }
+
+  .cyphersystem :is(.pc-recovery, .pc-advancement) small {
+    display: block;
+    margin-top: 2px;
+    color: #555;
+    font-size: 12px;
+  }
+
+  .cyphersystem .pc-advancement {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .cyphersystem .pc-advancement input {
+    flex: 0 0 auto;
+    margin: 1px 0 0;
+  }
+
+  /* The image has an empty margin of its own */
+
+  .cyphersystem.pc .sheet-header img.pc-logo {
+    flex: none;
+    height: 72px;
+    margin: -10px -3px -8px;
+    border: none;
+    pointer-events: none;
+  }
 }

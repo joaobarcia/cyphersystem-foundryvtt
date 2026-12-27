@@ -42,6 +42,8 @@ def test(t):
         equal(dialog.locator(".roll-engine-points-left").inner_text(), "You will have 8 Speed points left.")
         equal(dialog.locator("[data-action=roll]").inner_text().strip(), "Roll for 5 damage")
         equal(dialog.locator("[data-action=pay]").count(), 1)
+        equal(dialog.locator(".roll-engine-title img").get_attribute("src"), t.js("game.actors.getName('Tess').items.getName('Dagger').img"))
+        equal(dialog.locator("[data-action=roll] .cypher-die").count(), 1)
         t.shot(dialog, "roll-attack")
         t.new_message(dialog.locator("[data-action=roll]").click)
         data = t.roll_data()
@@ -168,8 +170,8 @@ def test(t):
         equal(setting(), True)
         t.set_edition(False)
         t.reload()
-        equal(setting(), True)
-    t.check("opens by default", default)
+        equal(setting(), False)
+    t.check("opens by default with the new Cypher", default)
 
 
 run(test)

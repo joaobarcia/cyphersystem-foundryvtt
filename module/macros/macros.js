@@ -1,11 +1,13 @@
 import { spendEffortString, calculateAttackDifficultyString } from "./macro-strings.js";
 import { chatCardProposeIntrusion, chatCardAskForIntrusion, diceDetails, diceIcon, messageCard } from "../utilities/chat-cards.js";
+import { classicAttackDifficulty, classicDiceRoll, classicSelectedTokenRoll } from "../utilities/classic-chat.js";
+import { isNewUI, rollIcon } from "../utilities/ui-style.js";
 import { useRecoveries, payPoolPoints } from "../utilities/actor-utilities.js";
 import { barBrawlData } from "../utilities/token-utilities.js";
 import { rollEngineMain, useEffectiveDifficulty } from "../utilities/roll-engine/roll-engine-main.js";
 import { taggingEngineMain } from "../utilities/tagging-engine/tagging-engine-main.js";
 import { updateRollDifficultyForm } from "../forms/roll-difficulty-sheet.js";
-import { attackPool, attackSteps, isImpaired, isNewCypher, recoveryFormula, speedEffortCost } from "../utilities/rules-edition.js";
+import { attackModifiers, attackPool, attackSteps, isImpaired, isNewCypher, recoveryFormula, speedEffortCost } from "../utilities/rules-edition.js";
 import { recoveryCard, recoveryDialog } from "../utilities/new-cypher-actions.js";
 
 /* -------------------------------------------- */
@@ -30,6 +32,7 @@ export function easedRollMacro() {
 
   // Open dialog
   let d = new foundry.applications.api.DialogV2({
+    classes: ["cypher-dialog"],
     window: { title: game.i18n.localize("CYPHERSYSTEM.EasedStatRoll") },
     content: `<div align="center"><label style="display: inline-block; text-align: right"><b>${game.i18n.localize("CYPHERSYSTEM.EasedBy")}: </b></label>
     <input style="width: 50px; margin-left: 5px; margin-bottom: 5px;text-align: center" type="number" value=1 /></div>`,
@@ -37,7 +40,7 @@ export function easedRollMacro() {
       {
         action: 'roll',
         default: true,
-        icon: "fa-item fas fa-dice-d20",
+        icon: rollIcon(),
         label: game.i18n.localize("CYPHERSYSTEM.Roll"),
         callback: (event, target, dialog) =>
           rollEngineMain({
@@ -65,6 +68,7 @@ export function hinderedRollMacro() {
 
   // Open dialog
   let d = new foundry.applications.api.DialogV2({
+    classes: ["cypher-dialog"],
     window: { title: game.i18n.localize("CYPHERSYSTEM.HinderedStatRoll") },
     content: `
     <div align="center">
@@ -76,7 +80,7 @@ export function hinderedRollMacro() {
       {
         action: 'roll',
         default: true,
-        icon: "fa-item fas fa-dice-d20",
+        icon: rollIcon(),
         label: game.i18n.localize("CYPHERSYSTEM.Roll"),
         callback: (event, target, dialog) =>
           rollEngineMain({
@@ -111,6 +115,7 @@ export async function selectedTokenRollMacro(actor, title) {
     : !game.settings.get("cyphersystem", "itemMacrosUseAllInOne");
 
   let d = new foundry.applications.api.DialogV2({
+    classes: ["cypher-dialog"],
     window: { title: game.i18n.localize("CYPHERSYSTEM.StatRoll") },
     content: `
     <div align="center">
@@ -146,7 +151,7 @@ export async function selectedTokenRollMacro(actor, title) {
       {
         action: 'roll',
         default: true,
-        icon: "fa-item fas fa-dice-d20",
+        icon: rollIcon(),
         label: game.i18n.localize("CYPHERSYSTEM.Roll"),
         callback: (event, target, dialog) =>
           rollDice({
@@ -208,6 +213,7 @@ export async function selectedTokenRollMacro(actor, title) {
     roll.toMessage({
       speaker: ChatMessage.getSpeaker({ actor: actor }),
       flavor: await messageCard({
+        classic: classicSelectedTokenRoll(title, data, roll),
         title: data.title,
         numbers: [
           { label: "CYPHERSYSTEM.Rolled", value: roll.total },
@@ -239,6 +245,7 @@ export async function diceRollMacro(dice, actor) {
   roll.toMessage({
     speaker: ChatMessage.getSpeaker({ actor: actor }),
     flavor: await messageCard({
+      classic: classicDiceRoll(dice),
       icon: diceIcon(roll),
       title: dice + " " + game.i18n.localize("CYPHERSYSTEM.Roll"),
       numbers: [{ label: "CYPHERSYSTEM.Rolled", value: roll.total, class: "main" }],
@@ -397,8 +404,13 @@ export async function itemRollMacro(
       additionalCost = item.system.settings.rollButton.additionalCost;
     }
   }
+  let itemModifiers = [];
   if (!stepModifier && !additionalSteps) {
-    if (item.type == "attack") {
+    if (item.type == "attack" && isNewCypher()) {
+      itemModifiers = attackModifiers(item);
+      additionalSteps = 0;
+      stepModifier = "eased";
+    } else if (item.type == "attack") {
       additionalSteps = attackSteps(item);
       stepModifier = (additionalSteps < 0) ? "hindered" : "eased";
     } else {
@@ -465,6 +477,7 @@ export async function itemRollMacro(
     damagePerLOE: parseInt(damagePerLOE),
     difficultyModifier: parseInt(Math.abs(additionalSteps)),
     easedOrHindered: stepModifier,
+    itemModifiers: itemModifiers,
     bonus: parseInt(bonus),
     poolPointCost: parseInt(additionalCost),
     freeEffort: parseInt(freeEffort)
@@ -489,7 +502,7 @@ export async function recoveryRollMacro(actor, dice, useRecovery, ignoreAlt = fa
   // Check if recovery should be used
   if (!useRecovery) useRecovery = false;
 
-  if (!ignoreAlt && game.keyboard.isModifierActive("Alt")) {
+  if (!(ignoreAlt && isNewUI()) && game.keyboard.isModifierActive("Alt")) {
     useRecovery = useRecovery ? false : true;
   }
 
@@ -518,6 +531,7 @@ export function spendEffortMacro(actor) {
 
   // Create dialog
   let d = new foundry.applications.api.DialogV2({
+    classes: ["cypher-dialog"],
     window: { title: game.i18n.localize("CYPHERSYSTEM.SpendEffort") },
     content: spendEffortString(),
     buttons: [
@@ -740,6 +754,7 @@ export async function proposeIntrusion(actor, notification) {
 
     // Create dialog
     let d = new foundry.applications.api.DialogV2({
+      classes: ["cypher-dialog"],
       window: { title: game.i18n.localize("CYPHERSYSTEM.ProposeIntrusion") },
       content: chatCardProposeIntrusion(selectOptions),
       buttons: [
@@ -894,6 +909,7 @@ export async function calculateAttackDifficulty(
 
   // Create All-in-One dialog
   let d = new foundry.applications.api.DialogV2({
+    classes: ["cypher-dialog"],
     window: {
       title: game.i18n.localize("CYPHERSYSTEM.CalculateAttackDifficulty"),
       contentClasses: ["calculateDifficulty"]
@@ -1460,6 +1476,7 @@ export async function calculateAttackDifficulty(
     const details = reasons.split(/<hr[^>]*>|<br>/).filter(Boolean).map((reason) => ({ label: reason }));
 
     chatMessageText = await messageCard({
+      classic: classicAttackDifficulty(reasons, finalDifficulty, noteForRollDialog),
       title: game.i18n.localize("CYPHERSYSTEM.TaskDifficulty"),
       note: noteForRollDialog,
       numbers: [{ label: "CYPHERSYSTEM.Difficulty", value: finalDifficulty, class: "main" }],
@@ -1519,6 +1536,7 @@ export async function calculateAttackDifficulty(
       });
       ChatMessage.create({
         content: await messageCard({
+          classic: "<b>" + game.i18n.localize("CYPHERSYSTEM.TaskDifficulty") + '</b><hr class="hr-chat">' + chatMessageVagueText,
           title: game.i18n.localize("CYPHERSYSTEM.TaskDifficulty"),
           texts: [chatMessageVagueText]
         })

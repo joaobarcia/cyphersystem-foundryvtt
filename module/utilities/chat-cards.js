@@ -1,7 +1,10 @@
+import {classicAskForIntrusion, classicIntrusionAccepted, classicIntrusionRefused, classicItem, classicMarkItemIdentified, classicRegainPoints} from "./classic-chat.js";
 import {isNewCypher, pointsName} from "./rules-edition.js";
+import {isNewUI} from "./ui-style.js";
 
 export function chatCardMarkItemIdentified(actor, item) {
   return messageCard({
+    classic: classicMarkItemIdentified(actor, item),
     icon: "fas fa-question",
     title: game.i18n.localize("CYPHERSYSTEM.MarkIdentified"),
     texts: [game.i18n.format("CYPHERSYSTEM.PCAskingForIdentification", {actor: actor.name})],
@@ -20,6 +23,7 @@ export function chatCardAskForIntrusion(actor, actorId) {
   let refuseButton = (actor.system.basic.xp > 0 && !isNewCypher()) ? `<a class='refuse-intrusion' data-actor='${actorId}'><i class="fa-item fas fa-times"></i> ${game.i18n.localize("CYPHERSYSTEM.Refuse")}</a>` : "";
 
   return messageCard({
+    classic: classicAskForIntrusion(actor, actorId),
     title: game.i18n.localize("CYPHERSYSTEM.GMIntrusionTitle"),
     texts: [game.i18n.format("CYPHERSYSTEM.ProposingIntrusion", {actor: actor.name})],
     extraButtons: `<div class='chat-card-buttons' data-actor='${actorId}'><a class='accept-intrusion' data-actor='${actorId}'><i class="fa-item fas fa-check"></i> ${game.i18n.localize("CYPHERSYSTEM.Accept")}</a>${refuseButton}</div>`
@@ -30,11 +34,16 @@ export function chatCardIntrusionAccepted(actor, selectedActorId) {
   let selectedActor = game.actors.get(selectedActorId);
   let text = (selectedActorId) ? game.i18n.format("CYPHERSYSTEM.IntrusionAcceptedAndGaveXP", {actor: actor.name, selectedActor: selectedActor.name}) : game.i18n.format("CYPHERSYSTEM.IntrusionAccepted", {actor: actor.name});
 
-  return messageCard({title: game.i18n.localize("CYPHERSYSTEM.GMIntrusionTitle"), texts: [text]});
+  return messageCard({
+    classic: classicIntrusionAccepted(actor, selectedActorId),
+    title: game.i18n.localize("CYPHERSYSTEM.GMIntrusionTitle"),
+    texts: [text]
+  });
 }
 
 export function chatCardIntrusionRefused(actor) {
   return messageCard({
+    classic: classicIntrusionRefused(actor),
     title: game.i18n.localize("CYPHERSYSTEM.GMIntrusionTitle"),
     texts: [game.i18n.format("CYPHERSYSTEM.IntrusionRefused", {actor: actor.name})]
   });
@@ -48,6 +57,7 @@ export function chatCardWelcomeMessage() {
 
 export function chatCardRegainPoints(actor, cost, pool, teen) {
   return messageCard({
+    classic: classicRegainPoints(actor, cost, pool, teen),
     icon: "fas fa-coins",
     title: game.i18n.localize("CYPHERSYSTEM.PointsRegained"),
     note: (teen) ? actor.system.teen.basic.name : "",
@@ -79,6 +89,7 @@ export function chatCardItem(item) {
   }
 
   return messageCard({
+    classic: classicItem(item),
     title: item.name,
     note: facts.filter(Boolean).join(", "),
     image: item.img,
@@ -91,8 +102,10 @@ export function chatCardItem(item) {
  * icon, note, image, description (HTML), numbers ({label, value, class}), results ({text, class}), texts,
  * details ({label, value}), and extraButtons (HTML).
  * With reroll, there is a button with this class to roll the dice again.
+ * classic is the whole message (HTML) of the Classic UI.
  */
 export async function messageCard(context) {
+  if (!isNewUI()) return context.classic;
   return foundry.applications.handlebars.renderTemplate("systems/cyphersystem/templates/chat/card.html", {
     showDetails: game.settings.get("cyphersystem", "showRollDetails"),
     user: game.user.id,
@@ -104,7 +117,8 @@ export async function messageCard(context) {
 export function diceIcon(roll) {
   const faces = roll.dice[0]?.faces;
   if (faces == 100) return "fa-light fa-percent";
-  return [4, 6, 8, 10, 12, 20].includes(faces) ? `fa-light fa-dice-d${faces}` : "";
+  if (faces == 20) return "cypher-die";
+  return [4, 6, 8, 10, 12].includes(faces) ? `fa-light fa-dice-d${faces}` : "";
 }
 
 // Formula and results of the dice

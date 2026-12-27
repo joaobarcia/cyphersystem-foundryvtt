@@ -23,7 +23,7 @@ def test(t):
 
     def take(severity, times):
         for _ in range(times):
-            sheet.locator(f"[data-action=takeWound][data-severity={severity}]").click()
+            sheet.locator(f"[data-action=takeWound][data-severity={severity}] .pc-label").click()
             t.wait()
 
     def overflow():
@@ -71,6 +71,7 @@ def test(t):
     t.check("shield takes a major wound and breaks", shield)
 
     def treat_minor():
+        t.open_tab(sheet, "healing")
         sheet.locator("[data-action=treatment]").click()
         dialog = t.dialog()
         t.shot(dialog, "gm-treatment")
@@ -80,13 +81,18 @@ def test(t):
     t.check("treat a minor wound without a roll", treat_minor)
 
     def rally():
-        sheet.locator("[data-action=rally][data-severity=moderate]").click()
+        t.open_tab(sheet, "healing")
+        button = sheet.locator("[data-action=rally][data-severity=moderate]")
+        hint = button.evaluate("e => e.title || e.dataset.tooltipText")
+        equal(hint, "Spend 5 Might points to remove a moderate wound")
+        button.click()
         t.wait(500)
         equal((t.wounds(), might()), ([0, 0, 0], 5))
     t.check("rally from a moderate wound", rally)
 
     def treat_moderate():
         take("moderate", 1)
+        t.open_tab(sheet, "healing")
         sheet.locator("[data-action=treatment]").click()
         dialog = t.dialog()
         dialog.locator("[name=severity]").select_option("moderate")

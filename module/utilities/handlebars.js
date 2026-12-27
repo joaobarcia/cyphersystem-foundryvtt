@@ -1,6 +1,14 @@
 import {byNameAscending} from "./sorting.js";
 import {actionTiming, ARMOR_STEPS, isShieldBroken} from "./rules-edition.js";
 
+const ATTACK_TYPES = {
+  "light weapon": "CYPHERSYSTEM.AttackTypeLight",
+  "medium weapon": "CYPHERSYSTEM.AttackTypeMedium",
+  "heavy weapon": "CYPHERSYSTEM.AttackTypeHeavy",
+  "artifact": "CYPHERSYSTEM.AttackTypeArtifact",
+  "special ability": "CYPHERSYSTEM.AttackTypeAbility"
+};
+
 export async function registerHandlebars() {
   Handlebars.registerHelper("expanded", function (itemID) {
     if (game.user.expanded != undefined) {
@@ -45,7 +53,7 @@ export async function registerHandlebars() {
         marker = (i < max) ? "H" : '<i class="fa-item fas fa-skull"></i>';
       }
       const markerHtml = (marker) ? `<span class="wound-marker">${marker}</span>` : "";
-      output += `<a data-action="toggleWoundBox" class="wound-box ${filled} ${disabled}" data-severity="${severity}" data-box="${i}" title="${i}">${markerHtml}</a>`
+      output += `<a data-action="toggleWoundBox" class="wound-box ${filled} ${disabled}" data-severity="${severity}" data-box="${i}" aria-label="${i}">${markerHtml}</a>`
     }
     return output;
   });
@@ -80,6 +88,32 @@ export async function registerHandlebars() {
     return sheetData.cypherType[itemID];
   });
 
+  // New UI: columns for the type of an attack and for everything else
+  Handlebars.registerHelper("attackType", function (item) {
+    const key = ATTACK_TYPES[item.system.basic.type];
+    return (key) ? game.i18n.localize(key) : "–";
+  });
+
+  // For example "3 Might"
+  Handlebars.registerHelper("abilityCost", function (item) {
+    const {cost, pool} = item.system.basic;
+    if (!cost || cost == "0") return "";
+    const key = ["Might", "Speed", "Intellect", "XP"].includes(pool) ? pool : "AnyPool";
+    return cost + " " + game.i18n.localize("CYPHERSYSTEM." + key);
+  });
+
+  Handlebars.registerHelper("attackNotes", function (item) {
+    const timing = actionTiming(item);
+    const notes = [
+      (timing) ? game.i18n.localize(`CYPHERSYSTEM.${timing.capitalize()}Action`) : "",
+      item.system.totalModified,
+      item.system.basic.range,
+      item.system.basic.notes
+    ];
+    return notes.filter(Boolean).join(", ");
+  });
+
+  // Classic UI: everything in parentheses
   Handlebars.registerHelper("createAttackNotes", function (item) {
     const outputArray = [];
     let output = "";

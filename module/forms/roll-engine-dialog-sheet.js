@@ -5,8 +5,10 @@
 
 import { rollEngineComputation } from "../utilities/roll-engine/roll-engine-computation.js";
 import { useEffectiveDifficulty } from "../utilities/roll-engine/roll-engine-main.js";
-import { armorHindrance, isImpaired, isNewCypher, speedEffortCost, woundHindrance } from "../utilities/rules-edition.js";
-import { pointsText, rollModifiers } from "../utilities/roll-engine/roll-card.js";
+import { armorHindrance, isImpaired, isNewCypher, speedEffortCost, sumSteps, woundHindrance } from "../utilities/rules-edition.js";
+import { classicRollContext } from "./roll-engine-dialog-classic.js";
+import { isNewUI } from "../utilities/ui-style.js";
+import { actionIcon, pointsText, rollModifiers, rollTitle } from "../utilities/roll-engine/roll-card.js";
 import {
   getBackgroundImage,
   getBackgroundImageOverlayOpacity,
@@ -49,6 +51,11 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
     }
   }
 
+  constructor(options = {}) {
+    if (!isNewUI()) options = foundry.utils.mergeObject({ position: { width: 745 } }, options);
+    super(options);
+  }
+
   async _prepareContext(options) {
     const context = await super._prepareContext(options);
 
@@ -63,7 +70,10 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
     }
     Object.assign(context, data);
 
-    context.title = data.title ?? game.i18n.localize("CYPHERSYSTEM.StatRoll");
+    context.title = isNewUI() ? rollTitle(data) : data.title ?? game.i18n.localize("CYPHERSYSTEM.StatRoll");
+
+    context.image = actor.items.get(data.itemID)?.img;
+    context.icon = actionIcon(data);
 
     context.useGlobalDifficulty = game.settings.get("cyphersystem", "rollDifficulty");
 
@@ -281,6 +291,8 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
       "hindered": "CYPHERSYSTEM.hinderedBy"
     };
 
+    if (!isNewUI()) classicRollContext(context);
+
     // Return data
     return context;
   }
@@ -305,7 +317,7 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
 
     data.skipRoll = false;
     if (actor.system.basic.unmaskedForm != "Teen") {
-      if (data.moreRolls) {
+      if (useMultiRoll(data, event)) {
         await enableMultiRoll(actor, data);
         await rollEngineComputation(data);
       } else {
@@ -328,7 +340,7 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
 
     data.skipRoll = true;
     if (actor.system.basic.unmaskedForm != "Teen") {
-      if (data.moreRolls) {
+      if (useMultiRoll(data, event)) {
         await enableMultiRoll(actor, data);
         await rollEngineComputation(data);
       } else {
@@ -349,13 +361,18 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
 
   static async #onCancel(event, target) {
     let actor = fromUuidSync(this.options.data.actorUuid);
-    if (actor.system.basic.unmaskedForm !== "Teen") {
+    if (actor.system.basic.unmaskedForm !== "Teen" && !useMultiRoll({}, event)) {
       await disableMultiRoll(actor);
     }
     this.close();
   }
 }
 
+
+// Whether this roll is one of several rolls for the same action. The Classic UI uses the Alt key for that.
+function useMultiRoll(data, event) {
+  return isNewUI() ? data.moreRolls : event.altKey;
+}
 
 // The options that are always visible, as rows of buttons
 function mainRows(actor, data, ruleBreakingRolls) {
@@ -479,7 +496,7 @@ function summaryFinalDifficulty(data) {
   let difficultyModifier =
     data.easedOrHindered == "hindered" ? data.difficultyModifier * -1 : data.difficultyModifier;
   let sum =
-    data.skillLevel + data.assets + data.effortToEase + difficultyModifier - data.stressModifier - data.woundHindered - data.armorHindered;
+    data.skillLevel + data.assets + data.effortToEase + difficultyModifier - data.stressModifier - data.woundHindered - data.armorHindered + sumSteps(data.itemModifiers);
   let finalDifficulty = useEffectiveDifficulty(data.baseDifficulty)
     ? parseInt(data.baseDifficulty)
     : Math.max(parseInt(data.baseDifficulty) - sum, 0);
@@ -521,7 +538,7 @@ function summaryTaskModified(data) {
     data.easedOrHindered == "hindered" ? data.difficultyModifier * -1 : data.difficultyModifier;
 
   let sum =
-    data.skillLevel + data.assets + data.effortToEase + difficultyModifier - data.stressModifier - data.woundHindered - data.armorHindered;
+    data.skillLevel + data.assets + data.effortToEase + difficultyModifier - data.stressModifier - data.woundHindered - data.armorHindered + sumSteps(data.itemModifiers);
 
   let taskModifiedString = "";
 

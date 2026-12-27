@@ -317,7 +317,8 @@ await T("block opens dialog with armor+skill", async () => {
   const d = made.options.data;
   assert.equal(d.pool, "Might");
   assert.equal(d.skillLevel, 3);
-  assert.equal(d.difficultyModifier, 1);
+  assert.equal(d.difficultyModifier, 0);
+  assert.deepEqual(d.itemModifiers.map((m) => m.steps), [1]);
   const c = await made._prepareContext();
   assert.match(c.summaryTaskModified, /4/);
   assert.equal(c.armorHindered, 0);
@@ -376,8 +377,7 @@ await T("recoveries", async () => {
   x.wounds.moderate.value = 3;
   x.wounds.major.value = 1;
   x.recoveries.bonus = 2;
-  promptAnswer = {recovery: "lastAction", preferMinor: false};
-  await N.recoveryDialog(actor);
+  await N.takeRecovery(actor, "lastAction", false);
   assert.equal(rolled[0], "1d6+6");
   assert.equal(x.wounds.minor.value, 2);
   assert.ok(x.recoveries.oneAction);
