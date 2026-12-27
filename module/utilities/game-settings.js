@@ -1,6 +1,26 @@
 import {SheetCustomization} from "../forms/sheet-customization.js";
 import {applyUIStyle, isNewUI} from "./ui-style.js";
 
+// Settings with another default for each rules edition
+const EDITION_DEFAULTS = ["showButtonsOnHover", "itemMacrosUseAllInOne"];
+
+/**
+ * Foundry's settings window saves all settings at once, so choosing another rules edition also saves the defaults
+ * of the previous one. This sets them to the defaults of the chosen edition, once after each change.
+ */
+export async function updateEditionDefaults() {
+  if (!game.users.activeGM?.isSelf) return;
+
+  const edition = game.settings.get("cyphersystem", "damageRules");
+  if (edition == game.settings.get("cyphersystem", "lastDamageRules")) return;
+
+  for (const key of EDITION_DEFAULTS) {
+    const setting = game.settings.settings.get(`cyphersystem.${key}`);
+    await game.settings.set("cyphersystem", key, setting.default);
+  }
+  await game.settings.set("cyphersystem", "lastDamageRules", edition);
+}
+
 export async function registerGameSettings() {
   // Rules edition (first, because it affects everything else)
   game.settings.register("cyphersystem", "damageRules", {
@@ -15,6 +35,14 @@ export async function registerGameSettings() {
     },
     config: true,
     requiresReload: true,
+  });
+
+  // The edition for which updateEditionDefaults ran
+  game.settings.register("cyphersystem", "lastDamageRules", {
+    scope: "world",
+    type: String,
+    default: "classic",
+    config: false
   });
 
   game.settings.register("cyphersystem", "interfaceStyle", {

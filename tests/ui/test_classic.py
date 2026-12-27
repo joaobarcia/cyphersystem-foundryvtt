@@ -5,8 +5,48 @@ from harness import equal, run
 
 def test(t):
     gm = t.login("Gamemaster")
+
+    # As a GM does it, because Foundry's window saves all settings at once
+    def choose_edition(edition):
+        t.js("game.settings.sheet.render({force: true})")
+        window = gm.locator("#settings-config")
+        window.locator("nav [data-tab=system], button[data-tab=system]").first.click()
+        window.locator("[name='cyphersystem.damageRules']").select_option(edition)
+        window.locator("button[type=submit]").click()
+        t.dialog().locator("[data-action=yes]").wait_for()
+        t.reload()
+
+    def edition_defaults():
+        values = lambda: t.js("['showButtonsOnHover', 'itemMacrosUseAllInOne'].map(key => game.settings.get('cyphersystem', key))")
+        equal(values(), [False, False])
+        choose_edition("c2")
+        equal(values(), [True, True])
+        t.js("game.settings.set('cyphersystem', 'showButtonsOnHover', false)")
+        t.reload()
+        equal(values(), [False, True])  # the GM's own choice stays
+        choose_edition("classic")
+        equal(values(), [False, False])
+    t.check("defaults of the chosen rules edition", edition_defaults)
+
     t.set_edition(False)
     t.reload()
+
+    def old_world():
+        t.js("""async () => {
+            for (const type of ['vehicle', 'marker', 'npc', 'pc']) await Actor.create({name: 'Old ' + type, type: type, system: {version: 4}});
+            await game.actors.getName('Old pc').createEmbeddedDocuments('Item', [
+                {name: 'Aketon', type: 'equipment', system: {basic: {level: 'Medium', quantity: 2}}},
+                {name: 'Rope', type: 'equipment', system: {basic: {level: '3'}}},
+                {name: 'Potion', type: 'cypher', system: {basic: {level: '1d6+2'}}}
+            ]);
+            await game.settings.set('cyphersystem', 'systemMigrationVersion', '1.0.0');
+        }""")
+        t.reload()
+        gm.wait_for_function("game.settings.get('cyphersystem', 'systemMigrationVersion') == game.system.version")
+        equal(t.js("game.actors.filter(a => a.name.startsWith('Old ')).map(a => a.system.version)"), [5, 5, 5, 5])
+        equal(t.js("['Aketon', 'Rope', 'Potion'].map(name => game.actors.getName('Old pc').items.getName(name).system.basic.level)"), [None, 3, "1d6+2"])
+        t.js("Actor.deleteDocuments(game.actors.filter(a => a.name.startsWith('Old ')).map(a => a.id))")
+    t.check("data of old worlds", old_world)
     t.open_chat()
     t.js("""async () => {
         const actor = await Actor.create({name: 'Tess', type: 'pc', system: {basic: {xp: 3, effort: 2}}});

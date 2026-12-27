@@ -821,7 +821,7 @@ async function migrationActorV4ToV5(actor) {
       dead: false,
       hindered: 0,
     }
-  } else if (["npc", "companion", "community"]) {
+  } else if (["npc", "companion", "community"].includes(actor.type)) {
     if (updateData.system.combat.damageSeverity == null) {
       updateData.system.combat.damageSeverity = "minor"
     }
@@ -1221,7 +1221,7 @@ async function migrationItemV2ToV3(item) {
   let updateData = foundry.utils.deepClone(item.toObject());
 
   let name = updateData.name;
-  let description = updateData.system.description;
+  let description = updateData.system.description ?? "";
 
   if (item.system.version == 2) {
     if (!["tag", "recursion"].includes(item.type)) {

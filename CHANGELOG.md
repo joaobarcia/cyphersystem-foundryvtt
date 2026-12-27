@@ -37,6 +37,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Fixed initiative rolls not adding characters to the combat tracker.
 - Fixed the initiative bonus of NPCs, companions, and communities being ignored when rolling in the combat tracker.
 - Fixed accepting and refusing GM intrusions, and the notification for players without an assigned character.
+- Fixed items not loading in old worlds if their level is a word instead of a number.
+- Fixed errors when updating old worlds with vehicles, markers, or items without a description.
 
 ## [3.5.2] - 2026-05-24
 ### Fixed

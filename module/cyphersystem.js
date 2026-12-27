@@ -70,7 +70,7 @@ import {
   chatCardRegainPoints
 } from "./utilities/chat-cards.js";
 import { barBrawlOverwrite } from "./utilities/token-utilities.js";
-import { registerGameSettings } from "./utilities/game-settings.js";
+import { registerGameSettings, updateEditionDefaults } from "./utilities/game-settings.js";
 import { registerHandlebars } from "./utilities/handlebars.js";
 import { gameSockets } from "./utilities/game-sockets.js";
 import { initiativeSettings } from "./utilities/initiative-settings.js";
@@ -273,6 +273,9 @@ Hooks.once("ready", async function () {
       return false;
     }
   });
+
+  // Buttons on hover and the All-in-One Roll after changing the rules edition
+  await updateEditionDefaults();
 
   // Migrate actor data
   await dataMigration();
