@@ -717,7 +717,11 @@ select.bar-attribute {
   }
 
   .roll-card details + details {
-    margin-top: 4px;
+    margin-top: 8px;
+  }
+
+  .roll-card details[open] > summary {
+    margin-bottom: 8px;
   }
 
   .roll-card-note {
@@ -2869,7 +2873,7 @@ section.cypher-note > p {
 
   .cyphersystem.pc nav.sheet-tabs {
     flex: 0 0 auto;
-    gap: 11px;
+    gap: 17px;
     margin: 40px 16px 0;
     border-bottom: 1px solid var(--cypher-line);
   }
@@ -2907,6 +2911,12 @@ section.cypher-note > p {
 
   .cyphersystem.pc nav.sheet-tabs .item:not(.narrow) + .item.narrow {
     margin-left: auto;
+  }
+
+  /* The icons are closer together, which leaves more space between the names */
+
+  .cyphersystem.pc nav.sheet-tabs .item.narrow + .item.narrow {
+    margin-left: -10px;
   }
 
   .cyphersystem.pc .sheet-body .tab {
