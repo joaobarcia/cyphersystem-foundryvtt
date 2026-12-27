@@ -1,4 +1,5 @@
 // Import actors & items
+import {hideNewCypherCompendiums} from "./utilities/compendiums.js";
 import { CypherActor } from "./actor/actor.js";
 import { CypherItem } from "./item/item.js";
 
@@ -357,6 +358,10 @@ Hooks.on("getSceneControlButtons", (controls) => {
       button: true
     };
   }
+});
+
+Hooks.on("renderCompendiumDirectory", function (directory, html) {
+  hideNewCypherCompendiums(html);
 });
 
 Hooks.on("preCreateActor", function (actor, data) {

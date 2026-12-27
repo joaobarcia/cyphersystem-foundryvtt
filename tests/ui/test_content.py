@@ -1,0 +1,158 @@
+"""The compendiums with content of the new Cypher."""
+
+from harness import equal, run
+
+PACKS = {
+    "types": 49, "foci": 42, "descriptors": 33, "species": 20, "genre-abilities": 4,
+    "abilities": 697, "skills": 58, "cyphers": 198, "equipment": 210,
+}
+
+
+def test(t):
+    page = t.login("Gamemaster")
+    t.set_edition(True)
+    t.reload()
+    t.js("Actor.create({name: 'Tess', type: 'pc'})")
+    item = lambda name: t.js("name => game.actors.getName('Tess').items.getName(name)?.toObject().system", name)
+
+    def complete():
+        equal(t.js("""async names => {
+            const sizes = {};
+            for (const name of names) sizes[name] = (await game.packs.get('cyphersystem.new-cypher-' + name).getDocuments()).length;
+            return sizes;
+        }""", list(PACKS)), PACKS)
+    t.check("compendiums are complete", complete)
+
+    t.js("() => { ui.sidebar.expand(); ui.sidebar.changeTab('compendium', 'primary'); }")
+    t.wait()
+    page.locator("#compendium .folder-header", has_text="Cypher (2026)").click()
+    t.wait()
+    t.shot(page.locator("#sidebar"), "content-compendiums")
+    t.js("ui.sidebar.collapse()")
+
+    def links():
+        # Links in the text, and in the data for applying an entry to a character
+        equal(t.js("""async names => {
+            const broken = [];
+            let count = 0;
+            for (const name of names) {
+                const documents = await game.packs.get('cyphersystem.new-cypher-' + name).getDocuments();
+                for (const document of documents) {
+                    const text = JSON.stringify(document.toObject());
+                    for (const [uuid, pack, id] of text.matchAll(/Compendium\\.(cyphersystem\\.[a-z-]+)\\.\\w+\\.(\\w+)/g)) {
+                        count++;
+                        if (!game.packs.get(pack)?.index.has(id)) broken.push(document.name + ' ' + uuid);
+                    }
+                }
+            }
+            return (count > 2000) ? broken : ['only ' + count + ' links'];
+        }""", list(PACKS)), [])
+    t.check("all links work", links)
+
+    def icons():
+        equal(t.js("""async () => {
+            const items = await game.packs.get('cyphersystem.new-cypher-equipment').getDocuments();
+            const missing = [];
+            for (const item of items) {
+                const response = await fetch(item.img, {method: 'HEAD'});
+                if (!response.ok || !item.img.startsWith('icons/')) missing.push(item.name);
+            }
+            return missing;
+        }"""), [])
+    t.check("equipment has icons", icons)
+
+    def data():
+        flags = lambda pack, name: t.js("""async ([pack, name]) => {
+            const documents = await game.packs.get('cyphersystem.new-cypher-' + pack).getDocuments();
+            return documents.find(document => document.name == name).flags.cyphersystem;
+        }""", [pack, name])
+        barbarian = flags("types", "Barbarian")
+        equal(barbarian["genres"], ["dungeon-fantasy", "swords-and-sorcery"])
+        equal(barbarian["changes"]["pools"], {"might": 3, "speed": 1})
+        equal(barbarian["changes"]["wounds"], {"minor": 3, "moderate": 1})
+        equal(barbarian["changes"]["freelyUse"], ["mediumWeapon", "heavyWeapon", "lightArmor", "mediumArmor"])
+        equal(len(barbarian["changes"]["abilities"]), 3)
+        equal(flags("descriptors", "Gloomy")["changes"]["choosePool"], {"points": 2, "from": ["speed", "might"]})
+        equal(len(flags("species", "Naron")["changes"]["skills"]), 2)
+        equal({a["tier"] for a in flags("foci", "Hunts")["changes"]["abilities"]}, {1, 2, 3, 4, 5, 6})
+        equal(flags("cyphers", "Adhesion Bomb")["names"],
+              {"standard": "Adhesion Bomb", "fantasy": "Scroll of Web", "scienceFiction": "Restraint Grenade"})
+    t.check("genres, changes, and names are saved", data)
+
+    def open_entry(pack, name):
+        t.js("""async ([pack, name]) => {
+            for (const app of foundry.applications.instances.values()) if (app.document?.documentName == 'JournalEntry') await app.close({animate: false});
+            const entry = (await game.packs.get('cyphersystem.new-cypher-' + pack).getDocuments()).find(entry => entry.name == name);
+            await entry.sheet.render({force: true, position: {left: 20, top: 20, width: 620, height: 880}});
+        }""", [pack, name])
+        sheet = page.locator(".journal-sheet").last
+        sheet.locator("a.content-link").first.wait_for()
+        t.wait(500)
+        return sheet
+
+    actor = t.open_sheet("Tess", "abilities")
+    t.js("game.actors.getName('Tess').sheet.setPosition({left: 680, top: 20})")
+
+    def drag(pack, name, links):
+        sheet = open_entry(pack, name)
+        t.shot(page, "content-" + name.lower().replace(" ", "-"))
+        for link in links:
+            sheet.locator("a.content-link", has_text=link).first.drag_to(actor.locator(".window-content"), target_position={"x": 300, "y": 40})
+            page.wait_for_function("name => game.actors.getName('Tess').items.some(i => i.name.toLowerCase() == name.toLowerCase())", arg=link)
+
+    def barbarian():
+        drag("types", "Barbarian", ["Frenzy", "Wounded Fury", "greatsword", "chainmail"])
+        equal(item("Frenzy")["basic"], {"cost": "1+", "pool": "Intellect"})
+        equal(item("Greatsword")["basic"]["damage"], 6)
+        equal(item("Chainmail")["basic"]["type"], "medium armor")
+    t.check("drag from a type", barbarian)
+
+    t.check("drag from a focus", lambda: drag("foci", "Blazes With Fire", ["Shroud of Flame", "Gentle Warmth"]))
+
+    def brash():
+        drag("descriptors", "Brash", ["initiative"])
+        assert item("Initiative")["settings"]["general"]["initiative"], "not an initiative skill"
+    t.check("drag from a descriptor", brash)
+
+    def cypher():
+        t.js("game.packs.get('cyphersystem.new-cypher-cyphers').render(true, {left: 20, top: 20})")
+        directory = page.locator(".application.compendium-directory, .application.compendium").last
+        directory.wait_for()
+        t.wait(500)
+        directory.locator(".folder-header", has_text="Manifest Cyphers").click()
+        t.wait(300)
+        t.shot(page, "content-cyphers")
+        directory.locator(".directory-item.entry", has_text="Darksight").drag_to(actor.locator(".window-content"), target_position={"x": 300, "y": 40})
+        page.wait_for_function("game.actors.getName('Tess').items.some(i => i.name == 'Darksight')")
+        equal(item("Darksight")["basic"]["level"], "6")
+    t.check("drag a cypher", cypher)
+
+    def pay():
+        actor.locator("li.item", has_text="Gentle Warmth").locator("[data-action=itemRollPay]").first.click()
+        t.wait(700)
+        equal(t.js("game.actors.getName('Tess').system.pools.intellect.value"), 7)
+    t.check("pay for an ability", pay)
+    t.shot(actor, "content-sheet")
+
+    def stunstick():
+        t.js("""async () => {
+            const items = await game.packs.get('cyphersystem.new-cypher-equipment').getDocuments();
+            await game.actors.getName('Tess').createEmbeddedDocuments('Item', [items.find(i => i.name == 'Stunstick').toObject()]);
+        }""")
+        equal(item("Stunstick")["basic"]["damage"], 0)
+    t.check("special damage is kept", stunstick)
+
+    def classic():
+        listed = lambda: t.js("document.querySelectorAll('#compendium [data-pack^=\\'cyphersystem.new-cypher-\\']').length")
+        equal(listed(), len(PACKS))
+        t.set_edition(False)
+        t.reload()
+        t.js("() => { ui.sidebar.expand(); ui.sidebar.changeTab('compendium', 'primary'); }")
+        t.wait()
+        equal(listed(), 0)
+        text = page.locator("#compendium").inner_text()
+        assert "Cypher (2026)" not in text and "Cypher System" in text, text
+    t.check("hidden with the classic rules", classic)
+
+
+run(test)
