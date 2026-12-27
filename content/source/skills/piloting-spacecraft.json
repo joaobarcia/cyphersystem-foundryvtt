@@ -1,0 +1,29 @@
+{
+  "_id": "qkCikKcivCeGV0tU",
+  "name": "Piloting spacecraft",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "description": "<p>You’re adept at piloting a spaceship, including in tasks related to navigating to other locations in space, as appropriate to your vessel’s capabilities and the game’s setting.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

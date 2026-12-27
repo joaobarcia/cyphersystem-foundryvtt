@@ -1,0 +1,35 @@
+{
+  "_id": "uyASH1uO0pYFuJ9d",
+  "name": "Mind Control",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Make an Intellect attack against a foe within short range (if the foe is level 7 or higher, the attack is hindered by two steps). Success means the creature becomes calm and doesn’t attack you or your allies unless threatened or attacked, lasting until you use a ten-minute or longer recovery. The creature obeys your verbal commands. If you command them to do something against their ethics or moral code (such as betray or attack their allies or harm themselves), you must succeed at another Intellect attack against them (at the same difficulty as the original attack); otherwise they break free of your control.</p><p>If you use this cypher against a nonsapient creature (typically something with animal-level intelligence), it lasts until you use a one-hour or longer recovery.</p><p><strong>Genre Items:</strong> scroll of mind control (fantasy); cerebral dominator (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Mind Control",
+        "fantasy": "Scroll of Mind Control",
+        "scienceFiction": "Cerebral Dominator"
+      },
+      "power": "advanced"
+    }
+  }
+}

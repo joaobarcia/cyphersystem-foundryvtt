@@ -1,0 +1,32 @@
+{
+  "_id": "s90AGmxzc0upyWxX",
+  "name": "Psychology",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "description": "<p>You’re conversant with the study of behavior and therapies developed to address mental health.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

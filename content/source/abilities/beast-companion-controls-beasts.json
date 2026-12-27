@@ -1,0 +1,30 @@
+{
+  "_id": "hJGi7cKD4LuCSI9z",
+  "name": "Beast Companion (Controls Beasts)",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You gain a follower that is a level 2 beast of your size or smaller that accompanies you and follows your instructions. You and the GM must work out the appearance and personality of your beast. Its movement is based on its creature type (avian, swimmer, and so on).</p><p>If your beast companion dies, you can use your resources hunting in the wild for a few days to locate and befriend a new one.</p><blockquote><p>Beast Companion, as part of the Controls Beasts focus, can be taken multiple times. Each time, you gain another level 2 beast follower.</p></blockquote>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

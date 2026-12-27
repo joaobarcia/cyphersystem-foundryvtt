@@ -1,0 +1,28 @@
+{
+  "_id": "xwgXRd155eGuY7Ab",
+  "name": "Disable Mechanism",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>With a successful Intellect attack to hack a machine, robot, or device (intelligent or not) within immediate range, you disrupt it in one of the following ways:</p><ul><li>All the machine’s tasks are hindered until you use a ten-minute or longer recovery.</li><li>The machine’s speed is halved.</li><li>The machine can take no action for one round.</li><li>The severity of the machine’s attacks are reduced by one step (minimum of a minor wound) until you use a ten-minute or longer recovery.</li></ul><p>You must touch the machine, robot, or device to disrupt it (if you are making an attack, it inflicts no damage).</p><p><em>Effort:</em> Increase the range to as far as you can directly see (through your own eyes, not through a remote camera or other interface). Target a machine through a network interface you have unrestricted access to (this requires two levels of Effort).</p><p>Action.</p>",
+    "basic": {
+      "cost": "3+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

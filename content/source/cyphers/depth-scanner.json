@@ -1,0 +1,35 @@
+{
+  "_id": "aPxHczKSTvb16FXt",
+  "name": "Depth Scanner",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a ten-minute or longer recovery, you can see through opaque matter. As an action, you can concentrate on something within immediate range, seeing through it to a depth of 2 feet (60 cm) for one round as if it were transparent. You can see through substances up to level 6 (typically wood, flesh, plastic, stone, and even metal, but specially reinforced or exotic materials may remain opaque).</p><p><strong>Genre Items:</strong> crystal lens of piercing vision (fantasy); x-ray goggles (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Depth Scanner",
+        "fantasy": "Crystal Lens of Piercing Vision",
+        "scienceFiction": "X-Ray Goggles"
+      },
+      "power": "low"
+    }
+  }
+}

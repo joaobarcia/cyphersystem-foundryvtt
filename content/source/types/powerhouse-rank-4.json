@@ -1,0 +1,78 @@
+{
+  "_id": "X9APOeYCgv2n2EuG",
+  "name": "Powerhouse (Rank 4)",
+  "content": "<p>You embody raw, overwhelming power, making you a one-person force to be reckoned with. You have a formidable array of abilities, starting with amazing stamina, fluid dexterity, and a cutting intellect. But that’s the least amazing thing about you—few can stand against you unless they are literal gods. And even those may fear your wrath.</p><p>Powerhouses are effective in almost every situation, though your particular suite of abilities could provide even more amazing aid to your allies, depending on the circumstances.</p><h2>Background</h2><ul><li>Although you almost never get involved when trouble strikes, something came along that was too important to ignore. When this is all done, you intend to permanently return to your “civilian” secret identity life.</li><li>Your mentor survived a supervillain attack two years ago but remains bedridden to this day.</li><li>You were bequeathed this power for a reason, so you’ve dedicated yourself to making things better however you can.</li><li>Your job as a national hero endorsed by the government ended three years ago.</li><li>The first time you publicly used your abilities to help, the crowds lauded and celebrated your name. That’s a feeling you’ll chase to your grave.</li><li>Recently, your ugly breakup with another superhero was dissected by all the gossip sites.</li><li>You used your abilities to save an entire bridge from collapsing during a villain conflict.</li><li>Last month you were offered a spot on an up‑and-coming superteam, but you declined.</li></ul><h2>Powerhouse Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take three more minor wounds and one more moderate wound</li><li>Add +8 to Might Pool</li><li>Add +8 to Speed Pool</li><li>Add +8 to Intellect Pool</li><li>Add +6 to the Pool you choose for your Superheroics ability</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use all weapons</li><li>Freely use all armor</li><li>Five power shifts</li><li>One ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.UVN0HAVsGGDIv2AC]{Origin Superhero Abilities} list</li><li>At tier 3 and tier 6, choose an appropriate ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list or the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF]{Fantasy Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.GM1RHYqrOcABB6py]{Always Mighty}</h3><p>Every time you use a recovery, if your Might Pool isn’t already full, you get 1 extra point to restore to your Might Pool. You can select this ability up to three times.</p><blockquote><p>One way you could choose Always Mighty again is if your focus is Performs Feats of Strength, which includes this ability as an option.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.VfzMUWRdsnbwGzlU]{Enhanced Energy}</h3><p>When you succeed on an important task using your powers as determined by your GM, you regain 4 points to your Intellect Pool. Each time you do, you regain 1 less point. This ability renews after you take a ten-hour recovery.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.e7Gm3QpEzmtJLrVX]{Push on Through}</h3><p>Instead of a ten-minute recovery, you have a second one-action recovery. Thus, your first two recoveries are one action, the third is one hour, and the fourth is ten hours.</p><p>You can take one more moderate wound than normal.</p><p>You can use one of your one-action recoveries to allow an ally to use one of their ten-minute recoveries as an action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.zgmLj66ZgHWPfNw3]{Super Combatant}</h3><p>You are trained in a specific weapon attack of your choice, such as swords, axes, or bows; or in a broader category of attacks such as light bashing weapons, light bladed weapons, light ranged weapons, medium bashing weapons, medium bladed weapons, medium ranged weapons, and so on.</p><p><em>At tier 2:</em> You can choose to become specialized in the same attack method you chose at tier 1, but you must gain the skill normally (such as from a character advancement).</p><p><em>At tier 6:</em> You can become an expert in a specific attack method (either the one you chose at tier 1 or another weapon skill you’re already specialized in), but you must gain the skill normally.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.cpOjU8hxBL8wGQcK]{Superheroics}</h3><p>Choose one Pool: Might, Speed, or Intellect. For tasks using your chosen Pool, add your rank to the amount of Effort you can apply, allowing you to apply additional levels of Effort to tasks in that Pool.</p><p>In addition, you can choose to push yourself so hard that you take a moderate wound in exchange for two free levels of Effort you can apply to tasks in your chosen Pool (as long as this doesn’t push you past your Effort limit for that Pool).</p><p>Finally, add your rank as a bonus to your recovery, with those points going only into the Pool you have chosen.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ],
+      "changes": {
+        "wounds": {
+          "minor": 3,
+          "moderate": 1
+        },
+        "pools": {
+          "might": 8,
+          "speed": 8,
+          "intellect": 8
+        },
+        "choosePool": {
+          "points": 6,
+          "from": [
+            "might",
+            "speed",
+            "intellect"
+          ]
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "heavyWeapon",
+          "lightArmor",
+          "mediumArmor",
+          "heavyArmor"
+        ],
+        "powerShifts": 5,
+        "originAbilities": {
+          "choose": 1,
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.UVN0HAVsGGDIv2AC"
+          ]
+        },
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF",
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.GM1RHYqrOcABB6py"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VfzMUWRdsnbwGzlU"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.e7Gm3QpEzmtJLrVX"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zgmLj66ZgHWPfNw3"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cpOjU8hxBL8wGQcK"
+          }
+        ]
+      }
+    }
+  }
+}

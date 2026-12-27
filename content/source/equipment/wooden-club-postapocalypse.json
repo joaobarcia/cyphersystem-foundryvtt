@@ -1,0 +1,28 @@
+{
+  "_id": "tbAYLgW6dXPqPO51",
+  "name": "Wooden club (Postapocalypse)",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/clubs/club-heavy-barbed-brown.webp",
+  "system": {
+    "description": "<p>Medium weapon</p>",
+    "price": {
+      "category": "inexpensive"
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

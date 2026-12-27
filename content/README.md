@@ -1,0 +1,44 @@
+# Content of the new Cypher (2026)
+
+- `source/` has one readable JSON file for each entry. Folders are compendiums.
+- `convert.py` creates `source/` from the Cypher Reference Document (.docx). It overwrites changes made by hand, so correct mistakes in the script.
+- `icons.json` has the icon for each item, as a path in the `icons` folder of Foundry without `.webp`. Change icons here. The icons are part of Foundry and may not be redistributed, so never copy them to this repository.
+- `build.mjs` builds the compendiums in `packs/new-cypher-*` from `source/`. Run it after every change to `source/`.
+
+```
+python3 -I content/convert.py path/to/CypherReferenceDocument.docx
+FOUNDRY_APP=path/to/foundry node content/build.mjs
+```
+
+The rest of the system doesn't depend on this content. The compendiums aren't listed in worlds that use the classic rules. See `LICENSE.md` for the license.
+
+## Abilities with the same name
+
+The document sometimes has different versions of an ability. They are separate items, named after their source, such as "Wounded Fury" and "Wounded Fury (Howls at the Moon)". Versions with the same text are one item.
+
+## Data for each entry
+
+Entries have more data in `flags.cyphersystem`. Nothing uses it yet.
+
+`genres` lists the genres an entry fits: `real-world`, `dungeon-fantasy`, `swords-and-sorcery`, `epic-fantasy`, `hard-science-fiction`, `space-opera`, `postapocalypse`, and `superheroes`. It is empty if the entry fits all of them. The genres come from the lists in the document. Abilities have the genres of all types and foci that offer them.
+
+`changes` is what a type, focus, descriptor, or species changes on a character:
+
+| Key | Meaning |
+|---|---|
+| `pools` | Points to add to each Pool |
+| `choosePool` | `points` to add to one of the Pools in `from` |
+| `edge` | Edge to add to a Pool of the player's choice |
+| `wounds` | Additional wounds of each severity |
+| `freelyUse` | Same names as in `system.settings.combat.freelyUse` of a PC |
+| `abilities` | `uuid` and `tier` of each ability. Types give all of them |
+| `choose` | Foci only: number of abilities to choose at the `first` tier, and at each `later` tier |
+| `genreAbilities` | At these `tiers`, choose an ability from the pages in `from` |
+| `originAbilities` | Number of abilities to `choose` from the page in `from` |
+| `powerShifts` | Number of power shifts |
+| `skills` | List of skills to train. For each, `choose` that many of the skills in `from`. `text` is the original text |
+| `chooseWeapon` | Number of weapons of the player's choice |
+| `equipmentBundle` | Items of the equipment bundle that are in the compendium. The text can mention more |
+| `other` | Text that has to be applied by hand |
+
+Manifest cyphers also have their `power`, and `names` with their `standard`, `fantasy`, and `scienceFiction` name.

@@ -1,0 +1,24 @@
+{
+  "_id": "ymFqsSO72xn8OG3s",
+  "name": "Climbing gear",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/survival/climbing-anchor-steel-grey.webp",
+  "system": {
+    "description": "<p>Asset for climbing tasks</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

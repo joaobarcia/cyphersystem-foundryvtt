@@ -1,0 +1,27 @@
+{
+  "_id": "xGpf3F9RGMKitgAB",
+  "name": "Basic Necromancy (Consorts With the Dead)",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You animate the body of a dead creature of approximately your size or smaller within immediate range, creating a level 1 follower that is an undead creature. It has none of the intelligence, memories, or special abilities that it had in life. The creature follows your verbal commands until you use a one-hour or longer recovery, at which point it becomes an inert corpse. You can reanimate it again when it becomes inert or if it is “killed” by damage (though you may have to spend a few minutes with a needle and thread to reattach detached or loose parts).</p><p>Last action to animate.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "rvFMJF5EpWaXeYv3",
+  "name": "Duct tape roll",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/medical/bandages-gauze.webp",
+  "system": {
+    "description": "<p>Level 2 adhesive, level 3 with multiple layers; eases various tasks</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

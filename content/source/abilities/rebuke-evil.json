@@ -1,0 +1,27 @@
+{
+  "_id": "lHIWrox5XFGU530V",
+  "name": "Rebuke Evil",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You rebuke one undead, demon, or creature of similar ilk within short range that you make a successful Intellect attack against. The affected creature does their best to accomplish a goal you specify in your rebuke, even if it would cause them or their allies harm, until you use a ten-minute or longer recovery.</p><p><em>Effort:</em> Affect an additional foe (make a separate attack roll against each foe); you must give the same command to all affected creatures.</p><p>Last action.</p>",
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "_id": "n2Jb9PfxtvbBV7ir",
+  "name": "Controls Beasts",
+  "content": "<p>Your ability to communicate and lead beasts is uncanny.</p><ul><li><em>Genre themes:</em> druid or ranger (fantasy), animal telepath (real world, science fiction, superhero)</li><li><em>GM intrusions:</em> The community is reluctant to welcome dangerous animals. Out-of-control beasts become a hazard.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.hJGi7cKD4LuCSI9z]{Beast Companion}</h3><p>You gain a follower that is a level 2 beast of your size or smaller that accompanies you and follows your instructions. You and the GM must work out the appearance and personality of your beast. Its movement is based on its creature type (avian, swimmer, and so on).</p><p>If your beast companion dies, you can use your resources hunting in the wild for a few days to locate and befriend a new one.</p><blockquote><p>Beast Companion, as part of the Controls Beasts focus, can be taken multiple times. Each time, you gain another level 2 beast follower.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.RW0GYpTPOjqkqWDR]{Friend to Small Creatures} (1+ Intellect)</h3><p>A broad type of small creature you name that exists in the surrounding environment (such as insects, rats, bats, or birds) comes under your influence if you succeed on a difficulty 2 Intellect task for outdoor survival. Affected creatures within short range will not harm you or those you designate as allies until you use a ten-minute or longer recovery.</p><p>This ability doesn’t work against hostile swarms of creatures of level 3 or higher. Your creatures—even common insects (level 0)—can swarm in large-enough numbers to hinder the attacks or defenses of a single target, or take some other action.</p><p>This ability could instead be used to calm or command vines, grass blades, creepers, roots, or branches of nearby plants rather than animals or insects.</p><p><em>Effort:</em> Your creatures respond to your commands as NPC allies.</p><p>Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.VNeTCpZSZL4Cj4hx]{Understand Beast} (2 Intellect)</h3><p>You sense the level, the nature, and any special abilities of a nonhuman creature within immediate range. Last action.</p><blockquote><p>The GM has final say over what counts as a nonhuman beast. Unless some kind of deception is at work, you should know whether you can affect a creature before you attempt to use Soothe the Savage on them. Aliens, extradimensional entities, very intelligent creatures, and robots never count.</p></blockquote><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ezwx86KVsurleaxa]{Beast Communication} (2 Intellect)</h3><p>You can convey a basic concept to a creature that normally can’t speak or understand speech. The creature can also give you a very basic answer to a simple question. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.958CulJVbvLMDZ0E]{Soothe the Savage} (2 Intellect)</h3><p>Make an Intellect attack roll to calm a nonhuman beast within short range that can see you. You must speak to them (although they don’t need to understand your words). They remain calm until you use a ten-minute or longer recovery or for as long as you keep using your action to calm them. Action.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.wSI6ikDRAZhs1XDH]{Mount}</h3><p>You gain a follower that is a level 3 beast who serves you as a mount. You and the GM must work out the appearance and personality of your beast. Its movement is based on its creature type (avian, swimmer, and so on).</p><p>Instead of gaining a new creature as your mount, your beast companion can become your mount (this may involve a growth spurt), increasing their level to 3, in which case you gain a different level 2 beast companion.</p><p>While riding your mount, on your turn they can move and you can make an attack, and you gain an asset on the attack. (This is a special exception to how followers normally can aid your attack.)</p><p>Any focus ability you have that affects your beast companion (such as Beast Eyes or Improved Companion) can instead affect your mount (your choice).</p><p>If your mount dies, you can use your resources hunting in the wild for about a week to locate and train a new one.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.4C7VSnAUlSUv7oKC]{Stronger Together}</h3><p>When you and your beast companion (or a beast you’ve calmed with Soothe the Savage) are within immediate distance of each other, you inflict an additional 2 damage when you attack and both of you gain an asset to defense tasks. Enabler.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Bvm9bA0GsPjBd1DL]{Beast Eyes} (3 Intellect)</h3><p>You link your mind to your beast companion (or a beast you’ve calmed with Soothe the Savage, if they remain well disposed toward you), perceiving through their senses if they are within 1 mile (1.6 km) of you. This ability lasts until you use a ten-minute or longer recovery. Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.9aja5C2moxw8xRa6]{Improved Companion}</h3><p>Increase the level of your beast companion (and their modifiers, if any) by 1. You can select this ability up to three times. Each additional time you select it, increase your beast’s level by 1.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.VuSqnMSsyCMIvYOg]{Beast Betterment}</h3><p>When you take a recovery within immediate range of your beast companion, you gain an additional 3 Pool points. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.nr5u35tGNEcru0A1]{Beast Call} (5 Intellect)</h3><p>You temporarily summon one level 4 beast or a horde of small beasts (who together function as a level 4 creature) to help you. The beast or beasts do your bidding for as long as you focus your attention, but you must use your action each turn to direct them. The beasts are native to the area and arrive under their own power, so if you’re in an unreachable place, this ability won’t work. Action.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.nWmNgSypNsyY29qw]{Armored Beast}</h3><p>Your beast’s Armor increases by 2.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.C4Z9hzhj0ojUnqhV]{Control the Savage} (6 Intellect)</h3><p>Make an Intellect attack roll to control a calm nonhuman beast within short range. You control it as long as you use your action each round to concentrate on the target. Action.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hJGi7cKD4LuCSI9z"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.RW0GYpTPOjqkqWDR"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VNeTCpZSZL4Cj4hx"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ezwx86KVsurleaxa"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.958CulJVbvLMDZ0E"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.wSI6ikDRAZhs1XDH"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.4C7VSnAUlSUv7oKC"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Bvm9bA0GsPjBd1DL"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9aja5C2moxw8xRa6"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VuSqnMSsyCMIvYOg"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.nr5u35tGNEcru0A1"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.nWmNgSypNsyY29qw"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.C4Z9hzhj0ojUnqhV"
+          }
+        ]
+      }
+    }
+  }
+}

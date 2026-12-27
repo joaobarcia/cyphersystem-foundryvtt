@@ -1,0 +1,22 @@
+{
+  "_id": "CCzHDaIFEi18ur7E",
+  "name": "Burst of Speed",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> As an extra action on your turn, you can move a short or long distance If you use this extra action to move a short distance, this doesn’t hinder your tasks. If you use this extra action to move a long distance, your tasks until your next turn are only hindered by one step instead of two.</p><p><strong>Explanation:</strong> It was a little bit downhill the whole way. You were the fastest kid in school. Fear is a strong motivator.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

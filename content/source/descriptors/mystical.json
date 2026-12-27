@@ -1,0 +1,26 @@
+{
+  "_id": "GeYJKSBQ2u8qtlXf",
+  "name": "Mystical",
+  "content": "<p>You think of yourself as mystical, attuned with the mysterious and the paranormal. Your true talents lie with the supernatural. You likely have experience with ancient lore, and you can sense and wield the supernatural—though whether that means “magic,” “psychic phenomena,” or something else is up to you (and probably up to those around you as well). Mystical characters often wear jewelry, such as a ring or an amulet, or have tattoos or other marks that show their interests.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.6NuqcIz15aMQc1Ua]{magic lore}, @UUID[Compendium.cyphersystem.new-cypher-skills.Item.oxS8qDfUh7hcVRgI]{psychic lore}, or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.nBwg98sZuvJnIOg9]{religious lore}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "changes": {
+        "pools": {
+          "intellect": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.6NuqcIz15aMQc1Ua",
+              "Compendium.cyphersystem.new-cypher-skills.Item.oxS8qDfUh7hcVRgI",
+              "Compendium.cyphersystem.new-cypher-skills.Item.nBwg98sZuvJnIOg9"
+            ],
+            "text": "Trained in magic lore, psychic lore, or religious lore"
+          }
+        ]
+      }
+    }
+  }
+}

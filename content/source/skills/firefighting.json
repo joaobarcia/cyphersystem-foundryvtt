@@ -1,0 +1,30 @@
+{
+  "_id": "W6FpwjnIJQPkU08L",
+  "name": "Firefighting",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "description": "<p>You are proficient in methods to contain fires and know the best ways to use axes, hoses, fire extinguishers, and other tools to directly suppress fire.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

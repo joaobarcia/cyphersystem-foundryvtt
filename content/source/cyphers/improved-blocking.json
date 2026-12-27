@@ -1,0 +1,22 @@
+{
+  "_id": "1JH4xRXf9phdxmGc",
+  "name": "Improved Blocking",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You have three assets on your block task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> Your foe’s attacks are weak and ineffective. You’ve noticed a flaw in their attack strategy. Your armor is especially good against these attacks.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

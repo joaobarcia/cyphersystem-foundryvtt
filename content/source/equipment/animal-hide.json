@@ -1,0 +1,24 @@
+{
+  "_id": "5Iqom3NEJdaPS4cA",
+  "name": "Animal hide",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/back/cloak-brown-fur-brown.webp",
+  "system": {
+    "description": "<p>Light armor, odor hinders stealth tasks</p>",
+    "price": {
+      "category": "inexpensive"
+    },
+    "basic": {
+      "type": "light armor",
+      "notes": "odor hinders stealth tasks"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

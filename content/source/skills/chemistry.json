@@ -1,0 +1,32 @@
+{
+  "_id": "TWWPM3YFJSCWD5z0",
+  "name": "Chemistry",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "description": "<p>You’re knowledgeable about the composition and properties of physical substances, allowing you to predict and study chemical reactions, analyze substances to detect chemicals of interest, and—with sufficient time and experiments—attempt to develop novel materials.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

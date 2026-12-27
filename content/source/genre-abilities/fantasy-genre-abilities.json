@@ -1,0 +1,127 @@
+{
+  "_id": "wVC9EDl4oWmauSlF",
+  "name": "Fantasy Genre Abilities",
+  "content": "<p>At tier 3, your fantasy character gains a mid-tier genre ability from those described below, and at tier 6 you gain a high-tier genre ability. In addition, at tier 6, you can replace one of your mid-tier genre abilities with a different mid-tier ability.</p><p>However, the following stipulations apply:</p><ul><li>Check with your GM to make sure all the genre abilities fit their campaign—for instance, your GM may decide that in their game, the hunter-gatherers of the northern steppes (where your people come from) eschew magic. Or perhaps in your GM’s swords &amp; sorcery game, magic is almost entirely in the hands of NPCs. In other words, your character might not be able to choose genre abilities tagged as explicitly magic.</li><li>When it is time to choose a genre ability at tier 3 and tier 6 but you’re not finding one below that seems like a natural fit for your character, work with your GM, who might grant you the option to pick an ability from elsewhere—such as from foci.</li></ul><h2>Mid-Tier Fantasy Abilities</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.9SJLMK0cFZ5o208S]{A Bit of Magic} (Magic)</h3><p>Each day you can pick a different magical effect and cast it as a spell. Choose a low-power or medium-power manifest cypher. You can cast that spell as an action, costing 3 Intellect for a low-power cypher or 5 Intellect for a medium-power cypher. This spell does not count toward your cypher limit. Unlike when using a cypher, you do not lose this spell after casting it.</p><p>As part of making a ten-hour recovery, you can change which cypher you’ve taken as a spell.</p><p>Ten minutes to prepare a cypher as a spell; action to cast a cypher as a spell.</p><p><em>At tier 6:</em> You can use this ability to choose a low-, mid-, or advanced-power cypher as a spell. You can cast an advanced-power cypher spell as an action, costing 7 Intellect.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.A8g3fR1euxyNdL5H]{Cypher Use}</h3><p>You can bear one additional cypher at a time. You can gain this ability multiple times (as a character advancement or in place of a new focus ability). Each time you do, you can bear one additional cypher at a time.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ve9jvzLtUcG4NiUF]{Danger Instinct} (3 Speed)</h3><p>If you are attacked by surprise, whether by a creature, a device, or simply an environmental hazard (such as a tree falling on you), you move an immediate distance before the attack occurs. If moving prevents the attack, you are safe. If the attack can still potentially affect you—if the attacking creature can move to keep pace, if the attack fills an area too big to escape, and so on—your defense against it is eased. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.f7UEatHyg7OVuf13]{Disappear Into Shadow}</h3><p>Even if in full view of up to three creatures, your successful stealth task allows you to slip away from them and hide from view in a nearby shadow, behind a tree or furnishing, or in the next room as your action.</p><p><em>Effort</em>: Attempt to slip away from one additional target looking directly at you (attempt a separate stealth task against each).</p><p>Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xG4y2HS9CTa0H8xa]{Discerning Mind} (2 Intellect)</h3><p>Your mind resists injury from one mental attack, psychic trauma, or similar effect, reducing its wound severity by one step (major to moderate, moderate to minor, minor to none). Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.jxnIFz7bAXLvwZkf]{Elemental Protection} (4+ Intellect) (Magic)</h3><p>You and every creature you designate within immediate range gains protection against one kind of energy damage (such as fire, electricity, or cold). The creatures reduce the severity of wounds from that energy by one step (major to moderate, moderate to minor, minor to none). This protection lasts for a creature until they use a one-hour or longer recovery; one individual ending the ability doesn’t affect the duration for other creatures.</p><p><em>Effort:</em> Reduce the wound severity by another step.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.LFBlR8MxD8ccJUC5]{Enhanced Stat}</h3><p>You gain 4 points to one Pool of your choice.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.N1bbU2n2k1bSRiUM]{Exceptional Follower}</h3><p>You gain a level 3 follower.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.wEPaXgBPh8uyU8vc]{From the Shadows}</h3><p>Your successful attack against a creature that was previously unaware of your presence deals +3 damage. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.N4E2XL2x5BL7fR4y]{Fury} (3 Might)</h3><p>Your melee attacks inflict +2 damage. This ability lasts until you use a ten-minute or longer recovery. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.JMaeD17NGYkD7sq1]{Pry Open Defense} (4 Intellect) (Magic)</h3><p>With a successful Intellect attack, you tear apart the defenses of a creature within long range. Any magic-based defenses they have (such as a warding spell) are negated. If the creature has no magical defenses, its armor is reduced by 2. If it has no magic-based defenses or armor, its defense tasks are hindered. This lasts until you use a ten-minute or longer recovery. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Q1AL58i0cXrxeXN6]{Puncturing Attack}</h3><p>Your attacks ignore 2 points of your opponent’s armor.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.5eIICQIXsi4hWZsv]{Snipe} (2 Speed)</h3><p>You spend one action aiming at a foe. If you attack that foe on your next turn, your attack is eased, and if you hit you inflict an additional 5 damage. First action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.P4xoUg8xYEBofHc0]{Strategize} (4 Intellect)</h3><p>Having an action plan in place before facing a challenge improves the odds of success, even if that plan is eventually changed or discarded once it’s put into play. If you and your allies spend at least ten minutes going over a plan of action and you try to enact the plan before you use a ten-hour recovery, your GM provides a useful piece of information about the situation, either immediately if you’ve missed something or as it comes up sometime during the execution of the plan. The plan of action must be something concrete and executable in order to gain this benefit. Ten minutes to activate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.pFYNw0oxRedQVBdc]{Tough}</h3><p>You can take an additional minor wound.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.d06HVw3NAarfOqdI]{Winning Smile} (2+ Intellect)</h3><p>When you roll to charm or influence someone and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) Your increased influence persists until your next ten-minute or longer recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action.</p><h2>High-Tier Fantasy Abilities</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.2F5uGfYuueXJH6Of]{Assassin Strike} (5 Speed)</h3><p>If you successfully attack a creature that was previously unaware of your presence, you deal +6 damage. (If you also have From the Shadows, add the extra damage from both abilities.) Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.b54uHT413lpZ6Yya]{Concussive Force} (7 Intellect) (Magic)</h3><p>You cause a pulse of force to explode out from a point you choose within long range. The pulse extends up to short range in all directions, dealing 5 damage to everything in the area (make separate attack rolls against each). Even if you fail the attack roll against a creature in the area, it still takes 1 damage. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.AaPQPlFCPJor9ESk]{Inspire Action} (4 Intellect)</h3><p>If one ally can see and easily understand you, you can instruct that ally to take an action. If the ally chooses to take that exact action, they can do so as an additional action immediately. Doing so doesn’t interfere with the ally taking a normal action on their turn. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.8PaCH8tw5fhM0oqm]{Invisibility} (4+ Intellect) (Magic)</h3><p>You become invisible. This effect ends if you do something to reveal your presence or position—attacking, using an ability, moving a large object, and so on—or you use a ten-minute or longer recovery.</p><blockquote><p>An invisible character’s attack is eased by two steps. Attacks on an invisible character are hindered by four steps or are nearly impossible if the attacker has no idea where they might be.</p><p>An NPC’s invisibility lasts until you use a ten-minute or longer recovery.</p></blockquote><p><em>Effort:</em> Use this ability on a creature you touch; that creature becomes invisible (instead of yourself), lasting until they use a ten-minute or longer recovery.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.a3i8YceL9tkDPPlG]{Jump Attack} (5+ Might)</h3><p>You jump up to 4 feet (1 m) into the air and make a melee attack against a foe on the way up or down. If you hit, you inflict damage and can attempt a difficulty 4 Might roll to inflict an additional 4 damage and knock them prone.</p><p><em>Effort:</em> Add 2 feet to the jump height and +2 damage to the attack (whether or not you knock the target prone).</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.NW8F4cyUIyzxvDhp]{Magic Portal} (6 Intellect) (Magic)</h3><p>You create a tunnel through space that allows transportation to a location within long range. You must be able to see this location or know that it exists (such as beyond a closed door or an open space underground beneath you). This hole in reality is large enough to accommodate you and creatures of your size or smaller. Anything moving into the hole immediately emerges from the other side. The hole remains open until you use a ten-minute or longer recovery. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.gxNySDFHV9Y2kTwg]{Mask} (5 Intellect) (Magic)</h3><p>You transform your body to become someone else. You can change any physical characteristic you wish, including coloration, height, weight, gender, and distinguishing markings. You can also change the appearance of whatever you are wearing or carrying. Your stats, as well as the stats of your items, do not change. You remain in this form for up to a day or until you use an action to resume your normal appearance. If using this ability as a disguise that comes under direct scrutiny or challenge, your disguise task is eased by three steps. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.A0l9sr00AbJmtOVr]{Resilience}</h3><p>You can take one more moderate wound than normal.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.verorWSNqzkEzo7z]{Spellbreaker} (4+ Intellect) (Magic)</h3><p>You immediately end one ongoing magical effect (such as an effect created by a character ability, cypher, or magical device) within immediate range if you succeed on an Intellect attack against it. If you target a cypher or magical device and succeed on your Intellect attack, it doesn’t function until you use a ten-minute or longer recovery.</p><p><em>Effort:</em> Use this ability as an enabler, allowing you to use it in response to an attack when it isn’t your turn.</p><p>Action (enabler if used defensively).</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.XJlAJllCSrH1cSYY]{Spin Attack} (5+ Speed)</h3><p>You stand in one place and attack up to five foes, each as an extra action on your turn. All of the attacks have to be the same sort of attack (melee or ranged attacks). Make a separate attack roll for each foe.</p><p><em>Effort:</em> Attack one additional creature with this ability.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.s7vGbtQhYNKl84Yr]{Will of a Leader} (9 Intellect)</h3><p>You harden your allies’ dedication and capabilities with an inspiring speech that lasts at least a minute. All allies within immediate range (including yourself) add +1 Edge to one stat (chosen by each individual). This lasts until they use a one-hour or longer recovery; one individual ending the ability doesn’t affect the duration for other allies. One minute to complete.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ],
+      "changes": {
+        "abilities": [
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9SJLMK0cFZ5o208S"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.A8g3fR1euxyNdL5H"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ve9jvzLtUcG4NiUF"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.f7UEatHyg7OVuf13"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xG4y2HS9CTa0H8xa"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jxnIFz7bAXLvwZkf"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LFBlR8MxD8ccJUC5"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N1bbU2n2k1bSRiUM"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.wEPaXgBPh8uyU8vc"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N4E2XL2x5BL7fR4y"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.JMaeD17NGYkD7sq1"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Q1AL58i0cXrxeXN6"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5eIICQIXsi4hWZsv"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.P4xoUg8xYEBofHc0"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.pFYNw0oxRedQVBdc"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.d06HVw3NAarfOqdI"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2F5uGfYuueXJH6Of"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.b54uHT413lpZ6Yya"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.AaPQPlFCPJor9ESk"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8PaCH8tw5fhM0oqm"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.a3i8YceL9tkDPPlG"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NW8F4cyUIyzxvDhp"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gxNySDFHV9Y2kTwg"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.A0l9sr00AbJmtOVr"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.verorWSNqzkEzo7z"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.XJlAJllCSrH1cSYY"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.s7vGbtQhYNKl84Yr"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "2Bq9MxgDFP37G07U",
+  "name": "Elven chainmail",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/chest/breastplate-layered-steel-green.webp",
+  "system": {
+    "description": "<p>Medium armor, encumbers as light armor</p>",
+    "price": {
+      "category": "exorbitant"
+    },
+    "basic": {
+      "type": "medium armor",
+      "notes": "encumbers as light armor"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

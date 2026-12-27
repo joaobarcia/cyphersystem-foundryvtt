@@ -1,0 +1,28 @@
+{
+  "_id": "OawRPVwNG6DhZQus",
+  "name": "Surging Hand",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You call upon your mystic source and project it at a target within short range, inflicting 4 damage with a successful Speed attack. Action.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

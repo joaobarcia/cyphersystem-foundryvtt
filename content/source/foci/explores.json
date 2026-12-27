@@ -1,0 +1,78 @@
+{
+  "_id": "1FuuFU7VRi6q6wOL",
+  "name": "Explores",
+  "content": "<p>You love discovering and exploring new locations, whether a tranquil valley, a dangerous wasteland, or a forbidding planet—and you have the necessary skills to survive and thrive in those places.</p><ul><li><em>Genre themes:</em> druid or ranger (fantasy), survivor (postapocalypse, science fiction), planetary explorer (science fiction)</li><li><em>GM intrusions:</em> Maps get lost. An important detail is overlooked. An NPC disparages the character for being ignorant or uncivilized.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.zkf9BSdwOVjM1fCb]{Exploration Survivor}</h3><p>You know how to survive in new and strange locations. After spending at least ten minutes in a region and succeeding on a outdoor survival task (generally difficulty 2, or whatever the GM determines is appropriate to the area), you find something useful you were seeking. The useful thing might be shelter in the form of a cave or tree hollow, materials to start a fire, fresh water, a game animal you bring down with ease, edible plants and fungi, or something to counteract a bleeding wound or poison.</p><p>You are able to feed yourself and five allies for as long as you remain in this region.</p><p>Once you’ve been to a notable location within a region (such as your campsite or a prominent landmark), you know the general direction and distance to it from where you are right now.</p><p>Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.pFYNw0oxRedQVBdc]{Tough}</h3><p>You can take an additional minor wound.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.fkgvg4k3UQciXJT4]{Untamed Recovery}</h3><p>You gain an extra one-action recovery each day.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.KPAsm49DkbFdpmYl]{Beast Companion}</h3><p>You gain a follower that is a level 2 beast of your size or smaller that accompanies you and follows your instructions. You and the GM must work out the appearance and personality of your beast. Its movement is based on its creature type (avian, swimmer, and so on).</p><p>If your beast companion dies, you can use your resources hunting in the wild for a few days to locate and befriend a new one.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.0ATfsfE0sNBz8Py1]{Experienced Explorer}</h3><p>Your experience with creatures, plants, and substances in various regions gives you some additional protection against them. Your defense rolls against poison are eased and you reduce wounds from poison by one step (major to moderate, moderate to minor, minor to none). For example, if you are bitten by a snake whose poison inflicts a moderate wound, you take only a minor wound from the poison.</p><p>You are immune to natural diseases.</p><p>When in the wild, natural effects such as tall grass, thick brush, rugged terrain, landslides, and bad weather do not hinder you or slow your movement, and any wounds from them are reduced by one step.</p><p>Finally, you can find edible food and potable water in the wilderness, enough to feed yourself and a few other people, if given an hour or so to explore.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.p6ob3hrd9jTpYYCQ]{Animal Senses and Sensibilities}</h3><p>Most of the time, if you’re about to walk into an ambush or a trap that is level 4 or lower, the GM should alert you (though depending on the circumstances, you may not have time to warn your companions).</p><p>Even if you are unaware of an incoming attack, the attacker doesn’t gain any advantage against you, such as from surprise.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.VRlSUcL0HsrwFvHz]{Wilderness Encouragement} (3 Intellect)</h3><p>Your knowledge and experience allow you to help others rest and recover. While in the wilderness or when talking about your time in the wilderness, choose one ally within short range who can understand you (you can choose yourself). The ally can immediately make an extra one-action recovery or remove a moderate wound. You can’t use this ability on the same creature again until they’ve used one of their own recoveries. Action.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.LYa2WIV1PbMkXOtx]{Wild Camouflage} (4 Intellect)</h3><p>By adjusting your clothing, using various disguise tricks, and drawing upon your deep knowledge of your surroundings, you are hard to make out in the wilderness until you use a ten-minute or longer recovery. While you are camouflaged, you gain two assets to dodge and stealth. This effect ends early if you do something to reveal your presence or position—attacking, using a special ability with an obvious effect, moving a large object, and so on. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.lkyVyFqrsPPXojZK]{Wilderness Awareness} (4 Intellect)</h3><p>Your connection to the natural world extends to a degree that some would call supernatural. While in the wilderness, you can extend your senses 1 mile (1.6 km) in any direction and ask the GM a very simple, general question about that area, such as “Where is the enemy camp?” or “Is my friend Deithan still alive?” or “Where’s the most poisonous thing I could find?” If the answer you seek is not in the area, you receive no information. Action.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.YxhZICUBsGmlulsi]{Explorer’s Awareness}</h3><p>You’re instinctively vigilant about potential threats, foes, obstacles, and hazards in your line of sight. When you use Effort on initiative and perception tasks, you gain two free levels of Effort. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.osoOOSDRBbs4uPZ0]{The Wild Is on Your Side} (5 Intellect)</h3><p>Nature itself intervenes against your foes within short range. Until you use a ten-minute or longer recovery, rocks trip them, vines entangle them, insects bite them, small animals distract or confuse them, and so on, hindering all their tasks. You can only use this ability when in a wilderness environment. Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.hkrLTHiOM6bEoskT]{One With the Wild} (6 Intellect)</h3><p>You and your allies gain an unusual connection to the wilderness within long range until you use a one-hour or longer recovery. This has three effects:</p><ul><li>Natural animals and plants in the area will not knowingly harm you or your allies.</li><li>You and your allies increase their Might Edge, Speed Edge, and Intellect Edge by 1.</li><li>Any recoveries made during this period restore twice as many points.</li></ul><p>Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.itOTHRwtjGOe1BOT]{Survivor}</h3><p>If you have a minor or moderate wound, you can rally without using any Might points. This ability renews each time you take a recovery. Enabler.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zkf9BSdwOVjM1fCb"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.pFYNw0oxRedQVBdc"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fkgvg4k3UQciXJT4"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KPAsm49DkbFdpmYl"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0ATfsfE0sNBz8Py1"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.p6ob3hrd9jTpYYCQ"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VRlSUcL0HsrwFvHz"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LYa2WIV1PbMkXOtx"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lkyVyFqrsPPXojZK"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YxhZICUBsGmlulsi"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.osoOOSDRBbs4uPZ0"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hkrLTHiOM6bEoskT"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.itOTHRwtjGOe1BOT"
+          }
+        ]
+      }
+    }
+  }
+}

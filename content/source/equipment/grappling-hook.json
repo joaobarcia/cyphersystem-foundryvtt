@@ -1,0 +1,22 @@
+{
+  "_id": "hnsIDsIg3Hb9dch8",
+  "name": "Grappling hook",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/fasteners/chain-claw-hook-steel.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

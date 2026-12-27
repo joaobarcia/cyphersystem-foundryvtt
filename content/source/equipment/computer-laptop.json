@@ -1,0 +1,23 @@
+{
+  "_id": "R93ET50Ra6P2Nmos",
+  "name": "Computer/Laptop",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/tech/mouse-computer.webp",
+  "system": {
+    "description": "<p>Apps and internet, asset on knowledge‑based tasks</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

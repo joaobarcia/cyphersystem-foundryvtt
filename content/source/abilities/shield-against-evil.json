@@ -1,0 +1,27 @@
+{
+  "_id": "BhkjoAG8zB8VwHeq",
+  "name": "Shield Against Evil",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You bless yourself or a touched ally with protection against undead, demons, or creatures of similar ilk until you use a ten-minute or longer recovery. The protection eases defense rolls against the specified creature variety and grants immunity against mental influence, fear, and possession (from any source). Action.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

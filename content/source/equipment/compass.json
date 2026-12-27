@@ -1,0 +1,22 @@
+{
+  "_id": "zsW7YjTWaPTJYq0L",
+  "name": "Compass",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/navigation/compass-brass-blue-red.webp",
+  "system": {
+    "description": "<p>Points north, eases some navigation tasks</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

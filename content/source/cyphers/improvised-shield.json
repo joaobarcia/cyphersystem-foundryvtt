@@ -1,0 +1,22 @@
+{
+  "_id": "KzUuDxqXj92rfMg6",
+  "name": "Improvised Shield",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You use a piece of your equipment or an object within reach to block an attack, negating the wound from the attack as if you had used a shield. This probably destroys the object the way that a shield negates a major wound.</p><p><strong>Explanation:</strong> That was an expensive chair. That sword was a family heirloom. Good thing you were next to that door.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

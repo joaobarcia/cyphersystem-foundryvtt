@@ -1,0 +1,35 @@
+{
+  "_id": "C3Mo2UsrF36HOZvb",
+  "name": "Question",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You can ask the GM one question and get a general answer. The GM assigns a level to the question, so the more obscure the answer, the more difficult the task. Generally, knowledge that you could find by looking somewhere other than your current location is level 1, and obscure knowledge of the past is level 7. Gaining knowledge of the future is level 10, and such knowledge is always open to interpretation. The cypher cannot provide an answer to a question above level 6.</p><p><strong>Genre Items:</strong> tome of divination (fantasy); omnilibrarian (sci-fi)</p><p><strong>Power:</strong> High</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Question",
+        "fantasy": "Tome of Divination",
+        "scienceFiction": "Omnilibrarian"
+      },
+      "power": "high"
+    }
+  }
+}

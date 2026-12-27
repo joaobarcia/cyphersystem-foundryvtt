@@ -1,0 +1,28 @@
+{
+  "_id": "ZcRDS4CQ3fb004dq",
+  "name": "Grandiose Illusion",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You create a fantastically complex scene of images that fit within a 1-mile (1.6 km) cube, the nearest edge of which must be within immediate range of you. You must be able to see the images when you create them. The images can move in the cube and act in accordance with your desires. They can also act logically (such as reacting appropriately to fire or attacks) when you aren’t directly observing them. The illusion includes sound and smell. For example, armies can clash in battle, with air support from machines or flying creatures, on and above terrain of your creation. The illusion lasts until you stop concentrating on it or you use a one-hour or longer recovery. Last action to initiate.</p>",
+    "basic": {
+      "cost": "8",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

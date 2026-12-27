@@ -1,0 +1,20 @@
+{
+  "_id": "nEFD4knJxPXBps6Q",
+  "name": "Radiation tent",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/environment/settlement/tent.webp",
+  "system": {
+    "description": "<p>Prevents radiation damage for three days</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

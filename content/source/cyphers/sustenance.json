@@ -1,0 +1,35 @@
+{
+  "_id": "2LMZcnGQej1LnHPs",
+  "name": "Sustenance",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> For one day you can go without food and water without any ill effects, as if you’ve been eating and drinking healthily during this time.</p><p><strong>Genre Items:</strong> amulet of sustenance (fantasy); nutrition recycler (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Sustenance",
+        "fantasy": "Amulet of Sustenance",
+        "scienceFiction": "Nutrition Recycler"
+      },
+      "power": "low"
+    }
+  }
+}

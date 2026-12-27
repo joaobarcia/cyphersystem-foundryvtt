@@ -1,0 +1,27 @@
+{
+  "_id": "5XbZ7p2vznUzR17M",
+  "name": "Action Processor",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>Your Data Processor ability can now grant you training in physical skills as well, such as athletics, gymnastics, dodging or blocking, or attacks with a specific weapon. This does not change how many skills Data Processor can simultaneously give you training in. Enabler.</p>",
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

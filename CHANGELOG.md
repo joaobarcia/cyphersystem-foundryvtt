@@ -11,6 +11,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - New Cypher: weapons with standard damage and easement, settings for the weapons and armor a character can freely use, First and Last action labels, starting Pools of 8, resource points, and species.
 - New Cypher: initiative button on the Combat tab. Rolling a PC’s initiative in the combat tracker makes the same Speed roll, including their initiative skill.
 - New Cypher: buttons and sections for First and Last actions in the combat tracker. They change the order for the current round only.
+- New Cypher: compendiums with the types, foci, descriptors, species, abilities, skills, cyphers, and equipment from the Cypher Reference Document. They aren’t listed with the classic rules.
 
 ### Changed
 - New Cypher: GM intrusions can’t be refused, and the damage track and the Speed cost of armor no longer apply.

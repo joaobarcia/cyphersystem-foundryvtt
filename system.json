@@ -113,6 +113,114 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "new-cypher-types",
+      "label": "Types",
+      "system": "cyphersystem",
+      "path": "packs/new-cypher-types",
+      "type": "JournalEntry",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "new-cypher-foci",
+      "label": "Foci",
+      "system": "cyphersystem",
+      "path": "packs/new-cypher-foci",
+      "type": "JournalEntry",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "new-cypher-descriptors",
+      "label": "Descriptors",
+      "system": "cyphersystem",
+      "path": "packs/new-cypher-descriptors",
+      "type": "JournalEntry",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "new-cypher-species",
+      "label": "Species",
+      "system": "cyphersystem",
+      "path": "packs/new-cypher-species",
+      "type": "JournalEntry",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "new-cypher-genre-abilities",
+      "label": "Genre Abilities",
+      "system": "cyphersystem",
+      "path": "packs/new-cypher-genre-abilities",
+      "type": "JournalEntry",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "new-cypher-abilities",
+      "label": "Abilities",
+      "system": "cyphersystem",
+      "path": "packs/new-cypher-abilities",
+      "type": "Item",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "new-cypher-skills",
+      "label": "Skills",
+      "system": "cyphersystem",
+      "path": "packs/new-cypher-skills",
+      "type": "Item",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "new-cypher-cyphers",
+      "label": "Cyphers",
+      "system": "cyphersystem",
+      "path": "packs/new-cypher-cyphers",
+      "type": "Item",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "new-cypher-equipment",
+      "label": "Equipment",
+      "system": "cyphersystem",
+      "path": "packs/new-cypher-equipment",
+      "type": "Item",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -126,6 +234,23 @@
         "utility-macros",
         "scripting-macros",
         "secret-settings"
+      ],
+      "folders": [],
+      "color": null
+    },
+    {
+      "name": "Cypher (2026)",
+      "sorting": "m",
+      "packs": [
+        "new-cypher-types",
+        "new-cypher-foci",
+        "new-cypher-descriptors",
+        "new-cypher-species",
+        "new-cypher-genre-abilities",
+        "new-cypher-abilities",
+        "new-cypher-skills",
+        "new-cypher-cyphers",
+        "new-cypher-equipment"
       ],
       "folders": [],
       "color": null

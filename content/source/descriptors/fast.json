@@ -1,0 +1,25 @@
+{
+  "_id": "VFLcT0MhgbfzU1Nl",
+  "name": "Fast",
+  "content": "<p>You’re fleet of foot. Because you’re quick, you can accomplish tasks more rapidly than others can. You’re not just quick on your feet, however—you’re quick with your hands, and you think and react quickly. You even talk quickly.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Speed Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.mVQI4iTsTGg8fFud]{deception} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.eFpbsEVC0fjE5DGU]{initiative}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "changes": {
+        "pools": {
+          "speed": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.mVQI4iTsTGg8fFud",
+              "Compendium.cyphersystem.new-cypher-skills.Item.eFpbsEVC0fjE5DGU"
+            ],
+            "text": "Trained in deception or initiative"
+          }
+        ]
+      }
+    }
+  }
+}

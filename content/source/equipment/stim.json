@@ -1,0 +1,21 @@
+{
+  "_id": "c9V1VUQVLvNNaqBx",
+  "name": "Stim",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/laboratory/injector-needle-syringe-plunger.webp",
+  "system": {
+    "description": "<p>Inhalant provides mild, low-level intoxication for one person</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

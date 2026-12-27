@@ -1,0 +1,28 @@
+{
+  "_id": "gcSKYqCt3Ms48jGI",
+  "name": "Locate Machine",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You can track down a specific machine from miles away. Choose a machine, robot, or intelligent device you’ve identified, either finding identifying information about them through network research or because you’ve personally interacted with them. If you succeed on an Intellect attack, you can sense their general direction or distance as long as they are within 10 miles (16 km) of you if you spend an action concentrating, checking your device, or something similar. If they are beyond that distance, you can only sense their general direction. A machine that becomes aware of your trace attempts to remove it; you must succeed on a new Intellect attack roll every ten hours to maintain the trace.</p><p>Action to initiate; action to update directional and/or distance information.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "vyCz4WC8NQKOyYnC",
+  "name": "Kevlar vest",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/chest/bullet-proof-vest-kevlar.webp",
+  "system": {
+    "description": "<p>Medium armor</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "medium armor",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

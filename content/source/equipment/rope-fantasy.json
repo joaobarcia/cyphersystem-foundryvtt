@@ -1,0 +1,22 @@
+{
+  "_id": "h7TaFKNE0sUbjDRh",
+  "name": "Rope (Fantasy)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/survival/rope-coiled-tan.webp",
+  "system": {
+    "description": "<p>Hemp, 50 feet (16 m)</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

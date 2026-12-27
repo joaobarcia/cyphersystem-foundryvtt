@@ -1,0 +1,31 @@
+{
+  "_id": "lPji7odHX9N8uTln",
+  "name": "Shotgun (sawed off)",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/guns/shotgun-short-steel.webp",
+  "system": {
+    "description": "<p>Medium weapon, immediate range, extreme range extends to short range</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "immediate range",
+      "notes": "extreme range extends to short range"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

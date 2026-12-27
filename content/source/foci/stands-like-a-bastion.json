@@ -1,0 +1,86 @@
+{
+  "_id": "24w0F1e8nV0U7FHR",
+  "name": "Stands Like a Bastion",
+  "content": "<p>Your armor, along with your size, strength, incredible training, or machine enhancement, makes you difficult to move or hurt.</p><ul><li><em>Genre themes:</em> stalwart warrior (fantasy), tank (science fiction, superhero)</li><li><em>GM intrusions:</em> Armor is damaged. Small foes conspire in ingenious ways.</li><li><em>Additional equipment:</em> You have a set of medium or heavy armor.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.2gnIWtBeeE1gJrxL]{Battle Competence}</h3><p>You can freely use all weapons and all armor.</p><p>As an action, you learn the level of up to three creatures that you can see within short range. This ability can be foiled by disguises or shapechanging.</p><p>Enabler for weapon use; action for evaluating creatures.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.C3Ae5idJp2BNVxYv]{Imperturbable}</h3><p>You have a sense of calm around you that affects others as well. You cannot be forced to flee against your will (such as from magical fear) and the defense rolls of allies within immediate range against such attacks are eased.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Z9KAHoqNpa5uiMR1]{Nothing but Defend}</h3><p>When guarding, you gain an asset to all defense tasks. Action.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.OQXTbGFZruWn8ySf]{Resist the Elements}</h3><p>You become resistant to one type of harmful energy. Choose one kind of energy, such as fire or electricity. Reduce the severity of wounds from that energy by one step (major to moderate, moderate to minor, minor to none).</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.moB7qLiLKl86DzXR]{Shield Master}</h3><p>When you use a shield, it can take one more moderate wound than normal before being destroyed.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.mC2aWXAE63nhs0mx]{Defend and Respond} (3 Might or Speed)</h3><p>If you block or dodge a melee attack, you can immediately make a melee attack against your attacker. You can’t use this ability more than once per turn. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.OuSrPks4fkKdUnXE]{Throw Shield} (0+ Speed)</h3><p>You throw your shield as a short-range light weapon. Whether the shield hits or misses, it bounces back to your grasp if you succeed on a difficulty 2 Speed task.</p><p><em>Effort:</em> A successful hit with the shield also hinders the target for one round.</p><p>Action.</p><blockquote><p>When using Throw Shield, if you throw your shield and fail to catch it when it rebounds, it most likely ends up a short distance from you.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.2Dv4jYgcSsacep5e]{Unmovable} (3 Might)</h3><p>You avoid being knocked down, pushed back, or moved against your will as long as you are upright and able to take actions. Enabler.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.DU0CUjCmxWFs2oIW]{Hard-Won Resilience}</h3><p>Due to your experiences, you’ve been exposed to all sorts of terrible things and are developing a general resistance. You can take one more moderate wound than normal. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.t4swcscDTOLbHzm4]{Inspiring Defense}</h3><p>When you succeed on a defense roll against an attack that would have dealt you an especially powerful blow or effect as determined by your GM, you regain 4 points to your Might Pool. Each use of this ability after the first time restores 1 fewer Pool point; this renews after you take a ten-hour recovery. Enabler.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.8ZQn9FH8BHJbLYx3]{Tower of Will}</h3><p>You have an asset to Intellect defense tasks and add +3 points to your Intellect Pool. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.5A4IYSOmyL1aqN3q]{Weave an Iron Wall} (5 Might or Speed)</h3><p>You slash and weave your weapons so quickly, they almost resemble a wall. This barrier is large enough to block access through an immediate area. You must use your action every round to maintain the barrier. Any creature that attempts to cross through your barrier takes 10 damage (no roll needed); as an extra action you can attempt a melee attack against them, pushing them back if you succeed. Action to initiate.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.J27M6dauYe0G4O58]{Attenuate Threat}</h3><p>If you make your attack this round as a Last action instead of as an action or a First action, you can ignore one wound you take before the beginning of your next turn. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.IZzBgO6rBdVqRqn8]{Bouncing Shield} (3+ Speed)</h3><p>You throw your shield as a light weapon at a foe in short range. Whether the shield hits or misses, it rebounds to attack two additional targets (the third target can be the same as the first target). Make separate attacks against each target. At the end of these attacks, the shield bounces back to your grasp if you succeed on a difficulty 2 Speed task; otherwise it lands within immediate range of you.</p><p><em>Effort:</em> A successful hit with the shield hinders the target for one round.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.dDlObiZkiEuYJPxn]{Lethal Capability}</h3><p>You’ve mastered how to kill with a particular attack. You inflict an additional 5 damage with attacks of one specific type, such as a thrown knife, a shot with a firearm, a swing of an axe, unarmed attacks, or some other specific attack you prefer.</p><p>You can gain this ability more than once. Each time you do, choose a different specific attack.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "other": [
+          "Additional equipment: You have a set of medium or heavy armor."
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2gnIWtBeeE1gJrxL"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.C3Ae5idJp2BNVxYv"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Z9KAHoqNpa5uiMR1"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OQXTbGFZruWn8ySf"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.moB7qLiLKl86DzXR"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.mC2aWXAE63nhs0mx"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OuSrPks4fkKdUnXE"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2Dv4jYgcSsacep5e"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DU0CUjCmxWFs2oIW"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.t4swcscDTOLbHzm4"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8ZQn9FH8BHJbLYx3"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5A4IYSOmyL1aqN3q"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.J27M6dauYe0G4O58"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.IZzBgO6rBdVqRqn8"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dDlObiZkiEuYJPxn"
+          }
+        ]
+      }
+    }
+  }
+}

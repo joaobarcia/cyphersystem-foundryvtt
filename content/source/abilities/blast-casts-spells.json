@@ -1,0 +1,27 @@
+{
+  "_id": "ynBYsQ4NJEJ0yxJa",
+  "name": "Blast (Casts Spells)",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You emit a short-range blast of energy inflicting 4 damage on a target with a successful attack roll. Work with the GM to determine the type of energy comprising your blast.</p><p>You can tune the effect to make it hot enough to slice through material of up to level 5 that’s no more than 1 foot (30 cm) thick if given a few rounds to concentrate on doing so.</p><p>If you have another damaging attack ability (from this focus or your type), you can use Blast to augment that ability, increasing its damage by 1.</p><blockquote><p>You can change the name of the Blast ability so it relates to the kind of energy you create, such as Blast of Fire, or something more evocative suggesting the name of the spellcaster who created it, such as Malhavoc’s Destructive Blast.</p></blockquote><p><em>Effort:</em> Gain fine control over the effect until you use a ten-minute or longer recovery, varying the intensity as you wish within immediate range; for instance, you could use it to warm the area, cook food without burning it, provide bright light in the area, and so on. Increase the maximum level of material that you can cut through by 1.</p><p>Action to attack; Last action to initiate fine control; enabler to augment another attack ability.</p>",
+    "basic": {
+      "cost": "1+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

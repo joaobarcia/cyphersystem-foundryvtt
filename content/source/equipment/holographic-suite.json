@@ -1,0 +1,21 @@
+{
+  "_id": "59RQb3kzpUslx6Nj",
+  "name": "Holographic suite",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/tech/projector-film.webp",
+  "system": {
+    "description": "<p>One night for two in a room using holograms for decoration</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

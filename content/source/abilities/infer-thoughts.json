@@ -1,0 +1,28 @@
+{
+  "_id": "UT9WAoPyF2JJTPoS",
+  "name": "Infer Thoughts",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>If you interact with or study a target of level 4 or less for at least a round, you gain so much insight into its surface thoughts that you’re essentially reading its mind (no roll required), even if the subject doesn’t want you to. You must be able to see the target. Once you have gained a sense of what it’s thinking—through its body language, its speech, and what it does and doesn’t say—you can continue to infer the target’s surface thoughts until you use a ten-minute or longer recovery as long as you can still see and hear the target.</p><p><em>Effort:</em> Increase the maximum level of a target you can affect by 1.</p><p>Action to prepare; action to initiate.</p>",
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

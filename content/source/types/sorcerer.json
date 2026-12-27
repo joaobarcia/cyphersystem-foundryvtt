@@ -1,0 +1,54 @@
+{
+  "_id": "KgQ01pkACbWW7ixJ",
+  "name": "Sorcerer",
+  "content": "<p>You’re one of the rare few. You have the aptitude, inborn talent, and capacity to confer with dark entities without losing your mind, allowing you to unlock and command magic. Most people gaze upon you with fear when they realize your abilities are not mere pageantry, but instead the secrets of a forgotten age reborn in you. When you open your inner eye, your mind expands, allowing you to see the unseen, bend others to your will, and lash their minds directly.</p><p>Your magic is useful in a fight, especially since you don’t need to physically strike your foes to harm or sway them; however, you lean on others in your group to provide physical security lest you be overrun by mere force before you have a chance to shine. Outside a conflict, your deeper knowledge of ancient, sorcerous lore may spell the difference between a successful foray and an early grave.</p><h2>Background Options</h2><ul><li>When you woke from a ten-year coma as a young adult, you had your abilities but no memories of your past. Now you hope to recover them if possible.</li><li>Rumors suggest the small kingdom where you were born fell to shadows a year ago.</li><li>You changed your name and look six months ago after being accused of necromancy.</li><li>The thieves’ guild sometimes contracts your services during interrogations.</li><li>Your grandmother had the sight too, until assassins of the crown killed her. So you try to keep your abilities hidden, biding your time until you can claim your revenge.</li><li>You sometimes dream of a “smiling man” whose whispers threaten madness.</li><li>A monstrous alien species kidnapped you and performed strange tests on you, and when they released you, you had your abilities. You’re afraid they also may have changed you in other ways that are still not apparent.</li><li>You had a child who grew to adulthood, joined a war, and died three years ago.</li></ul><h2>Sorcerer Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +4 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapon)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF]{Fantasy Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.lpN8n37C5AG7xp9m]{Cypher Use}</h3><p>You can bear one additional cypher at a time.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.FiJ4wwWEwCvuwyA0]{Open Inner Eye} (2+ Intellect plus 1 minor wound)</h3><p>After a ten-minute ritual that concludes by you or an ally puncturing your forehead with a blade (inflicting a minor wound), you can peer into the spiritual realm until you use a ten-hour recovery. While your inner eye is open, your perception tasks in physical reality are hindered, but you gain additional abilities.</p><p>While your inner eye is open, you can use any of the following abilities, paying the Pool point cost for each use.</p><ul><li><em>Detect Spirit (2+ Intellect):</em> Make an Intellect roll to scan for mental presences of living creatures and undead spirits within short range. You detect any such creature whose level is equal to or less than the level of your result. Barriers of higher level than the level of your result block this sense.</li></ul><p><em>Effort:</em> Until your next turn you can pinpoint those presences in physical space.</p><p>Action.</p><ul><li><em>Mindslice (1 Intellect):</em> You mentally attack a target you can see within short range, focusing your mind to blast their thoughts for 2 damage (ignores armor). Creatures without minds (such as relatively mindless undead) might be immune. Action.</li><li><em>Sorcerous Suggestion (2 Intellect):</em> If you succeed on an Intellect attack against a creature with a mind, on their next turn they attempt one of the following actions that you specify: identify themself, say why they are present, close or open a door or container, drop something or pick something up, move an immediate distance, pass something they’re holding to you, or just stand quietly and do nothing. Action.</li></ul><p>Ten minutes to activate (one minute to activate at tier 3 and higher).</p><p><em>At tier 3:</em> The time you need to activate the ritual is reduced to one minute and your perception tasks in the real world are no longer hindered.</p><blockquote><p>Most types give you three abilities. Sorcerer only gives you two, but Cypher Use gives you additional options and Open Inner Eye is like three abilities wrapped in one.</p></blockquote><h2>Sorcerer Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.VzNH3MnUSGw708JI]{dagger}, appropriate clothing, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1j22Rsyqv0e9uqUP]{book of lore}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.vOjPTQip6UFVCihc]{bedroll}, incense (ten sticks), @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.8MJ9VJjRlFmxVgaO]{matchsticks} (ten), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.Etg208hHgBC5lDUG]{magnifying glass}, three torches, two flasks of oil, rations and water for three days, and enough extra currency to buy a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "swords-and-sorcery"
+      ],
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "intellect": 4
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.Etg208hHgBC5lDUG",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.8MJ9VJjRlFmxVgaO",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1j22Rsyqv0e9uqUP",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.vOjPTQip6UFVCihc",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.VzNH3MnUSGw708JI"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lpN8n37C5AG7xp9m"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.FiJ4wwWEwCvuwyA0"
+          }
+        ]
+      }
+    }
+  }
+}

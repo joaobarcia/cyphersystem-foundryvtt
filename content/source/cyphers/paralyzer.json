@@ -1,0 +1,35 @@
+{
+  "_id": "XFgz5ccyEmJtt45A",
+  "name": "Paralyzer",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Make an Intellect attack against a foe within short range (if the foe is level 7 or higher, the attack is hindered by two steps). If you succeed, they are stunned and unable to take actions until you use a ten-minute or longer recovery.</p><p><strong>Genre Items:</strong> crystal paralysis dart (fantasy); neurosuppressor (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Paralyzer",
+        "fantasy": "Crystal Paralysis Dart",
+        "scienceFiction": "Neurosuppressor"
+      },
+      "power": "medium"
+    }
+  }
+}

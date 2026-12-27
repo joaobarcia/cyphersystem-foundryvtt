@@ -1,0 +1,30 @@
+{
+  "_id": "rA9n71kCgz6SWtg6",
+  "name": "Hammer",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/hammers/shorthammer-claw.webp",
+  "system": {
+    "description": "<p>Medium weapon, can be thrown up to short range</p>",
+    "price": {
+      "category": "moderate"
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "can be thrown up to short range",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

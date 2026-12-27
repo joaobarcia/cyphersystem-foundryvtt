@@ -1,0 +1,24 @@
+{
+  "_id": "2J1zKJRd74jNam2s",
+  "name": "Amazing Feat",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Power Boost Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You perform an amazing feat not normally defined by your powers or one that would normally be beyond your limits. For example, you use your flame blasts to weld metal, or you push your super-strength so you can catch a falling helicopter.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        0,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

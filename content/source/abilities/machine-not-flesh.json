@@ -1,0 +1,25 @@
+{
+  "_id": "lPr78Z2my13HLF3S",
+  "name": "Machine Not Flesh",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You are a sophisticated, intelligent machine with a generally humanoid shape; work with your GM to determine specifics. This gives you the following benefits:</p><ul><li>You gain an additional +4 points to permanently distribute among your Pools.</li><li>You gain an additional +1 Edge in one Pool of your choice.</li><li>Your nonbiological body is immune to standard poisons, diseases, and the vacuum of space, and you do not need to eat, drink, or breathe (though you must still rest and take recoveries).</li><li>If you can connect to an electrical conduit, charging station, or similar location that can provide you with power, you can take an extra one-action recovery each day.</li><li>You ease any hacking tasks you attempt.</li></ul><p>Your machine nature also comes with some downsides.</p><ul><li>Instead of using healing, treatment of your wounds requires engineering. Accelerated healing methods developed for biological creatures (such as the Prepared Medic ability from the Medic type) don’t work on you at all.</li></ul><blockquote><p>Repair tasks to successfully treat (remove) your minor, moderate, and major wounds are level 1, level 3, and level 5, respectively.</p></blockquote><ul><li>If you cannot connect to a suitable power supply during your ten-hour recovery, you lose your normal one-action recovery and your bonus (connected to power) recovery until you do so.</li><li>Some biologicals look down on androids. At the GM’s discretion, your positive interaction tasks with such individuals are hindered.</li></ul>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "XFDmfdYvum2h1xu3",
+  "name": "Apex edge knife",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/daggers/dagger-straight-thin-black.webp",
+  "system": {
+    "description": "<p>Light weapon; resists breaking and damage as level 8 object</p>",
+    "price": {
+      "category": "moderate"
+    },
+    "basic": {
+      "type": "light weapon",
+      "damage": 2,
+      "modifier": "eased",
+      "steps": 1,
+      "range": "",
+      "notes": "resists breaking and damage as level 8 object"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

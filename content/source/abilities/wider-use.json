@@ -1,0 +1,25 @@
+{
+  "_id": "Q1k8mX0umpQeVUTz",
+  "name": "Wider Use",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>When you pick your focus, in addition to choosing two tier 1 abilities, you also choose one tier 2 ability.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "kCdmCTDv7Qe2kAjl",
+  "name": "Retaliation",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, anyone within melee range striking you automatically takes 2 damage (no action or roll needed). The source of this damage depends on the cypher; some create a burst of electricity or fire, some inject a toxin or destructive nanites, and others temporarily cover your body with spikes or sharp scales.</p><p><strong>Genre Items:</strong> fire shield rune (fantasy); deterrence field (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Retaliation",
+        "fantasy": "Fire Shield Rune",
+        "scienceFiction": "Deterrence Field"
+      },
+      "power": "low"
+    }
+  }
+}

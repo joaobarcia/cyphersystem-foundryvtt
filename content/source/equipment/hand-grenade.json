@@ -1,0 +1,29 @@
+{
+  "_id": "UNVR4BRibZ8kwMzD",
+  "name": "Hand grenade",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/thrown/bomb-metal-brown.webp",
+  "system": {
+    "description": "<p>Explosive weapon, can be thrown a short distance, inflicts 4 damage in immediate radius</p>",
+    "price": {
+      "category": "moderate"
+    },
+    "basic": {
+      "type": "special ability",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "short range",
+      "notes": "can be thrown a short distance, inflicts 4 damage in immediate radius"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

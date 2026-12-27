@@ -1,0 +1,28 @@
+{
+  "_id": "efHJIgRmMf4YNuW1",
+  "name": "Perfected Form",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>Your mystic source infuses you until you use a one-hour or longer recovery, granting you 3 points that you can add to any of your Pools, even if that would exceed their normal maximums. The points remain until you spend them or the duration expires.</p><p>In addition, while the duration lasts, your eyes and hands glow with the power of your mystic source, and you inflict an additional 3 damage with your unarmed attacks.</p><p>This ability renews after your next one-hour or longer recovery.</p><p>Last action.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "dvntQQLpj7qqeuXo",
+  "name": "Trail rations (1 day)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/food/dried-meat-jerky-fish-red.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

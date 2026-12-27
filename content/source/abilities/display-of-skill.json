@@ -1,0 +1,31 @@
+{
+  "_id": "Wrb1AeuZhR2HLrbS",
+  "name": "Display of Skill",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>Seeing you use your weapon in combat (or perform showy moves outside of combat) gives one ally confidence that equates to a free level of Effort they can use on an action of their choice before their (or your) next ten-minute or longer recovery. Conversely, one foe can be cowed by this display, giving you a free level of Effort on a subsequent intimidation task. Enabler; action if used outside of combat.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

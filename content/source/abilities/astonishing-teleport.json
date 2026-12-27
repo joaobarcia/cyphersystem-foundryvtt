@@ -1,0 +1,25 @@
+{
+  "_id": "PcHeZYFr0PNbpkmS",
+  "name": "Astonishing Teleport",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You can instantly teleport anywhere you can see or that you know exists.</p><p>You can instantly teleport to a location within immediate range and then take a First action, such as attacking with a light weapon or opening a door (the teleportation happens before your First action, not the other way around).</p><p>You can take an action, then teleport within short range as an extra action on your turn.</p><p>As a Last action, you can teleport to a location within long range.</p><p>First action, action, or Last action.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

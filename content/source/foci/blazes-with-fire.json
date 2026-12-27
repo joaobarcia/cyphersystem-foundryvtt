@@ -1,0 +1,78 @@
+{
+  "_id": "U8RS27eI3X5HjN7A",
+  "name": "Blazes With Fire",
+  "content": "<p>You can sheathe your body in flames, which protect you and harm your foes.</p><ul><li><em>Genre themes:</em> fire wizard (fantasy), lava world alien (science fiction), fiery super (superhero)</li><li><em>GM intrusions:</em> Fire burns flammable material. Fire spreads out of control. Primitive creatures fear fire and often attack what they fear.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.le7RWprWVxdUgdlp]{Gentle Warmth} (1 Intellect)</h3><p>You make it up to 30˚ F (15˚ C) warmer in an immediate area until you take a ten-minute or longer recovery (this reduces wound severity from cold temperature environments by two steps). This effect is centered on you and moves with you. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.me10WfeKvfIERw1e]{Shroud of Flame} (1 Intellect)</h3><p>At your command, your entire body becomes shrouded in flames until you use a ten-minute or longer recovery. The fire doesn’t burn you or your equipment, but it inflicts 2 damage on anyone who tries to touch you or strike you with a melee attack (no roll required).</p><p>While you are shrouded in flame, reduce the severity of wounds from heat and flames used against you by one step (major to moderate, moderate to minor, minor to none). For example, if you are hit by a fire attack that causes a moderate wound, you instead take a minor wound.</p><p>While shrouded in flame, you can touch a foe as a light unarmed attack, inflicting 2 fire damage.</p><p>Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.RpEDBHTkjuDmUO1R]{Warm Air}</h3><p>While your Shroud of Flame is active, you heat the air beneath you, allowing you to fall up to 10 feet (3.5 m) safely. Falls of greater than 10 feet are treated as 10 feet less. Enabler.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.sPFFj9dYbTe3BqMc]{Flameblade} (2 Intellect)</h3><p>Your Shroud of Flame covers one weapon you wield in flame, such as a manufactured weapon like a sword or bow. (You could also intensify the flame already shrouding your hand, improving your unarmed attacks.) Any attack you make with the flaming weapon inflicts an additional 1 damage from fire (if the weapon fires projectiles, such as arrows from a bow, this damage applies to the projectiles). The flame ends if you stop holding or carrying the weapon, but as an extra action on your turn you can cover a different weapon you wield with flames. This ability ends automatically when you use a ten‑minute or longer recovery. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.OnINKGjMovVo6jz3]{Hurl Flame} (2 Intellect)</h3><p>While your Shroud of Flame is active, you can reach into your halo and hurl a handful of fire at a target within short range, inflicting 4 fire damage if you succeed on an Intellect attack. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.H9V7faSZeAywCp2E]{Spreading Fire} (2 Intellect)</h3><p>Once per turn if you take down a foe with an attack that inflicted fire damage, you can immediately make another fire‑based attack on that same turn against a new foe within short range as an extra action on your turn. Enabler.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.SAUVXm7bnBAe9lGa]{Desperate Flame}</h3><p>While you have at least three moderate wounds or at least one major wound, you gain two free levels of Effort you can apply to one fire attack each round. This benefit lasts until you take your next ten-minute or longer recovery or you no longer have the qualifying wounds. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.2OjfJxjpgK5DoZqK]{Fiery Hand of Doom} (3 Intellect)</h3><p>While your Shroud of Flame is active, you can reach into your halo and produce a hand composed of animate flame with a handspan of up to 3 feet (1 m), lasting until you use a ten-minute or longer recovery. The hand is a level 3 creature that inflicts 1 extra fire damage when it attacks (4 damage total). The hand acts as you direct, floating in the air. Directing the hand is an action. Without a command, the hand does nothing but follow you. It can move a long distance in a round, but it never moves farther away from you than long range. The hand can attack, grab, move, and carry things. It inflicts 3 damage each round to any flammable object it holds. Action to create; action to direct.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.YIGQXue8Ge1t9m7g]{Wings of Fire} (4 Intellect)</h3><p>While your Shroud of Flame is active, you can spread wings of fire and fly until you use a ten-minute or longer recovery, moving at a rate of up to 20 feet (6 m) per round in any direction. You can also take one other non‑movement action as an extra action on your turn. Action to initiate.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.KXFz47RFyxv1Q1Yv]{Enhanced Flames}</h3><p>Fire damage you deal using special abilities increases by 2 damage per attack.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.J0cVBGdHSEQUQJEx]{Fire Tendrils} (5 Intellect)</h3><p>Your Shroud of Flame sprouts three tendrils of flame that last until you use a ten-minute or longer recovery. You can attack with each tendril as an extra action on your turn. Each tendril inflicts 3 damage (5 damage with Enhanced Flames). If you don’t use the tendrils to attack, they remain but do nothing. Action to initiate.</p><blockquote><p>Following the round in which you initiate Fire Tendrils, attacking with them—as extra actions on your turn—counts as your overall action for that round.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.klbU7MuB1HkXP6cP]{Plasma Field} (5 Intellect)</h3><p>A selected portion of your fire shroud spikes to a temperature hot enough to incinerate incoming ranged attacks (such as arrows, bullets, a thrown metal knife, and so on), instantly turning them to ash. You are immune to such attacks for one round. You must be aware of an attack to incinerate it. Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.emkv4xm3XRh1pOsV]{Fire Servant} (6 Intellect)</h3><p>You use your Shroud of Flame to create an automaton of fire that is your general shape and size, lasting until you use a ten-minute or longer recovery. This NPC ally acts as you direct each round. Directing the automaton is an action, and you can command it only when you are within long range of it. Without a command, the automaton continues to follow your previous command. You can also give it a simple programmed action, such as “Wait here and attack anyone who comes within short range until they’re dead.” Action to create; action to direct.</p><blockquote><p><strong>Fire automaton:</strong> level 5; Armor 1; bash attacks deal 6 damage (1 from fire)</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Ds3DfcrcAqMXYegD]{Inferno Trail} (6 Intellect)</h3><p>Your Shroud of Flame leaves a trail of fire in your wake. The trail matches your path, creating a wall of flame about 6 feet (2 m) high that inflicts 5 damage on any creature that passes through it. If targets are flammable, they also catch on fire for an additional 1 damage each round until they spend a round putting out the fire. You can suppress the trail of fire when you wish as an extra action on your turn (and restart it the same way) or end the overall effect early. Otherwise, the effect ends after you use a ten‑minute or longer recovery. Action.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.le7RWprWVxdUgdlp"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.me10WfeKvfIERw1e"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.RpEDBHTkjuDmUO1R"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sPFFj9dYbTe3BqMc"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OnINKGjMovVo6jz3"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.H9V7faSZeAywCp2E"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SAUVXm7bnBAe9lGa"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2OjfJxjpgK5DoZqK"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YIGQXue8Ge1t9m7g"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KXFz47RFyxv1Q1Yv"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.J0cVBGdHSEQUQJEx"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.klbU7MuB1HkXP6cP"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.emkv4xm3XRh1pOsV"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Ds3DfcrcAqMXYegD"
+          }
+        ]
+      }
+    }
+  }
+}

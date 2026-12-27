@@ -1,0 +1,22 @@
+{
+  "_id": "y8X893P0HMzCV6lq",
+  "name": "Horizon Observer",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You have three assets on your long-distance perception task, affecting noticing things that are at least a long distance away. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> You’ve watched a lot of live sports from the nosebleed section. You can feel something in the air. You grew up in a very flat part of the world.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

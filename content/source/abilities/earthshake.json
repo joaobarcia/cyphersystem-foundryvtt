@@ -1,0 +1,27 @@
+{
+  "_id": "QGTbGjnix5rU4TTv",
+  "name": "Earthshake",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p><em>7 Might or Intellect</em></p><p>You trigger a violent earth movement in a short area within very long range. Buildings and terrain features are damaged, reducing their levels by 1 to 3, shedding debris and rubble. Creatures in the area take 6 damage from shaking and/or falling debris (roll a separate attack roll against each). Even on a failed attack, creatures in the area still take 3 damage. Action.</p>",
+    "basic": {
+      "cost": "7",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

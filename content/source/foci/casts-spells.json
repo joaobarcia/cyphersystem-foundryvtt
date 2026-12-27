@@ -1,0 +1,90 @@
+{
+  "_id": "em02VTy8gOY293li",
+  "name": "Casts Spells",
+  "content": "<p>You have a book of various spells and can change which ones you have ready to cast each day—blasts of energy, summoning monsters, magical flight, teleportation, and copying cyphers can all be part of your repertoire.</p><blockquote><p>Character abilities from the Casts Spells focus are magical spells or rituals. Your character has to use specific magic words and gestures to activate them, and they may require tiny amounts of strange ingredients like spider eyes and powdered gemstones. These are just story and flavor requirements; in terms of game mechanics, these abilities work just like abilities from other foci and from various types.</p></blockquote><ul><li><em>Genre themes:</em> sorcerer or wizard (fantasy), magician (real world with magic and/or horror), master of the mystic arts (superhero)</li><li><em>GM intrusions:</em> A spell goes wrong. A summoned creature turns on the caster. A rival spellcaster is drawn to the magic use.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ynBYsQ4NJEJ0yxJa]{Blast} (1+ Intellect)</h3><p>You emit a short-range blast of energy inflicting 4 damage on a target with a successful attack roll. Work with the GM to determine the type of energy comprising your blast.</p><p>You can tune the effect to make it hot enough to slice through material of up to level 5 that’s no more than 1 foot (30 cm) thick if given a few rounds to concentrate on doing so.</p><p>If you have another damaging attack ability (from this focus or your type), you can use Blast to augment that ability, increasing its damage by 1.</p><blockquote><p>You can change the name of the Blast ability so it relates to the kind of energy you create, such as Blast of Fire, or something more evocative suggesting the name of the spellcaster who created it, such as Malhavoc’s Destructive Blast.</p></blockquote><p><em>Effort:</em> Gain fine control over the effect until you use a ten-minute or longer recovery, varying the intensity as you wish within immediate range; for instance, you could use it to warm the area, cook food without burning it, provide bright light in the area, and so on. Increase the maximum level of material that you can cut through by 1.</p><p>Action to attack; Last action to initiate fine control; enabler to augment another attack ability.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ykFvUyX7YQWLvVMi]{Hedge Magic} (1 Intellect)</h3><p>You can perform small tricks: temporarily change the color or basic appearance of a small object, cause small objects to float through the air, clean a small area, mend a broken object, prepare (but not create) food, and so on. You can’t use Hedge Magic to harm another creature or object. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.exJGrtiIsJqS5axz]{Prepare Spell}</h3><p>Each day you can pick a different magical effect and cast it as a spell. Choose a low-power manifest cypher. You gain that cypher’s effect as a spell (a character special ability) after spending ten minutes preparing. You can cast that spell as an action, costing 2 Intellect. This spell does not count toward your cypher limit. Unlike when using a cypher, you do not lose this spell after casting it.</p><p>Whenever you take a ten-hour recovery, you can change which cypher you’ve taken as a spell. Changing which cypher you have prepared as a spell ends all of your durations of the previous prepared spell.</p><p>You can select this ability up to three times, allowing you to choose one, two, or three cyphers each day as spells.</p><p>Ten minutes to complete preparing a cypher as a spell; action to cast a cypher as a spell.</p><p><em>At tier 3:</em> You can use this ability to choose a low- or medium-power cypher as a spell. You can cast a medium-power cypher spell as an action, costing 4 Intellect.</p><p><em>At tier 6:</em> You can use this ability to choose a low-, medium-, or advanced-power cypher as a spell. You can cast an advanced-power cypher spell as an action, costing 6 Intellect.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Ws1qjZziigZip2BM]{Sense Magic} (1 Intellect)</h3><p>If there is magic of any kind at work within short range, you are aware of that fact (but not the specifics). Last action.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Mkp6Va9A2QTCkzhf]{Confusion Ray} (2 Intellect)</h3><p>You project a grey beam of disruptive mental energy at a creature within short range. Make an Intellect attack against your foe; success means you deal 1 damage (ignores armor) and their tasks are hindered until your next turn. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.8RG0j8U104hqU95b]{Enchant Object} (2 Intellect)</h3><p>You imbue a weapon, tool, or other usable item with magic that enhances its performance, lasting until you (or the user of the object) use a ten-minute or longer recovery. At any point while the ability is active, the creature using the object gains an asset to one action requiring the object. You decide if the object looks the same, glows like a candle, or gains a magical rune for the duration of the spell. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.h52JP6aLMGCrOWxk]{Hover} (2 Intellect)</h3><p>You float slowly into the air. If you concentrate, you can control your movement to remain motionless in the air or float up to a short distance as your action; otherwise, you drift with the wind or with any momentum you have gained. This effect lasts until you use a ten‑minute or longer recovery. Action to initiate.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.bm69djCB4KwUu96q]{Arcane Flight} (3+ Intellect)</h3><p>You can float and fly through the air at your normal land speed until you use a ten-minute or longer recovery. In terms of overland movement, a flying creature moves about 20 miles (32 km) per hour and is not affected by terrain.</p><p><em>Effort:</em> Affect one additional touched creature of your size or smaller; you direct their movement and they must remain within sight of you or they fall.</p><p>Action to initiate.</p><blockquote><p>Arcane Flight is better than Hover, so if you have both, you can exchange Hover for another tier 2 or lower ability from the Casts Spells focus.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Cdg3rUqZfgJWFMrI]{Fireball} (4+ Intellect)</h3><p>You create a burst of fire within long range, filling an immediate area. Roll against each creature in the area; you inflict 3 damage on a success, or 1 damage on a failure. Flammable objects may catch fire. Each level of Effort applied to increase damage adds 2 damage to each target (instead of 3). Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.clbvsyWn3PQxDfG2]{Identify Magic} (3 Intellect)</h3><p>If you have sensed magic using the tier 1 ability, you can gain more specifics about what you sense: the level of the magic, the source of the magic (a spellcaster, a magical creature, an ongoing magical effect, or an enchanted object), and the general effects of the magic at play. Last action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.MLmlS33JyjEyNI9Y]{Summon Giant Spider} (4+ Intellect)</h3><p>You conjure a giant spider, which appears within immediate range. The spider acts according to its nature, attacking a nearby creature that looks like suitable prey. The spider remains until you use a ten-minute or longer recovery, then fades away.</p><p><em>Effort:</em> Make the spider understand you and obey your verbal instructions.</p><p>Action to initiate.</p><blockquote><p><strong>Giant spider:</strong> level 3, perception as level 5, Speed defense as level 4 due to quickness; health 12; bite inflicts 3 damage plus 1 Speed damage from poison (ignores armor); moves a long distance each round when on webs</p></blockquote><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.UExAy4rJ1WtSspG4]{Arcane Teleportation} (4+ Intellect)</h3><p>You instantly teleport to any location within a short distance that you can see.</p><p><em>Effort:</em> Increase your range by a short distance. Teleport to a location you can’t see. Bring one creature (of your size or smaller) with you.</p><p><em>At tier 5:</em> If you spend 5 Intellect, your base distance and distance increment for Effort increase to long range, and each level of Effort applied lets you bring two people with you.</p><p><em>At tier 6:</em> If you spend 6 Intellect, your base distance increases to anywhere on the same planet, and each level of Effort used lets you bring three people with you.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.QH53p5DfAszUG56d]{Soul Interrogation} (5 Intellect)</h3><p>You attempt to learn secret information about a foe that you can use against them. Make an Intellect attack against a creature within long range. Success means you learn their level, basic abilities, and obvious weaknesses (such as a vulnerability to fire or silver), as well as their mannerisms and personal qualities that you could discover by conversing with them for an extended time. For the next few months, your actions against them are eased. Action.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.9FaV0YR94EsTPwTo]{Divination} (6 Intellect)</h3><p>You contact a powerful entity (such as a deity, demon lord, or creature from a dimension of knowledge), ask one question, and get a general answer. The GM assigns a level to the question, so the more obscure the answer, the more difficult the task. Generally, knowledge that you could find by looking somewhere other than your current location is level 1, obscure knowledge of the past is level 7, and specific knowledge of future events beyond the next few minutes is impossible. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.kfFJDPmsxpYLlfMi]{Granite Wall} (5+ Intellect)</h3><p>You create a level 5 granite wall within short range. The wall is four 10-foot by 10-foot (3.5 m by 3.5 m) squares, each 1 inch (2.5 cm) thick, arranged as you wish. The wall lasts until you use a one-hour or longer recovery, after which it crumbles to dust.</p><p><em>Effort:</em> Increase the duration to until you use a ten-hour recovery. Make the duration permanent (this requires three levels of Effort).</p><p>Action.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.97VxvsfteVP00azP]{Conjure Supernatural Creature} (7+ Intellect)</h3><p>A supernatural creature from another dimension such as an angel, demon, or elemental manifests in a physical form within immediate range. The creature acts according to its nature, usually by attacking a nearby foe that is opposed to its own ethos (an angel would attack a demon or necromancer, a demon would attack an innocent or a holy priest, and an elemental would attack a creature of the opposing element). The creature remains until you use a ten-minute or longer recovery, then fades away (although a demon or elemental might remain for a while to cause trouble).</p><p><em>Effort:</em> Make the supernatural creature understand you and obey your verbal instructions.</p><p>Action to initiate.</p><blockquote><p><strong>Angel:</strong> level 5; health 15; physical, magical, or energy attack inflicts 6 damage; flies a short distance each round</p><p><strong>Demon:</strong> level 5; health 25; physical, magical, or energy attack inflicts 6 damage; flies a short distance each round</p><p><strong>Elemental:</strong> level 5; health 25; physical or energy attack inflicts 5 damage; amorphous form can pass through spaces as small as 1 foot (30 cm); air elemental flies a long distance each round; earth elemental has Armor 3; fire elemental has Armor 10 against fire; water elemental swims a long distance each round</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq]{Word of Death} (6 Intellect)</h3><p>You speak a magic word so potent that it can instantly kill a foe. Make an Intellect attack against a foe within short range. If you succeed, you inflict 10 damage. Action.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ynBYsQ4NJEJ0yxJa"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ykFvUyX7YQWLvVMi"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.exJGrtiIsJqS5axz"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Ws1qjZziigZip2BM"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Mkp6Va9A2QTCkzhf"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8RG0j8U104hqU95b"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.h52JP6aLMGCrOWxk"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.bm69djCB4KwUu96q"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Cdg3rUqZfgJWFMrI"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.clbvsyWn3PQxDfG2"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MLmlS33JyjEyNI9Y"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.UExAy4rJ1WtSspG4"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QH53p5DfAszUG56d"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9FaV0YR94EsTPwTo"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kfFJDPmsxpYLlfMi"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.97VxvsfteVP00azP"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq"
+          }
+        ]
+      }
+    }
+  }
+}

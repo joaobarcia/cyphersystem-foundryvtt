@@ -1,0 +1,18 @@
+{
+  "_id": "9uiswHM25P2zhhnh",
+  "name": "Crowbar",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/hand/pry-bar-hook-steel.webp",
+  "system": {
+    "description": "<p>Asset for prying open things</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

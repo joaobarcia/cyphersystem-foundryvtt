@@ -1,0 +1,21 @@
+{
+  "_id": "oJRL0EPdv2G1zpjV",
+  "name": "Space-fit serum",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/laboratory/injector-needle-steel-green.webp",
+  "system": {
+    "description": "<p>Restores 3 points to one Pool; gives one month of protection against long-term health problems caused by space travel’s low gravity and cosmic radiation</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

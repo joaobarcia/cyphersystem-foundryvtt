@@ -1,0 +1,22 @@
+{
+  "_id": "N6JkVHN12v247Smr",
+  "name": "Waterskin",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/survival/waterskin-leather-brown.webp",
+  "system": {
+    "description": "<p>For water, wine, beer, and so on</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

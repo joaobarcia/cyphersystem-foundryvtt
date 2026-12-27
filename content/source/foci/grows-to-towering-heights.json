@@ -1,0 +1,72 @@
+{
+  "_id": "qWiv3v0pCSIRgxGa",
+  "name": "Grows to Towering Heights",
+  "content": "<p>You can grow larger and, with enough experience, to towering heights.</p><ul><li><em>Genre themes:</em> giant (fantasy), alien (science fiction), bruiser (superhero)</li><li><em>GM intrusions:</em> Rapid growth knocks over furnishings or smashes through ceilings or hanging lights. An enlarged character breaks through the floor.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.pE5AqsyXvcRJN0fn]{Enlarge} (1+ Might)</h3><p>You grow to a height of 9 feet (3 m) until you use a recovery. Your equipment increases size with you. While enlarged, you add +1 to your Might Edge, you can ignore the first moderate wound you take, and your unarmed attacks inflict 4 damage. While enlarged, your dodge tasks are hindered.</p><p>Each time you use Enlarge, the Might cost increases by 1. The cost resets after you take a recovery.</p><p>Last action; enabler to use again to remain enlarged.</p><blockquote><p>If you have multiple abilities that let you grow to a larger size, their effects don’t add together—you just get the benefits from the biggest one.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.dX8n6zm0GEva3pwf]{Longstrider}</h3><p>When you are larger than normal, your long-term movement speed (not your movement each round, but when walking, running, or hiking over a minute or longer) is doubled thanks to your bigger stride and your greater endurance.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xtuuJaKICwoQltVx]{Mighty Leap} (1 Might)</h3><p>When you are larger than normal and jump, you move twice as far as normal, either horizontally or vertically. Enabler.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.p5zYDGH7zQgiAbMG]{Preternaturally Strong} (2 Might)</h3><p>When you roll for a carrying, climbing, jumping, or smashing task and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) While bigger than normal, each size increment (Enlarge, Bigger, Huge, Gargantuan, and Colossal) increases this minimum number rolled by 3. This ability renews when you take a recovery.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.H08LFyQlmKAgNB3B]{Scary Big}</h3><p>Even when you’re not larger than normal, your presence is compelling; you have an asset to charm and intimidation tasks. If you have grown larger than your normal size, you have two assets. Enabler.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.BxbsRXOGZxFCNTmO]{Bigger}</h3><p>When you use Enlarge, if you spend an additional 1 Might, you grow to a height of 12 feet (4 m). While bigger, you add +1 to your Might Edge, you can ignore the first two moderate wounds you take, your unarmed attacks inflict 6 damage, and you gain an asset to tasks that are easier for a larger creature to perform (like climbing or wading). While bigger, your dodge tasks are hindered by two steps. Enabler.</p><blockquote><p>When you spend extra Might to use Bigger, Huge, Gargantuan, or Colossal, the benefits from those abilities replace the benefits you get from Enlarge.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.2uW4bh9hCIum6jhp]{Towering Throw} (2 Might)</h3><p>When you deal damage to a creature of your size or smaller with an unarmed attack, you throw that creature 1d20 feet away from you. The creature lands prone. While bigger than normal, each increment (Enlarge, Bigger, Huge, Gargantuan, and Colossal) increases the distance you throw the creature by another 1d6 feet and deals an additional 1 damage upon their impact. Enabler.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.C4JlraAhZ2FvHbOi]{Huge}</h3><p>When you use Enlarge, if you spend an additional 2 Might, you grow to a height of 16 feet (5 m). While huge, you add +1 to your Might Edge, you can ignore the first three moderate wounds you take, your unarmed attacks inflict 7 damage, and you gain an asset to tasks that are easier for a larger creature to perform (like climbing or wading). While huge, your dodge tasks are hindered by two steps. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.N4QFrVgVGaF51LNH]{Towering Strike} (3 Might)</h3><p>When you hit with a Might attack, you deal an additional 4 damage. While bigger than normal, each increment (Enlarge, Bigger, Huge, Gargantuan, and Colossal) inflicts an additional 1 damage. This ability renews after you take a recovery. Enabler.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Zcb5IIxCm3Baj5Dw]{Gargantuan}</h3><p>When you use Enlarge, if you spend an additional 5 Might, you can grow to a height of 30 feet (9 m). While gargantuan, you add +2 to your Might Edge, you can ignore the first three moderate wounds and first major wound you take, your unarmed attacks inflict 8 damage, and you gain two assets to tasks that are easier for a larger creature to perform (like climbing or wading). You can make an unarmed attack against all creatures in an immediate area (make separate attack rolls for each). While gargantuan, your dodge tasks are hindered by three steps. If you fall prone while gargantuan, you take a moderate wound and require a Last action to get up. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.H2S54uE8WVefvQky]{Might for Mind}</h3><p>When performing a task that would normally require spending points from your Might Pool, you can spend points from your Intellect Pool instead, and vice versa.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.0QBaL1A9simbNPfH]{Colossal}</h3><p>When you use Enlarge, if you spend an additional 7 Might, you grow to a height of 60 feet (18 m). While colossal, you add +2 to your Might Edge, you can ignore the first three moderate wounds and first two major wounds you take, your unarmed attacks inflict 9 damage, and you gain two assets to tasks that are easier for a larger creature to perform (like climbing or wading). You can make an unarmed attack against all creatures in an immediate area (make separate attack rolls for each). While colossal, you can’t effectively dodge attacks from creatures one-quarter your size or smaller (attacks from such creatures automatically hit you). If you fall prone while colossal, you take a moderate wound and require a Last action to get up. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xt0DP2n2vqttTVjO]{Grab}</h3><p>If you make an unarmed attack as a Last action, your attack deals 2 less damage and the target is grabbed. All the grabbed target’s tasks are hindered, including any attempts to escape your grip. As an attack, you can deal 4 damage to your grabbed foe (no attack roll required).</p><p>While bigger than normal, each increment (Enlarge, Bigger, Huge, Gargantuan, and Colossal) hinders the target’s escape attempts by an additional step and increases your grip damage by 1.</p><p>Last action to initiate; action to squeeze grabbed targets.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.pE5AqsyXvcRJN0fn"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dX8n6zm0GEva3pwf"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xtuuJaKICwoQltVx"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.p5zYDGH7zQgiAbMG"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.H08LFyQlmKAgNB3B"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BxbsRXOGZxFCNTmO"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2uW4bh9hCIum6jhp"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.C4JlraAhZ2FvHbOi"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N4QFrVgVGaF51LNH"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Zcb5IIxCm3Baj5Dw"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.H2S54uE8WVefvQky"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0QBaL1A9simbNPfH"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xt0DP2n2vqttTVjO"
+          }
+        ]
+      }
+    }
+  }
+}

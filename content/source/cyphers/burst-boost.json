@@ -1,0 +1,24 @@
+{
+  "_id": "oR2lqdNgz8Qnjg3q",
+  "name": "Burst Boost",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Power Boost Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Your single-target ranged attack emanates from you. The range decreases to immediate (centered on you), but it affects everything within immediate range. If the ability is an attack, you gain an asset on your attack roll against creatures in the area.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        0,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

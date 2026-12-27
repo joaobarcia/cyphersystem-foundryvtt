@@ -1,0 +1,31 @@
+{
+  "_id": "FwmQ4q1kQk9blEQK",
+  "name": "Brainwashing",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You use trickery, well-spoken lies, and mind-affecting chemicals (or other means, like magic or high technology, as appropriate to your genre) to control the actions of another creature you touch. The creature must be level 3 or lower and you must succeed at an Intellect attack against them. Control lasts until you use a ten-minute or longer recovery, and if you can see them you decide on a case-by-case basis if they follow your orders or if they can act freely.</p><p>When the duration ends, the creature doesn’t remember being controlled or anything it did while under your command.</p><p><em>Effort:</em> Increase the maximum level of the creature you can affect by 1.</p><p>Action to initiate.</p>",
+    "basic": {
+      "cost": "6+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

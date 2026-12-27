@@ -1,0 +1,27 @@
+{
+  "_id": "Ulzf0kZcIhxqqeeT",
+  "name": "Embedded Drone",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You have an embedded drone built into your body that you can launch and control until you use a one-hour or longer recovery (at which time it returns to you). The drone is no larger than 1 foot (30 cm) on a side. It has manipulators, allowing it to attempt to accomplish physical tasks, and a built-in firearm that it can use to make attacks. The drone can immediately take an action on the turn that you launch it. If the drone is destroyed, you can use your resources to restore it over several days. Action to initiate.</p><blockquote><p><strong>Embedded drone:</strong> level 4; long-range embedded pistol inflicts 4 damage; flies a short distance each round</p></blockquote>",
+    "basic": {
+      "cost": "3",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

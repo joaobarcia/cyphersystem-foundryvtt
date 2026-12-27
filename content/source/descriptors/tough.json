@@ -1,0 +1,25 @@
+{
+  "_id": "QInNbQWA9DzN5e8z",
+  "name": "Tough",
+  "content": "<p>You’re strong and can take extra physical punishment—you keep going, shrugging off hurts and injuries that might slow or incapacitate a lesser person. You might have a large frame and a square jaw. Tough characters frequently have visible scars.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Might Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.JDMVaLCM7ft0a9OR]{athletics} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.RNqbNds5tkGkvydc]{outdoor survival}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "changes": {
+        "pools": {
+          "might": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.JDMVaLCM7ft0a9OR",
+              "Compendium.cyphersystem.new-cypher-skills.Item.RNqbNds5tkGkvydc"
+            ],
+            "text": "Trained in athletics or outdoor survival"
+          }
+        ]
+      }
+    }
+  }
+}

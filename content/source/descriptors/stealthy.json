@@ -1,0 +1,25 @@
+{
+  "_id": "bDS5HY7srglYNRQG",
+  "name": "Stealthy",
+  "content": "<p>You’re sneaky, slippery, and fast. These talents help you hide, move quietly, and stay unseen. It might be that you’re wiry and small. What’s more important is that you understand how to use shadows, cover, and distraction to remain unseen and unheard, and how to make movements fluid and deliberate. Whatever the case, your expertise gives you better odds when you wish to sneakily observe, infiltrate, or ambush. Or maybe just to attempt sleight of hand and relieve someone of their valuables.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Speed Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.Rr4IAEsj5vygeYBN]{pickpocketing} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.mLjhF9PyaaHif3O7]{stealth}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "changes": {
+        "pools": {
+          "speed": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.Rr4IAEsj5vygeYBN",
+              "Compendium.cyphersystem.new-cypher-skills.Item.mLjhF9PyaaHif3O7"
+            ],
+            "text": "Trained in pickpocketing or stealth"
+          }
+        ]
+      }
+    }
+  }
+}

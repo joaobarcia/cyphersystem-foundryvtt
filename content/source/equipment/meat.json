@@ -1,0 +1,22 @@
+{
+  "_id": "C5B8Rdm23jNlwAun",
+  "name": "Meat",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/meat/steak-raw-red-pink.webp",
+  "system": {
+    "description": "<p>One serving</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

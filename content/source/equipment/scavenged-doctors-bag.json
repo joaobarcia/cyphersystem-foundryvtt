@@ -1,0 +1,20 @@
+{
+  "_id": "O4wq9cantEFq84hj",
+  "name": "Scavenged doctor’s bag",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/containers/bags/satchel-worn-leather-brown.webp",
+  "system": {
+    "description": "<p>Asset for healing tasks; five uses</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

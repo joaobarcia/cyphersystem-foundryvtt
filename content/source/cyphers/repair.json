@@ -1,0 +1,35 @@
+{
+  "_id": "3JdeVwdUK4MPpvKu",
+  "name": "Repair",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You repair an object that is damaged or neglected, restoring it to its full working condition if it originally was level 6 or lower. For example, you can restore a broken laptop or rusted sword to be as good as new. If the object was originally level 7 or higher, it isn’t fully repaired but instead regains 1 to 2 levels lost to damage. The repair happens at an accelerated pace; depending on the genre, it might be instantaneous or happen over the course of about a minute. This repair doesn’t cost you resource points.</p><p><strong>Genre Items:</strong> rune of repairing (fantasy); repairbot (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Repair",
+        "fantasy": "Rune of Repairing",
+        "scienceFiction": "Repairbot"
+      },
+      "power": "medium"
+    }
+  }
+}

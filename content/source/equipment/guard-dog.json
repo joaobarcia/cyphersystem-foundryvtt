@@ -1,0 +1,22 @@
+{
+  "_id": "bL2vwxouvcwrqmjl",
+  "name": "Guard dog",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/creatures/mammals/dog-husky-white-blue.webp",
+  "system": {
+    "description": "<p>level 3, attacks and perception as level 4; suitable for patrolling an area but not for accompanying adventurers into dangerous locations</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

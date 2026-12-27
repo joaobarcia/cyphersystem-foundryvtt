@@ -1,0 +1,35 @@
+{
+  "_id": "if3ynGuWnn3HTZ5M",
+  "name": "Friction Reducer",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, an immediate area within short range becomes extremely slippery. Movement tasks (acrobatics, balance, physical attacks and defense, running, and so on) in the area are hindered by three steps.</p><p><strong>Genre Items:</strong> oil of slipperiness (fantasy); defrictioning spray (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Friction Reducer",
+        "fantasy": "Oil of Slipperiness",
+        "scienceFiction": "Defrictioning Spray"
+      },
+      "power": "low"
+    }
+  }
+}

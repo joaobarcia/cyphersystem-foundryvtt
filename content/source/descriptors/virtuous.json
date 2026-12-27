@@ -1,0 +1,25 @@
+{
+  "_id": "FqfpQj56cK10tfqB",
+  "name": "Virtuous",
+  "content": "<p>Doing the right thing is a way of life. You live by a code, and that code is something you attend to every day. Whenever you slip, you reproach yourself for your weakness and then get right back on track. Your code probably includes moderation, respect for others, cleanliness, and other characteristics that most people would agree are virtues, while you eschew their opposites: sloth, greed, gluttony, and so on.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Might Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.xRfgcXHDsceQRfn8]{philosophy} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.nBwg98sZuvJnIOg9]{religious lore}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "changes": {
+        "pools": {
+          "might": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.xRfgcXHDsceQRfn8",
+              "Compendium.cyphersystem.new-cypher-skills.Item.nBwg98sZuvJnIOg9"
+            ],
+            "text": "Trained in philosophy or religious lore"
+          }
+        ]
+      }
+    }
+  }
+}

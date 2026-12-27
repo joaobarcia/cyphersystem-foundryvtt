@@ -1,0 +1,29 @@
+{
+  "_id": "zEtiZUF7sL1Csr82",
+  "name": "Medium handgun",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/guns/pistol-auto-grunge-steel.webp",
+  "system": {
+    "description": "<p>Medium weapon, long range</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "long range",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

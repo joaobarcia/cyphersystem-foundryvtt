@@ -1,0 +1,27 @@
+{
+  "_id": "H02U5yNB7h9R5iQK",
+  "name": "Cool Water",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You cause water in the air to condense, creating enough potable cold water to sustain five creatures for one day. Action.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

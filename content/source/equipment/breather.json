@@ -1,0 +1,21 @@
+{
+  "_id": "HkKMjwoDPWdb16AA",
+  "name": "Breather",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/head/tech-steel-mask.webp",
+  "system": {
+    "description": "<p>Eight hours of breathable air</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

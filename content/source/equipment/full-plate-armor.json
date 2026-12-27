@@ -1,0 +1,26 @@
+{
+  "_id": "3n4JHPCX1RwDYidg",
+  "name": "Full plate armor",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/chest/breastplate-gorget-steel.webp",
+  "system": {
+    "description": "<p>Heavy armor</p>",
+    "price": {
+      "category": "very expensive"
+    },
+    "basic": {
+      "type": "heavy armor",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

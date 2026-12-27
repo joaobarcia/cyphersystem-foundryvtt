@@ -1,0 +1,31 @@
+{
+  "_id": "EtnEfAbbZeK97vVX",
+  "name": "Knowing the Audience",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You ascertain the general mood of a group of people within short range. If they are trying to conceal that information, you may attempt a difficulty 3 task to learn the truth of their attitude. On the following round, you also gain an asset to a single recognizing motive task regarding one person in that group to gain more detail and information about that individual. Last action.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

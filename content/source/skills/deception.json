@@ -1,0 +1,26 @@
+{
+  "_id": "mVQI4iTsTGg8fFud",
+  "name": "Deception",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "description": "<p>You are a capable liar, able to use speech and the written word to deceive and misinform others.</p><blockquote><p>Any untruthful positive social interaction is covered by deception.</p></blockquote>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

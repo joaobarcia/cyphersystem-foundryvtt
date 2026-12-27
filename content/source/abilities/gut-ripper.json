@@ -1,0 +1,25 @@
+{
+  "_id": "u2IfggADNRkbS59j",
+  "name": "Gut Ripper",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You attack with a knife in a way that has a greater risk of making an error but gains an additional benefit. Your GM intrusion range for this attack increases by 2 (from 1 on a d20 to 1–3 on a d20), but if you hit you can choose one of the following additional effects:</p><p><em>Deep Slice:</em> The foe takes +2 damage.</p><p><em>Let Them Bleed:</em> The wound bleeds; on your next turn, the foe takes 2 damage that ignores armor.</p><p>Action.</p><blockquote><p><strong>Gut Ripper GM intrusions:</strong> Your knife gets stuck in your foe and slips from your grasp. Instead of hurting your foe, you accidentally inflict a minor wound on yourself. Your knife sheath is empty and you can’t complete the attack.</p></blockquote>",
+    "basic": {
+      "cost": "1",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "swords-and-sorcery"
+      ]
+    }
+  }
+}

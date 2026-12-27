@@ -1,0 +1,30 @@
+{
+  "_id": "JgGIqZgCAEJiELST",
+  "name": "Greatsword",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/swords/greatsword-crossguard-steel.webp",
+  "system": {
+    "description": "<p>Heavy weapon</p>",
+    "price": {
+      "category": "very expensive"
+    },
+    "basic": {
+      "type": "heavy weapon",
+      "damage": 6,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

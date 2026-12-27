@@ -1,0 +1,35 @@
+{
+  "_id": "cCKjaAH9vk33MuJj",
+  "name": "Shock Bomb",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Creates an immediate-radius explosion of electricity up to a short distance away. Make separate Speed attacks against each creature in the area. Success means they take 4 damage; failure means they still take 2 damage.</p><p><strong>Genre Items:</strong> scroll of lightning burst (fantasy); amperage grenade (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Shock Bomb",
+        "fantasy": "Scroll of Lightning Burst",
+        "scienceFiction": "Amperage Grenade"
+      },
+      "power": "advanced"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "EfwRg2d5V8tWWAps",
+  "name": "Awesome Force Field",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>An invisible force field surrounds you, lasting until you take a ten‑minute or longer recovery. This allows you to try blocking attacks with an eased Intellect defense roll instead of a Might defense roll; if you succeed, you reduce the severity of the wound by one step. If the blocked attack would still inflict a wound, you can spend 5 Intellect to completely negate it, shattering your force field until your next turn.</p><p><em>Effort:</em> Create a level 6 force field up to a short distance away that is identical to a force field cypher, lasting until you take a ten-minute or longer recovery. You can have more than one such force field active at a time, but each one beyond the first requires you to use an additional level of Effort to activate it (two levels for a second force field, and so on). Your personal force field doesn’t count toward this total.</p><p>Action.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

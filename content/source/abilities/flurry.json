@@ -1,0 +1,25 @@
+{
+  "_id": "a9RLw2tlaiBiYmWQ",
+  "name": "Flurry",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>After making a light unarmed attack, as an extra action on your turn you make another light unarmed attack against the same target or a different one. Action.</p><p><em>At tier 3:</em> You can make a third light unarmed attack as a third action on your turn.</p><blockquote><p>A few character abilities allow you to treat your unarmed attack as a medium weapon instead of a light weapon. You can’t use Flurry with a medium unarmed attack.</p></blockquote>",
+    "basic": {
+      "cost": "2",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy"
+      ]
+    }
+  }
+}

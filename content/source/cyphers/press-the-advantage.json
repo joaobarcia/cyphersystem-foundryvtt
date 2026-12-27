@@ -1,0 +1,22 @@
+{
+  "_id": "rz6IaMmGdiJL3Fvt",
+  "name": "Press the Advantage",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Against a foe who has already taken damage in this combat, your attack inflicts an additional 5 damage. You can use this cypher before or after you roll for the attack.</p><p><strong>Explanation:</strong> You got the scent of blood. Your attacks hit them right where they were most wounded. The foe started to panic.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "S8wNHrdVv0exx6eP",
+  "name": "Tent",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/environment/settlement/tent.webp",
+  "system": {
+    "description": "<p>Fits two adults</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

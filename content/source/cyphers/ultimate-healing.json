@@ -1,0 +1,35 @@
+{
+  "_id": "sauWG67DIFiHJq3M",
+  "name": "Ultimate Healing",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You heal all your minor, moderate, and major wounds.</p><p><strong>Genre Items:</strong> potion of ultimate healing (fantasy); advanced stimpack (sci-fi)</p><p><strong>Power:</strong> Ultra</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Ultimate Healing",
+        "fantasy": "Potion of Ultimate Healing",
+        "scienceFiction": "Advanced Stimpack"
+      },
+      "power": "ultra"
+    }
+  }
+}

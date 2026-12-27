@@ -1,0 +1,26 @@
+{
+  "_id": "lCfWt4ehCOjKWcE5",
+  "name": "Attacking",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "description": "<p><em>Tier restricted</em></p><p>Choose one kind of attack action per training you gain in this skill: light bashing, light bladed, light ranged, medium bashing, medium bladed, medium ranged, heavy bashing, heavy bladed, heavy ranged, or your unarmed attacks. Alternatively, you’re better at attacking with one of your special abilities (like Blast or Onslaught) or one kind of weapon you can freely use (such as swords or rifles).</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

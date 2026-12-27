@@ -1,0 +1,27 @@
+{
+  "_id": "8H7wHy84RibHSmWa",
+  "name": "Ice Monster",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You create an automaton made of snow or ice that is your general shape and size, lasting until you use a ten-minute or longer recovery. This NPC ally acts as you direct each round. Directing the monster is an action, and you can command it only when you are within long range of it. Without a command, the monster continues to follow your previous command. You can also give it a simple programmed action, such as “Wait here and attack anyone who comes within short range until they’re dead.” Action to create; action to direct.</p><blockquote><p><strong>Automaton:</strong> level 5; Armor 1; bash attacks deal 6 damage (half from intense cold)</p></blockquote>",
+    "basic": {
+      "cost": "6",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

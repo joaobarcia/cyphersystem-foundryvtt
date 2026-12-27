@@ -1,0 +1,22 @@
+{
+  "_id": "upQj0B9LjLMA337o",
+  "name": "Improved Deception",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You have three assets on your deception task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> They were sympathetic to your lie. They didn’t get much sleep last night. Your explanation resonated with them.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

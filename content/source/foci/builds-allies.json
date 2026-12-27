@@ -1,0 +1,81 @@
+{
+  "_id": "YcsrBkutfwKWj3Mv",
+  "name": "Builds Allies",
+  "content": "<p>You create automatons, robots, constructs, or other artificial creatures that do as you command.</p><ul><li><em>Genre themes:</em> golem crafter (fantasy), robot builder (real world, science fiction, superhero)</li><li><em>GM intrusions:</em> The automaton gains a mind of its own. The automaton becomes controlled by someone else. The automaton unexpectedly fails in a spectacular way.</li><li><em>Additional equipment:</em> You have a set of tools, or access to the same, that allows you to build your allies.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.QM194uSWkvlJa3Oj]{Automaton Assistant}</h3><p>You have built a level 2 automaton follower of your size or smaller that accompanies you and follows your instructions. You and the GM must work out the details of your automaton’s appearance and personality.</p><p>If the automaton is damaged, a few minutes of your attention mends it—the automaton regains 2 health.</p><p>If the automaton is destroyed, it can be restored using your resources if you spend a few days tinkering.</p><blockquote><p>Depending on the genre, your automatons might be metallic robots, animated objects, organic androids, magical golems, steampunk constructs, awakened statues, or something else entirely.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.NzYLRXopdrcMNDkW]{Efficient Builder}</h3><p>Anytime you gain resource points, you gain 1 additional point, but that point can be spent only on repairing or crafting.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.OeMv4YGclEPSbJUH]{Identify Machine} (1 Intellect)</h3><p>You understand the purpose, function, level, and status of a single robot or powered device within immediate range. Last action.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.1K0ZaJ991Vq7NhqK]{Automaton Armor Upgrade} (3 Intellect)</h3><p>You’ve built a new capability into one of your automatons—it can use its action to transform into an armored suit that you wear until you use a one-hour or longer recovery. If you are within an immediate distance when it transforms, it automatically forms itself around you. The transformed automaton acts as light armor; because it anticipates and reacts to your movements, you can freely use this armor. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.sUaeFEJiiIJONP46]{Automaton Cypher Upgrade} (3 Intellect)</h3><p>You’ve built a new capability into one of your automatons—for one day, the automaton increases your cypher limit by one. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.rlVpRuSQs4LwrgSl]{Charm Machine} (2 Intellect)</h3><p>You convince an unintelligent machine or automaton within immediate range to “like” you with a successful Intellect attack roll. A machine that likes you is 50 percent less likely to function if said function would cause you harm. For example, if a foe attempts to detonate a bomb near you controlled by a detonator that likes you, there is a 50 percent chance that it won’t explode. The target likes you until you use a ten-minute or longer recovery. Action to initiate.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.k9eLXi2X9Axl90ne]{Expert Automaton}</h3><p>You’ve built a level 3 automaton follower. It otherwise functions much like your level 2 automaton from Automaton Assistant.</p><p>Instead of gaining a new level 3 automaton, you can upgrade an existing level 2 or 3 automaton follower (increasing its level by 1) and gain a new level 2 automaton.</p><p>You can take this ability multiple times, each time gaining another automaton.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.cbFaPl5qenkFBrgJ]{Quick Control} (4 Intellect)</h3><p>A successful Intellect attack allows you to command a machine or automaton (intelligent or not) within short range to take one action within its capabilities on its next turn, regardless of its normal programming or attitudes. If this action would cause the machine or automaton direct harm to itself or its allies, your Intellect attack against it is hindered. (If you use this ability to command an intelligent machine or automaton, it likely becomes hostile to you afterward.) Action.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.77bZizF9K7ltlS6n]{Automaton Flight Upgrade}</h3><p>You’ve built a new capability into one of your automatons—as its normal movement, it can fly up to a long distance. If you wish, it can carry you but can only move at a rate of up to 20 feet (6 m) per round in any direction while doing so.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.2h2ljF28alMerXJB]{Automaton Turret Upgrade}</h3><p>You’ve built a new capability into one of your automatons—it can reconfigure itself and become an immobile energy weapon on a gimbal mount. The turret is a heavy weapon with very long range that inflicts 7 damage. If you have the automaton act on its own, it makes one hindered attack per round. If you or an ally use the turret as a weapon, attacks with it are eased. Action to change the automaton’s configuration; Last action to attack with turret.</p><blockquote><p>In a fantasy setting, the automaton turret probably shoots fire or lightning. In a science fiction setting, it probably shoots lasers.</p></blockquote><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.jRqSaW9PV6wzH1Pt]{Automaton Fleet}</h3><p>You’ve built four level 2 automaton followers, each no larger than yourself. You and the GM must work out the details of each automaton’s appearance and personality.</p><p>If one of these automatons is destroyed, it can be restored using your resources after a few days of labor.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.qp8Wg2oNYMLtdquW]{Automaton Force Field Upgrade}</h3><p>You’ve built a new capability into one of your automatons—it can erect a translucent level 5 force field around itself and anyone within immediate range of it until you use a ten-minute or longer recovery. Any creature protected by the field reduces incoming wounds by one severity (NPCs take 3 less damage). Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.SjTINETAk2s4rOkm]{Automaton Evolution}</h3><p>One of your automaton followers is upgraded, increasing its level by 1. You can select this ability multiple times. Each time, the level of one of your automatons increases by 1.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.img3UJTpky2oN5mS]{Automaton Heavy Armor Upgrade} (6 Intellect)</h3><p>You’ve built a new capability into one of your automatons—the robot can use its action to transform into an armored suit that you wear until you use a one-hour or longer recovery. If you are within an immediate distance when it transforms, it automatically forms itself around you. The transformed automaton acts as heavy armor; because it anticipates and reacts to your movements, you can freely use this armor. Enabler.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "other": [
+          "Additional equipment: You have a set of tools, or access to the same, that allows you to build your allies."
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QM194uSWkvlJa3Oj"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NzYLRXopdrcMNDkW"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OeMv4YGclEPSbJUH"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.1K0ZaJ991Vq7NhqK"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sUaeFEJiiIJONP46"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.rlVpRuSQs4LwrgSl"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.k9eLXi2X9Axl90ne"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cbFaPl5qenkFBrgJ"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.77bZizF9K7ltlS6n"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2h2ljF28alMerXJB"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jRqSaW9PV6wzH1Pt"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qp8Wg2oNYMLtdquW"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SjTINETAk2s4rOkm"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.img3UJTpky2oN5mS"
+          }
+        ]
+      }
+    }
+  }
+}

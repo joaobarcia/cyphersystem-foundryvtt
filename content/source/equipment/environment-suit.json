@@ -1,0 +1,21 @@
+{
+  "_id": "dTxKzkHcoDSuydK8",
+  "name": "Environment suit",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/chest/tech-white.webp",
+  "system": {
+    "description": "<p>24 hours of breathable air; wounds from extreme temperatures are reduced by two steps</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

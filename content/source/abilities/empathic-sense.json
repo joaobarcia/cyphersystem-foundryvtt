@@ -1,0 +1,27 @@
+{
+  "_id": "PPTILegFbg4K8GI4",
+  "name": "Empathic Sense",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You sense the general mental state of a being within short range. You can sense their general emotion, and in particular how they feel about you. Last action.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

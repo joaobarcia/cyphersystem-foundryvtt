@@ -1,0 +1,27 @@
+{
+  "_id": "SMOCUuScaYJzpO17",
+  "name": "Gnome",
+  "content": "<p>Standing about three and a half feet (100 cm) tall, you are curious and love discovering ways to turn found things into art, tools, or weapons. You might be a sculptor, smith, artist, chef, storyteller, or inventor. Alchemy, magic, and engineering fascinate you. Other beings may see you as a strange mix of a nature-loving elf and a craft-obsessed dwarf, but you and your kind are unique people with a passion for life, exploration, and creation.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>You don’t get a GM intrusion if you roll a 1 on a dodge roll.</li><li>You are trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.vyt36QVyT9xngmas]{crafting}.</li><li>You inflict +1 damage with light melee weapons.</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy"
+      ],
+      "changes": {
+        "other": [
+          "You don’t get a GM intrusion if you roll a 1 on a dodge roll.",
+          "You inflict +1 damage with light melee weapons."
+        ],
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.vyt36QVyT9xngmas"
+            ],
+            "text": "You are trained in crafting."
+          }
+        ]
+      }
+    }
+  }
+}

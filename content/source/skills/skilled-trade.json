@@ -1,0 +1,29 @@
+{
+  "_id": "fRKmb7rUZZU99ADv",
+  "name": "Skilled trade",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "description": "<p>You’re experienced in one skilled trade, potentially allowing you to earn a wage as a carpenter, a bricklayer, a drywall installer, a plumber, a mechanic, a roofer, an electrician, or a similar trade, as appropriate for your setting.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

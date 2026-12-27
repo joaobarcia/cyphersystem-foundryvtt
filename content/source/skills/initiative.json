@@ -1,0 +1,26 @@
+{
+  "_id": "eFpbsEVC0fjE5DGU",
+  "name": "Initiative",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "description": "<p>Your reactions are honed, giving you skill in initiative tasks during combat.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      },
+      "general": {
+        "initiative": true,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

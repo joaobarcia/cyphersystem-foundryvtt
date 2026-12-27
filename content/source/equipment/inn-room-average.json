@@ -1,0 +1,22 @@
+{
+  "_id": "a1L7QjzeHFAuRJCE",
+  "name": "Inn room, average",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/environment/settlement/tavern.webp",
+  "system": {
+    "description": "<p>One night in your own decent room</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

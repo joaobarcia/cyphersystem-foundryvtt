@@ -1,0 +1,28 @@
+{
+  "_id": "J27M6dauYe0G4O58",
+  "name": "Attenuate Threat",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>If you make your attack this round as a Last action instead of as an action or a First action, you can ignore one wound you take before the beginning of your next turn. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

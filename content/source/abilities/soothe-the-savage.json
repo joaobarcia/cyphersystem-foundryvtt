@@ -1,0 +1,31 @@
+{
+  "_id": "958CulJVbvLMDZ0E",
+  "name": "Soothe the Savage",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>Make an Intellect attack roll to calm a nonhuman beast within short range that can see you. You must speak to them (although they don’t need to understand your words). They remain calm until you use a ten‑minute or longer recovery or for as long as you keep using your action to calm them. Action.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "J0ynGA5g7eUrOlKr",
+  "name": "Thief",
+  "content": "<p>You’ll cop to Thief, but you’re also a finagler, a swindler, and someone able to perform tricks that go beyond mere sleight of hand (or so you tell everyone). More importantly, you’re deadly with a blade when your tricks go wrong, but especially if you gain the drop on someone. You’re no hulking warrior—rather, your feline grace allows you to slip into and out of danger with nary a scratch. The same can’t be said of your foes.</p><p>You prefer to let others in your band jump headlong into a fight, allowing you to bypass the threat altogether, or perhaps deliver a decisive blow from behind. You’re a natural when it comes to checking out new areas, disarming traps, and cracking open secure containers.</p><h2>Background Options</h2><ul><li>Your parents sold you to the thieves’ guild to pay off debts, but you hope to find them one day and get the story from them.</li><li>You’ve been living under a false identity for a year since a disastrous night of thievery.</li><li>Two months ago you stole a fabulous jewel but have since discovered it’s too hot to fence.</li><li>Pursued by vengeful cultists six months ago, you discovered a strange ruin in the forest.</li><li>You came from a distant land and, unable to speak the language at first, learned to steal to live. You’re in a better place now but have some scores to settle.</li><li>You killed a vile sorcerer two years ago, but now their child seeks vengeance.</li><li>Your patron has an amazing, uplifting plan, but it requires a large fortune to get off the ground, and thieving is how you’ve been helping to contribute.</li><li>Lured by the promise of riches, you were lost in a labyrinth for months, only recently escaping.</li></ul><h2>Thief Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +3 to Speed Pool</li><li>Add +1 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapon)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF]{Fantasy Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.O6KUzfy1VuTbmV2p]{Detect Traps} (2+ Speed or Intellect)</h3><p>When you roll to find a trap and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) You retain your increased trap sensitivity until you use a ten‑minute or longer recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Yv8VJudIR7RKEU88]{Ferocious When Cornered}</h3><p>While you have at least three minor wounds, at least two moderate wounds, or at least one major wound, you gain one free level of Effort you can apply to one of your attacks each round. Enabler.</p><p><em>At tier 3:</em> The benefit increases to two free levels of Effort.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xpss79iuvcAOXXjA]{Sneak Attack} (1 Speed)</h3><p>If you use a light weapon to attack a foe under one of the following conditions, your attack inflicts +5 damage. (This ability doesn’t work with medium or heavy weapons.)</p><ul><li>You attack with surprise.</li><li>An ally uses their action to ease your attack.</li><li>Your foe’s defenses are hindered due to some other ongoing direct distraction.</li><li>Your foe is unable to take their next turn due to some disabling attack or situation.</li></ul><p>First action.</p><h2>Thief Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.kY7x4JWnvUPAo9dZ]{rapier}, appropriate clothing, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.kNz0xRhp5O0pqt0H]{bag of light tools} (including @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.VQE8r2KBpU0Dtaie]{lockpicks}), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.vOjPTQip6UFVCihc]{bedroll}, 50 feet (16 m) of @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.h7TaFKNE0sUbjDRh]{rope}, an oilcan for quieting squeaky hinges, three torches, rations and water for three days, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.10UJYYxq74xgHoJ3]{tinderbox}, and enough extra currency to buy a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "swords-and-sorcery"
+      ],
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "speed": 3,
+          "intellect": 1
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.kNz0xRhp5O0pqt0H",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.10UJYYxq74xgHoJ3",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.VQE8r2KBpU0Dtaie",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.vOjPTQip6UFVCihc",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.kY7x4JWnvUPAo9dZ",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.h7TaFKNE0sUbjDRh"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.O6KUzfy1VuTbmV2p"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Yv8VJudIR7RKEU88"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xpss79iuvcAOXXjA"
+          }
+        ]
+      }
+    }
+  }
+}

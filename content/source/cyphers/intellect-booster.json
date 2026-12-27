@@ -1,0 +1,35 @@
+{
+  "_id": "nFIFxx2tV0fuVwXS",
+  "name": "Intellect Booster",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, your Intellect Edge increases by 1.</p><p><strong>Genre Items:</strong> potion of mental clarity (fantasy); brain stimulator (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Intellect Booster",
+        "fantasy": "Potion of Mental Clarity",
+        "scienceFiction": "Brain Stimulator"
+      },
+      "power": "medium"
+    }
+  }
+}

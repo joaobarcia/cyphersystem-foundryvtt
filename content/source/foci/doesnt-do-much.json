@@ -1,0 +1,70 @@
+{
+  "_id": "rGB2NSnSuE09YcCe",
+  "name": "Doesn’t Do Much",
+  "content": "<p>You’re a slacker, but you know a little about a lot of things.</p><ul><li><em>Genre themes:</em> Free spirit, itinerant (any genre)</li><li><em>GM intrusions:</em> New situations are confounding and stressful. Past actions (or inactions) come back to haunt the character.\\</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.bl2Q0j166z03pT4c]{Joy in Small Things}</h3><p>When you learn or figure out something important (as determined by your GM), you regain 4 points to your Intellect Pool. Each use of this ability after the first time restores 1 fewer Pool point; this renews after you take a ten-hour recovery. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.bxTdO6HM7VUK4jW4]{Life Lessons}</h3><p>You’ve learned a little of this and that, and you have a knack for getting things done. Choose any two noncombat skills. When you use Effort on either of those skills, you can apply a free level of Effort. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.vc12dkttR05AOgYu]{Picking Up the Slack} (1 Intellect)</h3><p>You can fill in for a skilled ally when they’re unable to perform a specific task. If an ally within long range is trained (or more) in a skill but can’t attempt the task (such as if there’s a lock to be picked, but the skilled ally is unconscious or too far away), you gain an asset on that task. You cannot use this ability if you are trained (or better) in that skill. Enabler.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.hc1i4GtbGQOaDB5i]{Inspiring Ease}</h3><p>Through stories, songs, art, or other forms of entertainment, you inspire your allies. When you and any number of allies spend a ten‑hour recovery together (yours or theirs), the allies are inspired by you. Once per day, each inspired ally can ease one task. This inspiration remains while you remain within a long distance of them. The inspiration is suspended at greater distances, but resumes automatically if you get within range. The inspiration ends if you use a ten‑hour recovery while away from the ally. Ten‑hour recovery to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.pVQOiZAT35LMEhVJ]{Totally Chill}</h3><p>Your ten-minute recovery takes you only one action, and your hour-long recovery takes ten minutes.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.kDi1kmq5jQE6pjjd]{Extra Padding} (1+ Might)</h3><p>You carry around a little more weight than most—maybe muscle, maybe fat, or a mix of both. This extra padding provides extra protection from physical threats, allowing you to ignore a minor wound you just took (do not mark the wound on your character sheet).</p><p>This ability renews after your ten-hour recovery.</p><p><em>Effort:</em> Ignore a moderate wound instead of a minor wound. Ignore a major wound instead of a minor wound (this requires two levels of Effort).</p><p>Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.WWgeDN5iW2LSDVPL]{Improvise}</h3><p>(3 Intellect):</strong> If you aren’t trained in a task, you can improvise to gain an asset on that task—a tool you cobble together, sudden insight, or just dumb luck. The asset lasts until you use a ten-minute or longer recovery. Enabler.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.5wmKn3cuoGChRUdi]{Agile Wit}</h3><p>When attempting a Speed task, you can spend points from your Intellect Pool instead of your Speed Pool, and vice versa. Use the Edge stat for the Pool you’re spending points from.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.CfFZWreW739cu7XD]{Gather Your Strength}</h3><p>Your attack this round deals an additional 2 damage if you make it as a Last action instead of as an action or a First action. Enabler.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.DKBSF8gTunFnwICd]{Attention to Detail}</h3><p>Your task this round (other than an attack) has an asset if you attempt it as a Last action instead of an action or First action. Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.PzUbkGuQVsZdH11C]{Drawing on Life’s Experiences} (6 Intellect)</h3><p>You’ve seen a lot and done a lot, and that experience comes in handy. Ask the GM one question, and you’ll receive a general answer. The GM assigns a level to the question, so the more obscure the answer, the more difficult the task. Generally, knowledge that you could find by looking somewhere other than your current location is level 1, and obscure knowledge of the past is level 7. Action.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.bl2Q0j166z03pT4c"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.bxTdO6HM7VUK4jW4"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.vc12dkttR05AOgYu"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hc1i4GtbGQOaDB5i"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.pVQOiZAT35LMEhVJ"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kDi1kmq5jQE6pjjd"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WWgeDN5iW2LSDVPL"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5wmKn3cuoGChRUdi"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.CfFZWreW739cu7XD"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DKBSF8gTunFnwICd"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.PzUbkGuQVsZdH11C"
+          }
+        ]
+      }
+    }
+  }
+}

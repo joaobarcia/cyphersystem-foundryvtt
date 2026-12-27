@@ -1,0 +1,31 @@
+{
+  "_id": "vrrAOJRiXGkPOpX0",
+  "name": "Healing Shield",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You bolster an ally’s health with healing power, protecting them against injury. Choose an ally within short range; they gain an asset that they can use on one block roll of their choice, which is expended once they use it. This ability renews when you take a recovery. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

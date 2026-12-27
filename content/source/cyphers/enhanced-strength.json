@@ -1,0 +1,35 @@
+{
+  "_id": "3yxYcIUo3DhxcDJb",
+  "name": "Enhanced Strength",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you have an asset on noncombat tasks requiring raw strength, such as breaking down a door, lifting a heavy boulder, or bending a metal gate.</p><p><strong>Genre Items:</strong> belt of strength (fantasy); muscle augmenter (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Enhanced Strength",
+        "fantasy": "Belt of Strength",
+        "scienceFiction": "Muscle Augmenter"
+      },
+      "power": "low"
+    }
+  }
+}

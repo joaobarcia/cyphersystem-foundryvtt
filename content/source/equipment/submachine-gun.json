@@ -1,0 +1,29 @@
+{
+  "_id": "7zDbnVVQLcPCeVD1",
+  "name": "Submachine gun",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/guns/machine-pistol-silver-orange.webp",
+  "system": {
+    "description": "<p>Medium weapon, rapid-fire weapon, short range</p>",
+    "price": {
+      "category": "very expensive"
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "short range",
+      "notes": "rapid-fire weapon"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

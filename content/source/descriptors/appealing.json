@@ -1,0 +1,25 @@
+{
+  "_id": "BSOfL2Yadq7h2EzE",
+  "name": "Appealing",
+  "content": "<p>You’re attractive to others, but perhaps more important, you are likeable and charismatic. You’ve got that “special something” that draws others to you. You often know just the right thing to say to make someone laugh, put them at ease, or spur them to action. People like you, want to help you, and want to be your friend.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.tX7wu4KZsVwaGCz9]{charm} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.mTIfxIkwwjmbbrC3]{recognizing motive}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "changes": {
+        "pools": {
+          "intellect": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.tX7wu4KZsVwaGCz9",
+              "Compendium.cyphersystem.new-cypher-skills.Item.mTIfxIkwwjmbbrC3"
+            ],
+            "text": "Trained in charm or recognizing motive"
+          }
+        ]
+      }
+    }
+  }
+}

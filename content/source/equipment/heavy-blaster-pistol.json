@@ -1,0 +1,28 @@
+{
+  "_id": "y1EixZUdttYshpd2",
+  "name": "Heavy blaster pistol",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/guns/pistol-energy-blaster.webp",
+  "system": {
+    "description": "<p>Heavy weapon, long range; fantastic-level technology</p>",
+    "price": {
+      "category": "very expensive"
+    },
+    "basic": {
+      "type": "heavy weapon",
+      "damage": 6,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "long range",
+      "notes": "fantastic-level technology"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

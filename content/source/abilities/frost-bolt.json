@@ -1,0 +1,27 @@
+{
+  "_id": "ypiAmsPIYw1TlYGi",
+  "name": "Frost Bolt",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You emit a ray of intense cold at a foe within short range. If it hits, it inflicts 4 damage from cold.</p><p>Instead of attacking with a ray, you can increase the intensity of the cold that Ice Armor has on your hands, adding 2 damage to your cold touch and to your melee and ranged weapon damage. This aspect of this ability lasts until you use a ten-minute or longer recovery.</p><p>Action; action to initiate more intense cold.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

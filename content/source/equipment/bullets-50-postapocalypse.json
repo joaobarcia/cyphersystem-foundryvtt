@@ -1,0 +1,20 @@
+{
+  "_id": "OROyHkBuE6TFKEyk",
+  "name": "Bullets (50) (Postapocalypse)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/weapons/ammunition/ammunition-bullets-round.webp",
+  "system": {
+    "description": "<p>Ammo for handguns and rifles</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

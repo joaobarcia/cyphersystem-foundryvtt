@@ -1,0 +1,29 @@
+{
+  "_id": "kEdoizgRnWbEXkYM",
+  "name": "Gloomy",
+  "content": "<p>You suspect that fate is, if not actively leading you to a terrible end, at least determined to show you the world’s underbelly through a series of unfortunate events. Maybe you alone feel targeted, or maybe it’s the entire world. It’s easier to expect the worst and be surprised when things don’t turn out terribly than the other way around.</p><p><strong>You gain the following characteristics</strong>:</p><ul><li>+2 to your Speed or Might Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.yRM9xEUuWWRGEBpe]{history} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.mTIfxIkwwjmbbrC3]{recognizing motive}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "changes": {
+        "choosePool": {
+          "points": 2,
+          "from": [
+            "speed",
+            "might"
+          ]
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.yRM9xEUuWWRGEBpe",
+              "Compendium.cyphersystem.new-cypher-skills.Item.mTIfxIkwwjmbbrC3"
+            ],
+            "text": "Trained in history or recognizing motive"
+          }
+        ]
+      }
+    }
+  }
+}

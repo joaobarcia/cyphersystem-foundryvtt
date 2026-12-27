@@ -1,0 +1,22 @@
+{
+  "_id": "TlKlUMPPpEqeS1Tr",
+  "name": "Healer’s kit",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/medical/bandages-gauze-rough.webp",
+  "system": {
+    "description": "<p>Asset for healing tasks; five uses</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

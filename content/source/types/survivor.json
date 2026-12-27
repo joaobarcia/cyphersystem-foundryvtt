@@ -1,0 +1,62 @@
+{
+  "_id": "MVXMNfBkSPxQ9AvS",
+  "name": "Survivor",
+  "content": "<p>You get by, but sometimes only just. Surviving means enduring situations that may seem unbearable. Sustaining yourself could mean you’ve had to harden your heart; with limited resources, even others who initially survived the apocalypse might have only put off the inevitable. But not you—you know how to find needful things among the remains of the past, you have the reflexes to avoid danger, and you have the flexibility required to prevail during the most difficult times.</p><p>You help your team survive, mainly through your expertise in scavenging for food, shelter, and useful things. You’re also reasonably good in a fight, though running away (at least a little bit) from immediate danger always gives you an edge in what happens next, which could be to help an ally.</p><h2>Background Options</h2><ul><li>Your small-town life was placid until the apocalypse, but in the immediate aftermath, you were forced to make some horrifying decisions. Now you seek to atone.</li><li>You were pressed into a raider gang until you were able to flee two months ago.</li><li>You heard rumors of a refuge around here, but when you arrived recently, you found only bones.</li><li>You survived the collapse holed up in a big-box store, but that’s all gone because of a comrade’s betrayal. Now, you hoard anything useful and find it hard to trust others.</li><li>You emerged from a fallout shelter about a week ago when it ran out of resources.</li><li>You were invited to join a community a few months ago, but you stole from them and fled the area instead.</li><li>You were a before-times sheriff, but your decisions in the immediate aftermath of the disaster led to unnecessary deaths. Ashamed, you’re driven to protect strangers to redeem your past failures.</li><li>You kept a child alive for years, and they recently grew up and went their own way.</li></ul><h2>Survivor Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take three more minor wounds and one more moderate wound</li><li>Add +1 to Might Pool</li><li>Add +2 to Speed Pool</li><li>Add +1 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapon)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.N6Izemd4pbRp5TTG]{Despite My Wounds}</h3><p>While you have two or more moderate wounds or one major wound, you get a free reroll on one action each round (as if you had spent 1 XP). Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.IhFQmhvUyAwKsOUW]{Enhanced Scavenging} (2+ Intellect)</h3><p>When you roll to scavenge the postapocalyptic landscape for something useful and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) Your enhanced effect persists until you take a ten-minute or longer recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.uNclbxlx04I7q9K0]{Get Out}</h3><p>If you move at least an immediate distance away from the most obvious threat or toward what promises to offer safety, one task you attempt next round is eased. Enabler.</p><h2>Survivor Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A medium rifle (with 10 @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.OROyHkBuE6TFKEyk]{bullets}), appropriate clothing, a flashlight (rechargeable with crank), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.z1hbTrFNQapWeMeX]{sleeping bag}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.eZxBFsx6LeOjWqGa]{bolt cutter}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.UYvRbvElbHR5m1vB]{first aid kit}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.Uw5loy1cSZnADAyD]{water filter straw}, a cast-iron frying pan, a roll of duct tape, a book of matches, a manual hand drill, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.9uiswHM25P2zhhnh]{crowbar}, and a rusted @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.XWU4HqOfHTTerPbb]{knife}. Your character also starts with currency or barter equivalent to a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ],
+      "changes": {
+        "wounds": {
+          "minor": 3,
+          "moderate": 1
+        },
+        "pools": {
+          "might": 1,
+          "speed": 2,
+          "intellect": 1
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.Uw5loy1cSZnADAyD",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.XWU4HqOfHTTerPbb",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.UYvRbvElbHR5m1vB",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.OROyHkBuE6TFKEyk",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.z1hbTrFNQapWeMeX",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.eZxBFsx6LeOjWqGa",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.9uiswHM25P2zhhnh"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N6Izemd4pbRp5TTG"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.IhFQmhvUyAwKsOUW"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.uNclbxlx04I7q9K0"
+          }
+        ]
+      }
+    }
+  }
+}

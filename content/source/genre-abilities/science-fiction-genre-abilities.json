@@ -1,0 +1,95 @@
+{
+  "_id": "V3aLoKOPUEbtqx3S",
+  "name": "Science Fiction Genre Abilities",
+  "content": "<p>At tier 3, your science fiction or postapocalypse character gains a mid-tier ability from the following list of Science Fiction Genre Abilities, and at tier 6 you gain a high-tier ability from the same list. In addition, at tier 6, you can replace one of your mid-tier genre abilities with a different mid-tier ability.</p><p>However, the following stipulations apply:</p><ul><li>Check with your GM to make sure all the genre abilities fit their campaign—for instance, your GM may decide that in their postapocalypse game, the capacity required to achieve certain technological marvels is long gone. In other words, your character might not be able to choose certain genre abilities like Machine Companion, Mind Reading, or others that grant exceptional effects.</li><li>When it is time to choose a genre ability at tier 3 and tier 6 but you’re not finding one below that seems like a natural fit for your character, work with your GM, who might grant you the option to pick an ability from elsewhere—such as from foci.</li></ul><h2>Mid-Tier Science Fiction Abilities</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.46ZhZ68ImzWBCtDj]{Black Thumb}</h3><p>When repairing, modifying, or building machines or devices of any kind, your task takes you half as long as normal.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.A8g3fR1euxyNdL5H]{Cypher Use}</h3><p>You can bear one additional cypher at a time. You can gain this ability multiple times (as a character advancement or in place of a new focus ability). Each time you do, you can bear one additional cypher at a time.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.KOH8y2e5iyi9uyY8]{Disable Mechanism} (3+ Intellect)</h3><p>With a successful Intellect attack to hack a machine, robot, or device (intelligent or not) within immediate range, you disrupt it in one of the following ways:</p><ul><li>All the machine’s tasks are hindered until you use a ten-minute or longer recovery.</li><li>The machine’s speed is halved.</li><li>The machine can take no action for one round.</li><li>The severity of the machine’s attacks are reduced by one step (minimum of a minor wound) until you use a ten-minute or longer recovery.</li></ul><p>You must touch the machine, robot, or device to disrupt it (if you are making an attack, it inflicts no damage).</p><p><em>Effort:</em> Increase the range to as far as you can directly see (through your own eyes, not through a remote camera or other interface). Target a mechanism through a network interface you have unrestricted access to (this requires two levels of Effort).</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.gwOETBz7g0vmmXVL]{Enhanced Stat}</h3><p>You gain 4 points in one Pool of your choice.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.N1bbU2n2k1bSRiUM]{Exceptional Follower}</h3><p>You gain a level 3 follower.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xUwfzk0NO7Khi1lh]{Hands on the Wheel} (2+ Intellect)</h3><p>When you pilot or drive a mechanical craft and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) This ability’s benefit persists until you take a ten-minute or longer recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.HYhkVmg3plb6O0WE]{Incredible Health}</h3><p>Due to some unusual circumstances—alien physiology, injection of nanobots, exposure to strange radiation, your natural immune system coming into its own, or something else—you are now immune to diseases (and, if youwish, mutations) of any kind.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.IgJawHcLrijT7d1S]{Machine Companion}</h3><p>A level 3 robot of your size or smaller (purchased or built by you) accompanies you and follows your instructions as an intelligent follower. You and your GM must work out the details of your robot. If the robot is destroyed, it can be restored using your resources and a few days of tinkering.</p><p>If you already have a robot assistant, machine companion, or similar device, you either gain a new one or upgrade the current one by 1 level, whichever you choose.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.GEoNVvi0ml6cfo2d]{Mind Reading} (2 Intellect)</h3><p>You can read the surface thoughts of a creature you can see within short range. If the creature is unwilling, you must make an Intellect attack against them to read their thoughts. Once you have established contact, you can read the target’s thoughts until you use a ten-minute or longer recovery. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.5eIICQIXsi4hWZsv]{Snipe} (2 Speed)</h3><p>You spend one action aiming at a foe. If you attack that foe on your next turn, your attack is eased, and if you hit you inflict an additional 5 damage. First action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.f36vzHr3zYlZawo8]{Spray} (2 Speed)</h3><p>If a weapon has the ability to fire rapid shots without reloading (usually called a rapid-fire weapon, such as a crank crossbow or submachine gun), you can spray multiple shots around your target to increase the chance of hitting, gaining an asset to the attack. This ability uses 1d6 + 1 attacks’ worth of ammunition or power (or all of the weapon’s stores, if it has less ammo or power than the number rolled). If the attack is successful, it deals 1 less damage than normal. You can also use this ability on multiple thrown weapons (such as stones, shuriken, daggers, and so on) if you’re carrying them on your person or they are all within reach. Action.</p><h2>High-Tier Science Fiction Abilities</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF]{Arc Spray} (3 Speed)</h3><p>If a weapon has the ability to fire rapid shots without reloading (usually called a rapid-fire weapon, such as a crank crossbow or submachine gun), you can fire your weapon at three targets (all next to one another) at once. Make a separate hindered attack roll against each target. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.0MkgAcw6JXhlqe0b]{Improved Machine Companion}</h3><p>You create, find, or otherwise acquire a level 5 intelligent machine companion follower that accompanies you and acts as you direct. If it’s destroyed, it can be restored using your resources after a few days of labor. If you already have a lower-level machine companion, you choose whether it is upgraded to level 5 or you retain it as is and gain a new level 5 companion.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.AaPQPlFCPJor9ESk]{Inspire Action} (4 Intellect)</h3><p>If one ally can see and easily understand you, you can instruct that ally to take an action. If the ally chooses to take that exact action, they can do so as an additional action immediately. Doing so doesn’t interfere with the ally taking a normal action on their turn. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Z0r8BtEkS8VXeFu1]{Knowledge Expert}</h3><p>You are trained as an expert in two broad science and/or knowledge skills (such as mathematics, physics, engineering, geology, history, hacking, and the like) that you are already specialized in. Alternatively, you can increase your skill in two science or knowledge skills (from no skill to trained, or from trained to specialized). Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.dDlObiZkiEuYJPxn]{Lethal Capability}</h3><p>You’ve mastered how to kill with a particular attack. You inflict an additional 5 damage with attacks of one specific type, such as a thrown knife, a shot with a firearm, a swing of an axe, unarmed attacks, or some other specific attack you prefer.</p><p>You can gain this ability more than once. Each time you do, choose a different specific attack.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.6Wz3FTQZXJhR89ia]{Severe Machine Disruption} (5+ Intellect)</h3><p>With a successful Intellect attack to hack a machine, robot, mechanism, or device (intelligent or not) within immediate range, you disrupt it in all the following ways simultaneously:</p><ul><li>All the machine’s tasks are hindered until you use a ten-minute or longer recovery.</li><li>The machine’s speed is halved.</li><li>The machine can take no action for one round.</li><li>The severity of the machine’s attacks are reduced by one step (minimum of a minor wound) until you use a ten-minute or longer recovery.</li></ul><p>You must touch the machine to disrupt it (if you are making an attack, it inflicts no damage).</p><p><em>Effort:</em> Increase the range to as far as you can directly see (through your own eyes, not through a remote camera or other interface). Target a machine through a network interface you have unrestricted access to (this requires two levels of Effort).</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.v6mqucPsa4WuZz7t]{Technology Expert}</h3><p>When you roll to use any kind of mechanical device (other than a weapon) and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.)</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.gShJ2tfNGjJIpu6M]{Telepathic Network} (0+ Intellect)</h3><p>You create a telepathic network between yourself and up to ten willing creatures you know, no matter where they are. All creatures in the network are linked and can communicate telepathically with one another. They can also “overhear” anything said in the network. Activating or using this ability doesn’t require an action and doesn’t cost Intellect points; to you, it’s as easy as speaking out loud. The network lasts until you choose to end it.</p><p><em>Effort:</em> Increase the base number of people in the network to twenty (5 Intellect), lasting until you use a ten-minute or longer recovery; each additional ten people costs 1 Intellect.</p><p>Enabler to create a network; action to create an expanded network (twenty or more people).</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "changes": {
+        "abilities": [
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.46ZhZ68ImzWBCtDj"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.A8g3fR1euxyNdL5H"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KOH8y2e5iyi9uyY8"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gwOETBz7g0vmmXVL"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N1bbU2n2k1bSRiUM"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xUwfzk0NO7Khi1lh"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HYhkVmg3plb6O0WE"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.IgJawHcLrijT7d1S"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.GEoNVvi0ml6cfo2d"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5eIICQIXsi4hWZsv"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.f36vzHr3zYlZawo8"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0MkgAcw6JXhlqe0b"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.AaPQPlFCPJor9ESk"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Z0r8BtEkS8VXeFu1"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dDlObiZkiEuYJPxn"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6Wz3FTQZXJhR89ia"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.v6mqucPsa4WuZz7t"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gShJ2tfNGjJIpu6M"
+          }
+        ]
+      }
+    }
+  }
+}

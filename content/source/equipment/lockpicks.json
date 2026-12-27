@@ -1,0 +1,22 @@
+{
+  "_id": "VQE8r2KBpU0Dtaie",
+  "name": "Lockpicks",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/hand/lockpicks-steel-grey.webp",
+  "system": {
+    "description": "<p>Asset on lockpicking for mechanical locks</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

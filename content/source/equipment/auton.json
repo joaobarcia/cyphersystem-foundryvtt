@@ -1,0 +1,20 @@
+{
+  "_id": "kKs5uh72HGXZ5hBQ",
+  "name": "Auton",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/robotics-frame-steel-blue.webp",
+  "system": {
+    "description": "<p>Robot follower: level 1, one modification as level 2; fantastic-level technology</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

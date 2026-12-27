@@ -1,0 +1,31 @@
+{
+  "_id": "soUb73UuCDkCQPtd",
+  "name": "Shotgun",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/guns/gun-double-barrel.webp",
+  "system": {
+    "description": "<p>Heavy weapon, immediate range, extreme range extends to short range, attack hindered if fired with one hand</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "heavy weapon",
+      "damage": 6,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "immediate range",
+      "notes": "extreme range extends to short range, attack hindered if fired with one hand"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

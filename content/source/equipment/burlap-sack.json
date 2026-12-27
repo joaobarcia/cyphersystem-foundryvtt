@@ -1,0 +1,22 @@
+{
+  "_id": "hglhargAn8laeOue",
+  "name": "Burlap sack",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/containers/bags/sack-simple-brown.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

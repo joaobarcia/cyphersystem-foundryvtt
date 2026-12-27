@@ -1,0 +1,31 @@
+{
+  "_id": "ozROnwmRcHtcxMSe",
+  "name": "Scrutinize Defenses",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>When you spend an hour or so thoroughly exploring an area (whether directly, through surveillance footage or a blueprint, or questioning people familiar with the area) no larger than a long distance in diameter, you can ask the GM one question about the area’s defensive systems and procedures. The GM must answer you truthfully. For example, you could ask how often guards pass by a particular spot, what the guards are armed with (if anything), or if there are electronic or magical alarms. This ability resets when you use a ten-hour recovery.</p><p><em>Effort:</em> Ask an additional question.</p><p>Action to initiate; one hour to complete.</p>",
+    "basic": {
+      "cost": "3+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

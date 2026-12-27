@@ -1,0 +1,27 @@
+{
+  "_id": "u3v3Yivu9W4AOHS3",
+  "name": "D’nec",
+  "content": "<p>Like your fellows, you are a 4-foot (1 m) tall humanoid with glowing eyes. The d’nec are a nomadic species capable of repairing broken or scavenged electronics, engines, robots, and other devices, and then find a market for the reconditioned results. Though raised with the same disciplines as other d’nec, you struck out on your own, hoping to find new opportunities and new experiences the average d’nec can’t even imagine.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>You gain 1 extra point to your Intellect Pool each time you use a recovery.</li><li>You trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.lV1yM686cUVGkO9x]{systems operation}.</li><li>You inflict +1 damage with light ranged energy weapons.</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ],
+      "changes": {
+        "other": [
+          "You gain 1 extra point to your Intellect Pool each time you use a recovery.",
+          "You inflict +1 damage with light ranged energy weapons."
+        ],
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.lV1yM686cUVGkO9x"
+            ],
+            "text": "You trained in systems operation."
+          }
+        ]
+      }
+    }
+  }
+}

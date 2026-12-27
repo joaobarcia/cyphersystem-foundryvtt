@@ -1,0 +1,61 @@
+{
+  "_id": "tGC7RMFo6YafB9GE",
+  "name": "Starpilot",
+  "content": "<p>To you, the way the ship trembles right before you engage faster-than-light (FTL) speed communicates the stardrive’s health. How the cockpit screens stutter expresses how much damage the ship has just suffered after that last enemy torpedo. And how much the deckplates buzz indicates how much more you can push your starship as you fly a looping, spinning trajectory past enemy starcraft.</p><p>When you’re not conveying your allies between distant stars or outmaneuvering enemy fighters, you’re reasonably competent in a hand-to-hand firefight. It seems like you’ve always got a little extra on your side—call it luck, audacity, or maybe just being too stubborn to know when to quit—potentially allowing you to defeat a larger force, or at least startle them long enough for you and your allies to get away.</p><blockquote><p>Talk to your GM before choosing Starpilot as your type to see whether they expect a scenario where you’ll have reasonable access to a starcraft.</p></blockquote><h2>Background Options</h2><ul><li>You were born thousands of years ago but were frozen in a freak accident. Though you have a new life, you’re always on the lookout for an explanation or even a way to visit the distant past.</li><li>You hot-wired a crime lord’s personal starship to escape their wrath a year ago.</li><li>Aliens raised you after they found your parents’ crashed starship. Why they crashed, where they came from, and other details are mostly lost, but sometimes your dreams reveal more.</li><li>Your sibling was executed by the establishment six months ago, but you still don’t know why.</li><li>Your copilot and comrade left your employ a few weeks ago to start a family on a colony world.</li><li>You were born a lordling of a moon destroyed in the interstellar war. Most of your people were incinerated, but you’ve made a life. Still, you keep an eye out for ways to make the perpetrators pay.</li><li>Recently, you learned of a potential location for a “starship graveyard” from a passing traveler.</li><li>You successfully delivered a cargo hold full of rare goods to a distant world last month.</li></ul><h2>Starpilot Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +2 to Speed Pool</li><li>Add +2 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light and medium armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapon)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.BPUt8Nwd6L5BVKWu]{Audacious Blast} (1 Speed)</h3><p>You attack with a blaster (or other genre-appropriate ranged weapon) in a way that has a greater risk of making an error but gains an additional benefit. Your GM intrusion range for this attack increases by 2 (from 1 on a d20 to 1–3 on a d20), but if you hit you can choose one of the following additional effects:</p><p><em>Disarming Shot:</em> The attack inflicts 1 less damage, but your foe drops something they are holding in one hand (such as a weapon or shield). To retrieve the object, the foe must use an action.</p><p><em>Piercing Accuracy:</em> The foe takes +2 damage.</p><p>Action.</p><blockquote><p><strong>Audacious Blast GM intrusions:</strong> Your blaster runs out of power. Your blaster shot ricochets, hitting you or an ally for a moderate wound. The attack draws the attention of other hostiles.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.lpN8n37C5AG7xp9m]{Cypher Use}</h3><p>You can bear one additional cypher at a time.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.S9exUpS9kwyQ9oXO]{Redline Maneuver} (1 Speed or Intellect)</h3><p>You attempt a risky maneuver piloting the starcraft, increasing the GM intrusion range by 2 on your task, and “redlining” the craft beyond its regular operating envelope.</p><p>If you succeed on a difficulty 2 (or potentially higher, depending on your GM’s assessment of the situation) task, you can accomplish something normally ill-advised when flying a starcraft. For instance, you could fire its weapons as you put the entire ship into an accelerating spiral, possibly directly into the swarm of fighters as opposed to fleeing, hoping to shatter their coordination and maybe cause a couple of crashes in the process. You could try to graze a star’s corona (or even chromosphere) to lose pursuing ships. You could jump the starcraft to FTL more quickly than is usually possible, or closer to a gravitational source than is normally thinkable. Or you could move much farther or faster through FTL than normally works out well for the craft.</p><p>Action.</p><blockquote><p><strong>Redline Maneuver GM intrusions:</strong> The FTL engines fail. The ship takes significant damage. Someone’s console within the ship explodes, inflicting a moderate wound.</p></blockquote><h2>Starpilot Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A medium blaster and a weapon @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.0TRF0TpfuyuaeL5A]{energy pack} (50 shots), appropriate clothing, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.3BIfyf5IqQlxBFXe]{impact cloak}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1]{smart device} (glasses, badge, ring, or the like), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA]{breather}, an environmental tent, a “sidekick sphere” (use @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.kKs5uh72HGXZ5hBQ]{auton} stats), an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv]{everlight}, two days of rations and water, a grooming and toiletry kit, and eyeshades. Your character also starts with currency equivalent to a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ],
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "speed": 2,
+          "intellect": 2
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor",
+          "mediumArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.0TRF0TpfuyuaeL5A",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.3BIfyf5IqQlxBFXe",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.kKs5uh72HGXZ5hBQ"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BPUt8Nwd6L5BVKWu"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lpN8n37C5AG7xp9m"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.S9exUpS9kwyQ9oXO"
+          }
+        ]
+      }
+    }
+  }
+}

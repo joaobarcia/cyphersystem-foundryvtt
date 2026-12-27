@@ -1,0 +1,28 @@
+{
+  "_id": "aBkEjMaScZWIZ8RQ",
+  "name": "Leather jacket",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/chest/vest-leather-brown-gold.webp",
+  "system": {
+    "description": "<p>Light armor</p>",
+    "price": {
+      "category": "moderate"
+    },
+    "basic": {
+      "type": "light armor",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

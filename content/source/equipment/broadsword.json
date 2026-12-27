@@ -1,0 +1,30 @@
+{
+  "_id": "94uB6BUiunL6Lez0",
+  "name": "Broadsword",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/swords/sword-guard.webp",
+  "system": {
+    "description": "<p>Medium weapon</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

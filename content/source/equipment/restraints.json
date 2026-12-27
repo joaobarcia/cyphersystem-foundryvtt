@@ -1,0 +1,21 @@
+{
+  "_id": "2qPHLosIr64fYX5N",
+  "name": "Restraints",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/survival/cuffs-shackles-steel.webp",
+  "system": {
+    "description": "<p>Plastic wrist handcuffs, hinders escape attempts by two steps</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "iPPFeJxnnHThEkTk",
+  "name": "Hunting knife",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/daggers/dagger-serrated-black.webp",
+  "system": {
+    "description": "<p>Light weapon</p>",
+    "price": {
+      "category": "moderate"
+    },
+    "basic": {
+      "type": "light weapon",
+      "damage": 2,
+      "modifier": "eased",
+      "steps": 1,
+      "range": "",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

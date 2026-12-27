@@ -1,0 +1,35 @@
+{
+  "_id": "0lzlhg1Y6RyowDff",
+  "name": "Enhanced Reflexes",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you have an asset on noncombat tasks requiring manual dexterity, such as pickpocketing, lockpicking, juggling, defusing a bomb, or performing surgery.</p><p><strong>Genre Items:</strong> potion of adept fingers (fantasy); hand stabilizer (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Enhanced Reflexes",
+        "fantasy": "Potion of Adept Fingers",
+        "scienceFiction": "Hand Stabilizer"
+      },
+      "power": "low"
+    }
+  }
+}

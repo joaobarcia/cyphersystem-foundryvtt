@@ -1,0 +1,70 @@
+{
+  "_id": "AmDOQ4R2rWhodsr9",
+  "name": "Quells Evil",
+  "content": "<p>You are skilled in finding, destroying, and banishing undead, demons, and creatures of similar ilk.</p><ul><li><em>Genre themes:</em> cleric (fantasy), priest (real world with a touch of magic), spiritual super (superhero)</li><li><em>GM intrusions:</em> Some evil creatures are more powerful and resilient than they first seem. Too much evil contact risks contagion with evil influence.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.NApLpXpihc3TllEZ]{Inspiring Trust} (1 Intellect)</h3><p>Allies in your presence that share your sense of good versus evil add +1 to their recoveries. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.7ATTCDutqemlDlxm]{Sense Evil} (2+ Intellect)</h3><p>When you use an action to perceive undead, demons (or creatures possessed by demons), or creatures of similar ilk within immediate range, if you roll a 9 or less, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) This ability lasts until you use a ten-minute or longer recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action to initiate.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.QqNCFJG0JzqB9DNv]{Tribulation} (1+ Intellect)</h3><p>You conjure pure spiritual energy to blast up to five undead, demons, and creatures of similar ilk of level 2 or less within short range. If you succeed on a separate Intellect attack against each foe, you choose whether they spend their next turn fleeing or lose their next turn.</p><p><em>Effort:</em> Increase the maximum level of the foe you can affect by 1. Specify some other action for the creatures to perform for one round, such as attacking a foe of your choice.</p><p>Last action.</p><blockquote><p>“Creatures of similar ilk” could include additional categories of ineffably evil entities, depending on the campaign. Work with your GM to determine the details if there are any questions. For instance, other hellish creatures, fallen angels, Lovecraftian creatures, creatures from the “Crawling Deeps,” or creatures born of “the Strange” might be just as anathematic as undead and demons.</p></blockquote><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.7n8AtNg2xhUJtrub]{Invisibility to Evil} (2+ Intellect)</h3><p>You or a touched ally become becomes effectively invisible to undead, demons, or creatures of similar ilk of level 3 or less until you use a ten-minute or longer recovery. This effect ends if the target does something to reveal their presence or position—attacking, using an ability, moving a large object, and so on.</p><p><em>Effort:</em> Increase the maximum level of foes who can’t perceive the invisible target by 1.</p><p>Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.BhkjoAG8zB8VwHeq]{Shield Against Evil} (1 Intellect)</h3><p>You bless yourself or a touched ally with protection against undead, demons, or creatures of similar ilk until you use a ten-minute or longer recovery. The protection eases defense rolls against the specified creature variety and grants immunity against mental influence, fear, and possession (from any source). Action.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.WLyvaFYt9RJ0PMGg]{Blast Evil} (4 Intellect)</h3><p>You blast an adjacent immediate area with cleansing radiance, inflicting 3 damage on up to three targets in the area—make a separate attack roll against each. If the targets are undead, demons, or creatures of similar ilk, they take 6 damage instead. If any targets are possessed by a spirit, demon, or similar entity, they gain another opportunity to resist the effect and eject their possessor. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.8Eu4qEZtDMDqBcwX]{Unearth Evil} (4+ Intellect)</h3><p>You detect the faint whiff of undead, demons, and similar ilk from a great distance. When you use this ability, you generate a mental “heat map” of qualifying creatures within a 10-mile (16 km) radius. Affected creature locations are accurate to within about 100 feet (30 m). This takes anywhere from an hour to a full day of concentration, depending on what the GM feels is appropriate due to time, distance, or other mitigating circumstances. However, you don’t know in advance how long it will take. Creatures of level 4 or higher are aware that something has noticed them, but they don’t necessarily realize what.</p><p><em>Effort:</em> Once you have established where each qualifying target is located, you retain a sense of their locations (so if they move, you are aware of their new position) until you use a one-hour or longer recovery (this requires two levels of Effort).</p><p>Action to initiate.</p><blockquote><p>A heat map is a simple map of an area using colors to show the intensity of something in a visual way, like showing where things are “hot” or “cold”—or, in this case, “evil.”</p></blockquote><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.lHIWrox5XFGU530V]{Rebuke Evil} (4+ Intellect)</h3><p>You rebuke one undead, demon, or creature of similar ilk within short range that you make a successful Intellect attack against. The affected creature does their best to accomplish a goal you specify in your rebuke, even if it would cause them or their allies harm, until you use a ten-minute or longer recovery.</p><p><em>Effort:</em> Affect an additional foe (make a separate attack roll against each foe); you must give the same command to all affected creatures.</p><p>Last action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.oHqjRVu4o49zgVJF]{Righteous Cloak} (4 Intellect)</h3><p>You shine with wholesome light, automatically inflicting 4 damage (no roll needed) on anyone who tries to touch you or strike you with a melee attack. While Righteous Cloak is active, bright light illuminates a short area around you if you wish. This ability lasts until you use a ten-minute or longer recovery. Enabler.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.OpCIfym0EYjIA4uh]{Shrug Off Evil}</h3><p>You are immune to mental influence, fear, and possession (from any source).</p><p>You ignore one wound inflicted by undead, demons, or creatures of similar ilk. This aspect of this ability renews after you take a ten-hour recovery. Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ZUV0u8E1lyIYAa2j]{Fence Out Evil} (6+ Intellect)</h3><p>You encircle a short area in a transparent, immaterial wall of cleansing light until you use a ten-minute or longer recovery. When the wall appears, each undead, demon, or creature of similar ilk within its area—or that enters the area—automatically takes 3 damage (ignores armor) from the light (no attack roll required) each round. In addition, you can attempt an Intellect attack against a qualifying creature in the area each round as your action. If you succeed, that creature is affected as if you successfully used Rebuke Evil against them. Action to initiate; action for each targeted use.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.V0Hgwaz7dp6ZXJxS]{Supreme Retribution} (8 Intellect)</h3><p>You call down a shaft of roaring radiant flame in an immediate area within long range. Make separate Intellect attacks against each creature in the area. Success means you inflict 4 damage; all creatures take 1 damage even on a failed attack roll. Choose one creature in the area to take an additional 3 damage regardless of whether your attack succeeded or failed. Action.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NApLpXpihc3TllEZ"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7ATTCDutqemlDlxm"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QqNCFJG0JzqB9DNv"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7n8AtNg2xhUJtrub"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BhkjoAG8zB8VwHeq"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WLyvaFYt9RJ0PMGg"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8Eu4qEZtDMDqBcwX"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lHIWrox5XFGU530V"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oHqjRVu4o49zgVJF"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OpCIfym0EYjIA4uh"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZUV0u8E1lyIYAa2j"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.V0Hgwaz7dp6ZXJxS"
+          }
+        ]
+      }
+    }
+  }
+}

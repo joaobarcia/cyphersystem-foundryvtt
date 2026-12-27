@@ -1,0 +1,25 @@
+{
+  "_id": "SsCC6qirAe7MM8Jk",
+  "name": "Honorable",
+  "content": "<p>You are trustworthy, fair, and forthright. You try to do what is right, to help others, and to treat them well. Lying and cheating are no way to get ahead—these things are for the weak, the lazy, or the despicable. You probably spend a lot of time thinking about your personal honor, how best to maintain it, and how to defend it if challenged. In combat, you are straightforward and offer quarter to any foe.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Might Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.tX7wu4KZsVwaGCz9]{charm} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.xRfgcXHDsceQRfn8]{philosophy}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "changes": {
+        "pools": {
+          "might": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.tX7wu4KZsVwaGCz9",
+              "Compendium.cyphersystem.new-cypher-skills.Item.xRfgcXHDsceQRfn8"
+            ],
+            "text": "Trained in charm or philosophy"
+          }
+        ]
+      }
+    }
+  }
+}

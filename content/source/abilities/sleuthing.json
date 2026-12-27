@@ -1,0 +1,25 @@
+{
+  "_id": "kTMLKMCy8GwMW8tD",
+  "name": "Sleuthing",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>When you’re tracking a target, looking for anything out of the ordinary (such as a clue or a single piece of evidence) at the scene of interest, or otherwise attempting to learn something about a mystery, you can ask your GM one question about the task and get a very short, helpful answer that might be obvious to your character, but not to the player who doesn’t have their character’s experience. Action.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

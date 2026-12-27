@@ -1,0 +1,21 @@
+{
+  "_id": "C0W7UKO8GopjIknr",
+  "name": "Lodge room",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/environment/settlement/house-woods.webp",
+  "system": {
+    "description": "<p>Extravagant couple of nights for two</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

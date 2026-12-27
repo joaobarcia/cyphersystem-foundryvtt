@@ -1,0 +1,21 @@
+{
+  "_id": "LdOuwwTBDNUpP3W6",
+  "name": "Padlock with keys",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/misc/lock-steel-blue.webp",
+  "system": {
+    "description": "<p>Level 3 lock</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

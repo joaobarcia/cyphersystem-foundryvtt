@@ -1,0 +1,21 @@
+{
+  "_id": "f5M8F6LalWhUeRNd",
+  "name": "Jetpack",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/engine-thrust-jet.webp",
+  "system": {
+    "description": "<p>Flies a long distance each round, or 120 mph (190 kph) overland, refuel every 1,000 miles (1,600 km)</p>",
+    "price": {
+      "category": "very expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

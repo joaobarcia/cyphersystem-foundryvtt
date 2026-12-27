@@ -1,0 +1,22 @@
+{
+  "_id": "yWE8RtchdChYx2ON",
+  "name": "Amazing Effort",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You add two free levels of Effort to your task. You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> Time to go all out. If you mess this up, someone dies. You don’t even know how you did that.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "6D2gWNF0NJAOMoRY",
+  "name": "Portable scanner",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/electronics-tech-sensor-steel.webp",
+  "system": {
+    "description": "<p>Two-handed device; asset on tasks to detect and identify life forms, machines, metal deposits, electronic transmissions, energy fields, and power sources in long range</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

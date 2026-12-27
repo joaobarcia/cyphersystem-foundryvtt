@@ -1,0 +1,31 @@
+{
+  "_id": "S95aXsPBnHJQkvsp",
+  "name": "Lighting a Fire Under Them",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You issue a command to a follower or ally within short range and that person’s next action is a First action (if the action would have been Last, it happens normally). You can’t use this ability again until after your next ten-minute or longer recovery. Last action.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

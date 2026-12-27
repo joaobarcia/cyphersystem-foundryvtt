@@ -1,0 +1,25 @@
+{
+  "_id": "vZseJhZieLrqNg0D",
+  "name": "Strong",
+  "content": "<p>You’re extremely strong and physically powerful, and you use these qualities well, whether through violence, athletic feats of prowess, or enduring abuse. You probably have a brawny build and impressive muscles, though you might instead be strong and wiry.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Might Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.JDMVaLCM7ft0a9OR]{athletics} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.LzzbyaXQWWbcsI37]{intimidation}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "changes": {
+        "pools": {
+          "might": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.JDMVaLCM7ft0a9OR",
+              "Compendium.cyphersystem.new-cypher-skills.Item.LzzbyaXQWWbcsI37"
+            ],
+            "text": "Trained in athletics or intimidation"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "VrXycbZf7jbpawcv",
+  "name": "Leather jerkin",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/chest/vest-leather-brown.webp",
+  "system": {
+    "description": "<p>Light armor</p>",
+    "price": {
+      "category": "moderate"
+    },
+    "basic": {
+      "type": "light armor",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

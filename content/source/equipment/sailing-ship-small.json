@@ -1,0 +1,22 @@
+{
+  "_id": "cLXA4IYZ3NFIs6Kw",
+  "name": "Sailing ship (small)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/environment/settlement/ship.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "exorbitant"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

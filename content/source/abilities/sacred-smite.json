@@ -1,0 +1,25 @@
+{
+  "_id": "RoYbJaPx7VsmgV0H",
+  "name": "Sacred Smite",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>Choose one creature you can see that you want to be punished for their transgressions. Until you attack a different creature, your attacks against that creature deal +1 damage from divine energy coursing through your melee or ranged weapon. If the target is an undead creature, a demon, or of similar ilk as designated by your GM, you choose whether your successful attack inflicts +2 damage or your foe must flee from you for one turn. Enabler.</p><p><em>At tier 3:</em> The bonus damage against undead, demons, and similar ilk increases to +3.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy"
+      ]
+    }
+  }
+}

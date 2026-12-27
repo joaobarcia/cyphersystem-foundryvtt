@@ -1,0 +1,28 @@
+{
+  "_id": "verorWSNqzkEzo7z",
+  "name": "Spellbreaker",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p><em>Magic</em></p><p>You immediately end one ongoing magical effect (such as an effect created by a character ability, cypher, or magical device) within immediate range if you succeed on an Intellect attack against it. If you target a cypher or magical device and succeed on your Intellect attack, it doesn’t function until you use a ten-minute or longer recovery.</p><p><em>Effort:</em> Use this ability as an enabler, allowing you to use it in response to an attack when it isn’t your turn.</p><p>Action (enabler if used defensively).</p>",
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

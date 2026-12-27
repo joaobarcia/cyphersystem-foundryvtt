@@ -1,0 +1,22 @@
+{
+  "_id": "JbLSHDEDnxWLNTu2",
+  "name": "Fortuitous Moment",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Something happens that makes the encounter (or specifically your next action) a little easier for you. You can call for a player intrusion without spending any XP.</p><p><strong>Explanation:</strong> You have friends everywhere. The universe finally gave you a break. All that good karma finally paid off.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

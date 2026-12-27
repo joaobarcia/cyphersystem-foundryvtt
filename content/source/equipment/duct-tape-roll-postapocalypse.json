@@ -1,0 +1,20 @@
+{
+  "_id": "DBY03ZPPDghpJG6k",
+  "name": "Duct tape roll (Postapocalypse)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/medical/bandages-gauze.webp",
+  "system": {
+    "description": "<p>Level 2 adhesive, level 3 with multiple layers</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

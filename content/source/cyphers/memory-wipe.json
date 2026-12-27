@@ -1,0 +1,35 @@
+{
+  "_id": "e7bQtlbaqSjEsavs",
+  "name": "Memory Wipe",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Make an Intellect attack against one thinking creature within long range that you can see. If you succeed, they lose their next turn and have no memory of the previous hour.</p><p><strong>Genre Items:</strong> scroll of mind fog (fantasy); amnesia emitter (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Memory Wipe",
+        "fantasy": "Scroll of Mind Fog",
+        "scienceFiction": "Amnesia Emitter"
+      },
+      "power": "medium"
+    }
+  }
+}

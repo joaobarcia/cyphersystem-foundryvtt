@@ -1,0 +1,35 @@
+{
+  "_id": "muQbPMQ4d0tqtt3V",
+  "name": "Might Restorer",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You restore 6 points to your Might Pool.</p><p><strong>Genre Items:</strong> potion of stamina (fantasy); stem cell cocktail (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Might Restorer",
+        "fantasy": "Potion of Stamina",
+        "scienceFiction": "Stem Cell Cocktail"
+      },
+      "power": "medium"
+    }
+  }
+}

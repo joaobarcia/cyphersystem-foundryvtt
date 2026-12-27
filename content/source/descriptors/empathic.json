@@ -1,0 +1,25 @@
+{
+  "_id": "K9vVNAmvTQCHz9a1",
+  "name": "Empathic",
+  "content": "<p>Other people are open books to you. You may have a knack for reading a person’s tells, those subtle movements that convey an individual’s mood and disposition. Or you may receive information in a more direct way, feeling a person’s emotions as if they were tangible things, sensations that lightly brush against your mind. Your gift for empathy helps you navigate social situations and control them to avoid misunderstandings and prevent useless conflicts from erupting.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.Cv0mepghhul4qIqj]{gathering information} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.mTIfxIkwwjmbbrC3]{recognizing motive}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "changes": {
+        "pools": {
+          "intellect": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.Cv0mepghhul4qIqj",
+              "Compendium.cyphersystem.new-cypher-skills.Item.mTIfxIkwwjmbbrC3"
+            ],
+            "text": "Trained in gathering information or recognizing motive"
+          }
+        ]
+      }
+    }
+  }
+}

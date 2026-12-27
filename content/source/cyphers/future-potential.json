@@ -1,0 +1,35 @@
+{
+  "_id": "U0ySmi1Ni8BJnrQc",
+  "name": "Future Potential",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Choose one ability from your focus that you don’t currently have. The ability must be one you could select as an advancement at your current tier or one tier higher. Until you use a one-hour or longer recovery, you can use this ability as if you had chosen it as an advancement (you must pay any Pool point or other costs to activate the ability, as normal). For example, if you’re a tier 1 character with the Blazes With Fire focus, you can use this cypher to temporarily learn one tier 1 focus ability you don’t know or one tier 2 focus ability.</p><p><strong>Genre Items:</strong> potion of future glory (fantasy); personal tachyon extractor (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Future Potential",
+        "fantasy": "Potion of Future Glory",
+        "scienceFiction": "Personal Tachyon Extractor"
+      },
+      "power": "medium"
+    }
+  }
+}

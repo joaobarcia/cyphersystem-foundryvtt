@@ -1,0 +1,35 @@
+{
+  "_id": "wleFh5YAdQdZAOYU",
+  "name": "Intense Perception",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you ignore all penalties associated with attacking or defending against a foe who has cover, has a superior position, is camouflaged, or is invisible.</p><p><strong>Genre Items:</strong> lenses of true seeing (fantasy); multispectrum sensor lenses (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Intense Perception",
+        "fantasy": "Lenses of True Seeing",
+        "scienceFiction": "Multispectrum Sensor Lenses"
+      },
+      "power": "medium"
+    }
+  }
+}

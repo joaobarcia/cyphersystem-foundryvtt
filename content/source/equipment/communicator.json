@@ -1,0 +1,21 @@
+{
+  "_id": "V32Rd4kKxwqkjele",
+  "name": "Communicator",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/tech/badge-communicator.webp",
+  "system": {
+    "description": "<p>Planetary range</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

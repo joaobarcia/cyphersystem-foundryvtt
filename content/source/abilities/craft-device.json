@@ -1,0 +1,25 @@
+{
+  "_id": "n9lQxra7risQBLWw",
+  "name": "Craft Device",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You build a new—but somewhat fragile—device if you succeed at a difficulty 3 engineering task. You can choose its effect from the Low-Power Manifest Cyphers table. The resulting device is not a cypher, doesn’t count toward your cypher limit, and usually isn’t limited to one use; instead, it has a depletion of 1 in 1d6. The device is small enough that you can carry it.</p><p>One hour to build.</p><p><em>At tier 3:</em> If you apply a level of Effort to this ability you can choose a medium-power manifest cypher as your device.</p><p><em>At tier 6:</em> If you apply two levels of Effort to this ability you can choose an advanced-power manifest cypher as your device.</p>",
+    "basic": {
+      "cost": "5+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

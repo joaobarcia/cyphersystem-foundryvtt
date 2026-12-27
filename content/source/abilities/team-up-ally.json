@@ -1,0 +1,25 @@
+{
+  "_id": "orsj8oqmhBbNoW3d",
+  "name": "Team-Up Ally",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You have an NPC ally who is a level 4 superhero. They have one ability from the Origin Superhero Abilities list (other than Team-Up Ally) and the modifications of a level 4 follower. You and your GM must work out their name, appearance, and personality, and how their superhero ability works as an NPC ability. (Alternatively, your ally could be an unusual super-powered pet, such as a tiny dragon from an alternate dimension, a strange alien techno‑organic being, or something else unexpected.)</p><p>Anytime you wish to have your ally accompany you on an outing, your GM decides if they’re available, depending on circumstances, and you must succeed at a difficulty 2 charm task.</p><p>If your ally is supposedly killed, they were actually only knocked unconscious or severely hurt. They can be restored using your resource points plus several weeks of care you arrange or provide.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

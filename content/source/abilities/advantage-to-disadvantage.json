@@ -1,0 +1,31 @@
+{
+  "_id": "1mn0NzWZrBlOuV1D",
+  "name": "Advantage to Disadvantage",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You make a hindered attack featuring several quick moves against an armed foe. If you hit, you inflict damage and disarm them—choose whether you want to be holding their weapon or it is knocked to the ground 10 feet (3.5 m) away. For the rest of the combat encounter, you gain an asset on intimidation tasks against your foe.</p><p>First action.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": "first"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

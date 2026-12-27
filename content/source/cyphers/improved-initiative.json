@@ -1,0 +1,22 @@
+{
+  "_id": "2vLN53hsHTU7oEwX",
+  "name": "Improved Initiative",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You have three assets on your initiative task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p>If the GM calls for another initiative roll as part of the encounter (for example, if reinforcements arrive), this cypher applies to the new initiative roll as well.</p><p><strong>Explanation:</strong> You noticed someone slowly reaching for a weapon. You had a feeling things were about to get dangerous. You heard something that drew your attention to a threat.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

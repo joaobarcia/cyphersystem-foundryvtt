@@ -1,0 +1,79 @@
+{
+  "_id": "DcSJ8QzaLlrtpntE",
+  "name": "Reveres a Supernatural Force",
+  "content": "<p>You are a member of a religious order that studies the mystical power that unites all things across galactic distances, granting you psychic and physical abilities.</p><ul><li><em>Genre themes:</em> eldritch knight (fantasy), psychic knight (science fiction)</li><li><em>GM intrusions:</em> Sensing a sudden and massive number of deaths can be overwhelming. A foe reveals their own connection to the mystic power.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.PnpdErKJcvyy9r7E]{Defensive Precognition} (4 Intellect)</h3><p>You automatically dodge all ranged attacks (no roll required). However, on your next turn after you’re attacked with a ranged attack, all your other actions are hindered. This ability lasts until you use a ten-minute or longer recovery. Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.8uRis3GjI5FZP6vc]{Push} (2 Intellect)</h3><p>You telekinetically push a target within short range an immediate distance in any direction. You must be able to see the target, it must be your size or smaller, and it must not be affixed to anything. The push is quick, and the force is about as direct and crude as a kick or punch. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.VJFSSJdV1mszW4Y6]{Use the Force} (2 Intellect)</h3><p>You gain an asset on a single noncombat task you attempt this turn. You cannot use this ability again until after you take a recovery. Enabler.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH]{Desperate Feat}</h3><p>While you have at least one moderate or major wound, you add +1 Edge to the Pool of your choice. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.KgRbVvoBcPwz0ka1]{Telekinesis} (2 Intellect)</h3><p>You telekinetically affect an object you can see within long range that is not too heavy for you to physically affect if you were standing next to it and could use your hands normally. Options include closing or opening a door, writing a simple symbol or a few words with a writing instrument, transferring an object a short distance, wresting an object from another creature’s grasp (on a successful Intellect roll versus their level), pushing a creature an immediate distance (with a successful attack roll), or even hindering a creature’s attack or defense by applying restraining pressure to a leg or arm (with a successful attack roll). In all cases, the effect must occur over the course of one round.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.YvDljpM4EabY4H21]{Telepathic Message} (2+ Intellect)</h3><p>You can send a one-way telepathic message lasting about a minute. You must have at least seen the target before, and they must be on the same planet as you. The target recognizes the contact as a telepathic message and may recognize your mental “voice.”</p><p><em>Effort:</em> Increase the range to anywhere in the same star system. Increase the range to anywhere in the same galaxy (this requires three levels of Effort). Action to initiate.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.HAErp34cRoXsaV1D]{Acrobatic Attack} (1+ Speed)</h3><p>You leap into the attack, twisting or flipping through the air. If you use Effort on the attack roll, you get a free level of Effort on it.</p><p>If you roll a natural 17 or 18, instead of inflicting extra damage you can choose to have a minor effect.</p><p>You can’t use this ability if your physical actions are hindered from wearing armor.</p><p>Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.IV6G8vUj2qajeJsU]{Psychic Suggestion} (4 Intellect)</h3><p>If your Intellect attack succeeds, a target within short range takes the action you indicate on their next turn. If this action would cause direct harm to the creature or their allies, your mental attack is hindered. Action.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Pskznke6up2FfrOL]{Telekinetic Crush} (4 Intellect)</h3><p>Make a hindered Intellect attack against a nonliving foe (such as a robot or zombie). If you succeed, you crush them, inflicting 6 damage. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.dkjrlvpkp7EikVeN]{Unbalancing Strike} (4 Speed)</h3><p>Make a melee attack to knock your foe off balance. This attack is eased by two steps. If you succeed, you inflict damage and all actions they attempt on their next turn are hindered. Action.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.KbnIuidrYxF0Q1rc]{Telekinetic Throw} (5 Intellect)</h3><p>You telekinetically grab an object within short range and hurl it at a target within short range. (To throw a creature instead of an object, you first have to telekinetically grab them with a successful Intellect attack.) Make an Intellect attack against your target. If you succeed, your target and whatever you throw each take 6 damage. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.VMUnAgn1M6M1RQUU]{Total Awareness}</h3><p>You automatically and frequently use your special senses to check your immediate vicinity, making it very difficult to surprise, hide from, or sneak up on you. When you use Effort on initiative and perception tasks, you gain two free levels of Effort. Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.3iiX0akR1gOej4yW]{Lethal Capability}</h3><p>You inflict an additional 5 damage with attacks of one specific type, such as a thrown knife, a shot with a blaster, unarmed attacks, or some other specific attack you prefer.</p><p>You can gain this ability more than once. Each time you do, choose a different specific attack.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.stnnL0dm9tDSmpif]{Return to Sender} (3 Speed)</h3><p>If you successfully block or dodge a melee attack, you can immediately make a melee attack against the attacking foe. You can’t use this ability again until after you take your normal turn. Enabler.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.PnpdErKJcvyy9r7E"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8uRis3GjI5FZP6vc"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VJFSSJdV1mszW4Y6"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KgRbVvoBcPwz0ka1"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YvDljpM4EabY4H21"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HAErp34cRoXsaV1D"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.IV6G8vUj2qajeJsU"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Pskznke6up2FfrOL"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dkjrlvpkp7EikVeN"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KbnIuidrYxF0Q1rc"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VMUnAgn1M6M1RQUU"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3iiX0akR1gOej4yW"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.stnnL0dm9tDSmpif"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "zkf9BSdwOVjM1fCb",
+  "name": "Exploration Survivor",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You know how to survive in new and strange locations. After spending at least ten minutes in a region and succeeding on a outdoor survival task (generally difficulty 2, or whatever the GM determines is appropriate to the area), you find something useful you were seeking. The useful thing might be shelter in the form of a cave or tree hollow, materials to start a fire, fresh water, a game animal you bring down with ease, edible plants and fungi, or something to counteract a bleeding wound or poison.</p><p>You are able to feed yourself and five allies for as long as you remain in this region.</p><p>Once you’ve been to a notable location within a region (such as your campsite or a prominent landmark), you know the general direction and distance to it from where you are right now.</p><p>Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

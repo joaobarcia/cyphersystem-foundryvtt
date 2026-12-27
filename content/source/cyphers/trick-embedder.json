@@ -1,0 +1,35 @@
+{
+  "_id": "7ya9XO2SzNBxkyAt",
+  "name": "Trick Embedder",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Choose a non-intelligent beast within short range. The beast immediately learns two tricks of your choosing that they can physically perform (roll over, heel, spin, shake, go to an indicated place within long range, and so on). The beast never forgets this trick.</p><p><strong>Genre Items:</strong> beast trick rune (fantasy); pheromonal training dart (sci-fi)</p><blockquote><p>You can use a trick embedder to teach tricks to a hostile or indifferent beast, but that won’t make them obey you.</p></blockquote><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Trick Embedder",
+        "fantasy": "Beast Trick Rune",
+        "scienceFiction": "Pheromonal Training Dart"
+      },
+      "power": "low"
+    }
+  }
+}

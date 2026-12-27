@@ -1,0 +1,35 @@
+{
+  "_id": "VH0YCez0q6dIiNZB",
+  "name": "Enhanced Dodging",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, your dodge tasks are eased, and even if you fail a dodge task, the severity of the wound is reduced by one step.</p><p><strong>Genre Items:</strong> amulet of defense (fantasy); deflecting force field (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Enhanced Dodging",
+        "fantasy": "Amulet of Defense",
+        "scienceFiction": "Deflecting Force Field"
+      },
+      "power": "advanced"
+    }
+  }
+}

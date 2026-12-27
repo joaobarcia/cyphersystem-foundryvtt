@@ -1,0 +1,27 @@
+{
+  "_id": "8Eu4qEZtDMDqBcwX",
+  "name": "Unearth Evil",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You detect the faint whiff of undead, demons, and similar ilk from a great distance. When you use this ability, you generate a mental “heat map” of qualifying creatures within a 10-mile (16 km) radius. Affected creature locations are accurate to within about 100 feet (30 m). This takes anywhere from an hour to a full day of concentration, depending on what the GM feels is appropriate due to time, distance, or other mitigating circumstances. However, you don’t know in advance how long it will take. Creatures of level 4 or higher are aware that something has noticed them, but they don’t necessarily realize what.</p><p><em>Effort:</em> Once you have established where each qualifying target is located, you retain a sense of their locations (so if they move, you are aware of their new position) until you use a one-hour or longer recovery (this requires two levels of Effort).</p><p>Action to initiate.</p><blockquote><p>A heat map is a simple map of an area using colors to show the intensity of something in a visual way, like showing where things are “hot” or “cold”—or, in this case, “evil.”</p></blockquote>",
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

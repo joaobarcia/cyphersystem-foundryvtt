@@ -1,0 +1,24 @@
+{
+  "_id": "UYvRbvElbHR5m1vB",
+  "name": "First aid kit",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/medical/medkit-pills-silver.webp",
+  "system": {
+    "description": "<p>Asset for healing tasks; five uses</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

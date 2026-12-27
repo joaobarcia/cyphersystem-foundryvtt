@@ -1,0 +1,23 @@
+{
+  "_id": "2uzL90pJwbEDA0X4",
+  "name": "Portable hidden camera",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/tech/camera.webp",
+  "system": {
+    "description": "<p>Transmits at long range</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

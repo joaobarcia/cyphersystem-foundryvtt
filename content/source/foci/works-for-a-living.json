@@ -1,0 +1,70 @@
+{
+  "_id": "5OvAYHLvGHISuFvp",
+  "name": "Works for a Living",
+  "content": "<p>You take great satisfaction in a job well done, whether it’s coding, building houses, or mining asteroids.</p><ul><li><em>Genre themes:</em> contractor (real world), technician, engineer (science fiction)</li><li><em>GM intrusions:</em> Repairs sometimes fail. Wiring can be tricky to decipher and still carry an electrical charge. Some people are rude to those who work for a living.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.IhDzEZSeSVYLLfIC]{Fitting In} (2 Intellect)</h3><p>You can blend in among any intelligent creatures other than the upper classes or the authorities. Working or common people can still see you, but those of level 3 or less attach no importance to your presence. If a higher-level creature notices you, you can attempt an Intellect task against their level to retain your unimportant-seeming status. This effect ends if you do something to call attention to your presence or position—attacking, using an ability, moving a large object, and so on—or if you use a ten-minute or longer recovery. Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.oWhxkQBopZiLVfEh]{Handy}</h3><p>You’re trained in crafting. Anytime you gain resource points, you gain 1 additional point, but that point can only be spent on repairing or crafting.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.SRSM2j9jDdDIBalM]{Muscles of Iron} (2 Might)</h3><p>Until you use a ten-minute or longer recovery, all Might actions other than attack rolls that you attempt are eased. Enabler.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Hx3X7zjOs61S9s98]{Danger Instinct} (3 Speed)</h3><p>If you are attacked by surprise, whether by a creature, a device, or simply an environmental hazard (such as a tree falling on you), you can move an immediate distance before the attack occurs. If moving prevents the attack, you are safe. If the attack can still potentially affect you—if the attacking creature can move to keep pace, if the attack fills an area too big to escape, and so on—your defense against it is eased. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.WPIdE97Q61uDPSem]{Endurance}</h3><p>Any duration dealing with physical actions is either doubled or halved, whichever is better for you. For example, if the typical person can hold their breath for thirty seconds, you can hold it for one minute. If the typical person can march for four hours without stopping, you can do so for eight hours. In terms of harmful effects, if a poison paralyzes its victims for one minute, you are paralyzed for thirty seconds. The minimum duration is always one round. Enabler.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.LNEkqFG2MDXu76IA]{Eye for Detail} (2 Intellect)</h3><p>When you spend five minutes or so thoroughly exploring an area no larger than a short distance in diameter or an object you have direct access to, you can ask the GM one question about the area or object. The GM must answer you truthfully. This ability resets when you use a ten-hour recovery. Five minutes to explore the area or object.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.WWgeDN5iW2LSDVPL]{Improvise} (3 Intellect)</h3><p>If you aren’t trained in a task, you can improvise to gain an asset on that task—a tool you cobble together, sudden insight, or just dumb luck. The asset lasts until you use a ten-minute or longer recovery. Enabler.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.U8UVxvmwfhJMyVun]{Device Insight} (3 Intellect)</h3><p>When examining any unknown, alien, supernatural, or high-technology device, you can ask the GM one question to gain an idea of its capabilities, how it functions, how it can be activated or deactivated, what its weaknesses are (if any), how it can be repaired, or any other similar query. This insight is for difficult or strange things beyond those readily identified by using the appropriate knowledge or technical skill. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.9ZbHWzgo3Kz6glAA]{Hard-Won Resilience}</h3><p>Due to your experiences, you’ve been exposed to all sorts of terrible things and are developing a general resistance. You can take one more moderate wound than normal.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.iemorrUzv6vLibZX]{Polymath} (0+ Intellect)</h3><p>When you roll on a task you’re trained in (other than an attack or defense task) and your roll is less than a 12, treat the roll as a 12. (This means you don’t get a GM intrusion if you roll a 1.)</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 15.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.oTquck8ZIfyBlxHr]{Expert Handyman}</h3><p>When you use resource points to craft, repair, or build something, the resulting object is superior to other objects of a similar kind. Work with the GM to determine exactly how that manifests, but typically they are 2 levels higher than they’d otherwise be.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.uJVtv8vMsQcJDcAO]{On the Crew} (4+ Intellect)</h3><p>While you are working with a team of at least two other allies, you give them a short pep talk and grant yourself and them one of the following abilities until you use a ten-minute or longer recovery.</p><ul><li>+1 damage on attacks</li><li>Ignore the first minor wound taken</li><li>Add +6 to next recovery</li></ul><p>Last action to initiate.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.IhDzEZSeSVYLLfIC"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oWhxkQBopZiLVfEh"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SRSM2j9jDdDIBalM"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Hx3X7zjOs61S9s98"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WPIdE97Q61uDPSem"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LNEkqFG2MDXu76IA"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WWgeDN5iW2LSDVPL"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.U8UVxvmwfhJMyVun"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9ZbHWzgo3Kz6glAA"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.iemorrUzv6vLibZX"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oTquck8ZIfyBlxHr"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.uJVtv8vMsQcJDcAO"
+          }
+        ]
+      }
+    }
+  }
+}

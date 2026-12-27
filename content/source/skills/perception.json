@@ -1,0 +1,26 @@
+{
+  "_id": "UzTFuasEZlaLWl5M",
+  "name": "Perception",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "description": "<p>You have a better chance to notice what others miss in a physical environment when searching an area, listening closely, or using some other sense to discover what’s hidden or not obvious.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

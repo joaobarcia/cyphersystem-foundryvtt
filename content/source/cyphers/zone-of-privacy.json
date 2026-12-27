@@ -1,0 +1,35 @@
+{
+  "_id": "NRQvh72tOW44uua3",
+  "name": "Zone of Privacy",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, an area within immediate range of you becomes shielded against effects outside the area that attempt to see, hear, or otherwise sense what occurs inside. Any attempts to do so allow you to roll an Intellect defense task; success means the area appears as a blur to any sense applied.</p><p><strong>Genre Items:</strong> amulet of nondetection (fantasy); surveillance scrambler (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Zone of Privacy",
+        "fantasy": "Amulet of Nondetection",
+        "scienceFiction": "Surveillance Scrambler"
+      },
+      "power": "low"
+    }
+  }
+}

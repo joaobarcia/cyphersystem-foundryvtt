@@ -1,0 +1,26 @@
+{
+  "_id": "JDMVaLCM7ft0a9OR",
+  "name": "Athletics",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "description": "<p>Regular training has improved your physical fitness, making you better at climbing, jumping, running long distances, and swimming tasks.</p><blockquote><p>Athletics and gymnastics are similar skills, but athletics focuses on tasks related to using your Might Pool, while gymnastics focuses on tasks requiring your Speed Pool.</p></blockquote>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "he5m3dGKa7C5Fozt",
+  "name": "Stunstick",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/clubs/baton-energy-stun-silver-yellow.webp",
+  "system": {
+    "description": "<p>Medium weapon, inflicts no damage, level 2 or lower creature loses their next action, level 3 or higher is hindered by two steps for a round or two</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 0,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "",
+      "notes": "inflicts no damage, level 2 or lower creature loses their next action, level 3 or higher is hindered by two steps for a round or two"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

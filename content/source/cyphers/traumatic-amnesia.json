@@ -1,0 +1,22 @@
+{
+  "_id": "jF0vFGplFZJOZWwx",
+  "name": "Traumatic Amnesia",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Make a Might, Speed, or Intellect attack against someone in immediate range who you’ve just surprised, harmed, or threatened. If you succeed, their memory of what just happened is confused, hindering by two steps their recollection of you and the details of the last minute or so.</p><p><strong>Explanation:</strong> You did or said something that triggered them. They were already on the verge of a crisis. They startle easily.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

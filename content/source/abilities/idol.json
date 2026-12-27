@@ -1,0 +1,25 @@
+{
+  "_id": "my1uNWtON6BiDg5I",
+  "name": "Idol",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>At the conclusion of a ten-minute ritual, you create an idol that persists until its magic is exhausted. The idol could be a symbol etched in stone, a figurine woven from twigs, a small carving, or something similar. The idol must be set on a solid surface with a nod toward being protected from the elements, such as being set in a tree hollow, at the base of a wall, or inside a structure.</p><p>The idol’s holy connection to the ineffable provides your choice of one of the following fixed benefits. Whoever prays to the idol as their action gains this benefit whether you are present or not. The idol has a depletion of 1–2 in 1d6; roll each time it grants its benefit to someone.</p><p><em>Bestial Fury:</em> The supplicant is infused with a latent spirit of bestial fury. The fury activates when the supplicant loses their temper or they choose to rouse it as an extra action on their turn.</p><p>When the fury emerges, the character visibly changes into a swollen, rage-filled version of themselves. While furious, they can’t spend Intellect points for any reason other than to try to regain their composure. They attack any and every living creature within short range, rolling twice for each attack and taking the better result. The fury lasts until they use a ten-minute or longer recovery or they use an action to succeed on a difficulty 2 Intellect task. When the supplicant reverts to normal, the physical toll of the change deals two moderate wounds. (A furious NPC supplicant is effectively one level higher and takes 6 damage when the fury ends.)</p><p><em>Healing:</em> The severity of one of the supplicant’s wounds is reduced by one step.</p><p><em>Spiritual Cleanse:</em> The supplicant is freed from one curse, demonic possession, or similar spiritual affliction of level 5 or less.</p><p><em>Effort:</em> You can carry the idol with you.</p><p>Ten minutes to initiate.</p>",
+    "basic": {
+      "cost": "3+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "swords-and-sorcery"
+      ]
+    }
+  }
+}

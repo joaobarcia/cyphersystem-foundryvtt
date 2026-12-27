@@ -1,0 +1,25 @@
+{
+  "_id": "pMllailqsnEaCX81",
+  "name": "Unyielding Shield",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You carry a nearly unbreakable shield. If it takes a major wound for you, instead of it being destroyed, you lose your next turn from the force traveling through the shield (or the GM may instead trigger a GM intrusion).</p><p>Whenever you take a recovery, remove all minor and moderate wounds from the shield.</p><p>You can freely use the shield in one hand as a light melee weapon. You can throw your shield as a short-range light weapon. Whether the thrown shield hits or misses, you can attempt a difficulty 2 Speed task for it to bounce back to your grasp.</p><p><em>Effort:</em> A successful hit with the shield also hinders the target for one round.</p><p>If you lose your shield, you can (depending on your skill) craft a replacement or arrange for one to be made for you, requiring 1d6 days of concerted effort.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

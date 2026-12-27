@@ -1,0 +1,26 @@
+{
+  "_id": "c2IDyPD7Pckzx0x5",
+  "name": "Bigger Animal Shape",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>When you use Animal Shape, you can grow to about twice your normal size. Being so large, your animal shape gains the following additional benefits: you can ignore the first moderate wound you take, your unarmed attacks inflict an additional 4 damage, and you gain an asset on your unarmed attack rolls. However, your dodge tasks are hindered.</p><blockquote><p>While using Bigger Animal Shape, you also gain an asset to tasks that are easier for a larger creature to perform, like climbing, intimidating, wading rivers, and so on.</p></blockquote>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

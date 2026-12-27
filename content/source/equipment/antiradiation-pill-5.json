@@ -1,0 +1,20 @@
+{
+  "_id": "Nv0ed9JruiAbQloC",
+  "name": "Antiradiation pill (5)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/medical/medication-pills-red-blue.webp",
+  "system": {
+    "description": "<p>Asset on defense rolls against radiation effects for 12 hours</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

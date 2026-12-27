@@ -1,0 +1,22 @@
+{
+  "_id": "938kqE6qRBwkmeFz",
+  "name": "Iron rations (1 day)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/grains/breadsticks-crackers-wrapped-ration-brown.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

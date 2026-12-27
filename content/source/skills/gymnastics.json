@@ -1,0 +1,26 @@
+{
+  "_id": "DpHpPaQ8vjVLKCnM",
+  "name": "Gymnastics",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "description": "<p>Regular training has improved your balance, easing your tasks to avoid losing your footing, as well as attempts to roll, dive, flip, and pull off similar feats that require grace and agility, such as precision jumping, sprints, swinging from ropes or handholds, dancing, skiing, or ice skating.</p><blockquote><p>If you are trained in gymnastics, it might provide the same benefit in zero-G environments as zero-G fluency. But not the other way around.</p></blockquote>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

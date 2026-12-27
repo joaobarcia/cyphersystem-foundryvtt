@@ -1,0 +1,78 @@
+{
+  "_id": "kWshsB8MC5NdbZvC",
+  "name": "Fights Unarmed",
+  "content": "<p>You’re a scrapper and love a good fight. Punches, kicks, and full-body movements are your weapons.</p><ul><li><em>Genre themes:</em> brawler or monk (fantasy), boxer or martial artist (real world, science fiction, superhero)</li><li><em>GM intrusions:</em> Brawlers trip and fall. Even the battlefield can work against you with things falling or collapsing. Striking certain foes hurts you as much as it hurts them. Opponents with weapons have greater reach. Complicated martial arts moves can knock you off balance.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.aldG4ZmXaMcMa2X5]{Body as a Tool}</h3><p>In addition to making your body a weapon, you can use it as a tool. You gain an asset to athletics and gymnastics tasks.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.68RzgUIaTHJvkl9H]{No Need for Weapons}</h3><p>You inflict an additional 2 damage with unarmed attacks.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.A0l9sr00AbJmtOVr]{Resilience}</h3><p>You can take one more moderate wound than normal.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.1mn0NzWZrBlOuV1D]{Advantage to Disadvantage} (3 Speed)</h3><p>You make a hindered attack featuring several quick moves against an armed foe. If you hit, you inflict damage and disarm them—choose whether you want to be holding their weapon or it is knocked to the ground 10 feet (3.5 m) away. For the rest of the combat encounter, you gain an asset on intimidation tasks against your foe.</p><p>First action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.lLINcIFSbv3Cga3K]{Fearsome Reputation} (3 Might or Intellect)</h3><p>You announce yourself (perhaps mentioning one of your intimidating deeds) to all foes within long range who can hear and understand you. Make a separate Intellect attack roll for each foe. Success means they are afraid of you, easing your tasks against them until you use a ten-minute or longer recovery. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.E88nAtuI1MPRKOGs]{High and Low}</h3><p>You and an ally tag-team a foe for greater effectiveness. Choose one ally you can see. If you hit a foe that they’ve hit with a melee attack this turn, your attack inflicts an additional 2 damage. Enabler.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.6kwng2zpZrWu1tm4]{Moving Like Water} (3 Speed)</h3><p>Until you use a ten-minute or longer recovery, if you fail to dodge an attack, you can still attempt to block it, but the block task is hindered. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.HwOn09qRLbkgaB22]{Throw} (2 Might)</h3><p>When your unarmed attack damages a creature of your size or smaller, you throw that creature 1d20 feet away from you. The creature lands prone. Enabler.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.QpCwVOYheCft9Ir4]{Divert Attacks} (4 Speed)</h3><p>Until you use a ten-minute or longer recovery, you automatically deflect, block, or dodge any ranged projectile attacks (no roll required). However, on your next turn after you’re attacked with ranged projectiles, all your other actions are hindered. Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.7uDrDFT16yaJKCs4]{Knock Out} (5+ Might)</h3><p>Make a hindered melee attack against a foe of level 3 or lower. If the attack hits, instead of inflicting damage you knock them unconscious until you use a ten-minute or longer recovery (or someone uses an action to bring them back around).</p><p><em>Effort:</em> Increase the maximum level of the foe you can affect by 1.</p><p>Action.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.fID5YgjR6SpqOkA4]{Stunning Attack}</h3><p>When making an unarmed attack, you can choose to have the attack roll be hindered; if you hit, in addition to the normal effect of the attack, the foe loses their next turn. Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.RFnhoJSVUB37m0kZ]{Lethal Capability}</h3><p>You’ve mastered how to kill with a particular attack. You inflict an additional 5 damage with attacks of one specific type, such as unarmed attacks, or some other specific attack you prefer.</p><p>You can gain this ability more than once. Each time you do, choose a different specific attack.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.4c5oYxbogXJi4LnD]{Master of Unarmed Fighting Style}</h3><p>You inflict an additional 3 damage with unarmed attacks.</p><p>When you succeed on a Might defense roll to block an unarmed attack against you, reduce its severity by two steps instead of one (major to minor, moderate and minor to none).</p><p>Enabler.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aldG4ZmXaMcMa2X5"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.68RzgUIaTHJvkl9H"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.A0l9sr00AbJmtOVr"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.1mn0NzWZrBlOuV1D"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lLINcIFSbv3Cga3K"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.E88nAtuI1MPRKOGs"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6kwng2zpZrWu1tm4"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HwOn09qRLbkgaB22"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QpCwVOYheCft9Ir4"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7uDrDFT16yaJKCs4"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fID5YgjR6SpqOkA4"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.RFnhoJSVUB37m0kZ"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.4c5oYxbogXJi4LnD"
+          }
+        ]
+      }
+    }
+  }
+}

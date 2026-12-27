@@ -1,0 +1,61 @@
+{
+  "_id": "CehXHEZq9pHJMNuK",
+  "name": "Two-Weapon Fighter",
+  "content": "<p>In some lands they call you a Twin Fang; in others, a Blade Dancer. These and other names illustrate your fighting style. A weapon clutched in each hand, you crash into your foes, attacking as if two people in one body. You deal out death to monsters of the wild lands and dark places, enemies, and whoever chooses to match themselves against you. So far, you’ve been the victor.</p><p>Your weaponplay is among the most conspicuous in your group, so foes may be drawn to you over the other warriors in your band. That’s how you like it. You’re a bit more specialized than they are, but that sacrifice in versatility means you’re doubly armed and ready to meet whatever the fates throw your way.</p><h2>Background Options</h2><ul><li>You learned your deadly skills guarding a ruthless crime lord. When they were slain anyway, their lover put a price on your head that you’re still running from.</li><li>You were hired to steal a fabled jewel a year ago but never found a map to its crypt.</li><li>Chained against your will on a trader’s galley, you escaped, reaching land a month ago.</li><li>Your clan taught you the dance of two weapons, but they expect you to return one day to teach it to another aspirant.</li><li>A year ago a frost giant killed your band of adventurers, leaving you the only survivor.</li><li>You rescued the prince from bandits a month ago, and people now recognize you in the street.</li><li>You were raised as an indentured miner until you and your gang fought your way to freedom. You’re still hunting down remnants of your former “employers” as you can.</li><li>Almost a year ago you learned that one of your parents, a general, was part of a secret conspiracy.</li></ul><h2>Two-Weapon Fighter Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take three more minor wounds and one more moderate wound</li><li>Add +2 to Might Pool</li><li>Add +2 to Speed Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light and medium armor</li><li>Gain two weapons of your choice (or accept the equipment bundle weapons)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF]{Fantasy Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.zxNh05xOWUppBGuj]{Dual Wield}</h3><p>You can use two light melee weapons at the same time or one light melee weapon and one medium melee weapon at the same time. You can make an attack with either one as your action, then attack with the other weapon as an extra action on your turn. Enabler.</p><p><em>At tier 3:</em> You can choose to use two medium melee weapons at the same time.</p><blockquote><p>When using Dual Wield to attack twice on your turn, you can’t use a First action to attack with a light melee weapon and then attack again with your other weapon as an action; instead, your two actions take place in regular initiative order.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.umCzbyHGHvXQ2kOm]{Expert Combatant}</h3><p>You are trained in a specific weapon attack of your choice, such as swords, axes, or bows; or in a broader category of attacks such as light bashing weapons, light bladed weapons, light ranged weapons, medium bashing weapons, medium bladed weapons, medium ranged weapons, and so on.</p><p><em>At tier 2:</em> You can choose to become specialized in the same attack method you chose at tier 1, but you must gain the skill normally (such as from a character advancement).</p><p><em>At tier 6:</em> You can become an expert in a specific attack method (either the one you chose at tier 1 or another weapon skill you’re already specialized in), but you must gain the skill normally.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.wQC0QIBvSHJIDsBc]{Weapon Switch}</h3><p>As an extra action on your turn, you change which weapons you’re holding in each hand. This might entail swapping your left and right weapons, sheathing them and drawing new ones, flipping and catching one or both of them, dropping one to switch to a two-handed grip, or something similar. This maneuver is so startling, unexpected, and impressive that your next attack is eased by two steps. Once you use this ability, you can’t use it again until after your next recovery. Enabler.</p><h2>Two-Weapon Fighter Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A sword, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.7xbdSZWtJNeWWyn7]{saber}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.VzNH3MnUSGw708JI]{dagger}, appropriate clothing, @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.QV9xz6knCilJw6Sa]{chainmail} armor, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.vOjPTQip6UFVCihc]{bedroll}, 50 feet (16 m) of @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.h7TaFKNE0sUbjDRh]{rope}, three torches, rations and water for three days, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.10UJYYxq74xgHoJ3]{tinderbox}, and enough extra currency to buy a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "swords-and-sorcery"
+      ],
+      "changes": {
+        "wounds": {
+          "minor": 3,
+          "moderate": 1
+        },
+        "pools": {
+          "might": 2,
+          "speed": 2
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor",
+          "mediumArmor"
+        ],
+        "chooseWeapon": 2,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.10UJYYxq74xgHoJ3",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.QV9xz6knCilJw6Sa",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.vOjPTQip6UFVCihc",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.VzNH3MnUSGw708JI",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.7xbdSZWtJNeWWyn7",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.h7TaFKNE0sUbjDRh"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zxNh05xOWUppBGuj"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.umCzbyHGHvXQ2kOm"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.wQC0QIBvSHJIDsBc"
+          }
+        ]
+      }
+    }
+  }
+}

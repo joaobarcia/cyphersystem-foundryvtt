@@ -1,0 +1,31 @@
+{
+  "_id": "0YKJ4zPun4wKh7cR",
+  "name": "Superior Healer",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>If you have Font of Recovery or Font of Healing, the ally can spend 2 additional Intellect for twice the normal benefit.</p><p>If you have Resuscitate, it heals twice the normal number of wounds, and you can revive a creature who has been dead for no more than an hour.</p><p>If you have Healing Shield, the ally gains two assets instead of one, and can use them together on one block roll or separately on two different block rolls.</p><p><em>Effort:</em> Extend the death time limit of Resuscitate to 24 hours, a week (two levels of Effort), a month (three levels of Effort), or a year (five levels of Effort).</p><p>Enabler.</p>",
+    "basic": {
+      "cost": "0+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

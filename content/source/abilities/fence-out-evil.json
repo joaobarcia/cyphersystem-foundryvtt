@@ -1,0 +1,27 @@
+{
+  "_id": "ZUV0u8E1lyIYAa2j",
+  "name": "Fence Out Evil",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You encircle a short area in a transparent, immaterial wall of cleansing light until you use a ten-minute or longer recovery. When the wall appears, each undead, demon, or creature of similar ilk within its area—or that enters the area—automatically takes 3 damage (ignores armor) from the light (no attack roll required) each round. In addition, you can attempt an Intellect attack against a qualifying creature in the area each round as your action. If you succeed, that creature is affected as if you successfully used Rebuke Evil against them. Action to initiate; action for each targeted use.</p>",
+    "basic": {
+      "cost": "6+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

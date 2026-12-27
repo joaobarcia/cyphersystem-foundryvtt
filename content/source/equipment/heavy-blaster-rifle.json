@@ -1,0 +1,28 @@
+{
+  "_id": "zJ4Irf1jz9lBKxBt",
+  "name": "Heavy blaster rifle",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/guns/rifle-energy-blaster.webp",
+  "system": {
+    "description": "<p>Heavy weapon, 300-foot (90 m) range; fantastic-level technology</p>",
+    "price": {
+      "category": "very expensive"
+    },
+    "basic": {
+      "type": "heavy weapon",
+      "damage": 6,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "300-foot (90 m) range",
+      "notes": "fantastic-level technology"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "YSbNTlBZNCYy5Ai6",
+  "name": "Smartphone",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/phone-smart-tablet.webp",
+  "system": {
+    "description": "<p>Mobile phone with apps, internet access, and immediate-range flashlight, asset on knowledge tasks that can be found on the internet</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

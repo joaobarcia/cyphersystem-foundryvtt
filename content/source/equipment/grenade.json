@@ -1,0 +1,21 @@
+{
+  "_id": "f7HNWSbEjiLdQD2a",
+  "name": "Grenade",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/weapons/thrown/grenade-round.webp",
+  "system": {
+    "description": "<p>Equivalent to a bomb cypher (adhesion, fiery, flash, poison, shrapnel, or sonic)</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

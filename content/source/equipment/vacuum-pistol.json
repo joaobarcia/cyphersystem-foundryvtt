@@ -1,0 +1,29 @@
+{
+  "_id": "0outE4IZZvHQPcR4",
+  "name": "Vacuum pistol",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/guns/pistol-sci-fi.webp",
+  "system": {
+    "description": "<p>Medium weapon, long range</p>",
+    "price": {
+      "category": "very expensive"
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "long range",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

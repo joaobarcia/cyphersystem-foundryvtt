@@ -1,0 +1,35 @@
+{
+  "_id": "GgI9UX9SWHa7SVSB",
+  "name": "Resurrection",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> If you died within the last hour, you revive. Whatever injury, wound, or effect supposedly killed you is undone. You are hindered until you take a recovery. The number of moderate wounds you can take permanently decreases by one.</p><p>You can use this cypher on another creature instead of yourself. If they are an NPC, instead of being hindered until they take a recovery, they’re hindered until they rest for an hour; their maximum health decreases by 5 (to a minimum of 1).</p><p><strong>Genre Items:</strong> rod of resurrection (fantasy); Lazarus module (sci-fi)</p><p><strong>Power:</strong> High</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Resurrection",
+        "fantasy": "Rod of Resurrection",
+        "scienceFiction": "Lazarus Module"
+      },
+      "power": "high"
+    }
+  }
+}

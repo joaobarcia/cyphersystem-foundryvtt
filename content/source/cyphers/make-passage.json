@@ -1,0 +1,22 @@
+{
+  "_id": "Va8Ul7uKWFHDw4Lk",
+  "name": "Make Passage",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> As part of your movement, you create or use an opening in a barrier (up to level 4) and pass through it.</p><p><strong>Explanation:</strong> The floor was rotting away. The drywall was poorly installed. The mortar between the bricks was weak.</p><blockquote><p>You can also use a make passage cypher to open an existing door or gate, or even have an elevator arrive when you need it.</p></blockquote>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

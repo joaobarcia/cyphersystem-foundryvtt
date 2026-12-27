@@ -1,0 +1,22 @@
+{
+  "_id": "d7HimuNNNamlAWZI",
+  "name": "Lantern",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/lights/lantern-iron-lit-yellow.webp",
+  "system": {
+    "description": "<p>Normal light in an immediate area, dim light in a short area; three to four hours</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

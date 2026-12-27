@@ -1,0 +1,59 @@
+{
+  "_id": "n8YSBPebcc8hNriu",
+  "name": "Noble Warrior",
+  "content": "<p>A life well-lived, you believe, is a life in service to others. Should glory and elevated status one day find you, you’re confident you’ll use that office to bring peace and aid to all who are in need of a protector. Until then, you’re satisfied defending one ally at a time, pledging your weapon to their defense if their need be true.</p><p>You’re excellent in a fight but equally concerned with aiding your allies. You have on several previous occasions even interceded, taking an attack that would’ve otherwise brought one of your fellows low. You’re also adept at using the confusion such a sacrifice elicits in foes, returning the favor with the edge of your swift blade.</p><h2>Background Options</h2><ul><li>One of the last direct descendants of a fallen kingdom, you hope to one day revive it.</li><li>You tracked down a monstrous creature last year, but lost them in a cursed swamp.</li><li>You grew up in a knightly order, advancing from squire to full knight, and now you are sustained by the oaths you swear.</li><li>You successfully delivered important information last week, despite being hunted by undead.</li><li>Last week you returned from one of your patrols protecting the area from encroaching shadows.</li><li>Your sibling hopes to reclaim the throne from the rebels, and you pledged to help them so their claim can one day be made.</li><li>Last year you learned you are heir to a kingdom lost and mostly forgotten during a previous age.</li><li>You agreed to lead a company on a quest a month ago, but they still haven’t departed.</li></ul><h2>Noble Warrior Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take three more minor wounds and one more moderate wound</li><li>Add +2 to Might Pool</li><li>Add +2 to Speed Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light and medium armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapon)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF]{Fantasy Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.umCzbyHGHvXQ2kOm]{Expert Combatant}</h3><p>You are trained in a specific weapon attack of your choice, such as swords, axes, or bows; or in a broader category of attacks such as light bashing weapons, light bladed weapons, light ranged weapons, medium bashing weapons, medium bladed weapons, medium ranged weapons, and so on.</p><p><em>At tier 2:</em> You can choose to become specialized in the same attack method you chose at tier 1, but you must gain the skill normally (such as from a character advancement).</p><p><em>At tier 6:</em> You can become an expert in a specific attack method (either the one you chose at tier 1 or another weapon skill you’re already specialized in), but you must gain the skill normally.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.wvc8SrR90iGi9ETV]{Noble Defender} (2 Might or Speed)</h3><p>Choose one character you can see. That character comes under your protection. You gain an asset on all tasks involving finding, healing, interacting with, and protecting them. When you use the help action to aid their block or dodge, you give them two assets instead of one. You can use the help action to aid their Intellect defense (including direct attacks like fear and mind control and subtle influences like charm and intimidation) and give them two assets when you do so. You can only protect one character at a time.</p><p>First action.</p><p><em>At tier 3:</em> Two characters at a time can be under your protection.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.jc5WsSxtSB0uUNvd]{Noble Sacrifice} (2 Might or Speed)</h3><p>When you take the attack meant for another character, you gain a benefit for your selflessness. The attack automatically hits you and inflicts its normal damage (plus the additional minor wound for taking the attack). You can immediately retaliate with an attack against a foe within range. If you took the attack for a person you are protecting with Noble Defender, this attack is eased. Enabler.</p><h2>Noble Warrior Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A sword, appropriate clothing plus an extra set of refined clothing, @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.QV9xz6knCilJw6Sa]{chainmail} armor, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.vOjPTQip6UFVCihc]{bedroll}, 50 feet (16 m) of @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.h7TaFKNE0sUbjDRh]{rope}, a field journal (including pen and ink), three torches, rations and water for three days, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.10UJYYxq74xgHoJ3]{tinderbox}, and enough extra currency to buy a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "epic-fantasy"
+      ],
+      "changes": {
+        "wounds": {
+          "minor": 3,
+          "moderate": 1
+        },
+        "pools": {
+          "might": 2,
+          "speed": 2
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor",
+          "mediumArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.10UJYYxq74xgHoJ3",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.QV9xz6knCilJw6Sa",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.vOjPTQip6UFVCihc",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.h7TaFKNE0sUbjDRh"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.umCzbyHGHvXQ2kOm"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.wvc8SrR90iGi9ETV"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jc5WsSxtSB0uUNvd"
+          }
+        ]
+      }
+    }
+  }
+}

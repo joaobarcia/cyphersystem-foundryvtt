@@ -1,0 +1,20 @@
+{
+  "_id": "FHcSj2juKKsGCfBl",
+  "name": "Surelock",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/misc/lock-bronze-reinforced.webp",
+  "system": {
+    "description": "<p>Level 6 lock, can be attached to any opening with level 8 adhesive; fantastic-level technology</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

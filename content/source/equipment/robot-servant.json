@@ -1,0 +1,21 @@
+{
+  "_id": "a84Whaf6EMl0W1PU",
+  "name": "Robot servant",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/claw-mechanical.webp",
+  "system": {
+    "description": "<p>level 3, positive social interactions as level 4; not permitted to harm people or pets</p>",
+    "price": {
+      "category": "exorbitant"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

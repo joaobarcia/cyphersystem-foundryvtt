@@ -1,0 +1,28 @@
+{
+  "_id": "L1i1E2uNgVyAzZDR",
+  "name": "Light blaster pistol",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/guns/pistol-tech-energy-silver.webp",
+  "system": {
+    "description": "<p>Light weapon, short range; fantastic-level technology</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "light weapon",
+      "damage": 2,
+      "modifier": "eased",
+      "steps": 1,
+      "range": "short range",
+      "notes": "fantastic-level technology"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

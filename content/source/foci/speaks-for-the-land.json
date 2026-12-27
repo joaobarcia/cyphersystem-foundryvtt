@@ -1,0 +1,70 @@
+{
+  "_id": "HM4YYF71ZGFuKCYA",
+  "name": "Speaks for the Land",
+  "content": "<p>Your spiritual connection to nature and the environment grants you mystical abilities.</p><ul><li><em>Genre themes:</em> nature priest, plant druid (fantasy), plant psychic (real world, science fiction, superhero)</li><li><em>GM intrusions:</em> An injured natural (but dangerous) creature is discovered. Someone is poaching wildlife for their skins, leaving the carcasses to rot. A tree falls in the forest, one of the last elder trees.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.zuE58bPNa6bkphdQ]{Healing Fruit} (1 Intellect)</h3><p>You infuse one fruit or seed with healing magic. A creature that eats it regains 1d6 to a stat Pool of their choice or recovers a minor wound. A creature cannot gain this benefit again until they take a ten-minute or longer recovery. An uneaten fruit automatically loses its healing magic when you use a ten-minute or longer recovery. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.SzAYNEyKNKSft0ic]{Seeds of Fury} (1 Intellect)</h3><p>You throw a handful of seeds in the air that ignite and speed toward a target within long range, scratching the air with twisting smoke trails. A successful attack deals 3 damage and catches the target on fire, inflicting an additional 1 damage per round until the target uses an action to douse the flames or until you use a ten-minute or longer recovery. Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.W5FOSds6jheyxvvq]{Wild Affinity}</h3><p>A natural wild animal in its right mind and in its natural environment will not attack you unless provoked or controlled.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.SHGonzb10QsCpsP7]{Communication} (2 Intellect)</h3><p>You can convey a basic concept to a creature that normally can’t speak or understand speech. The creature can also give you a very basic answer to a simple question. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.NEU6fAT92LYZzfCX]{Wilderness Experience}</h3><p>Given an hour or so, you can always find edible food and potable water in the wilderness, enough to feed yourself and a few other people.</p><p>Your experience with venomous animals and poisonous plants gives you some additional protection against them. Your defense rolls against poison are eased and you reduce the severity of wounds from poison by one step (major to moderate, moderate to minor, minor to none). For example, if you are bitten by a snake whose poison inflicts a moderate wound, you’d only take a minor wound from the poison.</p><p>You are immune to natural diseases.</p><p>When in the wild, you ignore any task penalties and movement penalties affecting you due to tall grass, thick brush, rugged terrain, weather, and other natural causes.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.2FG4kf6oMzPRj3D4]{Nature’s Grip} (3+ Intellect)</h3><p>Make an Intellect attack against a foe within short range. Success means branches, grass, or other natural foliage snags and holds the foe until you use a ten-minute or longer recovery. The foe can’t move from their current position, and their physical tasks (including attacks and defense) are hindered.</p><p>If the foe tries to break free, you can continue to restrain them with another Intellect roll.</p><p>You can use this ability to repel entangling plants in an immediate area within short range, leaving a clear space with no obstructions.</p><p><em>Effort:</em> Inflict 3 damage on the round the foe is first held.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.NxS3RKG1qOrRmk3v]{Nature’s Voice} (3+ Intellect)</h3><p>Make an Intellect attack roll to calm a nonhuman beast within long range that can see you. You must speak to them (although they don’t need to understand your words). They remain calm until you use a ten-minute or longer recovery or for as long as you keep using your action to calm them.</p><p><em>Effort:</em> Affect an additional beast (2 Intellect).</p><p>Action.</p><blockquote><p>The GM has final say over what counts as a nonhuman beast. Unless some kind of deception is at work, you should know whether you can affect a creature before you attempt to use Nature’s Voice on them. Aliens, extradimensional entities, very intelligent creatures, and robots never count.</p></blockquote><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.XL3dJ4Oqt3xsCdhy]{Moon Shape} (4+ Intellect)</h3><p>You become a primal beast ruled by fury and instinct until you use a one‑hour or longer recovery. You cannot activate this ability if you are not in moonlight (at least a half moon). In beast form, you add 8 points to your Might Pool and 2 points to your Speed Pool, and add +2 to your Might Edge and Speed Edge.</p><p>As a GM intrusion, you might enter a rage, attacking every living creature within short range. The rage lasts until you revert to your normal form.</p><p>Intentionally reverting to your normal form is a difficulty 2 Intellect task. Once back in your normal form, you are hindered until you use a one-hour or longer recovery. Furthermore, if you did not kill and eat at least one substantial creature while in beast form, your tasks are hindered until you use a ten‑hour recovery.</p><p><em>Effort:</em> Activate this ability even if you are not in moonlight.</p><p>Action to change; action to revert.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.keVpWj3FOZjD9A0U]{Wilderness Encouragement} (3 Intellect)</h3><p>Your knowledge and experience allow you to help others rest and recover. While in the wilderness or when talking about your time in the wilderness, choose one ally within short range who can understand you (you can choose yourself). The ally can immediately take an extra one-action recovery or remove a moderate wound. You can’t use this ability on the same creature again until they’ve used one of their own recoveries. Action.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.L3p8R9ALsBoiZ9dP]{Insect Eruption} (6 Intellect)</h3><p>You call a swarm of insects to obey you until you use a ten-minute or longer recovery. The insects appear within long range and do as you command. They automatically hinder any number of foes within range (no rolls required).</p><p>If you use an action to concentrate the swarm on an immediate area, you can make an Intellect attack on each foe in that area; success means affected creatures take 2 damage.</p><p>You can use the swarm to move heavy objects through collective effort, eat through wooden walls, and perform other actions suitable for a supernatural swarm.</p><p>You can’t use this ability in an area where insects cannot reach, such as a sealed room.</p><p>Action to initiate.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.fMCUAtnqaiz6eTBb]{Call the Storm} (7 Intellect)</h3><p>You create dark, rumbling storm clouds in a very long area. As an action, you can make an Intellect attack to strike a foe with lightning, inflicting 4 damage (you can use Effort on the attack or damage normally). This ability lasts until you use a ten-minute or longer recovery.</p><p>Three actions to initiate; action to call a lightning strike.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.cNxccU7NbNhZgO7e]{Earthshake} (8 Might or Intellect)</h3><p>You trigger a violent earth movement in a short area within very long range. Buildings and terrain features are damaged, reducing their levels by 1 to 3, shedding debris and rubble. All creatures in the area take 7 damage from shaking or 13 damage if in or adjacent to an affected building or terrain feature (no roll required). Last action.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zuE58bPNa6bkphdQ"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SzAYNEyKNKSft0ic"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.W5FOSds6jheyxvvq"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SHGonzb10QsCpsP7"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NEU6fAT92LYZzfCX"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2FG4kf6oMzPRj3D4"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NxS3RKG1qOrRmk3v"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.XL3dJ4Oqt3xsCdhy"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.keVpWj3FOZjD9A0U"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.L3p8R9ALsBoiZ9dP"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fMCUAtnqaiz6eTBb"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cNxccU7NbNhZgO7e"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "lZFLtCCoXPejYQSD",
+  "name": "Intellect Restorer",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You restore 6 points to your Intellect Pool.</p><p><strong>Genre Items:</strong> potion of meditation (fantasy); synaptic rejuvenator (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Intellect Restorer",
+        "fantasy": "Potion of Meditation",
+        "scienceFiction": "Synaptic Rejuvenator"
+      },
+      "power": "medium"
+    }
+  }
+}

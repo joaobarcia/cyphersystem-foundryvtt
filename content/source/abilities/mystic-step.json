@@ -1,0 +1,28 @@
+{
+  "_id": "TWyFbIPyVx5Z65ee",
+  "name": "Mystic Step",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You harness your mystic source to instantly transport yourself to a new location you can see within long range. If you appear within immediate range of a foe, you can make one unarmed attack against them as an extra action.</p><p><em>Effort:</em> Reach a location within range that you can’t see directly because it’s blocked by a wall or structure.</p><p>First action.</p><blockquote><p>If you try to use Mystic Step to reach a location that has no room for you, the ability automatically fails and you don’t leave your original location.</p></blockquote>",
+    "basic": {
+      "cost": "4+",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": "first"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

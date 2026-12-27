@@ -1,0 +1,35 @@
+{
+  "_id": "fHv2vpTpsW0df4Qb",
+  "name": "Perfection",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you have the ability to perform one task perfectly. When you activate this ability as part of the task, you treat the task as if you had rolled a natural 20. This cypher ends after you use this ability one time.</p><p><strong>Genre Items:</strong> potion of liquid luck (fantasy); quantum probability focuser (sci-fi)</p><p><strong>Power:</strong> Ultra</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Perfection",
+        "fantasy": "Potion of Liquid Luck",
+        "scienceFiction": "Quantum Probability Focuser"
+      },
+      "power": "ultra"
+    }
+  }
+}

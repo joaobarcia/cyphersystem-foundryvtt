@@ -76,6 +76,7 @@ If the Cypher System for Foundry VTT makes your games more accessible and fun, I
 ## Licenses
 
 - Cypher System game terms and rules are licensed under the Cypher System Open License.
+- The content of the new Cypher (2026) in `content/source/` and `packs/new-cypher-*` is licensed under the Cypher Open License. See `content/LICENSE.md`.
 - Images present under the `icons/` directory are distributed under the CC BY 3.0 license.
 - The software component of this system is distributed under the MIT license.
 

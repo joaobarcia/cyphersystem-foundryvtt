@@ -1,0 +1,21 @@
+{
+  "_id": "1RAlNIm8Dol92cQ1",
+  "name": "Smart device",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/data-pad.webp",
+  "system": {
+    "description": "<p>As modern smartphone, but available in various shapes (wristwatch, badge, glasses, and so on); has apps, internet access, and immediate-range flashlight, asset on knowledge tasks when searching the internet</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

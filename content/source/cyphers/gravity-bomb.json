@@ -1,0 +1,35 @@
+{
+  "_id": "nHN3071OC0kPqHgx",
+  "name": "Gravity Bomb",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Creates an immediate-radius explosion of increased gravity up to a short distance away. Make separate Speed attacks against each creature in the area. Success means they take 3 damage, are knocked to the ground, and can’t take physical actions for one round. Failure means they still take 1 damage but are not knocked down and can act normally.</p><p><strong>Genre Items:</strong> lodestone (fantasy); singularity grenade (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Gravity Bomb",
+        "fantasy": "Lodestone",
+        "scienceFiction": "Singularity Grenade"
+      },
+      "power": "advanced"
+    }
+  }
+}

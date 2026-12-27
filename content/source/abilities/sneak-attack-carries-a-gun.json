@@ -1,0 +1,31 @@
+{
+  "_id": "kQKLFD4IcyECTY4w",
+  "name": "Sneak Attack (Carries a Gun)",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>If you attack a foe under one of the following conditions, your light melee or light ranged weapon attack inflicts an additional 5 damage on a successful hit. (This ability doesn’t work with medium or heavy weapons.)</p><ul><li>You attack with surprise.</li><li>An ally uses their action to ease your attack.</li><li>Your foe’s defenses are hindered due to some other ongoing direct distraction.</li><li>Your foe is unable to take their next turn due to some disabling attack or situation.</li></ul><p>First action.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": "first"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

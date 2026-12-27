@@ -1,0 +1,22 @@
+{
+  "_id": "WtcQPvGhc3TEyxF5",
+  "name": "Gallon of ale",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/drinks/alcohol-beer-stein-wooden-metal-brown.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

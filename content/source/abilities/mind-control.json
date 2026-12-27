@@ -1,0 +1,27 @@
+{
+  "_id": "VIkSUZklTUymqqhi",
+  "name": "Mind Control",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You control the actions of another creature you touch. The creature must be level 2 or lower and you must succeed at an Intellect attack against them. Control lasts until you use a ten-minute or longer recovery. While you have control, you maintain mental contact with the target and sense what they sense. You decide on a case-by-case basis if they follow your orders or if they can act freely.</p><p>When the duration ends, the creature doesn’t remember being controlled or anything it did while under your command.</p><p><em>Effort:</em> Increase the maximum level of the target you can affect by 1.</p><p>Action to initiate.</p>",
+    "basic": {
+      "cost": "6+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

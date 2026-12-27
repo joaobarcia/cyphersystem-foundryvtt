@@ -1,0 +1,22 @@
+{
+  "_id": "IpeeLsWN3zmQJcyI",
+  "name": "Quick Funds",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You come up with the money or other resources required to purchase an item that is inexpensive, moderately priced, or expensive.</p><p><strong>Explanation:</strong> You have a line of credit. You found the coins hidden beneath a loose board. It’s a loan from someone.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

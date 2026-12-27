@@ -1,0 +1,20 @@
+{
+  "_id": "Gg4Z0sTsWonm4bN5",
+  "name": "Personal force field",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/magic/defensive/shield-barrier-blue.webp",
+  "system": {
+    "description": "<p>Eases block and dodge tasks for one hour; several hours to recharge; fantastic-level technology</p>",
+    "price": {
+      "category": "exorbitant"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

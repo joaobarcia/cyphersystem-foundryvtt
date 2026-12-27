@@ -1,0 +1,23 @@
+{
+  "_id": "paDnTwU2odx1n4L1",
+  "name": "Candle",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/lights/candle-lit-yellow.webp",
+  "system": {
+    "description": "<p>Dim light in an immediate area; one hour</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "postapocalypse"
+      ]
+    }
+  }
+}

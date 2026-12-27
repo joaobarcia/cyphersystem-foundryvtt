@@ -1,0 +1,60 @@
+{
+  "_id": "YzbSvtkm1UCRPS3C",
+  "name": "Medic",
+  "content": "<p>You fix people, reknitting their flesh, patching their ruptured organs, and coaxing their shattered bones back together. Your bedside manner doesn’t really matter, especially when your skills are called on during disaster or war. And your comportment matters even less in situations when you use your medical knowledge and supplies to disable foes—sometimes, no one expects a medic to fight back.</p><p>Your role on a team that routinely encounters challenging environments or conflict is crucial. Without your expertise and care, the group’s next job could prove its last. Luckily, you can also handle yourself in a fight. In fact, either hard experience or professional training means you’re not someone who needs protection when the situation sours.</p><h2>Background Options</h2><ul><li>Rebel anarchists spaced your small mining community and forcibly inducted you into their ranks. You escaped but still seek revenge on their remnants.</li><li>You served as a doctor in an orbital surgical hospital (OSH) until it was recently destroyed.</li><li>Your spacefaring clade hunted icy bodies in the Kuiper Belt, but a mistake you made led to the death of the administrator’s child, and now you seek absolution.</li><li>A doctor you worked under was charged with illegal organ sales last week.</li><li>Your family helped found a Mars hab, but a criminal gang cracked it and killed almost everyone. You still dream of payback.</li><li>Every so often, your expertise in an area of medical knowledge is requested by the military.</li><li>You recently finished a refresher course on space medicine at the new lunar hospital.</li><li>Your medical intervention saved someone who turned out to be a corrupt government official.</li></ul><h2>Medic Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +1 to Speed Pool</li><li>Add +3 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light and medium armor</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.eoV1I4SSNwAJ0gXf]{Bad Medicine} (2+ Intellect or Speed)</h3><p>With access to a medical field kit (or similar equipment), you deliberately misuse a medication normally meant to heal, such as a skin spray, injector, or similar device. Make an attack against a creature in immediate range; the medical device is a light weapon (the attack is eased). If you succeed, they can’t take any actions on their next turn.</p><p><em>Effort:</em> Instead make the creature unconscious until you use a recovery (requires two levels of Effort).</p><p>Action to prepare medicine; action to attack.</p><blockquote><p>Bad Medicine doesn’t allow you to exceed your normal Effort limit.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.CqxDykZAr8guva2w]{Expert Doctor}</h3><p>You are trained in healing.</p><p><em>At tier 6:</em> You can become an expert in healing if you are already specialized, but you must gain the skill normally (such as from a character advancement).</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.EYTqo1WfWuVU9peq]{Prepared Medic} (2+ Intellect)</h3><p>With access to a medical field kit (or similar equipment), you can use treatment in half the normal amount of time or treat twice as many wounds for one character in the normal time. Enabler.</p><h2>Medic Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.xr4Ke8brFBHBGW4Q]{medical field kit}, appropriate clothing, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.IoftRXoRRhoIXGLa]{armored bodysuit}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1]{smart device} (glasses, badge, ring, or the like), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA]{breather}, an environmental tent, a single-use @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk]{vacuum suit}, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv]{everlight}, two days of rations and water, a grooming and toiletry kit, and eyeshades. Your character also starts with currency equivalent to a moderately priced item.</p><blockquote><p>A medical field kit allows you to treat patients quickly and efficiently. Depending on the setting (and the GM’s approval), you might instead have different technology that functions the same way as a medical field kit, such as artificial organelles in your cells, subcutaneous equipment in your hands, or targeted gene editing that creates microtools and medication as needed.</p></blockquote>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ],
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "speed": 1,
+          "intellect": 3
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor",
+          "mediumArmor"
+        ],
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.xr4Ke8brFBHBGW4Q",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.IoftRXoRRhoIXGLa",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.eoV1I4SSNwAJ0gXf"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.CqxDykZAr8guva2w"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.EYTqo1WfWuVU9peq"
+          }
+        ]
+      }
+    }
+  }
+}

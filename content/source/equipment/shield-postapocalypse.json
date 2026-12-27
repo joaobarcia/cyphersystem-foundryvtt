@@ -1,0 +1,24 @@
+{
+  "_id": "zDVOlG5OeRaOEvco",
+  "name": "Shield (Postapocalypse)",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/shield/buckler-wooden-boss-steel.webp",
+  "system": {
+    "description": "<p>Can block wounds</p>",
+    "price": {
+      "category": "inexpensive"
+    },
+    "basic": {
+      "type": "shield",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

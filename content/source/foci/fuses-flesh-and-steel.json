@@ -1,0 +1,74 @@
+{
+  "_id": "xH7pyC74RWPKBzKH",
+  "name": "Fuses Flesh and Steel",
+  "content": "<p>Your body is partly or fully machine.</p><ul><li><em>Genre themes:</em> cyborg or robot (science fiction, superhero)</li><li><em>GM intrusions:</em> People in most societies are afraid of someone who is revealed to have mechanical parts.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.OIQVlSGEMS5z96z0]{Defensive Cybernetics}</h3><p>Some of your body is made of durable machine parts, some internal, some external. Work with your GM to decide your exact form and configuration.</p><p>If you have a minor or moderate wound, you can rally to remove it as an action without using any Might points. This ability renews each time you take a recovery.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Ntsawbvi9yHyS2AO]{Hidden Shield}</h3><p>You have a shield built into your body (probably your arm) made of a composite of metal and advanced polymers. The shield is concealed until you wish to use it.</p><p>You can freely use the shield in one hand as a light melee weapon.</p><p>As an extra action on your turn, you can make a melee attack with the shield, but if you do so the main attack and shield attack are both hindered.</p><p>If your shield is destroyed due to blocking wounds, you cannot use it until you use your resources to repair it, taking about one day.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.bOheRCUH4whpFcTm]{Powered Cybernetics} (2+ Might)</h3><p>You can use your cybernetics to support and enhance your physical actions. When you roll on a task to carry, climb, jump, or smash and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) This ability renews when you take a recovery.</p><p>Enabler; action to carry, climb, jump, or smash.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.zUkfL6ohptVL1SGB]{High-Speed Interface}</h3><p>By directly plugging into a machine or device within immediate range, you ease tasks to identify and operate it.</p><p>The interface allows you to interact with the device as fast as it can process information, which is usually faster than a regular person could manipulate the device (such as through a keyboard or voice interface).</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.YllFkWmGwWC1wOVs]{HUD} (0+ Intellect)</h3><p>You have a heads-up display (HUD) system that helps you perceive your environment. You can see in very dim light as though it were bright light. You can see in total darkness as if it were very dim light. You can see up to a short distance through fog, smoke, and other obscuring phenomena.</p><p><em>Effort:</em> You can use Effort in varying amounts to gain alternate effects as follows:</p><ul><li><em>Combat HUD:</em> If you use two levels of Effort, the HUD outlines your foes and predicts their attacks this round, giving you an asset on your next block or dodge task.</li><li><em>Magnifier HUD:</em> If you use one level of Effort, for the next two rounds the HUD magnifies your vision range to 5 miles (8 km) and allows you to see through level 4 or lower basic materials (such as wood, concrete, plastic, and stone) to a short distance in false color images.</li><li><em>Scanner HUD:</em> If you use two levels of Effort, for the next two rounds the HUD lets you see through level 4 or lower special materials (such as solid lead or an opaque force field) to an immediate distance in false color images. If you succeed on an Intellect task, you can see through level 5 or higher materials.</li></ul><p>Enabler.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.oDPHfiwNJryhqU0V]{Enhanced Self-Repair}</h3><p>You reduce the Might cost of rallying to remove wounds by 2.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.jsLhU4suLdek1WU7]{Weaponization}</h3><p>You have a weapon built into your body. Choose one light or medium one-handed weapon, such as a broadsword, baton, or medium pistol. You are trained in this weapon. You can hide or reveal this weapon as an extra action on your turn.</p><p>If your embedded weapon is a firearm, it reloads through a slot in your arm, can hold ten shots, and fires through a disguised barrel in the center of the palm of your hand.</p><p>Instead of embedding a weapon, you can embed a multitool that counts as either a set of light tools or a set of heavy tools (your choice when you gain this ability).</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.J91DSUp7U2DiqE7j]{Deep Reserves}</h3><p>When others are exhausted, you can push through. You can transfer up to 6 points among your Pools in any combination, at a rate of 1 point per round. For example, you could transfer 3 points of Speed to Might and 3 points of Intellect to Might, which would take a total of six rounds. This ability renews when you use a ten-hour recovery. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.FKroiu5x86qqIgbQ]{Fusion}</h3><p>You can fuse your manifest cyphers and artifacts with your body. You can use these fused devices with First actions (assuming their normal use requires a regular action).</p><p>Action to fuse item with your body or detach it.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.6cN11ITH1m2hVRsB]{Bolts of Power} (5 Intellect)</h3><p>You simultaneously unleash four lightning bolts, making four separate attacks against targets within short range. Each bolt inflicts 4 damage, or 1 damage on a failed attack roll. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.uy4wZLI3e0EYvTV5]{Closed Loop Body}</h3><p>You don’t need to eat or breathe, and you suffer no ill effects from vacuum or extreme temperatures (though fire, cold, and other attacks are suffered normally).</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.fgcjBl9XHvwax5IJ]{Cybernetic Alacrity}</h3><p>Any time you use Effort on a noncombat Speed task, add your choice of the following options: a free level of Effort on the action or a minor effect on the action. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Ulzf0kZcIhxqqeeT]{Embedded Drone} (3 Intellect)</h3><p>You have an embedded drone built into your body that you can launch and control until you use a one-hour or longer recovery (at which time it returns to you). The drone is no larger than 1 foot (30 cm) on a side. It has manipulators, allowing it to attempt to accomplish physical tasks, and a built-in firearm that it can use to make attacks. The drone can immediately take an action on the turn that you launch it. If the drone is destroyed, you can use your resources to restore it over several days. Action to initiate.</p><blockquote><p><strong>Embedded drone:</strong> level 4; long-range embedded pistol inflicts 4 damage; flies a short distance each round</p></blockquote>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OIQVlSGEMS5z96z0"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Ntsawbvi9yHyS2AO"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.bOheRCUH4whpFcTm"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zUkfL6ohptVL1SGB"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YllFkWmGwWC1wOVs"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oDPHfiwNJryhqU0V"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jsLhU4suLdek1WU7"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.J91DSUp7U2DiqE7j"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.FKroiu5x86qqIgbQ"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6cN11ITH1m2hVRsB"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.uy4wZLI3e0EYvTV5"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fgcjBl9XHvwax5IJ"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Ulzf0kZcIhxqqeeT"
+          }
+        ]
+      }
+    }
+  }
+}

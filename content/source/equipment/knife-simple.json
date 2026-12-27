@@ -1,0 +1,32 @@
+{
+  "_id": "XWU4HqOfHTTerPbb",
+  "name": "Knife (simple)",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/daggers/knife-green.webp",
+  "system": {
+    "description": "<p>Light weapon; easily destroyed</p>",
+    "price": {
+      "category": "inexpensive"
+    },
+    "basic": {
+      "type": "light weapon",
+      "damage": 2,
+      "modifier": "eased",
+      "steps": 1,
+      "range": "",
+      "notes": "easily destroyed"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

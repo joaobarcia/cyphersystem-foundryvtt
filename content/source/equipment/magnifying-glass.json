@@ -1,0 +1,22 @@
+{
+  "_id": "Etg208hHgBC5lDUG",
+  "name": "Magnifying glass",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/scribal/magnifying-glass.webp",
+  "system": {
+    "description": "<p>Asset on perception to notice close-up details</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

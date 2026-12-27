@@ -1,0 +1,21 @@
+{
+  "_id": "SYPtJK1iLYvuFu3H",
+  "name": "Survival rations (1 day)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/food/berries-ration-round-red.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

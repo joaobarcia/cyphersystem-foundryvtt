@@ -1,0 +1,35 @@
+{
+  "_id": "j6AYbPaGPy7e5oK8",
+  "name": "Darksight",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a ten-hour recovery, you can see in darkness out to immediate range as if it were dim light, and out to short range as if it were very dim light. You can use this cypher on up to six creatures, in which case it lasts until they use a one-hour or longer recovery (one individual ending the cypher doesn’t affect the duration for other creatures).</p><p><strong>Genre Items:</strong> potion of darksight (fantasy); nightsight drops (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Darksight",
+        "fantasy": "Potion of Darksight",
+        "scienceFiction": "Nightsight Drops"
+      },
+      "power": "low"
+    }
+  }
+}

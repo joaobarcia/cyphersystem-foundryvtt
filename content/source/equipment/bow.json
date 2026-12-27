@@ -1,0 +1,32 @@
+{
+  "_id": "gHLUXfcYdfgzFm0G",
+  "name": "Bow",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/bows/longbow-recurve-brown.webp",
+  "system": {
+    "description": "<p>Medium weapon, long range</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "long range",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

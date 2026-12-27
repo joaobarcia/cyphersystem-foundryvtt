@@ -1,0 +1,21 @@
+{
+  "_id": "jCQxYagOJYonD5Ve",
+  "name": "Holographic suite (Science Fiction, expensive)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/tech/projector-film.webp",
+  "system": {
+    "description": "<p>A couple of weeks for two in a room using holograms for decoration</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "6tHjWuQpoqYZmbQP",
+  "name": "Witch",
+  "content": "<p>You are a master of potions, using herbs, minerals, and even bits and pieces such as frog eyes and dragon scales as your metaphorical canvas and paint. When you work with these materials to brew potions, you imagine and create new substances imbued with wondrous and magical effects. But your magical talents extend beyond potioncraft—you can call down curses on your foes with very real effects and, depending on your choices as you continue to study and explore, eventually learn all manner of other spells.</p><p>You are one of the most versatile members of your group, given that you can brew a potion for almost any need—healing, hiding, empowering, or straight-up blasting. When facing conflict, you prefer to let others take the brunt, but you’re not inexperienced when it comes to weapons, and can give as good as you get if the need arises.</p><h2>Background Options</h2><ul><li>You suffered demonic possession for years but finally cast them out, and now you do what you can to fix all the harms you wrought.</li><li>A reclusive crone raised you, claiming she found you alone in the woods as a babe, though you’ve always been suspicious that there was more to the story.</li><li>Weird glyphs appeared etched on the cliffs last week; you’ve seen them before in your dreams.</li><li>When enemies overran your homeland, you swore dark oaths to obtain your witchcraft. Eventually, however, the soul debt you owe will come due.</li><li>You cursed a noble after their carriage splashed you last week, and now they’re dead.</li><li>Creatures from a distant star seeped down and destroyed a nearby village three months ago.</li><li>Raised by healers, you’ve always tried to further your parents’ craft, though sometimes what you can do surprises even you.</li><li>Unexpectedly, a potion you brewed last week transformed into an albino bat and flew away.</li></ul><h2>Witch Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +3 to Intellect Pool</li><li>Add +1 to Speed Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapons)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF]{Fantasy Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.erRyU66BAWziWiaF]{Brew Potion}</h3><p>You brew a potion. You can choose its effect from the Low-Power Manifest Cyphers table. Your brewed potion cypher counts toward your cypher limit (or to the limit of anyone you give the potion to), plus the allowance granted by Potion Cyphers. If you are already at your cypher limit, your choice of one of your current cyphers loses its magic so you can have the new potion cypher.</p><p>Ten minutes to brew.</p><p><em>At tier 3:</em> You can choose a low or medium‑power manifest cypher as your brewed potion.</p><p><em>At tier 6:</em> You can choose a low, medium-, or advanced-power manifest cypher as your brewed potion.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ZbZq5pZBG8LDnBC6]{Evil Eye} (1+ Intellect)</h3><p>You make the sign of the evil eye, targeting a creature within short range with your Intellect attack. On a success, they are afflicted by a spirit of misfortune until you use a one-hour recovery. During this period, the GM afflicts them by introducing (or intruding, if against a PC) inconvenient events such as tripping, losing an item, missing an appointment, and so on.</p><p><em>Effort:</em> Increase the misfortune duration so it lasts until you use a ten-hour recovery. Inflict 2 Intellect damage per level of Effort on a successful attack (in addition to the misfortune aspect of the ability).</p><p>Last action.</p><p><em>At tier 3:</em> You can use two levels of Effort to make the misfortune permanent; it is a level 4 curse for the purpose of abilities that remove afflictions.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.R3yQMep96t1Peg0o]{Potion Cyphers}</h3><p>You can bear two additional cyphers at a time as long as they are cyphers you created with Brew Potion.</p><h2>Witch Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.OffI0AoZDKmm4odB]{quarterstaff}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.VzNH3MnUSGw708JI]{dagger}, appropriate clothing, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.kNz0xRhp5O0pqt0H]{bag of light tools} (including basic potion ingredients and brewing tools), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.vOjPTQip6UFVCihc]{bedroll}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1j22Rsyqv0e9uqUP]{book of lore}, three torches, rations and water for three days, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.10UJYYxq74xgHoJ3]{tinderbox}, and enough extra currency to buy a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "swords-and-sorcery"
+      ],
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "intellect": 3,
+          "speed": 1
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.kNz0xRhp5O0pqt0H",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1j22Rsyqv0e9uqUP",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.OffI0AoZDKmm4odB",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.10UJYYxq74xgHoJ3",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.vOjPTQip6UFVCihc",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.VzNH3MnUSGw708JI"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.erRyU66BAWziWiaF"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZbZq5pZBG8LDnBC6"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.R3yQMep96t1Peg0o"
+          }
+        ]
+      }
+    }
+  }
+}

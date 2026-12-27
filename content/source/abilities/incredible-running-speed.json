@@ -1,0 +1,29 @@
+{
+  "_id": "2RlEcozxRKIWw4AC",
+  "name": "Incredible Running Speed",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You move much farther than normal in a round.</p><p>When using Fleet of Foot, all distances you move are doubled.</p><p>If you run a long distance as your entire action, all your tasks are hindered by one step until the end of your next turn (instead of two steps).</p><p>As a Last action, you can run up to 500 feet (150 m), but all your tasks are hindered by two steps until the end of your next turn.</p><p>Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "Wr87zM9u8RbWbFzB",
+  "name": "Enhanced Swimming",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you can easily and effectively swim at a superhuman level. You can swim an immediate distance as your turn and still take another action, swim a short distance as your entire action, or swim a long distance as your entire action if you succeed at a difficulty 4 swimming task (to “run”). Your swimming tasks (such as to avoid a current or whirlpool) are eased by two steps. Your melee attacks while swimming ignore the normal penalties for fighting in water.</p><p><strong>Genre Items:</strong> potion of swimming (fantasy); drag‑suppressing nanosuit (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Enhanced Swimming",
+        "fantasy": "Potion of Swimming",
+        "scienceFiction": "Drag‑suppressing Nanosuit"
+      },
+      "power": "low"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "EVhwQGuAdaVerEsU",
+  "name": "Unbelievable Transformation",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>Your body physically changes from its base state, allowing you to alter your posture, voice, hair, skin, features, and size (up or down by an apparent 50 percent). You can even change the clothing and equipment you appear to wear or carry; however, these are actually part of you and, as such, have limited functionality.</p><p>You can choose random features or adopt the appearance of a specific individual you’ve spent at least one minute carefully studying within short range. Effectively, you don’t need a disguise kit to attempt a disguise, nor do you require the minute or more it normally takes to apply a mundane disguise. If this disguise comes under direct scrutiny or challenge, you gain two additional assets to your disguise task to maintain the deception.</p><p>Last action.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

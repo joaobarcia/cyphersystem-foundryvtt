@@ -1,0 +1,24 @@
+{
+  "_id": "Vqni7zAWWnXxh4Ue",
+  "name": "Damage Boost",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Power Boost Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Your attack ability inflicts additional damage as if you had applied two levels of Effort to damage.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        0,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

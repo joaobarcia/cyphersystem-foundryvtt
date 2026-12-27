@@ -1,0 +1,24 @@
+{
+  "_id": "UXcRGn73cQReKpyC",
+  "name": "Bottle of good wine",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/drinks/wine-amphora-clay-red.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

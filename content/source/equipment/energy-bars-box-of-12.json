@@ -1,0 +1,21 @@
+{
+  "_id": "1at4nzTz2Tnnwpa6",
+  "name": "Energy bars, box of 12",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/food/candy-bar.webp",
+  "system": {
+    "description": "<p>Reasonable one-day sustenance for two or three people</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

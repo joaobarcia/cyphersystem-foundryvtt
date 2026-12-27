@@ -1,0 +1,21 @@
+{
+  "_id": "kcO57FpXgew5Zbvt",
+  "name": "Spray-on impact armor",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/potions/bottle-metal-yellow-gray.webp",
+  "system": {
+    "description": "<p>Device creates nanofiber armor over skin or clothing for ten minutes, protects as light armor without hindering dodge tasks; applicator depletion 1 in 1d10</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

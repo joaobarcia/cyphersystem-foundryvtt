@@ -1,0 +1,20 @@
+{
+  "_id": "29rahitPadCdOc36",
+  "name": "Plastic bag",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/containers/bags/sack-canvas-grey.webp",
+  "system": {
+    "description": "<p>Easily destroyed</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

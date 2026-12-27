@@ -1,0 +1,27 @@
+{
+  "_id": "jRqSaW9PV6wzH1Pt",
+  "name": "Automaton Fleet",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You’ve built four level 2 automaton followers, each no larger than yourself. You and the GM must work out the details of each automaton’s appearance and personality.</p><p>If one of these automatons is destroyed, it can be restored using your resources after a few days of labor.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

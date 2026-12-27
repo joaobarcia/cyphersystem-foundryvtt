@@ -1,0 +1,20 @@
+{
+  "_id": "Uw5loy1cSZnADAyD",
+  "name": "Water filter straw",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/pipe-tin.webp",
+  "system": {
+    "description": "<p>Removes bacteria and parasites while drinking</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "_id": "5U7xEVkiTb6bdmre",
+  "name": "Moves Like the Wind",
+  "content": "<p>You are an incredibly fast runner, whether moving toward a foe or away from danger.</p><ul><li><em>Genre themes:</em> coward or messenger or scout (fantasy, historical, real world), athlete or coward or scout (real world, science fiction), speedster (superhero)</li><li><em>GM intrusions:</em> Quick movements sometimes lead to dropped items, slipping on uneven ground, or going the wrong way by accident.</li></ul><blockquote><p>Some of the special abilities on the Moves Like the Wind flowchart are genre restricted, meaning those particular abilities are probably only suitable for a superhero, space opera, or other fantastic genre. The other abilities are suitable for most genres.</p></blockquote><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Szwdy7KdC5Qbq3dP]{Fleet of Foot} (1+ Speed)</h3><p>As an extra action on this turn you can move up to a short distance. (This movement doesn’t hinder your tasks.)</p><p><em>Effort:</em> As an extra action on this turn you can move up to a long distance (instead of a short distance); this movement doesn’t hinder your tasks.</p><p>Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.uNclbxlx04I7q9K0]{Get Out}</h3><p>If you move at least an immediate distance away from the most obvious threat or toward what promises to offer safety, one task you attempt next round is eased. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.UilR4Ru8hF4hnVtG]{Recover Faster}</h3><p>When you rally as your action, you gain an extra action on your turn that you can only use for moving. Enabler.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.6L5xNTbeJb2HoNC6]{Escape} (2+ Speed)</h3><p>When you roll to escape (such as slipping your restraints, squeezing through the bars, breaking the grip of a creature holding you, or pulling free from sucking quicksand) and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.)</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.3XHdEun1F8iDyOj3]{Obstacle Running} (3 Speed)</h3><p>Any movement you take this round ignores most difficult terrain that would otherwise slow your movement, allowing you to travel at normal speed through areas with rubble, fences, tables, and similar objects that you would have to climb over or move around. This movement might include sliding on a railing, briefly running along a wall, or even stepping on a creature to boost yourself over something. If an obstacle would normally require a Might or Speed task to overcome, such as swinging on a rope, balancing on a rope, or jumping over a hole, the task is eased. Enabler.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.2RlEcozxRKIWw4AC]{Incredible Running Speed}</h3><p>You move much farther than normal in a round.</p><p>When using Fleet of Foot, all distances you move are doubled.</p><p>If you run a long distance as your entire action, all your tasks are hindered by one step until the end of your next turn (instead of two steps).</p><p>As a Last action, you can run up to 500 feet (150 m), but all your tasks are hindered by two steps until the end of your next turn.</p><p>Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.lSNuz5vHjQcC5qVG]{Speedy Threat}</h3><p>You spin and move such that your attacks are aided by your quick motion. If you move at least an immediate distance on your turn, your melee attack that turn gains an asset. Enabler.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.YSQDGQyunaxRmMLj]{Blink of an Eye} (4 Speed)</h3><p>You move up to 1,000 feet (300 m). (This movement doesn’t hinder your tasks.) Last action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.FWKgnvDoFfyTnL5i]{Increasing Determination}</h3><p>If you fail at a noncombat physical task (such as pushing open a door or climbing a cliff) and then retry the task, the task is eased. If you fail again, you gain no special benefits. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.3V9nyZkoRzI1z6ln]{Speed for Mind}</h3><p>When attempting a Speed task, you can spend points from your Intellect Pool instead of your Speed Pool, and vice versa. Use the Edge stat for the Pool you’re spending points from. Enabler.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.l1qhwKsb4Naz2k4h]{Go to Ground} (4 Speed)</h3><p>As your action, you move up to a long distance and then attempt to hide. You gain an asset on the stealth task to blend in, disappear, or otherwise escape the senses of everyone previously aware of your presence (this movement doesn’t hinder your stealth task). Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.I0CV7WLRzmRCq2r3]{Hard to See}</h3><p>When you move, you are a blur. It is impossible to make out your identity as you pass by someone at speed.</p><p>In addition, if you do nothing but move on your turn, your dodge and stealth tasks are eased by three steps until your next turn. Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.WvzWCYxX8fRNypKt]{Speed Surge}</h3><p>You immediately recover 1d6 + 6 points to your Speed Pool. This ability renews when you make a ten-hour recovery. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.LHbaswd1cThnNbLO]{Up to Speed}</h3><p>If you do nothing but move for three actions in a row, you accelerate greatly and can move up to about 200 mph (320 km/h)—about 2000 feet (600 m) each round—for ten minutes or about 35 miles (60 km). After this you must stop and take a recovery. Enabler.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Szwdy7KdC5Qbq3dP"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.uNclbxlx04I7q9K0"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.UilR4Ru8hF4hnVtG"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6L5xNTbeJb2HoNC6"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3XHdEun1F8iDyOj3"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2RlEcozxRKIWw4AC"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lSNuz5vHjQcC5qVG"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YSQDGQyunaxRmMLj"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.FWKgnvDoFfyTnL5i"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3V9nyZkoRzI1z6ln"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.l1qhwKsb4Naz2k4h"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.I0CV7WLRzmRCq2r3"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WvzWCYxX8fRNypKt"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LHbaswd1cThnNbLO"
+          }
+        ]
+      }
+    }
+  }
+}

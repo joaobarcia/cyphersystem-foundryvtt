@@ -1,0 +1,20 @@
+{
+  "_id": "3BIfyf5IqQlxBFXe",
+  "name": "Impact cloak",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/back/cloak-collared-grey.webp",
+  "system": {
+    "description": "<p>Fashionable cloak with attached hood; hardens if wearer is attacked, protecting as heavy armor but encumbering as light armor; fantastic-level technology</p>",
+    "price": {
+      "category": "very expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

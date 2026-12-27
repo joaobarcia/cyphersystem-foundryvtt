@@ -1,0 +1,74 @@
+{
+  "_id": "W2HEfNL9FI3egpQy",
+  "name": "Enhanced Hero (Rank 2)",
+  "content": "<p>You’re more than human. Something made you that way—your abilities might be due to cutting-edge cybernetics; a freak accident, such as exposure to exotic energies or chemicals; an experimental serum or genetic therapy, unlocking latent potential or rewriting your very DNA; an alien artifact or mystical ancient relic; or something else. Whatever the source of your enhancement, your abilities allow you to perform feats that are impossible for normal people.</p><p>Your abilities include those that lend themselves to combat, which means that a team-up with others usually has you among those taking the brunt of any hostilities, protecting allies whose enhancements aren’t quite as fearsome as your own.</p><h2>Background</h2><ul><li>After you and your friends crashed into a truck illegally hauling toxic waste, you were enhanced. They died. Now you use your abilities to protect others in their name.</li><li>Recently your enhancement briefly flared with power, but erratically, without your control.</li><li>They attacked you, trying to extract what made you special. Now you’re dedicated to not only defending yourself, but going after everyone with similar selfish, criminal motives.</li><li>A scientist who studied your abilities when they first appeared died three weeks ago.</li><li>Your estranged sibling, who couldn’t stand the sight of your enhancement, recently reached out.</li><li>You’ve seen too many people suffer. You took on your role to show everyone that it’s possible to fight for something better.</li><li>You accidentally killed a villain you were bringing to justice about a year ago.</li><li>It turns out there may be someone else with a duplicate of your enhancement—but that person is a villain.</li></ul><h2>Enhanced Hero Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take three more minor wounds and one more moderate wound</li><li>Add +6 to Might Pool</li><li>Add +6 to Speed Pool</li><li>Add +2 to Intellect Pool</li><li>Add +2 to the Pool you choose for your Superheroics ability</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use all weapons</li><li>Freely use all armor</li><li>Three power shifts</li><li>One ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.UVN0HAVsGGDIv2AC]{Origin Superhero Abilities} list</li><li>At tier 3 and tier 6, choose an appropriate ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list or the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF]{Fantasy Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.fCvwygKxyhbqYySF]{No Need for Weapons}</h3><p>Your unarmed attacks (such as punches, kicks, elbows, or knees) inflict an additional 2 damage.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.CBdzu7NHrgBAGtpk]{Press Advantage}</h3><p>When your damage-dealing attack roll is 17 or higher, you deal +1 damage with the attack. If you roll a 19 or 20, you inflict the extra damage regardless of whether you choose to deal additional damage or take a special minor or major effect.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.8NhAG6f3DHLUZjGB]{Successive Attack} (2 Speed or Might)</h3><p>Once per turn if you take down a foe, you can immediately make another attack on that same turn against a new foe within your reach as an extra action on your turn. You can use this ability with melee attacks and ranged attacks. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.cpOjU8hxBL8wGQcK]{Superheroics}</h3><p>Choose one Pool: Might, Speed, or Intellect. For tasks using your chosen Pool, add your rank to the amount of Effort you can apply, allowing you to apply additional levels of Effort to tasks in that Pool.</p><p>In addition, you can choose to push yourself so hard that you take a moderate wound in exchange for two free levels of Effort you can apply to tasks in your chosen Pool (as long as this doesn’t push you past your Effort limit for that Pool).</p><p>Finally, add your rank as a bonus to your recovery, with those points going only into the Pool you have chosen.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ],
+      "changes": {
+        "wounds": {
+          "minor": 3,
+          "moderate": 1
+        },
+        "pools": {
+          "might": 6,
+          "speed": 6,
+          "intellect": 2
+        },
+        "choosePool": {
+          "points": 2,
+          "from": [
+            "might",
+            "speed",
+            "intellect"
+          ]
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "heavyWeapon",
+          "lightArmor",
+          "mediumArmor",
+          "heavyArmor"
+        ],
+        "powerShifts": 3,
+        "originAbilities": {
+          "choose": 1,
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.UVN0HAVsGGDIv2AC"
+          ]
+        },
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF",
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fCvwygKxyhbqYySF"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.CBdzu7NHrgBAGtpk"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8NhAG6f3DHLUZjGB"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cpOjU8hxBL8wGQcK"
+          }
+        ]
+      }
+    }
+  }
+}

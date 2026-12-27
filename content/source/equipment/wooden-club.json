@@ -1,0 +1,30 @@
+{
+  "_id": "73zvsKe6qLPObIFv",
+  "name": "Wooden club",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/clubs/club-simple-black.webp",
+  "system": {
+    "description": "<p>Light weapon</p>",
+    "price": {
+      "category": "inexpensive"
+    },
+    "basic": {
+      "type": "light weapon",
+      "damage": 2,
+      "modifier": "eased",
+      "steps": 1,
+      "range": "",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "yRM9xEUuWWRGEBpe",
+  "name": "History",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "description": "<p>You’re well-versed in the study of past events, societies, and cultures, and you have related knowledge about what’s led to current nations and populations.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

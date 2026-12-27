@@ -1,0 +1,28 @@
+{
+  "_id": "VJFSSJdV1mszW4Y6",
+  "name": "Use the Force",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>You gain an asset on a single noncombat task you attempt this turn. You cannot use this ability again until after you take a recovery. Enabler.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

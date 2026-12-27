@@ -1,0 +1,31 @@
+{
+  "_id": "7R0TBcAmP9bSQGEc",
+  "name": "Handaxe",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/axes/shortaxe-simple-black.webp",
+  "system": {
+    "description": "<p>Light weapon, melee or thrown short range</p>",
+    "price": {
+      "category": "moderate"
+    },
+    "basic": {
+      "type": "light weapon",
+      "damage": 2,
+      "modifier": "eased",
+      "steps": 1,
+      "range": "melee or thrown short range",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "postapocalypse"
+      ]
+    }
+  }
+}

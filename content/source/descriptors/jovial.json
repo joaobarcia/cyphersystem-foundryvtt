@@ -1,0 +1,25 @@
+{
+  "_id": "hCd5l5FzDJQLi8fR",
+  "name": "Jovial",
+  "content": "<p>You’re cheerful, friendly, and outgoing. You put others at ease with a big smile and a joke, possibly one at your own expense, though lightly ribbing your companions who can take it is also one of your favorite pastimes. Sometimes people say you never take anything seriously. That’s not true, of course, but you have learned that to dwell on the bad too long quickly robs the world of joy. You’ve always got a new joke in your back pocket because you collect them like some people collect bottles of wine.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.tX7wu4KZsVwaGCz9]{charm} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.JTZ3jdBHeMFcxeVR]{performance}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "changes": {
+        "pools": {
+          "intellect": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.tX7wu4KZsVwaGCz9",
+              "Compendium.cyphersystem.new-cypher-skills.Item.JTZ3jdBHeMFcxeVR"
+            ],
+            "text": "Trained in charm or performance"
+          }
+        ]
+      }
+    }
+  }
+}

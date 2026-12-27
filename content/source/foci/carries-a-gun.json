@@ -1,0 +1,82 @@
+{
+  "_id": "4j2HOqJ0mm7QMQCL",
+  "name": "Carries a Gun",
+  "content": "<p>You carry a firearm (whether a conventional gunpowder pistol or some kind of blaster or energy weapon) and you know how to use it in a fight.</p><ul><li><em>Genre themes:</em> musketeer (fantasy), soldier (historical, real world, science fiction)</li><li><em>GM intrusions:</em> Weapons misfire or jam; the attack fails and the action is lost, plus an additional action is needed to fix the problem. An attack strikes sensitive equipment or an unintended target.</li><li><em>Additional equipment:</em> You have a medium or small firearm.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Mt8BZrfpRwHRj55X]{Concealed Carry}</h3><p>You can easily hide a one‑handed firearm on your person, drawing or holstering it as an extra action (a First action) on your turn. Tasks to hide this weapon (whether from someone looking at you or actually searching you) are eased by two steps.</p><p>You gain an asset on any task to spin, twirl, quick draw, or do another trick task involving your firearm and its holster.</p><p>You can perform skillful manipulations with your firearm, including gunspinning (twirling it around one finger), shooting an icon from a playing card at long range, shooting an object held in someone’s hand at long range, shooting a coin tossed skyward at long range, and so on, after which you can reholster your firearm in the blink of an eye. These acts can’t hurt or affect a creature (or their equipment); however, if you do this to impress or intimidate a foe, that task is eased.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.0POhDGjN7tinHBFL]{Excellent Gunner}</h3><p>You can freely use firearms and suffer no penalty when using one.</p><p>You inflict an additional 1 damage with firearms.</p><p>For one attack you make with a firearm, you can roll twice and use the better result. This ability renews when you make a ten-minute or longer recovery. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.1Cg9GnClAyuDhC4U]{Keen Eye}</h3><p>You can see perfectly well half again as far as normal. You ignore attack and perception penalties for fog, smoke, mist, dim light, and very dim light.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.cvI59uafAnsKQk0A]{Careful Shot}</h3><p>You can use Speed Effort or Intellect Effort to increase your ranged weapon damage.</p><p>In addition, if you use an action to line up your shot, the attack on your next turn inflicts 2 additional damage per level of Effort applied to increase damage (5 damage total per level of Effort). Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.yXyFeIMq7LyD3WvQ]{Reload} (1 Speed)</h3><p>You can reload a firearm as an extra action on your turn. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w]{Sneak Attack} (1 Speed)</h3><p>If you attack a foe under one of the following conditions, your light melee or light ranged weapon attack inflicts an additional 5 damage on a successful hit. (This ability doesn’t work with medium or heavy weapons.)</p><ul><li>You attack with surprise.</li><li>An ally uses their action to ease your attack.</li><li>Your foe’s defenses are hindered due to some other ongoing direct distraction.</li><li>Your foe is unable to take their next turn due to some disabling attack or situation.</li></ul><p>First action.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.5zFBUJJ8nzDtYgze]{Damage Dealer}</h3><p>You’ve become better at killing with firearms, inflicting an additional 3 damage with them.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.f36vzHr3zYlZawo8]{Spray} (2 Speed)</h3><p>If a weapon has the ability to fire rapid shots without reloading (usually called a rapid-fire weapon, such as a crank crossbow or submachine gun), you can spray multiple shots around your target to increase the chance of hitting, gaining an asset to the attack. This ability uses 1d6 + 1 attacks’ worth of ammunition or power (or all of the weapon’s stores, if it has less ammo or power than the number rolled). If the attack is successful, it deals 1 less damage than normal. You can also use this ability on multiple thrown weapons (such as stones, shuriken, daggers, and so on) if you’re carrying them on your person or they are all within reach. Action.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.3C24Dh3atPXCzrq1]{Snap Shot}</h3><p>You can attack with your firearm and then attack again as an extra action on your turn. The second attack is hindered by two steps. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.qrE7cHRFTQhC62CZ]{Special Shot}</h3><p>When you hit a target with a firearm attack, you can choose to reduce the damage by 1 point but hit the target in a precise spot. Some of the possible effects include (but are not limited to) the following:</p><ul><li>Shoot an object out of someone’s hand.</li><li>Shoot the target’s leg, wing, or other limb they use to move, reducing their maximum movement speed to immediate for a few days or until they receive expert medical care.</li><li>Shoot a strap holding a backpack, armor, or a similarly strapped-on item so that it falls off.</li></ul><p>Enabler.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF]{Arc Spray} (3 Speed)</h3><p>If a weapon has the ability to fire rapid shots without reloading (usually called a rapid-fire weapon, such as a crank crossbow or submachine gun), you can fire your weapon at three targets (all next to one another) at once. Make a separate hindered attack roll against each target. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.BcwMAa4N9mfbHrub]{Sniper}</h3><p>You are effective at much longer range than normal. Double the range of any firearm in your hands. If making a shot at very long range (or longer), you inflict an additional 1 damage.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.84xjL5QfPBmrBZkl]{Lethal Capability}</h3><p>You’ve mastered how to kill with a particular attack. You inflict an additional 5 damage with attacks of one specific type, such as your firearm, or some other specific attack you prefer.</p><p>You can gain this ability more than once. Each time you do, choose a different specific attack.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.sNR6LZKTxgaKe2UX]{Shot Collision} (4+ Speed)</h3><p>Once per round, if someone attacks you with a firearm, thrown weapon, or other physical projectile (such as an arrow, bullet, or crossbow bolt), instead of attempting a defense task, you can attempt to shoot the projectile out of the air. Make an attack against the projectile at the same difficulty as the defense task. If you hit, your shot deflects, destroys, or otherwise prevents the projectile from hitting you.</p><p>If you wish, the successfully deflected object explosively shatters in an immediate radius you select between you and the attacker, dealing 2 damage to all creatures and objects in the area (roll a separate attack against each). If you apply Effort to increase the damage, you deal 2 additional damage per level of Effort (instead of 3); targets in the area take 1 damage even if you fail the attack roll.</p><p>Enabler.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "other": [
+          "Additional equipment: You have a medium or small firearm."
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Mt8BZrfpRwHRj55X"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0POhDGjN7tinHBFL"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.1Cg9GnClAyuDhC4U"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cvI59uafAnsKQk0A"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.yXyFeIMq7LyD3WvQ"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5zFBUJJ8nzDtYgze"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.f36vzHr3zYlZawo8"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3C24Dh3atPXCzrq1"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qrE7cHRFTQhC62CZ"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BcwMAa4N9mfbHrub"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.84xjL5QfPBmrBZkl"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sNR6LZKTxgaKe2UX"
+          }
+        ]
+      }
+    }
+  }
+}

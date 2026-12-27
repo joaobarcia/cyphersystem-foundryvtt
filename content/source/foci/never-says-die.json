@@ -1,0 +1,74 @@
+{
+  "_id": "oru9VDH2gQJSRJBF",
+  "name": "Never Says Die",
+  "content": "<p>You never quit, can shrug off a beating, and always come back for more.</p><ul><li><em>Genre themes:</em> fighter (fantasy), soldier or survivor (fantasy, real world, science fiction, postapocalypse), tank (superhero)</li><li><em>GM intrusions:</em> Sometimes, it’s equipment or weapons that give out.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xpyknBMSEvshNid7]{Determination}</h3><p>When you retry a failed task, in addition to the required level of Effort you must use, you gain a free level of Effort. You cannot use this ability again until after you have taken a recovery. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.cYhtPfhHjSPBQ1Lr]{Push on Through}</h3><p>Instead of a ten-minute recovery, you have a second one-action recovery—your first two recoveries are one action, the third is one hour, and the fourth is ten hours.</p><p>You can take one more moderate wound than normal.</p><p>You can use one of your one-action recoveries to allow an ally to use one of their ten-minute recoveries as an action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe]{Safe Fall}</h3><p>When you take a wound from a fall, reduce its severity by one step. Enabler.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.6Rnq6Bsgy2XkhwEK]{Always Mighty}</h3><p>Every time you use a recovery, if your Might Pool isn’t already full, you get 1 extra point to restore to your Might Pool. You can select this ability up to three times.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ntCDSMsF0ijPSo62]{Ignore the Pain}</h3><p>You ignore one step of hindrance from one major wound or from having taken all your moderate wounds.</p><p>You can choose this ability up to three times. Each time you choose it, it allows you to ignore another step of hindrance caused by wounds.</p><p>Enabler.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.VRnxb4AUf0SA88aV]{Blood Fever}</h3><p>While at least one of your Pools has no points, or while you have at least two moderate wounds or one major wound, you gain an asset to attacks or defense rolls (your choice), as well as to intimidation rolls. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.5FXLcFYV3UBOYrFZ]{Hidden Reserves}</h3><p>When you use a one-action recovery, you add +1 to your Might Edge and your Speed Edge until you use a ten-minute or longer recovery. Enabler.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.yR2FqL9ifGRcqY56]{Increasing Determination}</h3><p>If you fail at a noncombat physical task (pushing open a door or climbing a cliff, for example) and then retry the task, the task is eased. If you fail again, you gain no special benefits. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.qTwe7AOzwYaNzIt4]{Outlast the Foe}</h3><p>If you have been in combat for five full rounds, you have an asset for all tasks in the remainder of the combat, and you deal an additional 1 damage per attack. Enabler.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.j8sPdXu3JDmwy5hU]{Not Dead Yet}</h3><p>When you would normally be dead, you instead fall unconscious for one round and then awaken.</p><p>When you awaken this way, you immediately gain 1d6 + 6 points to restore your stat Pools, and you remove one moderate wound and one major wound.</p><p>Once you use this ability, your tasks are hindered until you use a ten-hour recovery.</p><p>If you die again before you make your ten-hour recovery, you are truly dead.</p><p>You can select this ability twice. The second time you select it, the healing increases to 1d6 + 12 and you remove double the number of wounds.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Zwa3hOTOVl6KUwJr]{Final Defiance}</h3><p>When you would normally be dead, you instead remain conscious and active for one more round. (This ability activates before Not Dead Yet activates.)</p><p>As an extra action on your turn each round thereafter, you can attempt a difficulty 5 Might task to remain alive for one additional round.</p><p>During these extra rounds of life, all your tasks are hindered.</p><p>If by the last round you’re alive you do not receive healing, gain points in a Pool, or otherwise rally or remove a wound that killed you, Not Dead Yet activates.</p><p>Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.y8RSPuKAI65RdxM6]{Ignore Affliction} (5 Might)</h3><p>Until you use a one-hour or longer recovery, you ignore any unwanted condition or affliction (such as disease, paralysis, mind control, broken limb, and so on, but not damage) and act as if it does not affect you. If the condition would normally last less than an hour, it is entirely negated. You can use this ability even if the condition prevents you from taking actions. Action.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xpyknBMSEvshNid7"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cYhtPfhHjSPBQ1Lr"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6Rnq6Bsgy2XkhwEK"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ntCDSMsF0ijPSo62"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VRnxb4AUf0SA88aV"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5FXLcFYV3UBOYrFZ"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.yR2FqL9ifGRcqY56"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qTwe7AOzwYaNzIt4"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.j8sPdXu3JDmwy5hU"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Zwa3hOTOVl6KUwJr"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.y8RSPuKAI65RdxM6"
+          }
+        ]
+      }
+    }
+  }
+}

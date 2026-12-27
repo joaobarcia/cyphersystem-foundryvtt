@@ -1,0 +1,25 @@
+{
+  "_id": "xt0DP2n2vqttTVjO",
+  "name": "Grab",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>If you make an unarmed attack as a Last action, your attack deals 2 less damage and the target is grabbed. All the grabbed target’s tasks are hindered, including any attempts to escape your grip. As an attack, you can deal 4 damage to your grabbed foe (no attack roll required).</p><p>While bigger than normal, each increment (Enlarge, Bigger, Huge, Gargantuan, and Colossal) hinders the target’s escape attempts by an additional step and increases your grip damage by 1.</p><p>Last action to initiate; action to squeeze grabbed targets.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

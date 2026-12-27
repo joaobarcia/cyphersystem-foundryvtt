@@ -1,0 +1,22 @@
+{
+  "_id": "4zFXKVDVgtOIcLNr",
+  "name": "Deflect Wound",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> An attack on you that would inflict a minor or moderate wound instead doesn’t harm you at all.</p><p><strong>Explanation:</strong> Some bit of your clothing or equipment deflected the damage. Something distracted your foe. You’re tougher than you thought.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

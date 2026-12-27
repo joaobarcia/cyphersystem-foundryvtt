@@ -1,0 +1,25 @@
+{
+  "_id": "IfiEyEodtkdRlcXi",
+  "name": "Inquisitive",
+  "content": "<p>The world is vast and mysterious, with wonders and secrets to keep you amazed for several lifetimes. You feel the tugging on your heart, the call to explore the wreckage of past civilizations, to discover new peoples, new places, and whatever bizarre wonders you might find along the way. However, as strongly as you feel the pull to roam the world, you know there is danger aplenty, and you take precautions to ensure that you are prepared for any eventuality. Research, preparation, and readiness will help you live long enough to see everything you want to see and do everything you want to do.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.Cv0mepghhul4qIqj]{gathering information} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.YjqysJD59JEUGcK0]{identifying}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "changes": {
+        "pools": {
+          "intellect": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.Cv0mepghhul4qIqj",
+              "Compendium.cyphersystem.new-cypher-skills.Item.YjqysJD59JEUGcK0"
+            ],
+            "text": "Trained in gathering information or identifying"
+          }
+        ]
+      }
+    }
+  }
+}

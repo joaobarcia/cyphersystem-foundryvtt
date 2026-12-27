@@ -1,0 +1,26 @@
+{
+  "_id": "zVjOO0F85BKL2pfq",
+  "name": "Nimble",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "description": "<p>As a First action, you move up to a short distance and then can take another First action, such as attacking with a light weapon or opening a door (the movement happens before the First action, not the other way around). Unlike a normal situation of taking an action and moving a short distance, this movement doesn’t hinder your tasks. Enabler.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

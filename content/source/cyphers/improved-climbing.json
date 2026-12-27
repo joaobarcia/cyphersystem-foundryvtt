@@ -1,0 +1,22 @@
+{
+  "_id": "ZL1gdMA7k25b2fy2",
+  "name": "Improved Climbing",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You have three assets on your climbing task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> This wall isn’t as smooth as it looked. You watched some climbing training videos last night. You’ve got an inspirational theme song playing in your head.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

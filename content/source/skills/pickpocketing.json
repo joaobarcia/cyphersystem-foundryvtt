@@ -1,0 +1,26 @@
+{
+  "_id": "Rr4IAEsj5vygeYBN",
+  "name": "Pickpocketing",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "description": "<p>You’re adept at separating a target from belongings they carry on their person without being detected. You’re also trained with sleight-of-hand tricks, like making a coin seemingly disappear, hiding something in your own clothing, or planting something on someone else.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "HwUwANKgiMdLsRM9",
+  "name": "Shrapnel Bomb",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Creates an immediate-radius explosion of sharp shrapnel up to a short distance away. Make separate Speed attacks against each creature in the area. Success means they take 4 damage; failure means they still take 2 damage.</p><p><strong>Genre Items:</strong> exploding dagger (fantasy); shrapnel grenade (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Shrapnel Bomb",
+        "fantasy": "Exploding Dagger",
+        "scienceFiction": "Shrapnel Grenade"
+      },
+      "power": "advanced"
+    }
+  }
+}

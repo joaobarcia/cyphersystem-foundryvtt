@@ -1,0 +1,21 @@
+{
+  "_id": "BMAJ1s5hZLfPeYUb",
+  "name": "Used car",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/misc/key-flat-brass.webp",
+  "system": {
+    "description": "<p>Fairly reliable, seats four</p>",
+    "price": {
+      "category": "very expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

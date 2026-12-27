@@ -1,0 +1,20 @@
+{
+  "_id": "wGcjiSQySjzkWlKv",
+  "name": "Everlight",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/bulb-plasma.webp",
+  "system": {
+    "description": "<p>Normal light out to very long distance, radio isotope power cell lasts years; fantastic-level technology</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

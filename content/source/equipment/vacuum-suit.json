@@ -1,0 +1,21 @@
+{
+  "_id": "wTvUNQnlhgSe4bvk",
+  "name": "Vacuum suit",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/head/tech-helm-white.webp",
+  "system": {
+    "description": "<p>Single-use mass-produced one-size-fits-all vacuum-protection “suit” of thin polymer; action to wear; GM intrusion on a roll of 1–2 on any physical action means the suit tears</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

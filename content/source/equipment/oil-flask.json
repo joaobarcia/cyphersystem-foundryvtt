@@ -1,0 +1,22 @@
+{
+  "_id": "bLQ2zgdip6qUapoi",
+  "name": "Oil flask",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/potions/flask-corked-yellow-glow.webp",
+  "system": {
+    "description": "<p>Fuels a lamp for three to four hours; can be prepped with a wick, lit, and thrown up to short range for 2 fire damage</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

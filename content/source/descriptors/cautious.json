@@ -1,0 +1,25 @@
+{
+  "_id": "3S9C7cz7IJ1LJ0OO",
+  "name": "Cautious",
+  "content": "<p>You don’t charge into new situations without due consideration. You’re afraid of what will happen if you don’t carefully study the particulars of a new job, opportunity, or investigation. Those burdened with less vigilance than you might call you timid, but you suspect bravery is just another word for foolhardiness.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Speed Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.Cv0mepghhul4qIqj]{gathering information} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.UzTFuasEZlaLWl5M]{perception}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "changes": {
+        "pools": {
+          "speed": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.Cv0mepghhul4qIqj",
+              "Compendium.cyphersystem.new-cypher-skills.Item.UzTFuasEZlaLWl5M"
+            ],
+            "text": "Trained in gathering information or perception"
+          }
+        ]
+      }
+    }
+  }
+}

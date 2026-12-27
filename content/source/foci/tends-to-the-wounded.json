@@ -1,0 +1,78 @@
+{
+  "_id": "wio4BLwHQg5k9VYD",
+  "name": "Tends to the Wounded",
+  "content": "<p>You can heal others with a touch, can alter time to help others, and are generally beloved by everyone.</p><ul><li><em>Genre themes:</em> healer (fantasy), doctor (real world, science fiction, superhero)</li><li><em>GM intrusions:</em> Attempts to heal might cause harm instead. A community or individual needs a healer so desperately that they hold one against their will.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.VBAgYHlQ3Vz5EBfI]{Easing the Pain}</h3><p>Allies within immediate range (including you) that take a recovery add +1 to their roll.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.NrLrrHkJYGnWW4Oy]{Healing Hand} (1+ Intellect)</h3><p>With a touch, you reduce one wound’s severity by one step (unless the target can take no more wounds of that lower severity). A healed minor wound is gone completely, one moderate wound becomes a minor wound, or one major wound becomes a moderate wound.</p><p>Each time you use Healing Hand, the Intellect cost increases by 1. The cost returns to 1 after you take a recovery.</p><p>Last action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.A0l9sr00AbJmtOVr]{Resilience}</h3><p>You can take one more moderate wound than normal.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.SJLtzmdtjGmecWis]{Alleviate Malady} (3 Intellect)</h3><p>You cancel or cure a disease, poison, or similar malady in a creature you touch if you succeed at an Intellect roll against the malady’s level. (Some maladies may require multiple successes to be cured.) Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.nNrwXA5PxxxclgtZ]{Healing Beacon} (3 Intellect)</h3><p>One of your allies automatically is healed whenever you use your healing power. Choose one ally to be your healing beacon. Until you use a one-hour or longer recovery, when you use Healing Hand or a similar ability, the beacon ally gets to reduce the severity of one of their own wounds too (as long as it’s not a higher severity than the one you’re healing). The beacon ally must be within short range of you to gain this healing.</p><p>The beacon ally doesn’t gain this effect if you directly heal them.</p><p>Action to initiate.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Dvw3qYSuEb4mXdxn]{Font of Healing}</h3><p>You have healing power within you that others can access with a touch. If an ally uses their action to touch you and spends 2 Intellect, they choose whether they are healed of two minor wounds, healed of a moderate wound, or (if they spend 5 Intellect) healed of a major wound. Once the ally uses this ability, they can’t do so again until after they use a ten-hour recovery. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.gqG2reZXh8MXyHqk]{Font of Recovery}</h3><p>You have restorative power within you that others can access with a touch. If an ally uses their action to touch you and they spend 1 Intellect, they choose whether they regain 1d6 Might points or regain 1d6 Speed points. Once the ally uses this ability, they can’t do so again until after they use a ten-hour recovery. Enabler.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.vrrAOJRiXGkPOpX0]{Healing Shield}</h3><p>You bolster an ally’s health with healing power, protecting them against injury. Choose an ally within short range; they gain an asset that they can use on one block roll of their choice, which is expended once they use it. This ability renews when you take a recovery. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.zm9sffXFFnMDjYCd]{Resuscitate} (5+ Intellect)</h3><p>You can resuscitate an injured PC you touch. The character is healed of their choice of one major wound, one moderate wound, or three minor wounds.</p><p>If the character is dead from wounds but is otherwise in one piece and less than a minute has passed since they died, you can resuscitate them as described above if you succeed at a level 6 healing task.</p><p>If you use this ability on a dead NPC who has no health but is otherwise in one piece and has been dead for less than a minute, you resuscitate them with 1 health.</p><p>Each time you use Resuscitate, the Intellect point cost increases by 3. The cost returns to its base value after you use a recovery.</p><p>Action.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.9jC3uJ7ZHKzTABwn]{Ranged Healer}</h3><p>All of your short-range focus abilities work at long range. All of your touch and immediate range focus abilities work at short range.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.e9zKDZfbUp4IxdsT]{Rewind Time} (5 Intellect)</h3><p>You rewind time a few seconds, allowing someone to undo what they just did and take a different action. Choose a creature within short range who most recently took an action. Time rewinds to just before they took that action; it is now their turn. They can repeat the same action or try something different. The creature isn’t aware of what they did before or that you reversed time, but they might be aware that you did something. This ability renews when you use a recovery. Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.9N6ghrrZBvTM6Xre]{Greater Healing Hand} (4+ Intellect)</h3><p>You remove all of a touched character’s minor wounds, reduce two moderate wounds to minor wounds, or reduce two major wounds to moderate wounds.</p><p>Each time you use Greater Healing Hand, the Intellect point cost increases by 2. The cost returns to its base value after you use a recovery.</p><p>Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.0YKJ4zPun4wKh7cR]{Superior Healer} (0+ Intellect)</h3><p>If you have Font of Recovery or Font of Healing, the ally can spend 2 additional Intellect for twice the normal benefit.</p><p>If you have Resuscitate, it heals twice the normal number of wounds, and you can revive a creature who has been dead for no more than an hour.</p><p>If you have Healing Shield, the ally gains two assets instead of one, and can use them together on one block roll or separately on two different block rolls.</p><p><em>Effort:</em> Extend the death time limit of Resuscitate to 24 hours, a week (two levels of Effort), a month (three levels of Effort), or a year (five levels of Effort).</p><p>Enabler.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VBAgYHlQ3Vz5EBfI"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NrLrrHkJYGnWW4Oy"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.A0l9sr00AbJmtOVr"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SJLtzmdtjGmecWis"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.nNrwXA5PxxxclgtZ"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Dvw3qYSuEb4mXdxn"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gqG2reZXh8MXyHqk"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.vrrAOJRiXGkPOpX0"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zm9sffXFFnMDjYCd"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9jC3uJ7ZHKzTABwn"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.e9zKDZfbUp4IxdsT"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9N6ghrrZBvTM6Xre"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0YKJ4zPun4wKh7cR"
+          }
+        ]
+      }
+    }
+  }
+}

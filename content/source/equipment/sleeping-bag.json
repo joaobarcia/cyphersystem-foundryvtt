@@ -1,0 +1,24 @@
+{
+  "_id": "z1hbTrFNQapWeMeX",
+  "name": "Sleeping bag",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/survival/bedroll-grey.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

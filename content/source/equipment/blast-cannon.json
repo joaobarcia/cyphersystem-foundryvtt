@@ -1,0 +1,29 @@
+{
+  "_id": "vcVc4WlYBxzbc5rE",
+  "name": "Blast cannon",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/artillery/cannon-energy-plasma.webp",
+  "system": {
+    "description": "<p>Heavy weapon, 10 damage, very long range, requires a tripod and two people to operate, rapid-fire weapon</p>",
+    "price": {
+      "category": "exorbitant"
+    },
+    "basic": {
+      "type": "heavy weapon",
+      "damage": 10,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "very long range",
+      "notes": "10 damage, requires a tripod and two people to operate, rapid-fire weapon"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

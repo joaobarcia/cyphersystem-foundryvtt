@@ -1,0 +1,22 @@
+{
+  "_id": "Is9RvZu3oHyYhL5b",
+  "name": "Improved Dexterity",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You gain three assets on one noncombat task requiring manual dexterity, such as pickpocketing, lockpicking, juggling, defusing a bomb, or performing surgery. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> You have a hidden talent for this sort of thing. It’s easier than it looks. Beginner’s luck.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}
