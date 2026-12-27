@@ -235,15 +235,9 @@ def test(t):
         t.wait()
         groups = window.locator(".cypher-settings")
         equal(groups.locator("legend").all_inner_texts(), ["New Cypher (2026)", "Other Settings"])
-        equal(groups.first.locator("[name]").evaluate_all("list => list.map(e => e.name.split('.')[1])"),
-              ["interfaceStyle", "cypherStyle", "treatmentTime", "roundActions", "useSpecies"])
+        equal(groups.first.locator("[name], [data-key]").evaluate_all("list => list.map(e => (e.name || e.dataset.key).split('.')[1])"),
+              ["editionChecklistMenu", "interfaceStyle", "cypherStyle", "treatmentTime", "roundActions", "useSpecies"])
         t.shot(window, "content-settings")
-        edition = window.locator("[name='cyphersystem.damageRules']")
-        edition.select_option("classic")
-        equal([group.is_visible() for group in groups.all()], [False, True])
-        t.shot(window, "content-settings-classic")
-        edition.select_option("c2")
-        equal([group.is_visible() for group in groups.all()], [True, True])
         window.locator("input[type=search]").fill("dice tray")
         t.wait(600)
         equal([group.is_visible() for group in groups.all()], [False, True])

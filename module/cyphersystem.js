@@ -70,7 +70,9 @@ import {
   chatCardRegainPoints
 } from "./utilities/chat-cards.js";
 import { barBrawlOverwrite } from "./utilities/token-utilities.js";
-import { registerGameSettings, updateEditionDefaults } from "./utilities/game-settings.js";
+import { addImportButton } from "./forms/character-import-sheet.js";
+import { showChecklistAfterSwitch } from "./forms/edition-checklist-sheet.js";
+import { registerGameSettings } from "./utilities/game-settings.js";
 import { registerHandlebars } from "./utilities/handlebars.js";
 import { gameSockets } from "./utilities/game-sockets.js";
 import { initiativeSettings } from "./utilities/initiative-settings.js";
@@ -274,11 +276,11 @@ Hooks.once("ready", async function () {
     }
   });
 
-  // Buttons on hover and the All-in-One Roll after changing the rules edition
-  await updateEditionDefaults();
-
   // Migrate actor data
   await dataMigration();
+
+  // What to check after switching to the new Cypher
+  await showChecklistAfterSwitch();
 
   // Remove tinyMCE editor
   game.settings.set("cyphersystem", "sheetEditor", 0);
@@ -368,6 +370,10 @@ Hooks.on("getSceneControlButtons", (controls) => {
 
 Hooks.on("renderCompendiumDirectory", function (directory, html) {
   hideNewCypherCompendiums(html);
+});
+
+Hooks.on("renderActorDirectory", function (directory, html) {
+  addImportButton(html);
 });
 
 Hooks.on("renderSettingsConfig", function (settings, html) {

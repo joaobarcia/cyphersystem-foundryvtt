@@ -1,31 +1,12 @@
+import {EditionChecklistSheet} from "../forms/edition-checklist-sheet.js";
+import {RulesEditionSheet} from "../forms/rules-edition-sheet.js";
 import {SheetCustomization} from "../forms/sheet-customization.js";
+import {isNewCypher} from "./rules-edition.js";
 import {applyUIStyle, isNewUI} from "./ui-style.js";
 
-// Settings with another default for each rules edition
-const EDITION_DEFAULTS = ["showButtonsOnHover", "itemMacrosUseAllInOne"];
-
-/**
- * Foundry's settings window saves all settings at once, so choosing another rules edition also saves the defaults
- * of the previous one. This sets them to the defaults of the chosen edition, once after each change.
- */
-export async function updateEditionDefaults() {
-  if (!game.users.activeGM?.isSelf) return;
-
-  const edition = game.settings.get("cyphersystem", "damageRules");
-  if (edition == game.settings.get("cyphersystem", "lastDamageRules")) return;
-
-  for (const key of EDITION_DEFAULTS) {
-    const setting = game.settings.settings.get(`cyphersystem.${key}`);
-    await game.settings.set("cyphersystem", key, setting.default);
-  }
-  await game.settings.set("cyphersystem", "lastDamageRules", edition);
-}
-
 export async function registerGameSettings() {
-  // Rules edition (first, because it affects everything else)
+  // Rules edition (first, because it affects everything else). It's changed in its own window, which explains what happens.
   game.settings.register("cyphersystem", "damageRules", {
-    name: game.i18n.localize("CYPHERSYSTEM.SettingDamageRules"),
-    hint: game.i18n.localize("CYPHERSYSTEM.SettingDamageRulesHint"),
     scope: "world",
     type: String,
     default: "classic",
@@ -33,15 +14,42 @@ export async function registerGameSettings() {
       classic: game.i18n.localize("CYPHERSYSTEM.SettingDamageRulesClassic"),
       c2: game.i18n.localize("CYPHERSYSTEM.SettingDamageRulesC2"),
     },
-    config: true,
-    requiresReload: true,
+    config: false
   });
 
-  // The edition for which updateEditionDefaults ran
-  game.settings.register("cyphersystem", "lastDamageRules", {
+  game.settings.registerMenu("cyphersystem", "rulesEditionMenu", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingDamageRules"),
+    label: game.i18n.localize("CYPHERSYSTEM.SettingChangeRules"),
+    hint: game.i18n.localize(isNewCypher() ? "CYPHERSYSTEM.SettingRulesNowNew" : "CYPHERSYSTEM.SettingRulesNowClassic"),
+    icon: "fa-solid fa-book",
+    type: RulesEditionSheet,
+    restricted: true
+  });
+
+  if (isNewCypher()) {
+    game.settings.registerMenu("cyphersystem", "editionChecklistMenu", {
+      name: game.i18n.localize("CYPHERSYSTEM.Checklist.Title"),
+      label: game.i18n.localize("CYPHERSYSTEM.Checklist.Open"),
+      hint: game.i18n.localize("CYPHERSYSTEM.Checklist.SettingHint"),
+      icon: "fa-solid fa-list-check",
+      type: EditionChecklistSheet,
+      restricted: true
+    });
+  }
+
+  // Whether the checklist opens after the next start
+  game.settings.register("cyphersystem", "showEditionChecklist", {
     scope: "world",
-    type: String,
-    default: "classic",
+    type: Boolean,
+    default: false,
+    config: false
+  });
+
+  // The ids of the characters that the GM has checked
+  game.settings.register("cyphersystem", "editionChecklistDone", {
+    scope: "world",
+    type: Array,
+    default: [],
     config: false
   });
 

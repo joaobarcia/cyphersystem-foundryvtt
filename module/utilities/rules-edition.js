@@ -31,7 +31,7 @@ export const WEAPONS = {
   "heavy weapon": {damage: 6, steps: 0, action: "last", freelyUse: "heavyWeapon"}
 };
 
-const FREELY_USE_ARMOR = {
+export const FREELY_USE_ARMOR = {
   "light armor": "lightArmor",
   "medium armor": "mediumArmor",
   "heavy armor": "heavyArmor"

@@ -1,0 +1,61 @@
+<div class="edition-body">
+  <div class="edition-content">
+    <h2>{{localize "CYPHERSYSTEM.Checklist.Title"}}</h2>
+    <p>{{localize "CYPHERSYSTEM.Checklist.Intro"}}</p>
+
+    <details data-name="explanations" {{#if open.explanations}}open{{/if}}>
+      <summary>{{localize "CYPHERSYSTEM.Checklist.Explanations"}}</summary>
+      <dl class="edition-list">
+        {{#each explanations as |explanation|}}
+          <dt>{{localize explanation.label}}</dt>
+          <dd>{{localize explanation.text}}</dd>
+        {{/each}}
+      </dl>
+    </details>
+
+    {{#if isFinished}}
+      <p class="edition-finished"><i class="fa-solid fa-check"></i> {{localize "CYPHERSYSTEM.Checklist.Finished"}}</p>
+    {{/if}}
+
+    {{#if creatures.length}}
+      <section class="edition-section edition-creatures">
+        <h3>{{localize "CYPHERSYSTEM.Checklist.Creatures"}}</h3>
+        <p>{{localize "CYPHERSYSTEM.Checklist.CreaturesFound" amount=creatures.length}}</p>
+        <button type="button" class="edition-button" data-action="setSeverities">{{localize "CYPHERSYSTEM.Checklist.SetSeverities"}}</button>
+        <details data-name="creatures" {{#if open.creatures}}open{{/if}}>
+          <summary>{{localize "CYPHERSYSTEM.Checklist.ShowCreatures"}}</summary>
+          <div class="edition-creature-list">
+            <b>{{localize "CYPHERSYSTEM.Name"}}</b><b>{{localize "CYPHERSYSTEM.Damage"}}</b><b>{{localize "CYPHERSYSTEM.Wound"}}</b>
+            {{#each creatures as |creature|}}
+              <a data-action="openEntry" data-uuid="{{creature.uuid}}">{{creature.name}}</a>
+              <span>{{creature.damage}}</span>
+              <span>{{localize creature.severity}}</span>
+            {{/each}}
+          </div>
+        </details>
+      </section>
+    {{/if}}
+
+    {{#each characters as |character|}}
+      <section class="edition-section {{#if character.done}}done{{/if}}" data-character="{{character.id}}">
+        <h3>
+          <input type="checkbox" data-action="toggleDone" data-id="{{character.id}}" aria-label="{{localize 'CYPHERSYSTEM.Checklist.Done'}}" title="{{localize 'CYPHERSYSTEM.Checklist.Done'}}" {{checked character.done}}>
+          <a data-action="openEntry" data-uuid="{{character.uuid}}">{{character.name}}</a>
+        </h3>
+        {{#unless character.done}}
+          <dl class="edition-list">
+            {{#each character.findings as |finding|}}
+              <dt>{{localize finding.label}}</dt>
+              <dd class="edition-entries">
+                {{#each finding.entries as |entry|}}
+                  <a class="{{#if entry.isHint}}hint{{/if}}" data-action="openEntry" data-uuid="{{entry.uuid}}" data-tab="{{entry.tab}}">{{entry.name}}</a>
+                  <span class="{{#if entry.isHint}}hint{{/if}}">{{entry.note}}</span>
+                {{/each}}
+              </dd>
+            {{/each}}
+          </dl>
+        {{/unless}}
+      </section>
+    {{/each}}
+  </div>
+</div>

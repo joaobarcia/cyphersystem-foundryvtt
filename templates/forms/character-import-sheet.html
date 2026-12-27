@@ -1,0 +1,29 @@
+<div class="edition-body">
+  <div class="edition-content">
+    {{#if actor}}
+      <h2>{{localize "CYPHERSYSTEM.Import.Done" name=actor.name}}</h2>
+      <p>{{localize "CYPHERSYSTEM.Import.Picture"}}</p>
+      {{#if checks.length}}
+        <h3>{{localize "CYPHERSYSTEM.Import.PleaseCheck"}}</h3>
+        <dl class="edition-list import-checks">
+          {{#each checks as |check|}}
+            <dt><a data-action="openEntry" data-uuid="{{check.uuid}}">{{check.name}}</a></dt>
+            <dd>{{localize check.note}}</dd>
+          {{/each}}
+        </dl>
+      {{/if}}
+    {{else}}
+      <h2>{{localize "CYPHERSYSTEM.Import.Title"}}</h2>
+      <p>{{localize "CYPHERSYSTEM.Import.Intro"}}</p>
+      <p>{{localize "CYPHERSYSTEM.Import.Kept"}}</p>
+      {{#if error}}<p class="import-error" role="alert">{{localize error}}</p>{{/if}}
+      <input type="file" accept=".json" hidden>
+    {{/if}}
+  </div>
+
+  {{#unless actor}}
+    <footer class="edition-footer">
+      <button type="button" class="edition-button" data-action="chooseFile">{{localize "CYPHERSYSTEM.Import.ChooseFile"}}</button>
+    </footer>
+  {{/unless}}
+</div>

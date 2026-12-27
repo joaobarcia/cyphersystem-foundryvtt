@@ -6,28 +6,6 @@ from harness import equal, run
 def test(t):
     gm = t.login("Gamemaster")
 
-    # As a GM does it, because Foundry's window saves all settings at once
-    def choose_edition(edition):
-        t.js("game.settings.sheet.render({force: true})")
-        window = gm.locator("#settings-config")
-        window.locator("nav [data-tab=system], button[data-tab=system]").first.click()
-        window.locator("[name='cyphersystem.damageRules']").select_option(edition)
-        window.locator("button[type=submit]").click()
-        t.dialog().locator("[data-action=yes]").wait_for()
-        t.reload()
-
-    def edition_defaults():
-        values = lambda: t.js("['showButtonsOnHover', 'itemMacrosUseAllInOne'].map(key => game.settings.get('cyphersystem', key))")
-        equal(values(), [False, False])
-        choose_edition("c2")
-        equal(values(), [True, True])
-        t.js("game.settings.set('cyphersystem', 'showButtonsOnHover', false)")
-        t.reload()
-        equal(values(), [False, True])  # the GM's own choice stays
-        choose_edition("classic")
-        equal(values(), [False, False])
-    t.check("defaults of the chosen rules edition", edition_defaults)
-
     t.set_edition(False)
     t.reload()
 
