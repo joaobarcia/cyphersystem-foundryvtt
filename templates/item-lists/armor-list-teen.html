@@ -21,7 +21,7 @@
           <i class="fa-item unarchived fa-solid fa-archive"></i>
         {{/if}}
       </a>
-      {{> systems/cyphersystem/templates/item-lists/item-favorite.html item=item}}
+      {{> systems/cyphersystem/templates/item-lists/item-buttons.html item=item}}
     </div>
     {{!-- The action does nothing, so that a click beside a box doesn't equip or unequip the shield --}}
     {{#if (and @root.sheetSettings.c2Damage (eq item.system.basic.type "shield") (eq ../actor.type "pc"))}}

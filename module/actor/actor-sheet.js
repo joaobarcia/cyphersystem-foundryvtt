@@ -70,6 +70,8 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
       itemEdit: this.#onItemEdit,
       identifyItem: this.#onItemIdentify,
       itemDelete: this.#onItemDelete,
+      itemRemove: this.#onItemRemove,
+      itemToChat: this.#onItemToChat,
       toggleTag: this.#onToggleTag,
       toggleCypherType: this.#onToggleCypherType,
       rollForLevel: this.#onRollForLevel,
@@ -799,6 +801,14 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     const item = this.actor.items.get(target.closest('.item').dataset.itemId);
     if (isClassicAlt()) return this.#deleteItem(item, true);
     await item.update({ "system.archived": !item.system.archived });
+  }
+
+  static async #onItemRemove(event, target) {
+    return this.#deleteItem(this.actor.items.get(target.closest('.item').dataset.itemId));
+  }
+
+  static async #onItemToChat(event, target) {
+    return this.#sendItemToChat(target.closest('.item').dataset.itemId);
   }
 
   // Menu that opens with a right-click on an item

@@ -236,7 +236,7 @@ def test(t):
         groups = window.locator(".cypher-settings")
         equal(groups.locator("legend").all_inner_texts(), ["New Cypher (2026)", "Other Settings"])
         equal(groups.first.locator("[name]").evaluate_all("list => list.map(e => e.name.split('.')[1])"),
-              ["cypherStyle", "treatmentTime", "roundActions", "useSpecies"])
+              ["interfaceStyle", "cypherStyle", "treatmentTime", "roundActions", "useSpecies"])
         t.shot(window, "content-settings")
         edition = window.locator("[name='cyphersystem.damageRules']")
         edition.select_option("classic")

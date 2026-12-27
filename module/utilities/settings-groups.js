@@ -3,7 +3,7 @@
  * followed by a group with the settings for the new Cypher. The group is only shown if the new Cypher is chosen.
  */
 
-const NEW_CYPHER_SETTINGS = ["cypherStyle", "treatmentTime", "roundActions", "useSpecies"];
+const NEW_CYPHER_SETTINGS = ["interfaceStyle", "cypherStyle", "treatmentTime", "roundActions", "useSpecies"];
 
 export function groupSettings(html) {
   const category = html.querySelector("section[data-category=system]");

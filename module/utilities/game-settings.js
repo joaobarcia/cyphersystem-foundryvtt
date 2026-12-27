@@ -17,8 +17,20 @@ export async function registerGameSettings() {
     requiresReload: true,
   });
 
-  // The interface depends on the rules edition
-  applyUIStyle();
+  game.settings.register("cyphersystem", "interfaceStyle", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingInterfaceStyle"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingInterfaceStyleHint"),
+    scope: "world",
+    type: String,
+    default: "standard",
+    choices: {
+      standard: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleStandard"),
+      fantasy: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleFantasy"),
+      scienceFiction: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleScienceFiction")
+    },
+    config: true,
+    requiresReload: true
+  });
 
   game.settings.register("cyphersystem", "cypherStyle", {
     name: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyle"),
@@ -34,6 +46,9 @@ export async function registerGameSettings() {
     config: true,
     requiresReload: true
   });
+
+  // The interface depends on the rules edition and the interface style
+  applyUIStyle();
 
   game.settings.register("cyphersystem", "treatmentTime", {
     name: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTime"),

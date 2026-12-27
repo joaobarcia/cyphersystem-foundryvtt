@@ -59,7 +59,7 @@ export async function preloadTemplates() {
     "systems/cyphersystem/templates/item-lists/abilities-list-04.html",
     "systems/cyphersystem/templates/item-lists/abilities-list-teen.html",
     "systems/cyphersystem/templates/item-lists/ammo-list.html",
-    "systems/cyphersystem/templates/item-lists/item-favorite.html",
+    "systems/cyphersystem/templates/item-lists/item-buttons.html",
     "systems/cyphersystem/templates/item-lists/item-icon.html",
     "systems/cyphersystem/templates/item-lists/armor-list-teen.html",
     "systems/cyphersystem/templates/item-lists/armor-list-total.html",

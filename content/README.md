@@ -18,7 +18,7 @@ The document sometimes has different versions of an ability. They are separate i
 
 ## Data for each entry
 
-Entries have more data in `flags.cyphersystem`. The system uses `icon`, `names`, and `icons` (the setting “Cypher Style”), but not yet the rest.
+Entries have more data in `flags.cyphersystem`. The system uses `icon`, `names`, and `icons` (the setting “Item Style”), but not yet the rest.
 
 `genres` lists the genres an entry fits: `real-world`, `dungeon-fantasy`, `swords-and-sorcery`, `epic-fantasy`, `hard-science-fiction`, `space-opera`, `postapocalypse`, and `superheroes`. It is empty if the entry fits all of them. The genres come from the lists in the document. Abilities have the genres of all types and foci that offer them.
 

@@ -16,17 +16,24 @@ export function rollIcon() {
   return isNewUI() ? "cypher-die" : "fa-item fas fa-dice-d20";
 }
 
-// Has to run after the rules edition is registered
+// Has to run after the rules edition and the interface style are registered
 export function applyUIStyle() {
-  const style = isNewUI() ? "cypher-new-ui" : "cypher-classic-ui";
-  document.body.classList.add(style);
-  Hooks.on("openDetachedWindow", (id, win) => win.document.body.classList.add(style));
+  const classes = isNewUI()
+    ? ["cypher-new-ui", "cypher-style-" + game.settings.get("cyphersystem", "interfaceStyle")]
+    : ["cypher-classic-ui"];
+  document.body.classList.add(...classes);
+  Hooks.on("openDetachedWindow", (id, win) => win.document.body.classList.add(...classes));
 
   if (!isNewUI()) return;
   for (const activate of [activateTooltips, activateTextEditors]) {
     activate(document.body);
     Hooks.on("openDetachedWindow", (id, win) => activate(win.document.body));
   }
+
+  // Small dialogs have the same light background as the other windows, also in Foundry's dark theme
+  Hooks.on("renderDialogV2", (dialog, element) => {
+    if (element.classList.contains("cypher-dialog")) element.classList.add("themed", "theme-light");
+  });
 
   // Some texts are different, for example because the New UI doesn't use the Alt key
   Hooks.once("i18nInit", () => {

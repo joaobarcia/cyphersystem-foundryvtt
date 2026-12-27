@@ -161,6 +161,19 @@ def test(t):
         t.wait()
         equal(t.js("game.actors.getName('Tess').items.getName('Adhesion Bomb').system.basic.type[1]"), 1)
         t.new_message(lambda: choose("Backpack", "Send to Chat"))
+
+        # The buttons of the row do the same
+        row = sheet.locator("li.item", has_text="Backpack").first
+        quantity = lambda: t.js("game.actors.getName('Tess').items.getName('Backpack').system.basic.quantity")
+        before = quantity()
+        row.hover()
+        t.new_message(row.locator("[data-action=itemToChat]").click)
+        row.locator("[data-action=itemRemove]").click()
+        t.dialog().locator("button[data-action=no]").click()
+        t.wait()
+        equal((has("Backpack"), quantity()), (True, before))
+        row_height = lambda name: round(sheet.locator("li.item", has_text=name).first.bounding_box()["height"])
+        assert abs(row_height("Adhesion Bomb") - row_height("Backpack")) < 3, "buttons in two lines"
     t.check("menu of an item", menu)
 
     def edit():
