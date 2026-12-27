@@ -430,6 +430,154 @@ select.bar-attribute {
   padding-bottom: 2px;
 }
 
+/* Chat message of a roll */
+
+/* The card already shows the die */
+.chat-message:has(.roll-card) .dice-roll {
+  display: none;
+}
+
+.roll-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  padding: 10px 2px 12px;
+  color: var(--color-text-dark-primary);
+  font-size: 14px;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.roll-card-title {
+  position: relative;
+  padding: 0 24px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.roll-card-title > i {
+  margin-right: 4px;
+  color: #555;
+}
+
+.roll-card-title .chat-card-buttons {
+  display: flex;
+  position: absolute;
+  top: 2px;
+  right: 0;
+  flex-direction: column;
+  gap: 8px;
+  color: #555;
+  font-size: 15px;
+}
+
+.roll-card > .chat-card-buttons {
+  text-align: center;
+}
+
+.roll-card > .chat-card-buttons a {
+  display: inline-block;
+  padding: 6px 10px;
+  border: 1px solid #888;
+  border-radius: 6px;
+}
+
+.roll-card > .chat-card-buttons a:hover {
+  background: rgb(0, 0, 0, 0.06);
+}
+
+/* Softer than the colors of other messages */
+.chat-log .roll-card .intrusion {
+  color: #b3201b;
+}
+
+.chat-log .roll-card .effect1718 {
+  color: #2f55a4;
+}
+
+.chat-log .roll-card .effect1920 {
+  color: #27702b;
+}
+
+.roll-card .chat-card-item-description,
+.roll-card-text,
+.roll-card details {
+  text-align: left;
+}
+
+.roll-card-note {
+  color: #555;
+}
+
+.roll-card-numbers {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 8px;
+  padding: 24px 0;
+  border-top: 1px solid #bbb;
+  border-bottom: 1px solid #bbb;
+}
+
+/* No line at the end of the message */
+.roll-card-numbers:last-child {
+  padding-bottom: 8px;
+  border-bottom: none;
+}
+
+.roll-card-numbers > div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Numbers of different sizes are centered on the same line */
+.roll-card-numbers b {
+  margin: auto 0;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.roll-card-numbers .main b {
+  font-size: 56px;
+}
+
+.roll-card-numbers .damage b {
+  color: #9c1c1c;
+}
+
+/* Only the number has the color of a special result */
+.chat-log .roll-card .roll-card-numbers > div {
+  color: inherit;
+}
+
+.chat-log .roll-card-numbers .intrusion b {
+  color: #b3201b;
+}
+
+.chat-log .roll-card-numbers .effect1718 b {
+  color: #2f55a4;
+}
+
+.chat-log .roll-card-numbers .effect1920 b {
+  color: #27702b;
+}
+
+.roll-card-result {
+  font-weight: bold;
+}
+
+.roll-card summary {
+  color: #555;
+  cursor: pointer;
+}
+
+.roll-card-detail {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 4px;
+}
+
 .roll-result-box {
   background: rgba(0, 0, 0, 0.05);
   border: 1px solid #7a7971;

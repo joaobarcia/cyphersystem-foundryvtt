@@ -51,6 +51,12 @@ export function skillLevel(rating) {
   return SKILL_LEVELS[rating] ?? 0;
 }
 
+// Translation key for a skill level such as 1 (trained)
+export function skillName(level) {
+  const names = {"-1": "Inability", "0": "Practiced", "1": "Trained", "2": "Specialized", "3": "Expert"};
+  return "CYPHERSYSTEM." + (names[level] ?? "SkillLevel");
+}
+
 // Impaired and debilitated only exist in the classic rules
 export function isImpaired(actor, teen) {
   if (isNewCypher()) return false;

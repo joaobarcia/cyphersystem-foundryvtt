@@ -100,7 +100,7 @@ export async function rollEngineComputation(data) {
 
   // Go to next step
   if (payPoolPointsInfo[0]) {
-    rollEngineOutput(data);
+    await rollEngineOutput(data);
   } else if (!payPoolPointsInfo[0] && !data.skipDialog) {
     rollEngineForm(data);
   }

@@ -60,3 +60,29 @@ export function chatCardRegainPoints(actor, cost, pool, teen) {
 
   return content;
 }
+
+/**
+ * Chat message in the style of rolls. All parts except the title are optional:
+ * icon, note, numbers ({label, value, class}), results ({text, class}), texts, details ({label, value}), and extraButtons (HTML).
+ * With reroll, there is a button with this class to roll the dice again.
+ */
+export async function messageCard(context) {
+  return foundry.applications.handlebars.renderTemplate("systems/cyphersystem/templates/chat/card.html", {
+    showDetails: game.settings.get("cyphersystem", "showRollDetails"),
+    user: game.user.id,
+    ...context
+  });
+}
+
+// The icon of the first die, as in the dice tray
+export function diceIcon(roll) {
+  const faces = roll.dice[0]?.faces;
+  if (faces == 100) return "fa-light fa-percent";
+  return [4, 6, 8, 10, 12, 20].includes(faces) ? `fa-light fa-dice-d${faces}` : "";
+}
+
+// Formula and results of the dice
+export function diceDetails(roll, dice) {
+  const results = roll.dice.flatMap((die) => die.results.map((result) => result.result));
+  return [{label: dice, value: results.join(", ")}];
+}

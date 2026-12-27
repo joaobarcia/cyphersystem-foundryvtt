@@ -6,6 +6,7 @@
 import { rollEngineComputation } from "../utilities/roll-engine/roll-engine-computation.js";
 import { useEffectiveDifficulty } from "../utilities/roll-engine/roll-engine-main.js";
 import { armorHindrance, isImpaired, isNewCypher, speedEffortCost, woundHindrance } from "../utilities/rules-edition.js";
+import { pointsText, rollModifiers } from "../utilities/roll-engine/roll-card.js";
 import {
   getBackgroundImage,
   getBackgroundImageOverlayOpacity,
@@ -252,7 +253,7 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
     ];
 
     context.mainRows = mainRows(actor, context, ruleBreakingRolls);
-    context.modifiers = modifiers(context);
+    context.modifiers = rollModifiers(context);
     context.notes = [
       context.gmiRange > 1 ? context.summaryGMIRange : "",
       context.speedCostArmor,
@@ -402,25 +403,6 @@ function numberRow(name, label, selected, limit, left = limit) {
     });
   }
   return { name, label, choices };
-}
-
-// Explains why the task is eased or hindered
-function modifiers(data) {
-  const skill = data.skillRatingChoices.find((choice) => choice.key == data.skillLevel);
-  const situation = data.easedOrHindered == "hindered" ? -data.difficultyModifier : data.difficultyModifier;
-  const list = [
-    [skill?.label ?? "CYPHERSYSTEM.SkillLevel", data.skillLevel],
-    ["CYPHERSYSTEM.Assets", data.assets],
-    ["CYPHERSYSTEM.Effort", data.effortToEase],
-    ["CYPHERSYSTEM.DifficultyModifier", situation],
-    ["CYPHERSYSTEM.Wounds", -data.woundHindered],
-    ["CYPHERSYSTEM.Armor", -data.armorHindered],
-    ["CYPHERSYSTEM.Stress", -data.stressModifier],
-    ["CYPHERSYSTEM.Bonus", data.bonus]
-  ];
-  return list
-    .filter(([label, value]) => value)
-    .map(([label, value]) => ({ label: game.i18n.localize(label), value: value > 0 ? `+${value}` : `−${-value}` }));
 }
 
 // Update the roll data with the form. Select elements return strings, so numbers have to be parsed.
@@ -586,12 +568,6 @@ function summaryTotalCost(actor, data, teen) {
   if (totalCost < 0) totalCost = 0;
 
   return [totalCost, pointsText(totalCost, data.pool), costWithoutEdge];
-}
-
-// For example "2 Speed points"
-function pointsText(amount, pool) {
-  const name = (pool == "Pool") ? "AnyPool" : pool;
-  return amount + " " + game.i18n.localize(`CYPHERSYSTEM.${name}${amount == 1 ? "Point" : "Points"}`);
 }
 
 export function summaryCheckEffort(actor, data) {

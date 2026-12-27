@@ -1,0 +1,32 @@
+<div class="roll-card">
+  <div class="roll-card-title">
+    {{#if icon}}<i class="{{icon}}"></i>{{/if}}
+    <span>{{title}}</span>
+    {{#if reroll}}
+      <div class="chat-card-buttons">
+        <a class="{{reroll}}" data-tooltip="{{localize 'CYPHERSYSTEM.Reroll'}}" data-dice="{{dice}}" data-user="{{user}}" data-actor-uuid="{{actorUuid}}"><i class="fas fa-dice-d20"></i></a>
+      </div>
+    {{/if}}
+  </div>
+  {{#if note}}<div class="roll-card-note">{{note}}</div>{{/if}}
+
+  {{#if numbers}}
+    <div class="roll-card-numbers">
+      {{#each numbers as |number|}}
+        <div class="{{number.class}}">{{localize number.label}}<b>{{number.value}}</b></div>
+      {{/each}}
+    </div>
+  {{/if}}
+  {{#each results as |result|}}<div class="roll-card-result {{result.class}}">{{result.text}}</div>{{/each}}
+  {{#each texts as |text|}}<div class="roll-card-text">{{text}}</div>{{/each}}
+
+  {{{extraButtons}}}
+  {{#if details}}
+    <details {{#if showDetails}}open{{/if}}>
+      <summary>{{localize "CYPHERSYSTEM.Details"}}</summary>
+      {{#each details as |detail|}}
+        <div class="roll-card-detail"><span>{{detail.label}}</span><span>{{detail.value}}</span></div>
+      {{/each}}
+    </details>
+  {{/if}}
+</div>

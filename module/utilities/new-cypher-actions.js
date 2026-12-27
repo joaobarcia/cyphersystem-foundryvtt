@@ -1,3 +1,4 @@
+import {diceDetails, messageCard} from "./chat-cards.js";
 import {rollEngineMain} from "./roll-engine/roll-engine-main.js";
 import {armorSteps, isShieldBroken, markedSkillLevel, RALLY_COSTS, recoveryFormula, TREATMENT_DIFFICULTIES, usableShield, woundsAfterRest} from "./rules-edition.js";
 import {applyPoolDamage, applyWound, determineWoundTarget, getWounds} from "./wound-utilities.js";
@@ -75,9 +76,13 @@ export async function shieldTakesWound(actor, shield, severity) {
   await shield.update({[`system.shield.${target}.value`]: shield.system.shield[target].value + 1});
   return ChatMessage.create({
     speaker: ChatMessage.getSpeaker({actor: actor}),
-    content: game.i18n.format((isShieldBroken(shield)) ? "CYPHERSYSTEM.ShieldBroke" : "CYPHERSYSTEM.ShieldTookWound", {
-      shield: foundry.utils.escapeHTML(shield.name),
-      wound: game.i18n.localize("CYPHERSYSTEM.Wound" + target.capitalize())
+    content: await messageCard({
+      icon: "fas fa-shield",
+      title: game.i18n.localize("CYPHERSYSTEM.BlockedAttack"),
+      texts: [game.i18n.format((isShieldBroken(shield)) ? "CYPHERSYSTEM.ShieldBroke" : "CYPHERSYSTEM.ShieldTookWound", {
+        shield: shield.name,
+        wound: game.i18n.localize("CYPHERSYSTEM.Wound" + target.capitalize())
+      })]
     })
   });
 }
@@ -133,7 +138,7 @@ export async function treatWound(actor, patient, severity, skipDialog = !game.se
     if (patient.isOwner) return removeTreatedWound(patient, severity);
     return ChatMessage.create({
       speaker: ChatMessage.getSpeaker({actor: actor}),
-      content: treatmentButton(treatment)
+      content: await messageCard({icon: "fas fa-kit-medical", title: game.i18n.localize("CYPHERSYSTEM.Treatment"), extraButtons: treatmentButton(treatment)})
     });
   }
 
@@ -167,9 +172,13 @@ export async function removeTreatedWound(patient, severity) {
   await patient.update({[`${(teen) ? "system.teen" : "system"}.combat.wounds.${severity}.value`]: value - 1});
   return ChatMessage.create({
     speaker: ChatMessage.getSpeaker({actor: patient}),
-    content: game.i18n.format("CYPHERSYSTEM.WoundTreated", {
-      name: foundry.utils.escapeHTML(patient.name),
-      wound: game.i18n.localize("CYPHERSYSTEM.Wound" + severity.capitalize())
+    content: await messageCard({
+      icon: "fas fa-kit-medical",
+      title: game.i18n.localize("CYPHERSYSTEM.Treatment"),
+      texts: [game.i18n.format("CYPHERSYSTEM.WoundTreated", {
+        name: patient.name,
+        wound: game.i18n.localize("CYPHERSYSTEM.Wound" + severity.capitalize())
+      })]
     })
   });
 }
@@ -196,10 +205,14 @@ export async function rally(actor, severity) {
   });
   return ChatMessage.create({
     speaker: ChatMessage.getSpeaker({actor: actor}),
-    content: game.i18n.format("CYPHERSYSTEM.RalliedFromWound", {
-      name: foundry.utils.escapeHTML(actor.name),
-      wound: game.i18n.localize("CYPHERSYSTEM.Wound" + severity.capitalize()),
-      cost: cost
+    content: await messageCard({
+      icon: "fas fa-hand-fist",
+      title: game.i18n.localize("CYPHERSYSTEM.RallyTitle"),
+      texts: [game.i18n.format("CYPHERSYSTEM.RalliedFromWound", {
+        name: actor.name,
+        wound: game.i18n.localize("CYPHERSYSTEM.Wound" + severity.capitalize()),
+        cost: cost
+      })]
     })
   });
 }
@@ -332,20 +345,29 @@ export async function takeRecovery(actor, choice, preferMinor) {
   // Roll
   const dice = recoveryFormula(actor, (lastAction) ? 2 : 0);
   const roll = await new Roll(dice).evaluate();
-  let flavor = game.i18n.format("CYPHERSYSTEM.UseARecoveryRoll", {
-    name: foundry.utils.escapeHTML(actor.name),
-    recoveryUsed: game.i18n.localize((lastAction) ? "CYPHERSYSTEM.RecoveryLastAction" : RECOVERY_LABELS[type])
-  });
-  if (removed.length > 0) {
-    flavor += "<br>" + game.i18n.format("CYPHERSYSTEM.WoundsRemoved", {wounds: removed.join(", ")});
-  }
-  if (type == "tenHours") flavor += "<br>" + game.i18n.localize("CYPHERSYSTEM.RecoveriesAvailableAgain");
-  if (majorWoundLeft) flavor += "<br>" + game.i18n.localize("CYPHERSYSTEM.MajorWoundRestHint");
-  flavor += `<div style="text-align: right"><a class="reroll-recovery" data-dice="${dice}" data-user="${game.user.id}" data-actor-uuid="${actor.uuid}"><i class="fa-item fas fa-dice-d20"></i></a></div>`;
+  const texts = [];
+  if (removed.length > 0) texts.push(game.i18n.format("CYPHERSYSTEM.WoundsRemoved", {wounds: removed.join(", ")}));
+  if (type == "tenHours") texts.push(game.i18n.localize("CYPHERSYSTEM.RecoveriesAvailableAgain"));
+  if (majorWoundLeft) texts.push(game.i18n.localize("CYPHERSYSTEM.MajorWoundRestHint"));
+  const recoveryUsed = game.i18n.localize((lastAction) ? "CYPHERSYSTEM.RecoveryLastAction" : RECOVERY_LABELS[type]);
 
   return roll.toMessage({
     speaker: ChatMessage.getSpeaker({actor: actor}),
-    flavor: flavor,
+    flavor: await recoveryCard(actor, roll, dice, recoveryUsed, texts),
     flags: {"itemID": "recovery-roll"}
+  });
+}
+
+export function recoveryCard(actor, roll, dice, recoveryUsed, texts = []) {
+  return messageCard({
+    icon: "fas fa-heart",
+    title: game.i18n.localize("CYPHERSYSTEM.Recovery"),
+    note: recoveryUsed.capitalize(),
+    numbers: [{label: "CYPHERSYSTEM.RecoversPoints", value: roll.total, class: "main"}],
+    texts: texts,
+    details: diceDetails(roll, dice),
+    reroll: "reroll-recovery",
+    dice: dice,
+    actorUuid: actor.uuid
   });
 }

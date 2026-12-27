@@ -99,6 +99,7 @@ globalThis.Roll = class {
   }
   async evaluate() {
     this.total = d20;
+    this.dice = [{results: [{result: d20}]}];
     return this;
   }
   toMessage(m) {
@@ -209,6 +210,10 @@ const E = await import(R + "/module/utilities/rules-edition.js"),
   W = await import(R + "/module/utilities/wound-utilities.js"),
   {rollEngineComputation: C} = await import(R + "/module/utilities/roll-engine/roll-engine-computation.js"),
   {RollEngineDialogSheet: D} = await import(R + "/module/forms/roll-engine-dialog-sheet.js");
+// Everything that a message shows, instead of its layout
+foundry.applications.handlebars = {
+  renderTemplate: async (path, {data, dataString, ...context}) => JSON.stringify(context) + (context.extraButtons ?? ""),
+};
 const base = o => ({
   actorUuid: "A",
   teen: false,

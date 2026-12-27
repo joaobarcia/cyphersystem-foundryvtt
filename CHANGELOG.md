@@ -14,6 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - New Cypher: compendiums with the types, foci, descriptors, species, abilities, skills, cyphers, and equipment from the Cypher Reference Document. They aren’t listed with the classic rules.
 
 ### Changed
+- Chat messages of rolls show what was rolled, the die, the difficulty beaten, and the damage. Everything else is under “Details”. With the new Cypher, the difficulty beaten includes everything that eases or hinders the task. Recoveries, treatment, rallying, broken shields, and plain dice rolls have the same style.
 - The All-in-One Roll window is smaller. It shows the options needed for most rolls, why a task is eased or hindered, and what the roll costs. The other options are under “More options”.
 - With the new Cypher, the All-in-One Roll window opens by default. Alt-click for a quick roll.
 - Several rolls for one action are now an option in the All-in-One Roll window (“More rolls in this action”) instead of an alt-click.
