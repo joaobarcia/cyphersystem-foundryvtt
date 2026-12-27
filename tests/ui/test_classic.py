@@ -56,6 +56,14 @@ def test(t):
         t.shot(sheet, "classic-sheet")
     t.check("original sheet", look)
 
+    def currency():
+        t.js("game.actors.getName('Tess').update({'system.settings.equipment.currency.active': true})")
+        t.open_tab(sheet, "items")
+        equal(sheet.locator(".resources input[name$=quantity1]").count(), 1)
+        equal(sheet.locator(".pc-currencies").count(), 0)
+        t.js("game.actors.getName('Tess').update({'system.settings.equipment.currency.active': false})")
+    t.check("original currencies", currency)
+
     def alt_key():
         t.open_tab(sheet, "items")
         alt_click(item("Rope").locator("[data-action=incField]"))

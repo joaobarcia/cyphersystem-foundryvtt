@@ -1,5 +1,7 @@
 """The compendiums with content of the new Cypher."""
 
+import re
+
 from harness import equal, run
 
 PACKS = {
@@ -98,12 +100,23 @@ def test(t):
     actor = t.open_sheet("Tess", "skills")
     t.js("game.actors.getName('Tess').sheet.setPosition({left: 680, top: 20})")
 
+    def shown(name):
+        """Dropping an item opens its tab."""
+        row = actor.locator(".tab.active li.item", has_text=re.compile(name, re.I)).first
+        row.wait_for()
+        page.wait_for_function("e => e.classList.contains('dropped')", arg=row.element_handle())
+        inside = row.evaluate("e => { const [row, tab] = [e, e.closest('.tab')].map(e => e.getBoundingClientRect()); return row.top >= tab.top && row.bottom <= tab.bottom; }")
+        equal(inside, True)
+        t.shot(actor, "content-dropped")
+        return actor.locator(".tab.active").get_attribute("data-tab")
+
     def drag(pack, name, links):
         sheet = open_entry(pack, name)
         t.shot(page, "content-" + name.lower().replace(" ", "-"))
         for link in links:
             sheet.locator("a.content-link", has_text=link).first.drag_to(actor.locator(".window-content"), target_position={"x": 300, "y": 40})
             page.wait_for_function("name => game.actors.getName('Tess').items.some(i => i.name.toLowerCase() == name.toLowerCase())", arg=link)
+            equal((link, shown(link)), (link, "combat" if link in ("greatsword", "chainmail") else "skills"))
 
     def barbarian():
         drag("types", "Barbarian", ["Frenzy", "Wounded Fury", "greatsword", "chainmail"])
@@ -131,6 +144,20 @@ def test(t):
         directory.locator(".directory-item.entry", has_text="Darksight").drag_to(actor.locator(".window-content"), target_position={"x": 300, "y": 40})
         page.wait_for_function("game.actors.getName('Tess').items.some(i => i.name == 'Darksight')")
         equal(item("Darksight")["basic"]["level"], "6")
+        equal(shown("Darksight"), "items")
+        # Equipment asks for the quantity first
+        t.open_tab(actor, "skills")
+        for _ in range(2):
+            t.js("""async () => {
+                const rope = (await game.packs.get('cyphersystem.new-cypher-equipment').getDocuments()).find(item => item.name == 'Rope');
+                const sheet = game.actors.getName('Tess').sheet;
+                sheet._onDropItem({preventDefault: () => {}, target: sheet.element}, {type: 'Item', uuid: rope.uuid});
+            }""")
+            t.dialog().locator("button[data-action=move]").click()
+            equal(shown("Rope"), "items")
+            t.wait(500)
+            t.open_tab(actor, "skills")
+        equal(item("Rope")["basic"]["quantity"], 2)
     t.check("drag a cypher", cypher)
 
     def pay():

@@ -22,9 +22,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
   - The name, sentence, Pools, and wounds of the character sheet are always in view. Abilities and skills share a tab, and the defense rolls are in one row above the attacks. Healing and advancements have their own tabs, the latter with Effort, Resources, and the recovery bonus. Items show their picture. The lists of attacks and armor have a column for the type, the list of attacks also one for notes (those of armor are in its description), and the list of abilities one for the cost, instead of text in parentheses. A click on a row of the wounds adds one. In all lists, a click on the name shows the description, and a click anywhere else on the row rolls or uses the item. Using a cypher archives it, and using equipment, ammo, or materials subtracts one. Rows also have buttons to delete an item or send it to the chat. Archived items are faded and crossed out. A click on armor equips or unequips it, and equipped armor is at the top with a small shield next to its name.
   - Cyphers don’t show their level, because it only depends on their type and rarely matters.
   - The notes and descriptions of characters have a title.
-  - Buttons on the sheets appear when the mouse is over them, except for the buttons to add items. There is a setting for it. Tooltips appear without delay everywhere in the system’s interface.
+  - Showing the description of an item no longer scrolls to the top.
+  - The settings of a character have a title, and descriptions of all options.
+  - Dropping an item on a character opens its tab, scrolls to it, and lets it glow for a moment.
+  - The portrait is bigger and fades into the character sheet.
+  - A click on a wound box also fills the boxes before it.
+  - Currencies are a small line above the equipment.
+  - Using an artifact rolls for its depletion. A depleted artifact is archived.
+  - Buttons on the sheets appear when the mouse is over them, except for the buttons to add items. Tooltips appear without delay everywhere in the system’s interface.
   - A click anywhere in the notes or a description edits the text, and it’s saved while typing. A click elsewhere on the sheet closes the editor.
-  - The Alt key no longer changes what buttons on the actor sheets do. Right-click an item to delete it, send it to chat, or make a cypher fantastic.
+  - The Alt key no longer changes what buttons on the actor sheets do. Right-click an item to edit, pin, archive, or delete it, and more. The settings of a character can show buttons instead, either always or when the mouse is over the item.
+  - All chat messages have the fonts and backgrounds of the interface style.
   - Chat messages of rolls show what was rolled, the die, the difficulty beaten including everything that eases or hinders the task, and the damage. Attacks also show the type and notes of the weapon. The description of the skill, ability, or attack and everything else are under “Description” and “Details”. The other chat messages have the same style.
   - The All-in-One Roll window is smaller and opens by default. It shows the options needed for most rolls, why a task is eased or hindered (such as armor or a light weapon), and what the roll costs. The window has the picture of the skill, ability, or attack. The other options are under “More options”, including several rolls for one action. Alt-click an item macro for a quick roll.
   - When rolling a skill or an attack, the All-in-One Roll window shows its Pool, and you can choose another. Light weapons use Speed by default, and other weapons Might.

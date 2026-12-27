@@ -27,7 +27,7 @@ failed=0
 if [ $# -eq 0 ]; then
   echo "== logic"
   run_logic || failed=1
-  set -- gm roll chat sheet classic defense_recovery player map character rounds content styles
+  set -- gm roll chat sheet items classic defense_recovery player map character rounds content styles edition import
 fi
 
 : "${FOUNDRY_APP:?Set FOUNDRY_APP to the folder that contains the foundryvtt program}"

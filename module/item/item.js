@@ -101,7 +101,7 @@ export class CypherItem extends Item {
             case "Speed": poolCost = " (" + poolCost + " " + ((parseInt(this.system.basic.cost) > 1) ? game.i18n.localize("CYPHERSYSTEM.SpeedPoints") : game.i18n.localize("CYPHERSYSTEM.SpeedPoint")) + ")"; break;
             case "Intellect": poolCost = " (" + poolCost + " " + ((parseInt(this.system.basic.cost) > 1) ? game.i18n.localize("CYPHERSYSTEM.IntellectPoints") : game.i18n.localize("CYPHERSYSTEM.IntellectPoint")) + ")"; break;
             case "Pool": poolCost = " (" + poolCost + " " + ((parseInt(this.system.basic.cost) > 1) ? game.i18n.localize("CYPHERSYSTEM.AnyPoolPoints") : game.i18n.localize("CYPHERSYSTEM.AnyPoolPoint")) + ")"; break;
-            case "XP": poolCost = " (" + poolCost + " " + game.i18n.localize("CYPHERSYSTEM.XPPoints") + ")"; break;
+            case "XP": poolCost = " (" + poolCost + " " + game.i18n.localize("CYPHERSYSTEM.XP") + ")"; break;
           }
         }
       }

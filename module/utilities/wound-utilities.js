@@ -24,15 +24,22 @@ export function getWounds(actor, teen) {
 export async function applyWound(actor, severity, teen = false) {
   const wounds = getWounds(actor, teen);
   const target = determineWoundTarget(wounds, severity);
-  const path = (teen) ? "system.teen.combat.wounds" : "system.combat.wounds";
-  const newValue = Math.min(wounds[target].value + 1, wounds[target].max);
-  await actor.update({[`${path}.${target}.value`]: newValue});
-  const dead = (target == "major" && newValue >= wounds.major.max);
-  if (dead && !teen) {
-    await actor.update({"system.combat.damageTrack.state": "Dead"});
-  }
-
+  const dead = await setWounds(actor, target, wounds[target].value + 1, teen);
   return {target, escalated: target != severity, dead};
+}
+
+// Set the number of wounds of one severity. Returns whether the character is dead.
+export async function setWounds(actor, severity, value, teen = false) {
+  const {max} = getWounds(actor, teen)[severity];
+  const path = (teen) ? "system.teen.combat.wounds" : "system.combat.wounds";
+  const updates = {[`${path}.${severity}.value`]: Math.min(value, max)};
+  const dead = (severity == "major" && value >= max);
+  if (severity == "major" && !teen) {
+    if (dead) updates["system.combat.damageTrack.state"] = "Dead";
+    else if (actor.system.combat.damageTrack.state == "Dead") updates["system.combat.damageTrack.state"] = "Hale";
+  }
+  await actor.update(updates);
+  return dead;
 }
 
 export async function clearWounds(actor, teen = false) {

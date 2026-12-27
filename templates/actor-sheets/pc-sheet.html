@@ -1,4 +1,4 @@
-<div class="{{sheetSettings.backgroundImageBaseSetting}} {{sheetSettings.backgroundImage}} flexcol {{#if sheetSettings.showOnHover}}buttons-on-hover{{/if}}" style="background-image: url({{sheetSettings.backgroundImagePath}});" autocomplete="off">
+<div class="{{sheetSettings.backgroundImageBaseSetting}} {{sheetSettings.backgroundImage}} flexcol {{#if sheetSettings.showOnHover}}buttons-on-hover{{/if}} {{#if sheetSettings.buttonsInMenu}}buttons-in-menu{{/if}}" style="background-image: url({{sheetSettings.backgroundImagePath}});" autocomplete="off">
 
   {{!-- Dice Tray --}}
   {{#unless (or sheetSettings.isLimited sheetSettings.isObserver)}}

@@ -68,12 +68,12 @@ def test(t):
         t.shot(window, "import-start")
         count = t.js("game.actors.size")
         choose({"name": "Mira", "type": "pc", "system": {}, "items": []})
-        assert "This is a Foundry export" in window.inner_text() and "MCG Character" in window.locator(".import-error").inner_text()
+        assert "This is the Foundry export" in window.inner_text() and "MCG Character" in window.locator(".import-error").inner_text()
         t.shot(window, "import-foundry")
         choose("%PDF-1.7")
-        assert "isn’t a character" in window.inner_text(), window.inner_text()
+        assert "isn’t an “MCG Character”" in window.inner_text(), window.inner_text()
         choose({"name": "something else"})
-        assert "isn’t a character" in window.inner_text()
+        assert "isn’t an “MCG Character”" in window.inner_text()
         equal(t.js("game.actors.size"), count)
         t.errors.clear()  # they are also in the console
     t.check("other files", wrong_files)
@@ -121,8 +121,10 @@ def test(t):
     t.check("items", items)
 
     def checks():
-        equal(window.locator("dt").all_inner_texts(), ["Dragonhide coat", "Rusted knife", "Handaxes", "Sheath for a knife", "Bone spear", "Axe Fan", "Speed Defense: trained"])
-        window.locator("dt a").first.click()
+        equal(window.locator("dt, dd a").all_inner_texts(),
+              ["Armor?", "Dragonhide coat", "Now weapons", "Rusted knife", "Handaxes", "Weapons?", "Sheath for a knife", "Bone spear",
+               "Only some weapons", "Axe Fan", "Missing skills", "Speed Defense: trained"])
+        window.locator("dd a").first.click()
         gm.locator(".application.item-sheet").wait_for()
     t.check("what to check", checks)
 

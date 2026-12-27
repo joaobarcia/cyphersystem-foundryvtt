@@ -13,7 +13,7 @@ import { isExclusiveTagActive } from "../utilities/actor-utilities.js";
 import { rollEngineMain } from "../utilities/roll-engine/roll-engine-main.js";
 import { disableMultiRoll } from "../forms/roll-engine-dialog-sheet.js";
 import { RALLY_COSTS, recoveryFormula, usualSteps } from "../utilities/rules-edition.js";
-import { applyWound, clearWounds, getWounds } from "../utilities/wound-utilities.js";
+import { clearWounds, getWounds, setWounds } from "../utilities/wound-utilities.js";
 import { defenseRoll, initiativeRoll, poolDamageDialog, rally, takeWound, treatmentDialog } from "../utilities/new-cypher-actions.js";
 
 // For example "+2" or "−1"
@@ -34,6 +34,24 @@ function rollHint(pool, steps) {
   if (steps) key += (steps > 0) ? "Eased" : "Hindered";
   if (Math.abs(steps) > 1) key += "Steps";
   return game.i18n.format(key, {pool: game.i18n.localize(`CYPHERSYSTEM.${pool}`), amount: Math.abs(steps)});
+}
+
+// The currencies of a character, with the most valuable one first
+function getCurrencies(settings) {
+  if (!settings.active) return [];
+  const count = Number(settings.numberCategories);
+  const names = [(count == 1) ? "Shins" : "Copper", "Silver", "Gold", "Platinum", "Mithral", "Adamantine"];
+  return names.slice(0, count).map((name, index) => ({
+    number: index + 1,
+    label: settings["labelCategory" + (index + 1)] || game.i18n.localize("CYPHERSYSTEM." + name),
+    quantity: settings["quantity" + (index + 1)]
+  })).reverse();
+}
+
+// The number of filled boxes after a click on one of them
+function clickedBoxes(target) {
+  const box = Number(target.dataset.box);
+  return target.classList.contains("filled") ? box - 1 : box;
 }
 
 export class CypherActorSheetPC extends CypherActorSheet {
@@ -76,7 +94,7 @@ export class CypherActorSheetPC extends CypherActorSheet {
   }
 
   static PARTS = {
-    pc: { template: "systems/cyphersystem/templates/actor-sheets/pc-sheet.html", scrollable: [".scrollable"] }
+    pc: { template: "systems/cyphersystem/templates/actor-sheets/pc-sheet.html", scrollable: [".scrollable.active"] }
   }
 
   static TABS = {
@@ -147,6 +165,16 @@ export class CypherActorSheetPC extends CypherActorSheet {
     const actorData = context.actor;
 
     // Sheet settings
+    if (context.sheetSettings.isNewUI) {
+      const itemButtons = this.actor.system.settings.general.itemButtons;
+      context.sheetSettings.showOnHover = (itemButtons == "always") ? "" : "show-on-hover";
+      context.sheetSettings.buttonsInMenu = itemButtons == "menu";
+      context.itemButtonsChoices = {
+        always: "CYPHERSYSTEM.ItemButtonsAlways",
+        hover: "CYPHERSYSTEM.ItemButtonsHover",
+        menu: "CYPHERSYSTEM.ItemButtonsMenu"
+      };
+    }
     context.sheetSettings.rollButtons = game.settings.get("cyphersystem", "rollButtons");
     context.sheetSettings.useAllInOne = game.settings.get("cyphersystem", "itemMacrosUseAllInOne");
     context.sheetSettings.multiRollActive = this.actor.getFlag("cyphersystem", "multiRoll.active");
@@ -283,6 +311,7 @@ export class CypherActorSheetPC extends CypherActorSheet {
     ];
     for (const defense of context.defenses) Object.assign(defense, rollSteps(this.actor, defense.use, defense.pool, teen));
     context.treatment = rollSteps(this.actor, "treatment", "Intellect", teen);
+    context.currencies = getCurrencies(this.actor.system.settings.equipment.currency);
     context.rallies = this.#rallies(context.wounds, teen);
     context.recoveryFormula = recoveryFormula(this.actor);
     context.recoveries = this.#recoveries();
@@ -470,10 +499,8 @@ export class CypherActorSheetPC extends CypherActorSheet {
   // Mark or remove a wound of a shield
   static async #onToggleShieldBox(event, target) {
     if (!this.isEditable) return;
-    const {itemId, severity, box} = target.dataset;
-    const item = this.actor.items.get(itemId);
-    const value = (target.classList.contains("filled")) ? Number(box) - 1 : item.system.shield[severity].value + 1;
-    item.update({[`system.shield.${severity}.value`]: value});
+    const {itemId, severity} = target.dataset;
+    this.actor.items.get(itemId).update({[`system.shield.${severity}.value`]: clickedBoxes(target)});
   }
 
   // Clear all wounds
@@ -484,29 +511,13 @@ export class CypherActorSheetPC extends CypherActorSheet {
     await clearWounds(this.actor, teen);
   }
 
-  // Toggle wound boxes
+  // Fill a wound box and those before it, or clear it and those after it
   static async #toggleWoundBox(event, target) {
     event.preventDefault()
-    const element = target;
-    if (!this.isEditable || element.classList.contains("disabled")) return;
-    if (element.disabled) return;
-    const teen = (this.actor.system.basic.unmaskedForm == "Teen" ? true : false);
-    const severity = element.dataset.severity
-    const box = Number.parseInt(element.dataset.box, 10);
-    const path = (teen) ? "system.teen.combat.wounds" : "system.combat.wounds";
-    const wounds = (teen) ? this.actor.system.teen.combat.wounds : this.actor.system.combat.wounds;
-
-    if (element.classList.contains("filled")) {
-      await this.actor.update({[`${path}.${severity}.value`]: box - 1})
-      if (severity == "major" && !teen && box - 1 < wounds.major.max) {
-        await this.actor.update({"system.combat.damageTrack.state": "Hale"});
-      }
-    } else {
-      const result = await applyWound(this.actor, severity, teen);
-      if (result.dead) {
-        ui.notifications.warn(game.i18n.format("CYPHERSYSTEM.WoundDead", {name: this.actor.name}));
-      }
-    }
+    if (!this.isEditable || target.disabled || target.classList.contains("disabled")) return;
+    const teen = (this.actor.system.basic.unmaskedForm == "Teen");
+    const dead = await setWounds(this.actor, target.dataset.severity, clickedBoxes(target), teen);
+    if (dead) ui.notifications.warn(game.i18n.format("CYPHERSYSTEM.WoundDead", {name: this.actor.name}));
   }
 
   // Block or dodge

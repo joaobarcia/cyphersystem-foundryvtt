@@ -45,20 +45,20 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
   }
 
   static PARTS = {
-    ability: { template: "systems/cyphersystem/templates/item-sheets/ability-sheet.html", scrollable: [".scrollable"] },
-    ammo: { template: "systems/cyphersystem/templates/item-sheets/ammo-sheet.html", scrollable: [".scrollable"] },
-    armor: { template: "systems/cyphersystem/templates/item-sheets/armor-sheet.html", scrollable: [".scrollable"] },
-    artifact: { template: "systems/cyphersystem/templates/item-sheets/artifact-sheet.html", scrollable: [".scrollable"] },
-    attack: { template: "systems/cyphersystem/templates/item-sheets/attack-sheet.html", scrollable: [".scrollable"] },
-    cypher: { template: "systems/cyphersystem/templates/item-sheets/cypher-sheet.html", scrollable: [".scrollable"] },
-    equipment: { template: "systems/cyphersystem/templates/item-sheets/equipment-sheet.html", scrollable: [".scrollable"] },
-    "lasting-damage": { template: "systems/cyphersystem/templates/item-sheets/lasting-damage-sheet.html", scrollable: [".scrollable"] },
-    material: { template: "systems/cyphersystem/templates/item-sheets/material-sheet.html", scrollable: [".scrollable"] },
-    oddity: { template: "systems/cyphersystem/templates/item-sheets/oddity-sheet.html", scrollable: [".scrollable"] },
-    "power-shift": { template: "systems/cyphersystem/templates/item-sheets/power-shift-sheet.html", scrollable: [".scrollable"] },
-    recursion: { template: "systems/cyphersystem/templates/item-sheets/recursion-sheet.html", scrollable: [".scrollable"] },
-    skill: { template: "systems/cyphersystem/templates/item-sheets/skill-sheet.html", scrollable: [".scrollable"] },
-    tag: { template: "systems/cyphersystem/templates/item-sheets/tag-sheet.html", scrollable: [".scrollable"] },
+    ability: { template: "systems/cyphersystem/templates/item-sheets/ability-sheet.html", scrollable: [".scrollable.active"] },
+    ammo: { template: "systems/cyphersystem/templates/item-sheets/ammo-sheet.html", scrollable: [".scrollable.active"] },
+    armor: { template: "systems/cyphersystem/templates/item-sheets/armor-sheet.html", scrollable: [".scrollable.active"] },
+    artifact: { template: "systems/cyphersystem/templates/item-sheets/artifact-sheet.html", scrollable: [".scrollable.active"] },
+    attack: { template: "systems/cyphersystem/templates/item-sheets/attack-sheet.html", scrollable: [".scrollable.active"] },
+    cypher: { template: "systems/cyphersystem/templates/item-sheets/cypher-sheet.html", scrollable: [".scrollable.active"] },
+    equipment: { template: "systems/cyphersystem/templates/item-sheets/equipment-sheet.html", scrollable: [".scrollable.active"] },
+    "lasting-damage": { template: "systems/cyphersystem/templates/item-sheets/lasting-damage-sheet.html", scrollable: [".scrollable.active"] },
+    material: { template: "systems/cyphersystem/templates/item-sheets/material-sheet.html", scrollable: [".scrollable.active"] },
+    oddity: { template: "systems/cyphersystem/templates/item-sheets/oddity-sheet.html", scrollable: [".scrollable.active"] },
+    "power-shift": { template: "systems/cyphersystem/templates/item-sheets/power-shift-sheet.html", scrollable: [".scrollable.active"] },
+    recursion: { template: "systems/cyphersystem/templates/item-sheets/recursion-sheet.html", scrollable: [".scrollable.active"] },
+    skill: { template: "systems/cyphersystem/templates/item-sheets/skill-sheet.html", scrollable: [".scrollable.active"] },
+    tag: { template: "systems/cyphersystem/templates/item-sheets/tag-sheet.html", scrollable: [".scrollable.active"] },
   }
 
   static TABS = {

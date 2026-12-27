@@ -1,34 +1,14 @@
 """Layout of the character sheet: header, tabs, and buttons that appear with the mouse."""
 
+from example import create_tess
 from harness import equal, run
 
 
 def test(t):
-    page = t.login("Gamemaster")
-    t.set_edition(True)
-    t.reload()
-    t.js("""async () => {
-        const tess = await Actor.create({name: 'Tess', type: 'pc', img: 'icons/svg/mystery-man.svg', system: {
-            settings: {combat: {freelyUse: {mediumWeapon: true, heavyWeapon: true, mediumArmor: true}}},
-            basic: {descriptor: 'Brash', type: 'Barbarian', focus: 'Blazes With Fire', tier: 2, effort: 2, xp: 3},
-            equipment: {resourcePoints: 4},
-            pools: {might: {value: 11, max: 14, edge: 1}, speed: {value: 9, max: 10, edge: 0}, intellect: {value: 6, max: 8, edge: 0}},
-            combat: {wounds: {minor: {value: 2}, moderate: {value: 1}}}
-        }});
-        const items = {
-            abilities: ['Frenzy', 'Shroud of Flame', 'Gentle Warmth'],
-            skills: ['Initiative', 'Athletics', 'Stealth', 'Perception', 'Healing'],
-            cyphers: ['Adhesion Bomb', 'Instant Healing'],
-            equipment: ['Battleaxe', 'Dagger', 'Bow', 'Chainmail', 'Shield', 'Rope', 'Backpack']
-        };
-        for (const [name, wanted] of Object.entries(items)) {
-            const documents = await game.packs.get('cyphersystem.new-cypher-' + name).getDocuments();
-            await tess.createEmbeddedDocuments('Item', documents.filter(d => wanted.includes(d.name)).map(d => d.toObject()));
-        }
-        const update = (name, data) => tess.items.getName(name)?.update(data);
-        await update('Initiative', {'system.basic.rating': 'Trained'});
-        await update('Athletics', {'system.basic.rating': 'Specialized'});
-    }""")
+    page = create_tess(t)
+    equal(t.js("game.actors.getName('Tess').system.settings.general.itemButtons"), "menu")
+    set_buttons = lambda choice: t.js("choice => game.actors.getName('Tess').update({'system.settings.general.itemButtons': choice})", choice)
+    set_buttons("hover")
     system = lambda path: t.js("path => foundry.utils.getProperty(game.actors.getName('Tess').system, path)", path)
     sheet = t.open_sheet("Tess")
 
@@ -142,39 +122,6 @@ def test(t):
         move_mouse_away()
         equal(shown(), False)
     t.check("tooltips appear without delay", tooltips)
-
-    def menu():
-        has = lambda name: t.js("name => !!game.actors.getName('Tess').items.getName(name)", name)
-        def choose(name, entry):
-            sheet.locator("li.item", has_text=name).first.click(button="right")
-            page.locator("#context-menu .context-item", has_text=entry).click()
-        t.open_tab(sheet, "items")
-        choose("Rope", "Delete")
-        t.dialog().locator("button[data-action=no]").click()
-        t.wait()
-        equal(has("Rope"), True)
-        choose("Rope", "Delete")
-        t.dialog().locator("button[data-action=yes]").click()
-        t.wait()
-        equal(has("Rope"), False)
-        choose("Adhesion Bomb", "Fantastic")
-        t.wait()
-        equal(t.js("game.actors.getName('Tess').items.getName('Adhesion Bomb').system.basic.type[1]"), 1)
-        t.new_message(lambda: choose("Backpack", "Send to Chat"))
-
-        # The buttons of the row do the same
-        row = sheet.locator("li.item", has_text="Backpack").first
-        quantity = lambda: t.js("game.actors.getName('Tess').items.getName('Backpack').system.basic.quantity")
-        before = quantity()
-        row.hover()
-        t.new_message(row.locator("[data-action=itemToChat]").click)
-        row.locator("[data-action=itemRemove]").click()
-        t.dialog().locator("button[data-action=no]").click()
-        t.wait()
-        equal((has("Backpack"), quantity()), (True, before))
-        row_height = lambda name: round(sheet.locator("li.item", has_text=name).first.bounding_box()["height"])
-        assert abs(row_height("Adhesion Bomb") - row_height("Backpack")) < 3, "buttons in two lines"
-    t.check("menu of an item", menu)
 
     def edit():
         sheet.locator("[name='system.pools.might.value']").fill("8")
@@ -345,6 +292,11 @@ def test(t):
         wounds.locator(".wound-box[data-severity=minor]:not(.filled)").first.click()
         t.wait()
         equal(state(), [before + 1, True])
+        wounds.locator(".wound-box[data-severity=minor]").nth(2).click()
+        t.wait()
+        equal(state(), [3, True])
+        t.js("before => game.actors.getName('Tess').items.getName('Shield').update({'system.shield.minor.value': before + 1})", before)
+        t.wait()
         wounds.locator(".shield-severity").first.click()
         t.wait()
         equal(state(), [before + 1, True])
@@ -373,7 +325,7 @@ def test(t):
         equal(hints, ["Roll Might eased by 2 steps", "Roll Speed hindered by 2 steps", "Roll Speed eased by 1 step"])
         t.js("game.actors.getName('Tess').update({'system.combat.wounds.major.value': 1})")
         t.wait()
-        equal(sheet.locator(".pc-wounds-effect").inner_text(), "All actions hindered (−1)")
+        equal(sheet.locator(".pc-wounds-effect").inner_text(), "Hindered by 1")
         assert "+1" in sheet.locator("[data-defense=block]").inner_text(), "wounds not included"
     t.check("defenses include skills, armor, and wounds", defenses)
 
@@ -479,6 +431,20 @@ def test(t):
         row.locator(".wound-box").first.click()
         t.wait()
         equal(wounds(), 0)
+        # A box also fills those before it, or clears those after it
+        for box, amount in ((2, 3), (1, 1)):
+            row.locator(".wound-box").nth(box).click()
+            t.wait()
+            equal(wounds(), amount)
+        row.locator(".wound-box").first.click()
+        major = sheet.locator(".pc-wound .wound-box[data-severity=major]")
+        state = lambda: t.js("(({wounds, damageTrack}) => [wounds.major.value, damageTrack.state])(game.actors.getName('Tess').system.combat)")
+        major.nth(2).click()
+        t.wait()
+        equal(state(), [3, "Dead"])
+        major.first.click()
+        t.wait()
+        equal(state(), [0, "Hale"])
     t.check("a click on the row adds a wound, a click on a box doesn't add another", wound_row)
 
     def many_wounds():

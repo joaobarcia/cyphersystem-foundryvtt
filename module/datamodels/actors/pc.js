@@ -131,6 +131,7 @@ export class PCData extends BaseActorData {
           hideArchive: new fields.BooleanField({ initial: false }),
           hideEmptyCategories: new fields.BooleanField({ initial: false }),
           hideFavoriteButton: new fields.BooleanField({ initial: false }),
+          itemButtons: new fields.StringField({ initial: "menu" }),
           customSheetDesign: new fields.BooleanField({ initial: false }),
           background: new fields.SchemaField({
             image: new fields.StringField({ initial: "foundry" }),

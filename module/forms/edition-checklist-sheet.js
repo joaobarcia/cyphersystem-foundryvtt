@@ -9,7 +9,7 @@ const {ApplicationV2, HandlebarsApplicationMixin} = foundry.applications.api;
 const HOOKS = ["createActor", "updateActor", "deleteActor", "createItem", "updateItem", "deleteItem"];
 
 // Explanations, in the same order as the findings of a character
-export const FINDINGS = ["FreelyUse", "Weapons", "Wounds", "Recovery", "Shields", "Skills", "Creatures", "Texts"].map(key => ({
+const FINDINGS = ["FreelyUse", "Weapons", "Wounds", "Recovery", "Shields", "Skills", "Creatures", "Texts"].map(key => ({
   label: `CYPHERSYSTEM.Checklist.${key}`,
   text: `CYPHERSYSTEM.Checklist.${key}Hint`
 }));

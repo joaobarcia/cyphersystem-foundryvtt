@@ -11,7 +11,7 @@ export class CypherActorSheetMarker extends CypherActorSheet {
   }
 
   static PARTS = {
-    marker: { template: "systems/cyphersystem/templates/actor-sheets/marker-sheet.html", scrollable: [".scrollable"] },
+    marker: { template: "systems/cyphersystem/templates/actor-sheets/marker-sheet.html", scrollable: [".scrollable.active"] },
   }
 
   static TABS = {

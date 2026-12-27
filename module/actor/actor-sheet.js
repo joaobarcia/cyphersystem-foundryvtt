@@ -19,7 +19,8 @@ import {
   byCypherType,
   byPriceCategory
 } from "../utilities/sorting.js";
-import { useHint, useItem } from "../utilities/item-use.js";
+import { addSettingHints } from "../utilities/setting-hints.js";
+import { rollHint, useHint, useItem } from "../utilities/item-use.js";
 import { useRecoveries } from "../utilities/actor-utilities.js";
 import { taggingEngineMain } from "../utilities/tagging-engine/tagging-engine-main.js";
 import {
@@ -811,27 +812,36 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     return this.#sendItemToChat(target.closest('.item').dataset.itemId);
   }
 
-  // Menu that opens with a right-click on an item
+  // Menu that opens with a right-click on an item. It has the same entries as the buttons in the row of the item.
   #itemMenu() {
     const getItem = (element) => this.actor.items.get(element.dataset.itemId);
+    const getButton = (element, action) => element.querySelector(`.item-controls [data-action=${action}]:not(.disabled)`);
+    const entry = (action, label, icon, visible = () => true) => ({
+      label: "CYPHERSYSTEM." + label,
+      icon: "fa-solid " + icon,
+      visible: (element) => !!getButton(element, action) && visible(getItem(element)),
+      onClick: (event, element) => getButton(element, action).click()
+    });
     return [
-      {
-        label: "CYPHERSYSTEM.SendToChat",
-        icon: "fa-solid fa-comment",
-        onClick: (event, element) => this.#sendItemToChat(element.dataset.itemId)
-      },
+      entry("itemEdit", "MenuEdit", "fa-pen-to-square"),
+      entry("identifyItem", "MarkIdentified", "fa-eye"),
+      entry("toggleCypherType", "MenuCypherType", "fa-circle-half-stroke"),
       {
         label: "CYPHERSYSTEM.ToggleFantasticCypher",
         icon: "fa-solid fa-fire-flame-curved",
         visible: (element) => this.isEditable && getItem(element)?.type == "cypher",
         onClick: (event, element) => this.#toggleFantastic(getItem(element))
       },
-      {
-        label: "CYPHERSYSTEM.Delete",
-        icon: "fa-solid fa-trash",
-        visible: () => this.isEditable,
-        onClick: (event, element) => this.#deleteItem(getItem(element))
-      }
+      entry("castSpell", "CastSpell", "fa-sparkles"),
+      entry("powerShiftTemporary", "ToggleTemporaryPowerShift", "fa-hourglass"),
+      entry("toggleTag", "MenuActivate", "fa-toggle-on", item => !item.system.active),
+      entry("toggleTag", "MenuDeactivate", "fa-toggle-off", item => item.system.active),
+      entry("itemFavorite", "MenuPin", "fa-star", item => !item.system.favorite),
+      entry("itemFavorite", "MenuUnpin", "fa-star", item => item.system.favorite),
+      entry("itemToChat", "SendToChat", "fa-comment"),
+      entry("itemDelete", "MenuArchive", "fa-archive", item => !item.system.archived),
+      entry("itemDelete", "MenuUnarchive", "fa-arrow-rotate-left", item => item.system.archived),
+      entry("itemRemove", "Delete", "fa-trash")
     ];
   }
 
@@ -980,12 +990,16 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
   async _onFirstRender(context, options) {
     await super._onFirstRender(context, options);
     if (!isNewUI()) return this.#addAltListener();
-    this._createContextMenu(this.#itemMenu, ".item[data-item-id]", { fixed: true });
+    // Characters choose between the menu and buttons
+    const list = (this.actor.type == "pc") ? ".buttons-in-menu " : "";
+    this._createContextMenu(this.#itemMenu, list + ".item[data-item-id]", { fixed: true });
   }
 
   async _onRender(context, options) {
     await super._onRender(context, options);
-    if (isNewUI()) this.#addRowActions();
+    if (!isNewUI()) return;
+    this.#addRowActions();
+    if (this.actor.type == "pc") addSettingHints(this.element.querySelector(".tab.settings"));
   }
 
   // Classic UI: show what the buttons do while the Alt key is pressed
@@ -1088,9 +1102,17 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
   // What a click on a row does, shown when the mouse is over it. The name shows the description, which the arrow makes clear.
   #addRowActions() {
     for (const name of this.element.querySelectorAll(".item-name [data-action=clickItemDescription]")) name.removeAttribute("title");
+    // Without buttons, the star of a favorite is in front of its name
+    for (const button of this.element.querySelectorAll(".buttons-in-menu .item-favorite.starred")) {
+      const arrow = button.closest("li.item").querySelector(".item-name .item-angle");
+      if (!arrow || arrow.nextElementSibling) continue;
+      const star = document.createElement("i");
+      star.className = "fa-solid fa-star item-star";
+      arrow.after(star);
+    }
     for (const row of this.element.querySelectorAll("li.item:is([data-action*='Roll'], [data-action=itemUse]):not(:has(> .row-action))")) {
-      const uses = (row.dataset.action == "itemUse");
-      const hint = uses ? useHint(this.actor.items.get(row.dataset.itemId)) : { icon: "row-die", label: "CYPHERSYSTEM.Roll" };
+      const item = this.actor.items.get(row.dataset.itemId);
+      const hint = (row.dataset.action == "itemUse") ? useHint(item) : rollHint(item);
       const action = document.createElement("span");
       const icon = document.createElement("i");
       const text = document.createElement("span");
@@ -1143,6 +1165,18 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     document.update({ [`${field}`]: !foundry.utils.getProperty(document, field) });
   }
 
+  // New UI: open the tab of an item that was dropped on the sheet
+  async #showItem(itemId) {
+    if (!isNewUI()) return;
+    await this.render();
+    const row = this.element?.querySelector(`.tab li.item[data-item-id="${itemId}"]`);
+    if (!row) return;
+    const tab = row.closest(".tab");
+    this.changeTab(tab.dataset.tab, tab.dataset.group);
+    row.scrollIntoView({ block: "center" });
+    row.classList.add("dropped");
+  }
+
   /**
   * Handle dropping of an item reference or item data onto an Actor Sheet
   * @param {DragEvent} event     The concluding DragEvent which contains drop data
@@ -1162,6 +1196,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     let originItemData = foundry.utils.deepClone(originItem.toObject());
     const originActor = originItem.actor;
     const targetActor = this.actor;
+    const sheet = this;
     let targetItem = null;
 
     // Sort item into category
@@ -1203,10 +1238,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
       }
 
       // Create Item
-      targetActor.createEmbeddedDocuments("Item", [originItemData]);
-
-      // Enable the appropriate list
-      enableItemLists();
+      await addItem();
     }
 
     // Handle unique items
@@ -1255,8 +1287,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
         }
 
         // Create item
-        targetActor.createEmbeddedDocuments("Item", [originItemData]);
-        enableItemLists();
+        await addItem();
       }
     }
 
@@ -1327,7 +1358,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
         }
       }
 
-      function moveItems(quantity) {
+      async function moveItems(quantity) {
         quantity = parseInt(quantity);
         if (quantity == null) { quantity = 0; };
         if (originActor && (quantity > originItem.system.basic.quantity || quantity <= 0)) {
@@ -1341,62 +1372,66 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
         }
         if (!targetItem) {
           originItemData.system.basic.quantity = quantity;
-          targetActor.createEmbeddedDocuments("Item", [originItemData]);
-          enableItemLists();
+          await addItem();
         } else {
           let newQuantity = parseInt(targetItem.system.basic.quantity) + quantity;
-          targetItem.update({ "system.basic.quantity": newQuantity });
-          enableItemLists();
+          await targetItem.update({ "system.basic.quantity": newQuantity });
+          await enableItemLists();
+          sheet.#showItem(targetItem.id);
         }
       }
     }
 
+    async function addItem() {
+      const [item] = await targetActor.createEmbeddedDocuments("Item", [originItemData]);
+      await enableItemLists();
+      if (item) sheet.#showItem(item.id);
+    }
+
     async function enableItemLists() {
       if (originItem.type == "artifact") {
-        targetActor.update({ "system.settings.equipment.artifacts.active": true });
+        await targetActor.update({ "system.settings.equipment.artifacts.active": true });
       }
       else if (originItem.type == "cypher") {
-        targetActor.update({ "system.settings.equipment.cyphers.active": true });
+        await targetActor.update({ "system.settings.equipment.cyphers.active": true });
       }
       else if (originItem.type == "oddity") {
-        targetActor.update({ "system.settings.equipment.oddities.active": true });
+        await targetActor.update({ "system.settings.equipment.oddities.active": true });
       }
       else if (originItem.type == "material") {
-        targetActor.update({ "system.settings.equipment.materials.active": true });
+        await targetActor.update({ "system.settings.equipment.materials.active": true });
       }
       else if (originItem.type == "ammo" && targetActor.type == "pc") {
-        targetActor.update({ "system.settings.combat.ammo.active": true });
+        await targetActor.update({ "system.settings.combat.ammo.active": true });
       }
       else if (originItem.type == "ammo" && targetActor.type != "pc") {
-        targetActor.update({ "system.settings.equipment.ammo.active": true });
+        await targetActor.update({ "system.settings.equipment.ammo.active": true });
       }
       else if (originItem.type == "power-shift" && targetActor.type == "pc") {
-        targetActor.update({ "system.settings.skills.powerShifts.active": true });
+        await targetActor.update({ "system.settings.skills.powerShifts.active": true });
       }
       else if (originItem.type == "lasting-damage" && targetActor.type == "pc") {
-        targetActor.update({ "system.settings.combat.lastingDamage.active": true });
+        await targetActor.update({ "system.settings.combat.lastingDamage.active": true });
       }
       else if (originItem.type == "attack" && targetActor.type != "pc") {
-        targetActor.update({ "system.settings.equipment.attacks.active": true });
+        await targetActor.update({ "system.settings.equipment.attacks.active": true });
       }
       else if (originItem.type == "armor" && targetActor.type != "pc") {
-        targetActor.update({ "system.settings.equipment.armor.active": true });
+        await targetActor.update({ "system.settings.equipment.armor.active": true });
       }
       else if (originItem.type == "tag" && targetActor.type == "pc") {
-        targetActor.update({ "system.settings.general.tags.active": true });
+        await targetActor.update({ "system.settings.general.tags.active": true });
       }
     }
 
     async function archiveItem() {
       originItem.update({ "system.archived": true });
-      targetActor.createEmbeddedDocuments("Item", [originItemData]);
-      enableItemLists();
+      await addItem();
     }
 
-    function deleteItem() {
+    async function deleteItem() {
       originItem.delete();
-      targetActor.createEmbeddedDocuments("Item", [originItemData]);
-      enableItemLists();
+      await addItem();
     }
 
     async function sortItemsIntoCategories(event, item) {

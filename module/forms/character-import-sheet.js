@@ -12,7 +12,7 @@ export class CharacterImportSheet extends HandlebarsApplicationMixin(Application
   static DEFAULT_OPTIONS = {
     id: "cypher-character-import",
     classes: ["cyphersystem", "edition-window", "themed", "theme-light"],
-    position: {width: 560},
+    position: {width: 480},
     window: {title: "CYPHERSYSTEM.Import.Title", resizable: true},
     actions: {
       chooseFile: this.#onChooseFile,
@@ -34,10 +34,11 @@ export class CharacterImportSheet extends HandlebarsApplicationMixin(Application
 
     const {actor, checks} = this.#result;
     context.actor = actor;
-    context.checks = checks.map(({name, note}) => ({
-      name: name,
+    // All items with the same note together
+    const groups = Map.groupBy(checks, check => check.note);
+    context.checks = [...groups].map(([note, entries]) => ({
       note: note,
-      uuid: actor.items.find(item => item.name == name)?.uuid ?? actor.uuid
+      entries: entries.map(({name}) => ({name: name, uuid: actor.items.find(item => item.name == name)?.uuid ?? actor.uuid}))
     }));
     return context;
   }

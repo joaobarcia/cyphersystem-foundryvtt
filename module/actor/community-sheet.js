@@ -11,7 +11,7 @@ export class CypherActorSheetCommunity extends CypherActorSheet {
   }
 
   static PARTS = {
-    community: { template: "systems/cyphersystem/templates/actor-sheets/community-sheet.html", scrollable: [".scrollable"] }
+    community: { template: "systems/cyphersystem/templates/actor-sheets/community-sheet.html", scrollable: [".scrollable.active"] }
   }
 
   static TABS = {

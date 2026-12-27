@@ -7,15 +7,18 @@
         <h3>{{localize "CYPHERSYSTEM.Import.PleaseCheck"}}</h3>
         <dl class="edition-list import-checks">
           {{#each checks as |check|}}
-            <dt><a data-action="openEntry" data-uuid="{{check.uuid}}">{{check.name}}</a></dt>
-            <dd>{{localize check.note}}</dd>
+            <dt>{{localize check.note}}</dt>
+            <dd>
+              {{#each check.entries as |entry|}}
+                <a data-action="openEntry" data-uuid="{{entry.uuid}}">{{entry.name}}</a>
+              {{/each}}
+            </dd>
           {{/each}}
         </dl>
       {{/if}}
     {{else}}
       <h2>{{localize "CYPHERSYSTEM.Import.Title"}}</h2>
       <p>{{localize "CYPHERSYSTEM.Import.Intro"}}</p>
-      <p>{{localize "CYPHERSYSTEM.Import.Kept"}}</p>
       {{#if error}}<p class="import-error" role="alert">{{localize error}}</p>{{/if}}
       <input type="file" accept=".json" hidden>
     {{/if}}

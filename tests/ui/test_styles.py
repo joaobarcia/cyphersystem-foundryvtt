@@ -52,6 +52,16 @@ def test(t):
         # The last name doesn't touch the first icon
         last, icon = [sheet.locator(f"nav.sheet-tabs .item{which}").bounding_box() for which in (":not(.narrow) >> nth=-1", ".narrow >> nth=0")]
         assert last["x"] + last["width"] + 8 <= icon["x"], f"tabs too close: {last}, {icon}"
+        icon = sheet.locator("li.item[data-action=itemUse]", has_text="Backpack").locator(".row-action i").get_attribute("class")
+        equal(icon, "fas fa-cube" if name == "scienceFiction" else "fas fa-sack")
+        # All chat messages have the font of the style. Whispers keep their own color.
+        t.js("ChatMessage.create({content: '<p>Hello there!</p>'}).then(() => ChatMessage.create({content: '<p>Psst!</p>', whisper: [game.user.id]}))")
+        t.wait(600)
+        hello, whisper = [page.locator("#chat .chat-message", has_text=text).last for text in ("Hello there!", "Psst!")]
+        look = lambda message: message.evaluate("""e => [getComputedStyle(e.querySelector('p')).fontFamily.split(',')[0].replace(/"/g, ''), /background-(paper|metal)/.test(getComputedStyle(e).backgroundImage)]""")
+        equal((look(hello), look(whisper)), ([font, name != "standard"], [font, False]))
+        t.shot(hello, f"style-{name}-chat")
+        t.shot(whisper, f"style-{name}-whisper")
         for tab in ("skills", "combat", "healing", "items", "advancement"):
             t.open_tab(sheet, tab)
             page.mouse.move(5, 5)

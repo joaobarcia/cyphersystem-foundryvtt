@@ -4,9 +4,11 @@
 
 import {charactersToCheck, creaturesToCheck} from "../utilities/edition-checklist.js";
 import {isNewCypher} from "../utilities/rules-edition.js";
-import {FINDINGS} from "./edition-checklist-sheet.js";
 
 const {ApplicationV2, HandlebarsApplicationMixin} = foundry.applications.api;
+
+// Can also be changed later in the settings
+const STYLES = ["interfaceStyle", "cypherStyle"];
 
 export class RulesEditionSheet extends HandlebarsApplicationMixin(ApplicationV2) {
 
@@ -14,7 +16,7 @@ export class RulesEditionSheet extends HandlebarsApplicationMixin(ApplicationV2)
     id: "cypher-rules-edition",
     tag: "form",
     classes: ["cyphersystem", "edition-window", "themed", "theme-light"],
-    position: {width: 620},
+    position: {width: 540},
     window: {title: "CYPHERSYSTEM.SettingDamageRules", resizable: true},
     form: {handler: this.#onSubmit, closeOnSubmit: true}
   };
@@ -29,23 +31,35 @@ export class RulesEditionSheet extends HandlebarsApplicationMixin(ApplicationV2)
     if (!context.toNewCypher) return context;
 
     context.changes = ["Wounds", "Armor", "Recovery", "Interface"].map(key => "CYPHERSYSTEM.EditionChange." + key);
-    context.characters = charactersToCheck().map(({actor, findings}) => ({
+    context.styles = STYLES.map(key => {
+      const {name, choices} = game.settings.settings.get(`cyphersystem.${key}`);
+      return {key: key, name: name, choices: choices, selected: game.settings.get("cyphersystem", key)};
+    });
+    context.toCheck = charactersToCheck().map(({actor, findings}) => ({
       name: actor.name,
       findings: findings.map(({label}) => game.i18n.localize(`CYPHERSYSTEM.Checklist.${label}`)).join(", ")
     }));
-    // Without characters there is nothing to explain
-    context.isUsed = game.actors.size > 0;
-    context.explanations = FINDINGS;
+    const creatures = creaturesToCheck().length;
+    if (creatures > 0) {
+      context.toCheck.push({
+        name: game.i18n.localize("CYPHERSYSTEM.Checklist.Creatures"),
+        findings: game.i18n.format("CYPHERSYSTEM.Checklist.CreaturesFound", {amount: creatures})
+      });
+    }
     return context;
   }
 
-  static async #onSubmit() {
+  static async #onSubmit(event, form, formData) {
     const toNewCypher = !isNewCypher();
     await game.settings.set("cyphersystem", "damageRules", toNewCypher ? "c2" : "classic");
 
     // The defaults of the new edition
     await game.settings.set("cyphersystem", "showButtonsOnHover", toNewCypher);
     await game.settings.set("cyphersystem", "itemMacrosUseAllInOne", toNewCypher);
+
+    for (const key of STYLES) {
+      if (toNewCypher) await game.settings.set("cyphersystem", key, formData.object[key]);
+    }
 
     const hasChecklist = toNewCypher && (charactersToCheck().length > 0 || creaturesToCheck().length > 0);
     await game.settings.set("cyphersystem", "showEditionChecklist", hasChecklist);

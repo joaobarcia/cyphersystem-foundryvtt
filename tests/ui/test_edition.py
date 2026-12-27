@@ -85,10 +85,17 @@ def test(t):
         open_window().locator("[data-key='cyphersystem.rulesEditionMenu']").click()
         window.wait_for()
         found = window.locator("dl").last.inner_text()
-        assert "Knight" in found and "Fine" not in found, found
+        assert "Knight" in found and "Fine" not in found and "3 creatures" in found, found
+        equal(window.locator("select").evaluate_all("list => list.map(select => [select.name, select.value])"),
+              [["interfaceStyle", "standard"], ["cypherStyle", "standard"]])
+        window.locator("[name=interfaceStyle]").select_option("fantasy")
+        window.locator("[name=cypherStyle]").select_option("scienceFiction")
+        assert "Item Style" in window.inner_text() and "CYPHERSYSTEM." not in window.inner_text(), window.inner_text()
         t.shot(window, "edition-to-new")
         switch()
         checklist.wait_for()
+        equal([get("interfaceStyle"), get("cypherStyle")], ["fantasy", "scienceFiction"])
+        equal(t.js("document.body.classList.contains('cypher-style-fantasy')"), True)
         equal(findings("Knight"), ["Not freely used", "Weapons", "Wounds", "Recovery", "Shields", "Skills"])
         equal(row("Fine").count(), 0)
         entries = row("Knight").inner_text()

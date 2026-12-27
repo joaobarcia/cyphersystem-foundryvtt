@@ -11,7 +11,7 @@ export class CypherActorSheetVehicle extends CypherActorSheet {
   }
 
   static PARTS = {
-    vehicle: { template: "systems/cyphersystem/templates/actor-sheets/vehicle-sheet.html", scrollable: [".scrollable"] }
+    vehicle: { template: "systems/cyphersystem/templates/actor-sheets/vehicle-sheet.html", scrollable: [".scrollable.active"] }
   }
 
   static TABS = {

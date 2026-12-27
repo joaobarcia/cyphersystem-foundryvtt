@@ -15,7 +15,7 @@
           <input class="pc-pool-value" type="number" name="{{pool.path}}.value" value="{{pool.values.value}}" />
           <span>/</span>
           <input class="pc-pool-max" type="number" name="{{pool.path}}.max" value="{{pool.values.max}}" {{@root.sheetSettings.disabledStaticStats}} />
-          <a class="hover-button {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.IncreaseQuantity'}}" data-action="incField" data-field="{{pool.path}}.value"><i class="fas fa-plus"></i></a>
+          <a class="hover-button {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.AddQuantity'}}" data-action="incField" data-field="{{pool.path}}.value"><i class="fas fa-plus"></i></a>
         </div>
         {{#if pool.hasEdge}}
           <label class="pc-edge" title="{{#if pool.edgeClass}}{{localize 'CYPHERSYSTEM.MultiRollValueChanged'}}{{/if}}">{{localize 'CYPHERSYSTEM.Edge'}}
@@ -43,14 +43,12 @@
           <div class="wound-boxes">{{{woundBoxes ../wounds severity ../sheetSettings.isObserver}}}</div>
         </div>
       {{/each}}
+      {{#if wounds.dead}}
+        <div class="pc-wounds-effect">{{localize 'CYPHERSYSTEM.Dead'}}</div>
+      {{else if wounds.hindered}}
+        <div class="pc-wounds-effect" title="{{localize 'CYPHERSYSTEM.WoundHinderedLabel'}}">{{localize 'CYPHERSYSTEM.HinderedByAmount' amount=wounds.hindered}}</div>
+      {{/if}}
     </div>
   {{/if}}
   </div>
-  {{#if sheetSettings.c2Damage}}
-    {{#if wounds.dead}}
-      <div class="pc-wounds-effect">{{localize 'CYPHERSYSTEM.DeadEffect'}}</div>
-    {{else if wounds.hindered}}
-      <div class="pc-wounds-effect">{{localize 'CYPHERSYSTEM.WoundHinderedLabel'}} (−{{wounds.hindered}})</div>
-    {{/if}}
-  {{/if}}
 {{/unless}}

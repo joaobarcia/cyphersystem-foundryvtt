@@ -11,7 +11,7 @@ export class CypherActorSheetNPC extends CypherActorSheet {
   }
 
   static PARTS = {
-    npc: { template: "systems/cyphersystem/templates/actor-sheets/npc-sheet.html", scrollable: [".scrollable"] }
+    npc: { template: "systems/cyphersystem/templates/actor-sheets/npc-sheet.html", scrollable: [".scrollable.active"] }
   }
 
   static TABS = {
