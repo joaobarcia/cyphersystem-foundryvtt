@@ -12,6 +12,7 @@
       </div>
     {{/unless}}
   </div>
+  {{#if attack}}<div class="roll-card-note">{{attackSummary attack}}</div>{{/if}}
   {{#each notes as |note|}}<div class="roll-card-note">{{note}}</div>{{/each}}
 
   {{!-- The most important numbers --}}

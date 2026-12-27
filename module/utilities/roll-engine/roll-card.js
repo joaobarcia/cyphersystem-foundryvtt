@@ -10,6 +10,7 @@ export async function rollCard(actor, data, success, initiative) {
   const item = actor.items.get(data.itemID);
   const context = {
     actorUuid: actor.uuid,
+    attack: (item?.type == "attack") ? item : null,
     data: data,
     dataString: JSON.stringify(data),
     description: item ? await enrichDescription(item) : "",

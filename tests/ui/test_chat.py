@@ -14,7 +14,7 @@ def test(t):
             basic: {effort: 2}, pools: {might: {value: 20, max: 20, edge: 1}}
         }});
         await tess.createEmbeddedDocuments('Item', [
-            {name: 'Battleaxe', type: 'attack', img: 'icons/svg/sword.svg', system: {description: '<p>A heavy blade.</p>', basic: {type: 'medium weapon', damage: 4}}}
+            {name: 'Battleaxe', type: 'attack', img: 'icons/svg/sword.svg', system: {description: '<p>A heavy blade.</p>', basic: {type: 'medium weapon', damage: 4, range: 'long range'}}}
         ]);
     }""")
 
@@ -53,6 +53,8 @@ def test(t):
         message = roll(12, title="Attack: Battleaxe", item="Battleaxe", damage=4, effortDamage=1)
         equal(outcome(message), ["Rolled 12", "Beats difficulty 4", "Deals damage 7"])
         equal(picture(message), "icons/svg/sword.svg")
+        equal(message.locator(".roll-card-note").first.inner_text(), "Medium weapon, hindered, long range")
+        equal(message.locator(".chat-card-item-description").is_visible(), False)
         message.get_by_text("Description", exact=True).click()
         t.wait(600)
         equal(message.locator(".chat-card-item-description").inner_text().strip(), "A heavy blade.")
@@ -180,7 +182,7 @@ def test(t):
                 await ChatMessage.create({content: await cards.chatCardItem(game.actors.getName('Tess').items.getName(name))});
             }""", name), f"chat-item-{name}")
             notes[title(message)] = message.locator(".roll-card-note").inner_text()
-        equal(notes, {"Battleaxe": "Attack, medium weapon, 4 points of damage", "Frenzy": "Ability, 1 Might point"})
+        equal(notes, {"Battleaxe": "Attack, medium weapon, 4 points of damage, long range", "Frenzy": "Ability, 1 Might point"})
         equal(message.locator(".chat-card-item-description").inner_text().strip(), "Rage.")
     t.check("item descriptions", item_descriptions)
 

@@ -20,6 +20,25 @@ const ATTACK_TYPES = {
   "special ability": "CYPHERSYSTEM.AttackTypeAbility"
 };
 
+const ATTACK_NAMES = {
+  "light weapon": "CYPHERSYSTEM.LightWeapon",
+  "medium weapon": "CYPHERSYSTEM.MediumWeapon",
+  "heavy weapon": "CYPHERSYSTEM.HeavyWeapon",
+  "artifact": "CYPHERSYSTEM.Artifact",
+  "special ability": "CYPHERSYSTEM.SpecialAbility"
+};
+
+function attackNotes(item) {
+  const timing = actionTiming(item);
+  const notes = [
+    (timing) ? game.i18n.localize(`CYPHERSYSTEM.${timing.capitalize()}Action`) : "",
+    item.system.totalModified,
+    item.system.basic.range,
+    item.system.basic.notes
+  ];
+  return notes.filter(Boolean).join(", ");
+}
+
 export async function registerHandlebars() {
   Handlebars.registerHelper("expanded", function (itemID) {
     if (game.user.expanded != undefined) {
@@ -122,15 +141,13 @@ export async function registerHandlebars() {
     return cost + " " + game.i18n.localize("CYPHERSYSTEM." + key);
   });
 
-  Handlebars.registerHelper("attackNotes", function (item) {
-    const timing = actionTiming(item);
-    const notes = [
-      (timing) ? game.i18n.localize(`CYPHERSYSTEM.${timing.capitalize()}Action`) : "",
-      item.system.totalModified,
-      item.system.basic.range,
-      item.system.basic.notes
-    ];
-    return notes.filter(Boolean).join(", ");
+  Handlebars.registerHelper("attackNotes", attackNotes);
+
+  // Type and notes in one line, for example "medium weapon, long range"
+  Handlebars.registerHelper("attackSummary", function (item) {
+    const key = ATTACK_NAMES[item.system.basic.type];
+    const type = (key) ? game.i18n.localize(key) : "";
+    return [type, attackNotes(item)].filter(Boolean).join(", ");
   });
 
   // Classic UI: everything in parentheses

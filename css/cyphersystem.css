@@ -572,6 +572,10 @@ select.bar-attribute {
     color: #555;
   }
 
+  .roll-card-note::first-letter {
+    text-transform: uppercase;
+  }
+
   .roll-card-numbers {
     display: flex;
     justify-content: space-evenly;

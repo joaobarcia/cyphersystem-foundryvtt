@@ -948,7 +948,7 @@
   "CYPHERSYSTEM.NewUI.SpeedRollButton": "Speed Roll",
   "CYPHERSYSTEM.NewUI.IntellectRollButton": "Intellect Roll",
   "CYPHERSYSTEM.NewUI.RecoveryRoll": "Recovery Roll",
-  "CYPHERSYSTEM.NewUI.EffortForDamage": "Effort for damage",
+  "CYPHERSYSTEM.NewUI.EffortForDamage": "Extra damage from Effort",
   "CYPHERSYSTEM.NewUI.EffortForTask": "Effort to ease",
   "CYPHERSYSTEM.NewUI.SubtractHealth": "Subtract 1 Health point",
   "CYPHERSYSTEM.NewUI.AddHealth": "Add 1 Health point",
