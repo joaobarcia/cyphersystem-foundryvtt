@@ -16,6 +16,11 @@
       "steps": 0,
       "range": "long range",
       "notes": "rapid-fire weapon"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
     }
   },
   "flags": {

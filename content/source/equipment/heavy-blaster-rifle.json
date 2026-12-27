@@ -16,6 +16,11 @@
       "steps": 0,
       "range": "300-foot (90 m) range",
       "notes": "fantastic-level technology"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
     }
   },
   "flags": {

@@ -16,6 +16,11 @@
       "steps": 0,
       "range": "long range",
       "notes": "attack hindered if fired with one hand"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
     }
   },
   "flags": {

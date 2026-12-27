@@ -117,6 +117,7 @@ def test(t):
     def brash():
         drag("descriptors", "Brash", ["initiative"])
         assert item("Initiative")["settings"]["general"]["initiative"], "not an initiative skill"
+        equal(item("Initiative")["settings"]["rollButton"]["pool"], "Speed")
     t.check("drag from a descriptor", brash)
 
     def cypher():
@@ -147,6 +148,14 @@ def test(t):
         }""")
         equal(item("Stunstick")["basic"]["damage"], 0)
     t.check("special damage is kept", stunstick)
+
+    def ranged():
+        pools = t.js("""async () => {
+            const items = await game.packs.get('cyphersystem.new-cypher-equipment').getDocuments();
+            return ['Bow', 'Heavy rifle', 'Hammer', 'Broadsword'].map(name => items.find(i => i.name == name).system.settings.rollButton.pool);
+        }""")
+        equal(pools, ["Speed", "Speed", "Pool", "Pool"])
+    t.check("ranged weapons use Speed", ranged)
 
     def classic():
         listed = lambda: t.js("document.querySelectorAll('#compendium [data-pack^=\\'cyphersystem.new-cypher-\\']').length")

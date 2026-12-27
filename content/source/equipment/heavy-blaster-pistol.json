@@ -16,6 +16,11 @@
       "steps": 0,
       "range": "long range",
       "notes": "fantastic-level technology"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
     }
   },
   "flags": {

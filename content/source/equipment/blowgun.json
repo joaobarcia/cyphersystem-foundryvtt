@@ -16,6 +16,11 @@
       "steps": 1,
       "range": "short range",
       "notes": ""
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
     }
   },
   "flags": {

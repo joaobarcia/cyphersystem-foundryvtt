@@ -16,6 +16,11 @@
       "steps": 0,
       "range": "short range",
       "notes": "can be thrown a short distance, inflicts 4 damage in immediate radius"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
     }
   },
   "flags": {
