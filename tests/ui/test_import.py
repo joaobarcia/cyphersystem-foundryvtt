@@ -34,7 +34,7 @@ CHARACTER = {
     "artifacts": [{"name": "Butane Lighter", "level": 4, "form": "Disposable lighter", "description": "A flame", "depletion": "1 in 1d100 (empty)"}],
     "tier_improvements": [{"effort": {}}, {"edge": {"pool": "might"}, "skill": None}],
     "equipment_rich_text": "A medium handgun (with 10 bullets)\nchainmail armor\na shield\nthree torches\n50 feet (16 m) of rope\n"
-                           "Dragonhide coat\na rusted knife\na backpack"
+                           "Dragonhide coat\na rusted knife\na backpack\ntwo handaxes\nan old battered shield\na sheath for a knife\na bone spear"
 }
 
 
@@ -102,7 +102,7 @@ def test(t):
         found = t.js("""() => Object.fromEntries(game.actors.find(actor => actor.name.startsWith('Mira')).items
             .map(({name, type, img, system}) => [name, {type, img, basic: system.basic, description: system.description, shield: system.shield}]))""")
         equal(sorted(found), sorted(["Athletics", "Juggling", "Frenzy", "Homemade Trick", "Axe Fan", "Medium handgun", "Tooth", "Repair",
-              "Odd Thing", "Butane Lighter", "Chainmail armor", "Shield", "Torches", "50 feet (16 m) of rope", "Dragonhide coat", "Rusted knife", "Backpack"]))
+              "Odd Thing", "Butane Lighter", "Chainmail armor", "Shield", "Torches", "50 feet (16 m) of rope", "Dragonhide coat", "Rusted knife", "Backpack", "Handaxes", "Old battered shield", "Sheath for a knife", "Bone spear"]))
         equal([found["Athletics"]["basic"]["rating"], found["Juggling"]["basic"]["rating"]], ["Specialized", "Inability"])
         assert "<strong>knives</strong>" in found["Juggling"]["description"] and "<img" not in found["Juggling"]["description"], found["Juggling"]
         assert "Old text" not in found["Frenzy"]["description"]
@@ -114,11 +114,14 @@ def test(t):
         equal([found["Butane Lighter"]["basic"]["level"], found["Butane Lighter"]["basic"]["depletion"]], ["4", "1 in 1d100"])
         equal([found["Chainmail armor"]["basic"]["type"], found["Shield"]["shield"]["minor"]["value"]], ["medium armor", 1])
         equal([found["Torches"]["basic"]["quantity"], found["Dragonhide coat"]["type"]], [3, "equipment"])
+        equal([(found[name]["type"], found[name]["basic"]["type"], found[name]["basic"]["notes"]) for name in ["Rusted knife", "Handaxes", "Old battered shield"]],
+              [("attack", "light weapon", ""), ("attack", "light weapon", "×2"), ("armor", "shield", "")])
+        equal([found["Sheath for a knife"]["type"], found["Bone spear"]["type"]], ["equipment", "equipment"])
         assert not [name for name in found if "item-bag" in found[name]["img"]], found
     t.check("items", items)
 
     def checks():
-        equal(window.locator("dt").all_inner_texts(), ["Dragonhide coat", "Rusted knife", "Axe Fan", "Speed Defense: trained"])
+        equal(window.locator("dt").all_inner_texts(), ["Dragonhide coat", "Rusted knife", "Handaxes", "Sheath for a knife", "Bone spear", "Axe Fan", "Speed Defense: trained"])
         window.locator("dt a").first.click()
         gm.locator(".application.item-sheet").wait_for()
     t.check("what to check", checks)

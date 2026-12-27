@@ -285,7 +285,7 @@ function convertWeapon(weapon, compendiums) {
 
 /**
  * Equipment is a text with one item per line, such as "a backpack", "two candles", or "chainmail armor".
- * Known armor becomes armor. Weapons that aren't an attack in the generator might be tools, so they stay equipment.
+ * Weapons and armor from the compendium become attacks and armor. They are listed too, because a hammer might be a tool.
  */
 function convertEquipment(data, attacks, compendiums, checks) {
   const items = [];
@@ -305,10 +305,11 @@ function convertEquipment(data, attacks, compendiums, checks) {
     }
 
     const known = findEquipment(name, compendiums.equipment);
-    if (known?.type == "armor") {
+    if (["attack", "armor"].includes(known?.type)) {
       known.name = capitalize(name);
-      known.system.basic.notes = details;
+      known.system.basic.notes = [quantity > 1 ? `×${quantity}` : "", details].filter(Boolean).join(", ");
       if (known.system.basic.type == "shield") addShieldWounds(known, data.shield_wounds);
+      if (known.type == "attack") checks.push({name: known.name, note: "CYPHERSYSTEM.Import.AddedWeapon"});
       items.push(known);
       continue;
     }
@@ -320,12 +321,12 @@ function convertEquipment(data, attacks, compendiums, checks) {
     }
 
     const fullName = capitalize(details ? `${name} (${details})` : name);
-    const item = (known?.type == "equipment") ? known : {type: "equipment", system: {basic: {}}};
+    const item = known ?? {type: "equipment", system: {basic: {}}};
     item.name = fullName;
     item.system.basic.quantity = quantity;
     items.push(item);
     if (ARMOR_WORDS.test(name)) checks.push({name: fullName, note: "CYPHERSYSTEM.Import.MaybeArmor"});
-    else if (known?.type == "attack" || WEAPON_WORDS.test(name)) checks.push({name: fullName, note: "CYPHERSYSTEM.Import.MaybeWeapon"});
+    else if (WEAPON_WORDS.test(name)) checks.push({name: fullName, note: "CYPHERSYSTEM.Import.MaybeWeapon"});
   }
   return items;
 }
@@ -339,7 +340,19 @@ function readLine(line) {
 
 function findEquipment(name, compendium) {
   const names = [name, name.replace(/\s+armou?r$/i, ""), name.replace(/s$/i, "")];
-  return names.map(name => fromCompendium(compendium, name)).find(Boolean) ?? null;
+  return names.map(name => fromCompendium(compendium, name)).find(Boolean)
+    ?? names.map(name => findSimilar(name, compendium)).find(Boolean)
+    ?? null;
+}
+
+// The weapon or armor at the end of the name, such as "Knife (simple)" for "rusted knife", but not for "sheath for a knife"
+function findSimilar(name, compendium) {
+  if (/\b(of|for|with|and|or)\b/i.test(name)) return null;
+  const baseName = item => item._source.name.replace(/\s*\(.+\)$/, "").toLowerCase();
+  const similar = [...compendium.values()]
+    .filter(item => ["attack", "armor"].includes(item.type) && ` ${name.toLowerCase()}`.endsWith(` ${baseName(item)}`))
+    .sort((a, b) => baseName(b).length - baseName(a).length || a._source.name.length - b._source.name.length);
+  return (similar.length > 0) ? fromCompendium(compendium, similar[0]._source.name) : null;
 }
 
 function addShieldWounds(shield, wounds) {

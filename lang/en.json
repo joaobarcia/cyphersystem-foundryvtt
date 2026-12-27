@@ -864,6 +864,7 @@
   "CYPHERSYSTEM.Import.WrongFile": "This isn’t a character from the character generator. Choose the export “MCG Character”, which is a .json file.",
   "CYPHERSYSTEM.Import.Failed": "The character couldn’t be imported. The browser console (F12) shows why.",
   "CYPHERSYSTEM.Import.MaybeArmor": "Is this armor? If so, add it as armor on the Combat tab.",
+  "CYPHERSYSTEM.Import.AddedWeapon": "Was equipment, and is now an attack. If it’s only a tool, delete it and add it as equipment.",
   "CYPHERSYSTEM.Import.MaybeWeapon": "Is this used as a weapon? If so, add it as an attack on the Combat tab.",
   "CYPHERSYSTEM.Import.SomeWeapons": "Only applies to some weapons. Check their damage, and if they can be freely used.",
   "CYPHERSYSTEM.Import.Defense": "Add a skill for this, and choose in its settings what it’s used for.",
