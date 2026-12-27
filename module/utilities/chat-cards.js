@@ -1,9 +1,12 @@
-import {isNewCypher} from "./rules-edition.js";
+import {isNewCypher, pointsName} from "./rules-edition.js";
 
 export function chatCardMarkItemIdentified(actor, item) {
-  let content = game.i18n.format("CYPHERSYSTEM.PCAskingForIdentification", {actor: actor.name}) + `<div class='chat-card-buttons'><a class='confirm' data-item='${item._id}' data-actor='${actor.id}'><i class="fa-item fas fa-check"></i> ${game.i18n.localize("CYPHERSYSTEM.Confirm")}</a></div>`;
-
-  return content;
+  return messageCard({
+    icon: "fas fa-question",
+    title: game.i18n.localize("CYPHERSYSTEM.MarkIdentified"),
+    texts: [game.i18n.format("CYPHERSYSTEM.PCAskingForIdentification", {actor: actor.name})],
+    extraButtons: `<div class='chat-card-buttons'><a class='confirm' data-item='${item._id}' data-actor='${actor.id}'><i class="fa-item fas fa-check"></i> ${game.i18n.localize("CYPHERSYSTEM.Confirm")}</a></div>`
+  });
 }
 
 export function chatCardProposeIntrusion(selectOptions) {
@@ -14,24 +17,27 @@ export function chatCardProposeIntrusion(selectOptions) {
 }
 
 export function chatCardAskForIntrusion(actor, actorId) {
-  let refuseButton = (actor.system.basic.xp > 0 && !isNewCypher()) ? ` | <a class='refuse-intrusion ' data-actor='${actorId}'><i class="fa-item fas fa-times"></i> ${game.i18n.localize("CYPHERSYSTEM.Refuse")}</a>` : "";
+  let refuseButton = (actor.system.basic.xp > 0 && !isNewCypher()) ? `<a class='refuse-intrusion' data-actor='${actorId}'><i class="fa-item fas fa-times"></i> ${game.i18n.localize("CYPHERSYSTEM.Refuse")}</a>` : "";
 
-  let content = game.i18n.format("CYPHERSYSTEM.ProposingIntrusion", {actor: actor.name}) + `<div class='chat-card-buttons' data-actor='${actorId}'><a class='accept-intrusion' data-actor='${actorId}'><i class="fa-item fas fa-check"></i> ${game.i18n.localize("CYPHERSYSTEM.Accept")}</a>` + refuseButton + "</div>";
-
-  return content;
+  return messageCard({
+    title: game.i18n.localize("CYPHERSYSTEM.GMIntrusionTitle"),
+    texts: [game.i18n.format("CYPHERSYSTEM.ProposingIntrusion", {actor: actor.name})],
+    extraButtons: `<div class='chat-card-buttons' data-actor='${actorId}'><a class='accept-intrusion' data-actor='${actorId}'><i class="fa-item fas fa-check"></i> ${game.i18n.localize("CYPHERSYSTEM.Accept")}</a>${refuseButton}</div>`
+  });
 }
 
 export function chatCardIntrusionAccepted(actor, selectedActorId) {
   let selectedActor = game.actors.get(selectedActorId);
-  let content = (selectedActorId) ? game.i18n.format("CYPHERSYSTEM.IntrusionAcceptedAndGaveXP", {actor: actor.name, selectedActor: selectedActor.name}) : game.i18n.format("CYPHERSYSTEM.IntrusionAccepted", {actor: actor.name});
+  let text = (selectedActorId) ? game.i18n.format("CYPHERSYSTEM.IntrusionAcceptedAndGaveXP", {actor: actor.name, selectedActor: selectedActor.name}) : game.i18n.format("CYPHERSYSTEM.IntrusionAccepted", {actor: actor.name});
 
-  return content;
+  return messageCard({title: game.i18n.localize("CYPHERSYSTEM.GMIntrusionTitle"), texts: [text]});
 }
 
 export function chatCardIntrusionRefused(actor) {
-  let content = game.i18n.format("CYPHERSYSTEM.IntrusionRefused", {actor: actor.name});
-
-  return content;
+  return messageCard({
+    title: game.i18n.localize("CYPHERSYSTEM.GMIntrusionTitle"),
+    texts: [game.i18n.format("CYPHERSYSTEM.IntrusionRefused", {actor: actor.name})]
+  });
 }
 
 export function chatCardWelcomeMessage() {
@@ -41,29 +47,49 @@ export function chatCardWelcomeMessage() {
 }
 
 export function chatCardRegainPoints(actor, cost, pool, teen) {
-  pool = pool.toLowerCase();
+  return messageCard({
+    icon: "fas fa-coins",
+    title: game.i18n.localize("CYPHERSYSTEM.PointsRegained"),
+    note: (teen) ? actor.system.teen.basic.name : "",
+    numbers: [{label: pointsName(cost, pool.capitalize()), value: cost, class: "main"}]
+  });
+}
 
-  let name = (teen) ? actor.system.teen.basic.name : actor.name;
+// Name, type, most important values, and description of an item
+export function chatCardItem(item) {
+  const basic = item.system.basic;
+  const localize = (key) => game.i18n.localize("CYPHERSYSTEM." + key);
+  const facts = [game.i18n.localize("TYPES.Item." + item.type)];
 
-  let poolPoints = "";
-  if (pool == "might") {
-    poolPoints = (cost == 1) ? game.i18n.localize("CYPHERSYSTEM.MightPoint") : game.i18n.localize("CYPHERSYSTEM.MightPoints");
+  if (item.type == "skill") {
+    facts.push(basic.rating);
+  } else if (item.type == "power-shift") {
+    facts.push(basic.shifts + " " + localize("Shifts"));
+  } else if (item.type == "ability") {
+    if (basic.cost && basic.cost != 0) facts.push(`${basic.cost} ${basic.pool} ${localize(basic.cost == 1 ? "point" : "points")}`);
+  } else if (item.type == "attack") {
+    facts.push(basic.type, `${basic.damage} ${localize(basic.damage == 1 ? "PointOfDamage" : "PointsOfDamage")}`, basic.range, basic.notes);
+  } else if (item.type == "armor") {
+    facts.push(basic.type, basic.notes);
+  } else if (item.type == "lasting-damage") {
+    facts.push(basic.pool);
+    if (basic.type == "Permanent") facts.push(localize("permanent"));
+  } else if (basic.level) {
+    facts.push(localize("level") + " " + basic.level);
   }
-  if (pool == "speed") {
-    poolPoints = (cost == 1) ? game.i18n.localize("CYPHERSYSTEM.SpeedPoint") : game.i18n.localize("CYPHERSYSTEM.SpeedPoints");
-  }
-  if (pool == "intellect") {
-    poolPoints = (cost == 1) ? game.i18n.localize("CYPHERSYSTEM.IntellectPoint") : game.i18n.localize("CYPHERSYSTEM.IntellectPoints");
-  }
 
-  let content = game.i18n.format("CYPHERSYSTEM.RegainedPoints", {actor: name, cost: cost, poolPoints: poolPoints});
-
-  return content;
+  return messageCard({
+    title: item.name,
+    note: facts.filter(Boolean).join(", "),
+    image: item.img,
+    description: item.system.description
+  });
 }
 
 /**
  * Chat message in the style of rolls. All parts except the title are optional:
- * icon, note, numbers ({label, value, class}), results ({text, class}), texts, details ({label, value}), and extraButtons (HTML).
+ * icon, note, image, description (HTML), numbers ({label, value, class}), results ({text, class}), texts,
+ * details ({label, value}), and extraButtons (HTML).
  * With reroll, there is a button with this class to roll the dice again.
  */
 export async function messageCard(context) {

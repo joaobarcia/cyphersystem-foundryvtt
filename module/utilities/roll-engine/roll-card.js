@@ -3,7 +3,7 @@
  */
 
 import {blockedWoundButton, treatmentButton} from "../new-cypher-actions.js";
-import {isNewCypher, skillName} from "../rules-edition.js";
+import {isNewCypher, pointsName, skillName} from "../rules-edition.js";
 import {useEffectiveDifficulty} from "./roll-engine-main.js";
 
 export async function rollCard(actor, data, success, initiative) {
@@ -158,10 +158,4 @@ export function rollModifiers(data) {
 // For example "2 Speed points"
 export function pointsText(amount, pool) {
   return amount + " " + game.i18n.localize(pointsName(amount, pool));
-}
-
-function pointsName(amount, pool) {
-  if (pool == "XP") return "CYPHERSYSTEM.XP";
-  const name = (pool == "Pool") ? "AnyPool" : pool;
-  return `CYPHERSYSTEM.${name}${amount == 1 ? "Point" : "Points"}`;
 }

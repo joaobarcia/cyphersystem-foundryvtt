@@ -9,6 +9,11 @@
     {{/if}}
   </div>
   {{#if note}}<div class="roll-card-note">{{note}}</div>{{/if}}
+  {{#if image}}
+    <div class="chat-card-item-description">
+      <img class="description-image-chat" src="{{image}}" width="50" height="50"/>{{{description}}}
+    </div>
+  {{/if}}
 
   {{#if numbers}}
     <div class="roll-card-numbers">

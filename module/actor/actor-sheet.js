@@ -3,9 +3,7 @@
 * @extends {ActorSheet}
 */
 
-import {
-  chatCardMarkItemIdentified
-} from "../utilities/chat-cards.js";
+import { chatCardItem, chatCardMarkItemIdentified, diceDetails, messageCard } from "../utilities/chat-cards.js";
 import {
   itemRollMacro
 } from "../macros/macros.js";
@@ -742,40 +740,9 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     const item = this.actor.items.get(itemId);
 
     if (item.system.basic.identified === false) return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.WarnSentUnidentifiedToChat"));
-    let message = "";
-    let brackets = "";
-    let description = `<hr style="margin:3px 0;"><img class="description-image-chat" src="${item.img}" width="50" height="50"/>` + item.system.description;
-    let points = "";
-    let notes = "";
-    let name = item.name;
-    if (item.system.basic.notes != "") notes = ", " + item.system.basic.notes;
-    if (item.type == "skill") {
-      brackets = " (" + item.system.basic.rating + ")";
-    } else if (item.type == "power-shift") {
-      brackets = " (" + item.system.basic.shifts + " " + game.i18n.localize("CYPHERSYSTEM.Shifts") + ")";
-    } else if (item.type == "ability") {
-      points = (item.system.basic.cost == "1") ? " " + game.i18n.localize("CYPHERSYSTEM.point") : " " + game.i18n.localize("CYPHERSYSTEM.points");
-      if (item.system.basic.cost != 0 && item.system.basic.cost != 0) brackets = " (" + item.system.basic.cost + " " + item.system.basic.pool + points + ")";
-    } else if (item.type == "attack") {
-      points = (item.system.basic.damage == 1) ? " " + game.i18n.localize("CYPHERSYSTEM.PointOfDamage") : " " + game.i18n.localize("CYPHERSYSTEM.PointsOfDamage");
-      let damage = ", " + item.system.basic.damage + " " + points;
-      let attackType = item.system.basic.type;
-      let range = "";
-      if (item.system.basic.range != "") range = ", " + item.system.basic.range;
-      brackets = " (" + attackType + damage + range + notes + ")";
-    } else if (item.type == "armor") {
-      brackets = " (" + item.system.basic.type + notes + ")";
-    } else if (item.type == "lasting-damage") {
-      let permanent = "";
-      if (item.system.basic.type == "Permanent") permanent = ", " + game.i18n.localize("CYPHERSYSTEM.permanent");
-      brackets = " (" + item.system.basic.pool + permanent + ")";
-    } else {
-      if (item.system.basic.level) brackets = " (" + game.i18n.localize("CYPHERSYSTEM.level") + " " + item.system.basic.level + ")";
-    }
-    message = "<b>" + item.type.capitalize() + ": " + name + "</b>" + brackets + description;
     ChatMessage.create({
       speaker: ChatMessage.getSpeaker(),
-      content: message
+      content: await chatCardItem(item)
     });
   }
 
@@ -802,7 +769,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
       item.update({ "system.basic.identified": true });
     } else {
       ChatMessage.create({
-        content: chatCardMarkItemIdentified(this.actor, item),
+        content: await chatCardMarkItemIdentified(this.actor, item),
         whisper: ChatMessage.getWhisperRecipients("GM"),
         blind: true
       });
@@ -880,7 +847,12 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     let roll = await new Roll(item.system.basic.level).evaluate();
     roll.toMessage({
       speaker: ChatMessage.getSpeaker(),
-      flavor: game.i18n.format("CYPHERSYSTEM.RollForLevel", { item: item.name })
+      flavor: await messageCard({
+        icon: "fas fa-question",
+        title: item.name,
+        numbers: [{ label: "CYPHERSYSTEM.Level", value: roll.total, class: "main" }],
+        details: diceDetails(roll, item.system.basic.level)
+      })
     });
     item.update({ "system.basic.level": roll.total });
   }
@@ -914,10 +886,14 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
 
     ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor: this.actor }),
-      content: game.i18n.format("CYPHERSYSTEM.CastingASpell", {
-        name: this.actor.name,
-        recoveryUsed: recoveryUsed,
-        spellName: item.name
+      content: await messageCard({
+        icon: "fas fa-book-dead",
+        title: item.name,
+        texts: [game.i18n.format("CYPHERSYSTEM.CastingASpell", {
+          name: this.actor.name,
+          recoveryUsed: recoveryUsed,
+          spellName: item.name
+        })]
       }),
       flags: { "itemID": item.id }
     });

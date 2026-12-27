@@ -74,6 +74,7 @@ def test(t):
         gm.evaluate("game.cyphersystem.proposeIntrusion(game.actors.getName('Tess'))")
         player.locator(".accept-intrusion:visible").last.wait_for()
         t.wait()
+        t.shot(player.locator(".chat-log .chat-message:visible").last, "player-intrusion")
 
     def accept():
         propose()

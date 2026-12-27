@@ -472,8 +472,10 @@ select.bar-attribute {
   font-size: 15px;
 }
 
-.roll-card > .chat-card-buttons {
-  text-align: center;
+.roll-card > .chat-card-buttons:not(.chat-hidden) {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
 }
 
 .roll-card > .chat-card-buttons a {

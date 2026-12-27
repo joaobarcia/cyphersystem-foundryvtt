@@ -764,7 +764,7 @@ export async function proposeIntrusion(actor, notification) {
   }
 
   // Create chat message
-  function askForIntrusion(actorId) {
+  async function askForIntrusion(actorId) {
     let actor = game.actors.get(actorId);
 
     game.socket.emit("system.cyphersystem", {
@@ -774,7 +774,7 @@ export async function proposeIntrusion(actor, notification) {
     });
 
     ChatMessage.create({
-      content: chatCardAskForIntrusion(actor, actorId)
+      content: await chatCardAskForIntrusion(actor, actorId)
     });
   }
 }
@@ -1072,7 +1072,6 @@ export async function calculateAttackDifficulty(
     let movementInfo = "";
     let gravityInfo = "";
     let additionalInfo = "";
-    let resultInfo = "";
     let chatMessageText = "";
     let chatMessageVagueText = "";
     let signEased = pcRole == 0 ? "-" : "+";
@@ -1087,8 +1086,6 @@ export async function calculateAttackDifficulty(
     }
 
     basicInfo =
-      game.i18n.localize("CYPHERSYSTEM.TaskDifficulty") +
-      '<hr class="hr-chat">' +
       game.i18n.localize("CYPHERSYSTEM.BaseDifficulty") +
       ": " +
       difficulty +
@@ -1441,24 +1438,13 @@ export async function calculateAttackDifficulty(
 
     if (finalDifficulty < 0) finalDifficulty = 0;
 
-    let difficultyResult = finalDifficulty + " (" + finalDifficulty * 3 + ")";
-
-    resultInfo =
-      "<hr class='hr-chat'><div class='difficulty-result'>" +
-      game.i18n.format("CYPHERSYSTEM.ThisIsADifficultyTask", { difficulty: difficultyResult }) +
-      "</div>";
-
     let noteForRollDialog = "";
-
     if (game.settings.get("cyphersystem", "persistentRollDifficulty") === 0) {
-      noteForRollDialog =
-        "<div class='note-roll-dialog'>" +
-        game.i18n.localize("CYPHERSYSTEM.AppliesToNextRoll") +
-        "</div>";
+      noteForRollDialog = game.i18n.localize("CYPHERSYSTEM.AppliesToNextRoll");
     }
 
-    chatMessageText =
-      basicInfo +
+    // One detail for each reason
+    const reasons = basicInfo +
       coverInfo +
       positionInfo +
       surpriseInfo +
@@ -1468,14 +1454,19 @@ export async function calculateAttackDifficulty(
       waterInfo +
       movementInfo +
       gravityInfo +
-      additionalInfo +
-      resultInfo +
-      noteForRollDialog;
+      additionalInfo;
+    const details = reasons.split(/<hr[^>]*>|<br>/).filter(Boolean).map((reason) => ({ label: reason }));
+
+    chatMessageText = await messageCard({
+      title: game.i18n.localize("CYPHERSYSTEM.TaskDifficulty"),
+      note: noteForRollDialog,
+      numbers: [{ label: "CYPHERSYSTEM.Difficulty", value: finalDifficulty, class: "main" }],
+      details: details
+    });
 
     let rng = Math.floor(Math.random() * 2);
 
-    chatMessageVagueText =
-      "<b>" + game.i18n.localize("CYPHERSYSTEM.TaskDifficulty") + '</b><hr class="hr-chat">';
+    chatMessageVagueText = "";
 
     if (!description1) description1 = game.i18n.localize("CYPHERSYSTEM.VagueDifficultyRoutine");
     if (!description2) description2 = game.i18n.localize("CYPHERSYSTEM.VagueDifficultyTypical");
@@ -1525,7 +1516,10 @@ export async function calculateAttackDifficulty(
         whisper: ChatMessage.getWhisperRecipients("GM")
       });
       ChatMessage.create({
-        content: chatMessageVagueText
+        content: await messageCard({
+          title: game.i18n.localize("CYPHERSYSTEM.TaskDifficulty"),
+          texts: [chatMessageVagueText]
+        })
       });
       await game.settings.set("cyphersystem", "rollDifficulty", -1);
     }

@@ -161,6 +161,104 @@ def test(t):
         equal(outcome(message), ["Rolled 13", "Beats difficulty 4"])
     t.check("roll of an NPC", token_roll)
 
+    text = lambda message: message.locator(".roll-card-text").inner_text()
+    title = lambda message: message.locator(".roll-card-title").inner_text().strip()
+
+    def item_descriptions():
+        t.js("""game.actors.getName('Tess').createEmbeddedDocuments('Item', [
+            {name: 'Frenzy', type: 'ability', system: {description: '<p>Rage.</p>', basic: {cost: '1', pool: 'Might'}}},
+            {name: 'Adhesion Bomb', type: 'cypher', system: {basic: {level: '1d6 + 2'}}},
+            {name: 'Bolts', type: 'ammo', system: {basic: {quantity: 5}}},
+            {name: 'Fireball', type: 'ability', system: {settings: {general: {sorting: 'Spell'}}}}
+        ])""")
+        notes = {}
+        for name in ["Battleaxe", "Frenzy"]:
+            message = last_message(lambda: t.js("""async name => {
+                const cards = await import('/systems/cyphersystem/module/utilities/chat-cards.js');
+                await ChatMessage.create({content: await cards.chatCardItem(game.actors.getName('Tess').items.getName(name))});
+            }""", name), f"chat-item-{name}")
+            notes[title(message)] = message.locator(".roll-card-note").inner_text()
+        equal(notes, {"Battleaxe": "Attack, medium weapon, 4 points of damage", "Frenzy": "Ability, 1 Might point"})
+        equal(message.locator(".chat-card-item-description").inner_text().strip(), "Rage.")
+    t.check("item descriptions", item_descriptions)
+
+    def sheet_messages():
+        sheet = t.open_sheet("Tess")
+        item = lambda name, action: t.js("""([name, action]) => {
+            const sheet = game.actors.getName('Tess').sheet;
+            const row = document.createElement('li');
+            row.className = 'item';
+            row.dataset.itemId = game.actors.getName('Tess').items.getName(name).id;
+            const button = document.createElement('a');
+            row.append(button);
+            sheet.options.actions[action].call(sheet, new Event('click'), button);
+        }""", [name, action])
+        t.js("() => { CONFIG.Dice.randomUniform = () => 0.5; }")
+        message = last_message(lambda: item("Adhesion Bomb", "rollForLevel"), "chat-level")
+        equal((title(message), outcome(message), icon(message)), ("Adhesion Bomb", ["Level 5"], "fas fa-question"))
+        message = last_message(lambda: item("Fireball", "castSpell"), "chat-spell")
+        equal((title(message), icon(message)), ("Fireball", "fas fa-book-dead"))
+        assert "to cast Fireball" in text(message), text(message)
+        t.js("game.actors.getName('Tess').sheet.close({animate: false})")
+    t.check("level of an item and spell", sheet_messages)
+
+    def regain():
+        before = t.js("game.actors.getName('Tess').system.pools.might.value")
+        message = roll(20, title="Bash", poolPointCost=3)
+        message = last_message(message.locator(".regain-points").click, "chat-regain")
+        equal((title(message), outcome(message)), ("Points Regained", ["Might points 2"]))
+        equal(t.js("game.actors.getName('Tess').system.pools.might.value"), before)
+    t.check("regain points", regain)
+
+    def macros():
+        t.js("""async () => {
+            window.macro = await Macro.create({name: 'Crossbow', type: 'script', command: ''});
+            await game.actors.getName('Tess').update({'system.basic.xp': 4, 'system.pools.additional.value': 5, 'system.pools.additional.edge': 1,
+                'system.settings.general.additionalPool': {active: true, hasEdge: true, label: 'Luck'}});
+        }""")
+        use = lambda code: lambda: t.js("""async code => {
+            const scripting = await import('/systems/cyphersystem/module/macros/macros-scripting.js');
+            const tess = game.actors.getName('Tess');
+            const data = {actorUuid: tess.uuid, macroUuid: window.macro.uuid, pool: 'Pool', poolPointCost: 3};
+            await new foundry.utils.AsyncFunction('scripting', 'tess', 'data', code)(scripting, tess, data);
+        }""", code)
+        message = last_message(use("await scripting.useAmmo(tess.items.getName('Bolts').uuid, 1, data)"), "chat-ammo")
+        equal((title(message), outcome(message)), ("Crossbow", ["Bolts left 4"]))
+        equal(outcome(last_message(use("await scripting.payXP(1, data)"), "chat-xp")), ["XP left 3"])
+        message = last_message(use("await scripting.payCostWithAdditionalPool(false, true, data)"), "chat-fourth-pool")
+        equal(outcome(message), ["Luck points 2"])
+        message.locator("summary").click()
+        equal(message.locator(".roll-card-detail").all_inner_texts(), ["Base cost\n3", "Edge\n1"])
+    t.check("macros for ammo, XP, and an additional Pool", macros)
+
+    def task_difficulty():
+        def calculate(kind):
+            t.js("""kind => game.cyphersystem.calculateAttackDifficulty(4, 0, kind, true, 0, true, 0, 0, 0, 0, false, false, 0,
+                false, false, false, 0, 1, '<b>Rain</b>', 0, '', 0, '', '', '', '', '', '', '', true, 0)""", kind)
+        message = last_message(lambda: calculate(0), "chat-difficulty")
+        equal((title(message), outcome(message)), ("Task Difficulty", ["Difficulty 5"]))
+        message.locator("summary").click()
+        t.shot(message, "chat-difficulty-details")
+        rows = message.locator(".roll-card-detail").all_inner_texts()
+        equal(len(rows), 5)
+        assert "<b>Rain</b>" in rows[-1], rows
+        message = last_message(lambda: calculate(2), "chat-difficulty-vague")
+        equal((title(message), message.locator(".roll-card-numbers").count()), ("Task Difficulty", 0))
+        t.js("game.settings.set('cyphersystem', 'rollDifficulty', -1)")
+    t.check("task difficulty", task_difficulty)
+
+    def identification():
+        message = last_message(lambda: t.js("""async () => {
+            const cards = await import('/systems/cyphersystem/module/utilities/chat-cards.js');
+            const tess = game.actors.getName('Tess');
+            await tess.items.getName('Adhesion Bomb').update({'system.basic.identified': false});
+            await ChatMessage.create({content: await cards.chatCardMarkItemIdentified(tess, tess.items.getName('Adhesion Bomb'))});
+        }"""), "chat-identify")
+        message.locator(".confirm").click()
+        t.wait()
+        equal(t.js("game.actors.getName('Tess').items.getName('Adhesion Bomb').system.basic.identified"), True)
+    t.check("identification", identification)
+
     def private():
         t.js("""async () => {
             await ChatMessage.deleteDocuments([], {deleteAll: true});

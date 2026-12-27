@@ -74,14 +74,14 @@ export async function regainPoolPoints(actor, cost, pool, teen) {
   if (pool == "might") {
     (teen) ? actor.update({"system.teen.pools.might.value": mightValue + cost}) : actor.update({"system.pools.might.value": mightValue + cost});
   } else if (pool == "speed") {
-    (teen) ? actor.update({"system.teen.pools.speed.value": intellectValue + cost}) : actor.update({"system.pools.speed.value": speedValue + cost});
+    (teen) ? actor.update({"system.teen.pools.speed.value": speedValue + cost}) : actor.update({"system.pools.speed.value": speedValue + cost});
   } else if (pool == "intellect") {
     (teen) ? actor.update({"system.teen.pools.intellect.value": intellectValue + cost}) : actor.update({"system.pools.intellect.value": intellectValue + cost});
   }
 
   ChatMessage.create({
     speaker: ChatMessage.getSpeaker({actor: actor}),
-    content: chatCardRegainPoints(actor, cost, pool, teen)
+    content: await chatCardRegainPoints(actor, cost, pool, teen)
   });
 }
 
@@ -145,7 +145,7 @@ export function deleteChatMessage(data) {
 }
 
 // Function to apply XP when an intrusion is accepted
-export function applyXPFromIntrusion(actor, selectedActorId, messageId, modifier) {
+export async function applyXPFromIntrusion(actor, selectedActorId, messageId, modifier) {
   actor.update({"system.basic.xp": actor.system.basic.xp + modifier});
 
   // Emit a socket event
@@ -165,7 +165,7 @@ export function applyXPFromIntrusion(actor, selectedActorId, messageId, modifier
     }
   }
 
-  let content = (modifier == 1) ? chatCardIntrusionAccepted(actor, selectedActorId) : chatCardIntrusionRefused(actor, selectedActorId);
+  let content = (modifier == 1) ? await chatCardIntrusionAccepted(actor, selectedActorId) : await chatCardIntrusionRefused(actor);
 
   ChatMessage.create({
     content: content

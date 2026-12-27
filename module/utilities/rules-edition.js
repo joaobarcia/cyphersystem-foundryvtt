@@ -205,3 +205,10 @@ export function woundsAfterRest(wounds, recovery, preferMinor) {
   }
   return result;
 }
+
+// For example "CYPHERSYSTEM.SpeedPoints"
+export function pointsName(amount, pool) {
+  if (pool == "XP") return "CYPHERSYSTEM.XP";
+  const name = (pool == "Pool") ? "AnyPool" : pool;
+  return `CYPHERSYSTEM.${name}${amount == 1 ? "Point" : "Points"}`;
+}
