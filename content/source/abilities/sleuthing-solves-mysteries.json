@@ -2,7 +2,7 @@
   "_id": "LH5lmSkwic7lM67A",
   "name": "Sleuthing (Solves Mysteries)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/tools/scribal/lens-grey-brown.webp",
   "system": {
     "description": "<p>When you’re tracking a target of interest, looking for anything out of the ordinary (such as a clue or a single piece of evidence) at the scene of interest, or otherwise attempting to learn something about a mystery, you can ask the GM one question about the task and get a very short helpful answer that might be obvious to the character, but not to the player who doesn’t have their character’s experience. Action.</p>",
     "basic": {

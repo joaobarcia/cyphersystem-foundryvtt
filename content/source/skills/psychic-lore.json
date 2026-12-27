@@ -2,7 +2,7 @@
   "_id": "oxS8qDfUh7hcVRgI",
   "name": "Psychic lore",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/magic/perception/third-eye-blue-red.webp",
   "system": {
     "description": "<p>You’re cognizant of the many varieties of psychic talent; of the leagues, agencies, and other groups that employ entities with psionic power; and of other related topics. Your lore helps you identify psychic activity, objects, or the purpose of a particular psychic working, or gain some similar insight.</p>",
     "basic": {

@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
       "changes": {
         "pools": {
           "speed": 2

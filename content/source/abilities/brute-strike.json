@@ -2,7 +2,7 @@
   "_id": "KqNQVDqmjqLb4ksB",
   "name": "Brute Strike",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/strike-hammer-destructive-orange.webp",
   "system": {
     "description": "<p>When you hit with a Might attack, you deal an additional 6 damage. You can’t use this ability in two consecutive rounds. Enabler.</p>",
     "basic": {

@@ -8,6 +8,7 @@
         "space-opera",
         "superheroes"
       ],
+      "icon": "icons/commodities/tech/coil-steel.webp",
       "changes": {
         "choose": {
           "first": 2,

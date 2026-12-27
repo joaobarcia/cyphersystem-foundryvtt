@@ -2,7 +2,7 @@
   "_id": "JhwWWhDuZe9OIbsG",
   "name": "Enhanced Beast Form",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/nature/wolf-paw-glow-large-purple-teal.webp",
   "system": {
     "description": "<p>When you use Beast Form, your beast form gains the following additional bonuses: +3 to your Might Pool, +2 to your Speed Pool, and you can ignore all minor wounds from physical attacks.</p>",
     "basic": {

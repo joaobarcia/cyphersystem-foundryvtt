@@ -2,7 +2,7 @@
   "_id": "ucXy5WYgWY4L7YzU",
   "name": "Sense Psionics",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/perception/eye-winged-pink.webp",
   "system": {
     "description": "<p>If there are mental powers, psionic abilities, or other psychic phenomena at work within short range, you are aware of that fact (but not the specifics). Last action.</p>",
     "basic": {

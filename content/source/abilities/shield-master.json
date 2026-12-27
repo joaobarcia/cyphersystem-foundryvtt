@@ -2,7 +2,7 @@
   "_id": "moB7qLiLKl86DzXR",
   "name": "Shield Master",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
   "system": {
     "description": "<p>When you use a shield, it can take one more moderate wound than normal before being destroyed.</p>",
     "basic": {

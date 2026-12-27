@@ -2,7 +2,7 @@
   "_id": "hPgDPjwex2CoFUri",
   "name": "Incredible Instinct",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/creatures/abilities/cougar-pounce-stalk-black.webp",
   "system": {
     "description": "<p>If you are attacked by surprise, whether by a creature, a device, or simply an environmental hazard (such as poison gas from a vent), you move an immediate distance before the attack occurs. If moving prevents the attack, you are safe. If the attack can still potentially affect you (the attacking creature can move to keep pace, the attack fills an area too big to escape, and so on), your defense against it is eased.</p><p>When you roll for initiative and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.)</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p>",
     "basic": {

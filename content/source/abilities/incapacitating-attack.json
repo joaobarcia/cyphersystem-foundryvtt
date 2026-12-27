@@ -2,7 +2,7 @@
   "_id": "q5begsNXUbHRJvVE",
   "name": "Incapacitating Attack",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/wounds/bone-broken-knee-beam.webp",
   "system": {
     "description": "<p>Your successful attack also briefly incapacitates the target. Until you use a ten-minute or longer recovery (or until someone uses an action to give them aid), they are prone, unable to stand or crawl more than an immediate distance each round, and their defenses are hindered. Enabler.</p>",
     "basic": {

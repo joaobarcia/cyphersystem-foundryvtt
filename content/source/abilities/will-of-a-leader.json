@@ -2,7 +2,7 @@
   "_id": "s7vGbtQhYNKl84Yr",
   "name": "Will of a Leader",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/sundries/flags/banner-standard-blue.webp",
   "system": {
     "description": "<p>You harden your allies’ dedication and capabilities with an inspiring speech that lasts at least a minute. All allies within immediate range (including yourself) add +1 Edge to one stat (chosen by each individual). This lasts until they use a one-hour or longer recovery; one individual ending the ability doesn’t affect the duration for other allies. One minute to complete.</p>",
     "basic": {

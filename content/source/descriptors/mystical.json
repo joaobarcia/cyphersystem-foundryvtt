@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/magic/perception/orb-crystal-ball-scrying.webp",
       "changes": {
         "pools": {
           "intellect": 2

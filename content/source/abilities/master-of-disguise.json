@@ -2,7 +2,7 @@
   "_id": "myO4G5yPcQVS8iSc",
   "name": "Master of Disguise",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/equipment/head/hat-fedora.webp",
   "system": {
     "description": "<p>You disguise yourself in well under half the time—one Last action—rather than the minute or more normally required when attempting a disguise task, and if the disguise comes under direct scrutiny or challenge, you gain an additional asset to your disguise tasks to maintain the deception. Last action.</p>",
     "basic": {

@@ -7,6 +7,7 @@
       "genres": [
         "dungeon-fantasy"
       ],
+      "icon": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
       "changes": {
         "wounds": {
           "minor": 3,

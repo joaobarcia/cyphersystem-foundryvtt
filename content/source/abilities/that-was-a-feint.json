@@ -2,7 +2,7 @@
   "_id": "hcYpysCbdkr8N5MU",
   "name": "That Was a Feint",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/strike-blade-hooked-orange-blue.webp",
   "system": {
     "description": "<p><em>5 Might or Speed</em></p><p>You immediately retry a failed attack roll with your chosen weapon, except this time you have an asset on the task. If this retry fails, you can’t use this ability to retry it again. Enabler.</p>",
     "basic": {

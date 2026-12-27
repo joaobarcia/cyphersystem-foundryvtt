@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/magic/nature/lotus-glow-pink.webp",
       "changes": {
         "pools": {
           "intellect": 2

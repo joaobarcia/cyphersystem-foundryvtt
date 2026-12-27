@@ -2,7 +2,7 @@
   "_id": "XJGnqKBM4kjmV4oY",
   "name": "Charm Machine (Talks to Machines)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/tech/electronics-tech-interface-teal.webp",
   "system": {
     "description": "<p>You convince an unintelligent machine or robot within immediate range to “like” you with a successful Intellect attack roll. A machine that likes you is 50 percent less likely to function if said function would cause you harm. For example, if a foe attempts to detonate a bomb near you controlled by a detonator that likes you, there is a 50 percent chance that it won’t explode. The target likes you until you use a ten-minute or longer recovery. Action to initiate.</p>",
     "basic": {

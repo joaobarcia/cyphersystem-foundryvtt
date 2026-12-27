@@ -2,7 +2,7 @@
   "_id": "mYdDPttBgmlwsrdJ",
   "name": "Defend and Respond (Infiltrates)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/sword-shield-stylized-white.webp",
   "system": {
     "description": "<p><em>3 Might or Speed</em></p><p>If you block or dodge a melee attack, you can immediately make a melee attack against your attacker. You can’t use this ability more than once per round. Enabler.</p>",
     "basic": {

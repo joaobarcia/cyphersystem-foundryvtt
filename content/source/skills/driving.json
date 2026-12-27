@@ -2,7 +2,7 @@
   "_id": "6Vg4QHluuhadk1u0",
   "name": "Driving",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/environment/vehicles/car-automobile-classic.webp",
   "system": {
     "description": "<p>You can keep a car or truck (or land vehicle appropriate to your game’s setting) on the road even under difficult conditions.</p>",
     "basic": {

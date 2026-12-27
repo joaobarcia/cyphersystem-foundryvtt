@@ -8,6 +8,7 @@
         "dungeon-fantasy",
         "epic-fantasy"
       ],
+      "icon": "icons/creatures/abilities/fang-tooth-blood-red.webp",
       "changes": {
         "wounds": {
           "minor": 1

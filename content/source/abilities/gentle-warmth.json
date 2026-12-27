@@ -2,7 +2,7 @@
   "_id": "le7RWprWVxdUgdlp",
   "name": "Gentle Warmth",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/fire/flame-burning-campfire-orange.webp",
   "system": {
     "description": "<p>You make it up to 30˚ F (15˚ C) warmer in an immediate area until you take a ten-minute or longer recovery (this reduces wound severity from cold temperature environments by two steps). This effect is centered on you and moves with you. Action.</p>",
     "basic": {

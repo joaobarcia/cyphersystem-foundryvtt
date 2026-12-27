@@ -2,7 +2,7 @@
   "_id": "xSezO1ZkuNzMVO8l",
   "name": "Discharge",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/lightning/bolt-strike-sparks-blue.webp",
   "system": {
     "description": "<p>You take on a visible shine, tone, or crackling energy discharge. This is harmless unless you choose to direct it outward. While this ability is active, as an action you can strike up to three targets in short range (make separate Intellect attack rolls). Success means you inflict 4 damage.</p><p>This ability lasts until you use a ten-minute or longer recovery.</p><p><em>Effort:</em> Increase the effect on a target so that in addition to taking damage, they lose their next turn.</p><p>Action to initiate.</p>",
     "basic": {

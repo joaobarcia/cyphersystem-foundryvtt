@@ -2,7 +2,7 @@
   "_id": "N3z0RpJQn1SHYeS5",
   "name": "Rend Metal",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/metal/fragments-steel-barbed.webp",
   "system": {
     "description": "<p>You instantly tear, rip, or burst a metal object of up to level 3 that is within short range. You must be able to see the object and it can’t be bigger than half your size (or, if part of a larger object like a wall, a section that is no bigger than half your size). The affected object is destroyed; optionally, it also expels shrapnel, inflicting 1 damage per level on all creatures in immediate range (make separate Intellect attack rolls).</p><p>Affecting an unwilling creature’s equipment requires an Intellect attack roll, but the roll is eased by two steps.</p><p><em>Effort:</em> Increase the maximum level of the metal object you can affect by 1.</p><p>Action.</p>",
     "basic": {

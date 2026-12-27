@@ -7,6 +7,7 @@
       "genres": [
         "dungeon-fantasy"
       ],
+      "icon": "icons/weapons/staves/staff-nature.webp",
       "changes": {
         "wounds": {
           "minor": 2,

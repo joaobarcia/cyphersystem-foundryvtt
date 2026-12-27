@@ -2,7 +2,7 @@
   "_id": "yRM9xEUuWWRGEBpe",
   "name": "History",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/sundries/scrolls/scroll-worn-tan.webp",
   "system": {
     "description": "<p>You’re well-versed in the study of past events, societies, and cultures, and you have related knowledge about what’s led to current nations and populations.</p>",
     "basic": {

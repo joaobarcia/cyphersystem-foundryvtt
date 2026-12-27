@@ -2,7 +2,7 @@
   "_id": "TOEbhjOErZkGAItf",
   "name": "Biology",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/tools/laboratory/microscope.webp",
   "system": {
     "description": "<p>You have a deep working knowledge of living systems, including animals, plants, and insects appropriate to your game’s setting.</p>",
     "basic": {

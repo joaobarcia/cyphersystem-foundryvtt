@@ -2,7 +2,7 @@
   "_id": "INT1gU4ItgxwPutV",
   "name": "Incredible Velocity",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/movement/trail-streak-zigzag-teal.webp",
   "system": {
     "description": "<p>You can move a long distance as a First action (instead of moving only an immediate distance as a First action), but your tasks are hindered by two steps until the end of your next turn.</p><p>Alternatively, you can take an action, then move a short distance as part of your turn (instead of only an immediate distance), without your tasks being hindered until the end of your next turn.</p><p>If you do nothing but move for three actions in a row, you accelerate greatly and can move up to 700 miles per hour (1,100 kph) for up to about ten minutes.</p>",
     "basic": {

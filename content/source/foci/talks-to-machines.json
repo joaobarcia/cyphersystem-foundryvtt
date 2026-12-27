@@ -10,6 +10,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/commodities/tech/electronics-tech-interface-teal.webp",
       "changes": {
         "choose": {
           "first": 2,

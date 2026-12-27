@@ -9,6 +9,7 @@
         "space-opera",
         "superheroes"
       ],
+      "icon": "icons/magic/water/barrier-ice-shield.webp",
       "changes": {
         "choose": {
           "first": 2,

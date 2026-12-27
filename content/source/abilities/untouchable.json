@@ -2,7 +2,7 @@
   "_id": "c9UXGEocKgBq1iWI",
   "name": "Untouchable",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/defensive/shield-barrier-glowing-blue.webp",
   "system": {
     "description": "<p>You change your phase state so that you can’t affect or be affected by normal matter or energy. Only mental attacks and special transdimensional energies, devices, or abilities can affect you, but likewise you can’t physically attack, touch, or otherwise affect anything. This lasts until you use a ten-minute or longer recovery. Action to initiate.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "B89qTsYZFEaX5NcA",
   "name": "Advanced Command",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/control/control-influence-crown-gold.webp",
   "system": {
     "description": "<p>You give a command to a creature within short range who can hear and understand you. If you succeed at an Intellect roll against them, they obey that command for one round. If the command would cause direct harm to them or their allies, the attack is hindered.</p><p><em>Effort:</em> Attempt to give them one command each following round (make an Intellect attack for each additional command); the ability ends when you fail the attack.</p><p>Action.</p>",
     "basic": {

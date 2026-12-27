@@ -9,6 +9,7 @@
         "epic-fantasy",
         "superheroes"
       ],
+      "icon": "icons/magic/holy/projectiles-blades-salvo-yellow.webp",
       "changes": {
         "choose": {
           "first": 2,

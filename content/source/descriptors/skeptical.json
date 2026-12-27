@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/tools/scribal/lens-grey-brown.webp",
       "changes": {
         "pools": {
           "intellect": 2

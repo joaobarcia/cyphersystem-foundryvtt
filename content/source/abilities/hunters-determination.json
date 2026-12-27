@@ -2,7 +2,7 @@
   "_id": "mu0kkx25wpQ9L1gz",
   "name": "Hunter’s Determination",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/ranged/target-bullseye-archer-orange.webp",
   "system": {
     "description": "<p>When you attack a foe and miss, you gain an asset on your attacks and defenses against that foe. If you miss them again, you gain a second asset against them. You lose these assets if you change targets or the combat ends. Enabler.</p>",
     "basic": {

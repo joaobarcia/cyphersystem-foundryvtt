@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/environment/people/group.webp",
       "changes": {
         "other": [
           "Choose a second descriptor and add its benefits to your regular descriptor."

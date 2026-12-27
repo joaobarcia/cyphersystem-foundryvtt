@@ -2,7 +2,7 @@
   "_id": "gYgtb3ZZ1LbzEmia",
   "name": "Call Upon the Beast",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/nature/wolf-paw-glow-large-orange.webp",
   "system": {
     "description": "<p>While not in beast form, you can call upon your beastly nature for a moment and give a menacing growl or have your eyes become more animal-like. If you do this, you gain a free level of Effort on an intimidation task. Enabler.</p>",
     "basic": {

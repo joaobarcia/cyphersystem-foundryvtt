@@ -2,7 +2,7 @@
   "_id": "IS0CPXgfNXMnE09X",
   "name": "Zero-G fluency",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/magic/control/debuff-energy-hold-levitate-teal-blue.webp",
   "system": {
     "description": "<p>You’re adept at moving through zero-gravity and low-gravity environments.</p>",
     "basic": {

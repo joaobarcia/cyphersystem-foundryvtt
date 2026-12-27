@@ -2,7 +2,7 @@
   "_id": "IhFQmhvUyAwKsOUW",
   "name": "Enhanced Scavenging",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/environment/settlement/rubble-scrap-refuse-wood-metal.webp",
   "system": {
     "description": "<p>When you roll to scavenge the postapocalyptic landscape for something useful and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) Your enhanced effect persists until you take a ten-minute or longer recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "doaz3upbGyC7iE1j",
   "name": "Telepathic Prodigy",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/control/energy-stream-link-spiral-white.webp",
   "system": {
     "description": "<p>You can speak telepathically with a creature within long range. Communication is two-way, but the other party must be willing and able to communicate. You don’t have to see the target, but you must know that they are within range.</p><p><em>Effort:</em> Read an unwilling creature’s surface thoughts if you succeed at an Intellect task against them; this also allows you to telepathically speak to them even if they don’t want to listen, and lasts until you use a ten-minute or longer recovery. Enabler.</p>",
     "basic": {

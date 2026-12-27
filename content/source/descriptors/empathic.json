@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/magic/life/heart-red-blue.webp",
       "changes": {
         "pools": {
           "intellect": 2

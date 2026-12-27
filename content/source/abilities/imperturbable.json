@@ -2,7 +2,7 @@
   "_id": "C3Ae5idJp2BNVxYv",
   "name": "Imperturbable",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
   "system": {
     "description": "<p>You have a sense of calm around you that affects others as well. You cannot be forced to flee against your will (such as from magical fear) and the defense rolls of allies within immediate range against such attacks are eased.</p>",
     "basic": {

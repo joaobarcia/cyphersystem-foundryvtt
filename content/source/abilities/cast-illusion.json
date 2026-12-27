@@ -2,7 +2,7 @@
   "_id": "cXjRZymnZHAX2V3v",
   "name": "Cast Illusion",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/defensive/illusion-evasion-echo-purple.webp",
   "system": {
     "description": "<p>Your immediate-range illusions (such as Minor Illusion, Major Illusion, and Grandiose Illusion) increase to short range.</p><p>Disguises created by your Illusory Disguise last about a minute after the disguised creatures move out of your sight.</p>",
     "basic": {

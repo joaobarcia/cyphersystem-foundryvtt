@@ -2,7 +2,7 @@
   "_id": "FFHHZKTsIXTojleJ",
   "name": "Expert Follower",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/environment/people/spearfighter.webp",
   "system": {
     "description": "<p>You gain a level 3 follower who has three level 4 modifications of your choice.</p><p>Instead of gaining a new level 3 follower, you can advance an existing follower to level 3 and gain a new level 2 follower.</p><p>You can take this ability multiple times, each time gaining another follower.</p>",
     "basic": {

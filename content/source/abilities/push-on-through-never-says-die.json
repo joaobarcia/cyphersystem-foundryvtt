@@ -2,7 +2,7 @@
   "_id": "cYhtPfhHjSPBQ1Lr",
   "name": "Push on Through (Never Says Die)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/movement/abstract-ribbons-red-orange.webp",
   "system": {
     "description": "<p>Instead of a ten-minute recovery, you have a second one-action recovery—your first two recoveries are one action, the third is one hour, and the fourth is ten hours.</p><p>You can take one more moderate wound than normal.</p><p>You can use one of your one-action recoveries to allow an ally to use one of their ten-minute recoveries as an action.</p>",
     "basic": {

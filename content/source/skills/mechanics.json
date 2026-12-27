@@ -2,7 +2,7 @@
   "_id": "EmPnF29a1N5hOHWo",
   "name": "Mechanics",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/commodities/tech/cog-steel.webp",
   "system": {
     "description": "<p>You can diagnose, repair, maintain, and (with the right tools and parts) build engines and various machines appropriate to your game’s setting.</p><blockquote><p>Mechanics training often requires resources to build and repair engines.</p></blockquote>",
     "basic": {

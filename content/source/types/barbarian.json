@@ -8,6 +8,7 @@
         "dungeon-fantasy",
         "swords-and-sorcery"
       ],
+      "icon": "icons/equipment/head/helm-norman-barbarian.webp",
       "changes": {
         "wounds": {
           "minor": 3,

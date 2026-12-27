@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/magic/symbols/mask-metal-silver-white.webp",
       "changes": {
         "choosePool": {
           "points": 2,

@@ -8,6 +8,7 @@
         "swords-and-sorcery",
         "epic-fantasy"
       ],
+      "icon": "icons/skills/ranged/person-archery-bow-attack-orange.webp",
       "changes": {
         "wounds": {
           "minor": 2,

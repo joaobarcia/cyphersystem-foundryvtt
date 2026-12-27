@@ -2,7 +2,7 @@
   "_id": "JTZ3jdBHeMFcxeVR",
   "name": "Performance",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/tools/instruments/lute-gold-brown.webp",
   "system": {
     "description": "<p>You’re adept at one kind of performance or art, whether that’s singing, comedy, playing an instrument, acting on a stage or in front of a camera, composing, painting, or something else.</p>",
     "basic": {

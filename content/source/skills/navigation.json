@@ -2,7 +2,7 @@
   "_id": "a7xl2Edyv70Coza6",
   "name": "Navigation",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/tools/navigation/compass-brass-blue-red.webp",
   "system": {
     "description": "<p>Your sense of direction is well honed, and you are familiar with using maps, cues from the environment, and/or tools appropriate to the setting to find your way through an unfamiliar or confusing landscape.</p>",
     "basic": {

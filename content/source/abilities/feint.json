@@ -2,7 +2,7 @@
   "_id": "jPBA1uKTXv1dFqju",
   "name": "Feint",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/strike-blade-scimitar-blue-red.webp",
   "system": {
     "description": "<p>If you use one action creating a misdirection or diversion, in the next round you can take advantage of your opponent’s lowered defenses. Make a melee attack roll against that opponent. You gain an asset on this attack. If your attack is successful, it inflicts an additional 4 damage. Action.</p>",
     "basic": {

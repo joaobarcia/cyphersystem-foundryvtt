@@ -2,7 +2,7 @@
   "_id": "stnnL0dm9tDSmpif",
   "name": "Return to Sender",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/strike-blade-hooked-white-red.webp",
   "system": {
     "description": "<p>If you successfully block or dodge a melee attack, you can immediately make a melee attack against the attacking foe. You can’t use this ability again until after you take your normal turn. Enabler.</p>",
     "basic": {

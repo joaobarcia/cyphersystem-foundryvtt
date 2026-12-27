@@ -2,7 +2,7 @@
   "_id": "9jC3uJ7ZHKzTABwn",
   "name": "Ranged Healer",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/life/cross-explosion-burst-green.webp",
   "system": {
     "description": "<p>All of your short-range focus abilities work at long range. All of your touch and immediate range focus abilities work at short range.</p>",
     "basic": {

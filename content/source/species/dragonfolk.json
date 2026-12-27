@@ -7,6 +7,7 @@
       "genres": [
         "dungeon-fantasy"
       ],
+      "icon": "icons/creatures/reptiles/dragon-horned-blue.webp",
       "changes": {
         "other": [
           "You don’t get a GM intrusion if you roll a 1 on a block task.",

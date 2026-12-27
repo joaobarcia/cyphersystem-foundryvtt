@@ -13,6 +13,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/skills/melee/sword-twirl-orange.webp",
       "changes": {
         "choose": {
           "first": 2,

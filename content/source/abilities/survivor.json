@@ -2,7 +2,7 @@
   "_id": "itOTHRwtjGOe1BOT",
   "name": "Survivor",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/tools/medical/bandage-worn.webp",
   "system": {
     "description": "<p>If you have a minor or moderate wound, you can rally without using any Might points. This ability renews each time you take a recovery. Enabler.</p>",
     "basic": {

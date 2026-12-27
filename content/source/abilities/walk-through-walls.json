@@ -2,7 +2,7 @@
   "_id": "YlQ6H3J54zGWRUKB",
   "name": "Walk Through Walls",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/control/sihouette-hold-beam-green.webp",
   "system": {
     "description": "<p>You can slowly pass through physical barriers of level 5 or lower at a rate of 1 foot (30 cm) per round (minimum of one Last action to pass through any barrier). You can perceive while phased within a barrier or object, which could allow you to peek through walls. You can’t use this ability to pass through energy barriers.</p><p><em>Effort:</em> Increase the maximum level of the barrier you can pass through by 1.</p><p>Last action.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "mmnzdgxkLC6DU8Nm",
   "name": "Beast Senses",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/biological/ear-grey-brown.webp",
   "system": {
     "description": "<p>You have heightened senses; you have an asset to perception and initiative tasks. If you are in beast form, you have two assets, and even if you are unaware of an incoming attack, the attacker doesn’t gain any advantage against you, such as from surprise.</p>",
     "basic": {

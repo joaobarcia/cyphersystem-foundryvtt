@@ -9,6 +9,7 @@
         "epic-fantasy",
         "superheroes"
       ],
+      "icon": "icons/magic/nature/root-vines-face-glow-green.webp",
       "changes": {
         "choose": {
           "first": 2,

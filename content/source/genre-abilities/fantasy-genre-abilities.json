@@ -10,6 +10,7 @@
         "epic-fantasy",
         "superheroes"
       ],
+      "icon": "icons/weapons/staves/staff-ornate-purple.webp",
       "changes": {
         "abilities": [
           {

@@ -2,7 +2,7 @@
   "_id": "RZ8DgefL9PePtwfy",
   "name": "Disarming Strike",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/swords-parry-block-yellow.webp",
   "system": {
     "description": "<p>Make an attack against a foe with your chosen weapon. If you hit, you inflict 1 less damage than normal, but you disarm your foe, knocking their weapon to the ground 10 feet (3.5 m) away.</p><p>If your chosen weapon is a whip, you can instead choose to hinder your attack, and if it succeeds, the foe’s weapon lands in your other hand.</p><p>If your chosen weapon is a bow, you can instead choose to hinder your attack, and if it succeeds, the foe’s weapon is “nailed” to a nearby object or structure.</p><p>Action.</p>",
     "basic": {

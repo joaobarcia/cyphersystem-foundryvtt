@@ -2,7 +2,7 @@
   "_id": "TWWPM3YFJSCWD5z0",
   "name": "Chemistry",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/tools/laboratory/alembic-glass-ball-blue.webp",
   "system": {
     "description": "<p>You’re knowledgeable about the composition and properties of physical substances, allowing you to predict and study chemical reactions, analyze substances to detect chemicals of interest, and—with sufficient time and experiments—attempt to develop novel materials.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "xSrj5mG94ZWdS6VI",
   "name": "Alley Rat",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/creatures/mammals/rodent-rat-green.webp",
   "system": {
     "description": "<p>While in a city, you attempt to find or create a significant shortcut, secret entrance, or emergency escape route where it looked like none existed. To do so, you must succeed at an Intellect task, with the difficulty set by the GM based on the situation. You and the GM should work out the details of your unexpected path, but it should let you move at least a short distance away from where you are now. Action.</p>",
     "basic": {

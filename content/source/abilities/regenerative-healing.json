@@ -2,7 +2,7 @@
   "_id": "3M5cnyG0EhaJJiRe",
   "name": "Regenerative Healing",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/life/ankh-shadow-green.webp",
   "system": {
     "description": "<p>Your healing factor is constantly at work, healing your wounds automatically without requiring your will or actions.</p><p>You automatically heal one minor wound each round.</p><p>If you have no minor wounds, you can heal one moderate wound each round if you spend 2 Might to do so.</p><p>If you have no minor or moderate wounds, you can heal one major wound each minute if you spend 5 Might to do so.</p><p>If you would be killed by wounds but spend 5 Might to heal a major wound, your regeneration keeps you alive but unconscious while it’s healing that wound.</p><p>You decide whether or not to spend Might to heal a wound, even if you are unconscious or unable to take actions. (In other words, you don’t have to spend Might to heal if you don’t want to.)</p>",
     "basic": {

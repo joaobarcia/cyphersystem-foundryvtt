@@ -2,7 +2,7 @@
 
 - `source/` has one readable JSON file for each entry. Folders are compendiums.
 - `convert.py` creates `source/` from the Cypher Reference Document (.docx). It overwrites changes made by hand, so correct mistakes in the script.
-- `icons.json` has the icon for each item, as a path in the `icons` folder of Foundry without `.webp`. Change icons here. The icons are part of Foundry and may not be redistributed, so never copy them to this repository.
+- `icons.json` has the icon for each entry, as a path in the `icons` folder of Foundry without `.webp`. Versions of an entry with their source in parentheses share its icon, unless they have their own. Journal entries have no picture in Foundry, so theirs is in `flags.cyphersystem.icon`, and the system adds it to the lists of the compendiums. Change icons here. The icons are part of Foundry and may not be redistributed, so never copy them to this repository.
 - `build.mjs` builds the compendiums in `packs/new-cypher-*` from `source/`. Run it after every change to `source/`.
 
 ```
@@ -18,7 +18,7 @@ The document sometimes has different versions of an ability. They are separate i
 
 ## Data for each entry
 
-Entries have more data in `flags.cyphersystem`. Nothing uses it yet.
+Entries have more data in `flags.cyphersystem`. The system uses `icon`, `names`, and `icons` (the setting “Cypher Style”), but not yet the rest.
 
 `genres` lists the genres an entry fits: `real-world`, `dungeon-fantasy`, `swords-and-sorcery`, `epic-fantasy`, `hard-science-fiction`, `space-opera`, `postapocalypse`, and `superheroes`. It is empty if the entry fits all of them. The genres come from the lists in the document. Abilities have the genres of all types and foci that offer them.
 

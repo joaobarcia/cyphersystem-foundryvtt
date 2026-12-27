@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/sundries/books/book-stack.webp",
       "changes": {
         "pools": {
           "intellect": 2

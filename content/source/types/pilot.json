@@ -7,6 +7,7 @@
       "genres": [
         "hard-science-fiction"
       ],
+      "icon": "icons/equipment/head/hat-flight-goggles.webp",
       "changes": {
         "wounds": {
           "minor": 2,

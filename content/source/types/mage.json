@@ -7,6 +7,7 @@
       "genres": [
         "dungeon-fantasy"
       ],
+      "icon": "icons/weapons/wands/wand-gem-purple.webp",
       "changes": {
         "wounds": {
           "minor": 2,

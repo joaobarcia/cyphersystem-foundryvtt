@@ -2,7 +2,7 @@
   "_id": "nWmNgSypNsyY29qw",
   "name": "Armored Beast",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/creatures/abilities/bear-roar-bite-brown.webp",
   "system": {
     "description": "<p>Your beast’s Armor increases by 2.</p>",
     "basic": {

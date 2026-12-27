@@ -2,7 +2,7 @@
   "_id": "IgJawHcLrijT7d1S",
   "name": "Machine Companion (Science Fiction Genre Abilities)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/tech/robotics-steel-jaw.webp",
   "system": {
     "description": "<p>A level 3 robot of your size or smaller (purchased or built by you) accompanies you and follows your instructions as an intelligent follower. You and your GM must work out the details of your robot. If the robot is destroyed, it can be restored using your resources and a few days of tinkering.</p><p>If you already have a robot assistant, machine companion, or similar device, you either gain a new one or upgrade the current one by 1 level, whichever you choose.</p>",
     "basic": {

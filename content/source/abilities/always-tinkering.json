@@ -2,7 +2,7 @@
   "_id": "kkjTV1qinsg4K4jR",
   "name": "Always Tinkering",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
   "system": {
     "description": "<p>You build a single-use technological device. You can choose its effect from the Low-Power Manifest Cyphers table. Your device counts toward your cypher limit (or the limit of anyone you give the device to). If you are already at your cypher limit, your choice of one of your current cyphers shorts out, had to be salvaged for parts to create the new device, or something similar, and the new device takes its place.</p><p>Ten minutes to build.</p><p><em>At tier 3:</em> You can choose a low or medium-power manifest cypher as a single-use device.</p><p><em>At tier 6:</em> You can choose a low, medium-, or advanced-power manifest cypher as a single-use device.</p><blockquote><p>Each time you use Always Tinkering, you can choose a different manifest cypher you want to build.</p></blockquote>",
     "basic": {

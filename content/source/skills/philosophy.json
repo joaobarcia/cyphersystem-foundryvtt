@@ -2,7 +2,7 @@
   "_id": "xRfgcXHDsceQRfn8",
   "name": "Philosophy",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
   "system": {
     "description": "<p>You’re conversant with critically analyzing questions regarding existence, knowledge, ethics, and similar fundamental issues.</p>",
     "basic": {

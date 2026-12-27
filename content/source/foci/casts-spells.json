@@ -9,6 +9,7 @@
         "epic-fantasy",
         "superheroes"
       ],
+      "icon": "icons/sundries/books/book-embossed-jewel-blue-red.webp",
       "changes": {
         "choose": {
           "first": 2,

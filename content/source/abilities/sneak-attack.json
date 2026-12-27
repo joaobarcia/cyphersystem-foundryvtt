@@ -2,7 +2,7 @@
   "_id": "xpss79iuvcAOXXjA",
   "name": "Sneak Attack",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/stabbing-knife.webp",
   "system": {
     "description": "<p>If you use a light weapon to attack a foe under one of the following conditions, your attack inflicts +5 damage. (This ability doesn’t work with medium or heavy weapons.)</p><ul><li>You attack with surprise.</li><li>An ally uses their action to ease your attack.</li><li>Your foe’s defenses are hindered due to some other ongoing direct distraction.</li><li>Your foe is unable to take their next turn due to some disabling attack or situation.</li></ul><p>First action.</p>",
     "basic": {

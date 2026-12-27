@@ -2,7 +2,7 @@
   "_id": "lLINcIFSbv3Cga3K",
   "name": "Fearsome Reputation",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/control/fear-fright-mask-orange.webp",
   "system": {
     "description": "<p><em>3 Might or Intellect</em></p><p>You announce yourself (perhaps mentioning one of your intimidating deeds) to all foes within long range who can hear and understand you. Make a separate Intellect attack roll for each foe. Success means they are afraid of you, easing your tasks against them until you use a ten-minute or longer recovery. Action.</p>",
     "basic": {

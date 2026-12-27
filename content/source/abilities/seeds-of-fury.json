@@ -2,7 +2,7 @@
   "_id": "pisEkQTmgj0JZtHU",
   "name": "Seeds of Fury",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/nature/seed-acorn-glowing-green.webp",
   "system": {
     "description": "<p>You throw a handful of seeds in the air that ignite and speed toward a target within long range, scorching the air with twisting smoke trails. A successful attack deals 3 damage and catches the target on fire, inflicting +1 damage per round until the target uses an action to douse the flames or until you’ve taken your next recovery. Action.</p>",
     "basic": {

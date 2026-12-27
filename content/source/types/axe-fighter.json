@@ -7,6 +7,7 @@
       "genres": [
         "swords-and-sorcery"
       ],
+      "icon": "icons/skills/melee/hand-grip-axe-strike-orange.webp",
       "changes": {
         "wounds": {
           "minor": 3,

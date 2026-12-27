@@ -2,7 +2,7 @@
   "_id": "DKBSF8gTunFnwICd",
   "name": "Attention to Detail",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/tools/scribal/magnifying-glass.webp",
   "system": {
     "description": "<p>Your task this round (other than an attack) has an asset if you attempt it as a Last action instead of an action or First action. Enabler.</p>",
     "basic": {

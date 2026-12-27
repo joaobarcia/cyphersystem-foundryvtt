@@ -2,7 +2,7 @@
   "_id": "0MkgAcw6JXhlqe0b",
   "name": "Improved Machine Companion (Science Fiction Genre Abilities)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/tech/metal-jaws.webp",
   "system": {
     "description": "<p>You create, find, or otherwise acquire a level 5 intelligent machine companion follower that accompanies you and acts as you direct. If it’s destroyed, it can be restored using your resources after a few days of labor. If you already have a lower-level machine companion, you choose whether it is upgraded to level 5 or you retain it as is and gain a new level 5 companion.</p>",
     "basic": {

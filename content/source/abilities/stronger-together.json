@@ -2,7 +2,7 @@
   "_id": "4C7VSnAUlSUv7oKC",
   "name": "Stronger Together",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/social/diplomacy-unity-alliance.webp",
   "system": {
     "description": "<p>When you and your beast companion (or a beast you’ve calmed with Soothe the Savage) are within immediate distance of each other, you inflict an additional 2 damage when you attack and both of you gain an asset to defense tasks. Enabler.</p>",
     "basic": {

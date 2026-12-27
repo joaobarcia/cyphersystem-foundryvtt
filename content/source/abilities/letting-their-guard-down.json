@@ -2,7 +2,7 @@
   "_id": "rISGspDMFwS6a1fh",
   "name": "Letting Their Guard Down",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/shield-damaged-broken-blue.webp",
   "system": {
     "description": "<p>If you interact with an intelligent NPC and successfully use disguise or deception against them, they reveal some minor additional information, such as which door is never locked, how many guards are on the upper level, or which way the king plans on ruling on a matter before him. Enabler.</p>",
     "basic": {

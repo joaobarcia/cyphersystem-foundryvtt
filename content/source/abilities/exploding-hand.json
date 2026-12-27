@@ -2,7 +2,7 @@
   "_id": "wWrL9ccHEeqyiFSr",
   "name": "Exploding Hand",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/fire/explosion-embers-orange.webp",
   "system": {
     "description": "<p>You call upon your mystic source and project it at a target within long range and two additional targets within immediate range of the first target. Make separate attacks against each. A successful attack inflicts 4 damage; even on a miss you still inflict 1 damage. Action.</p>",
     "basic": {

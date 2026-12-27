@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/skills/social/wave-halt-stop.webp",
       "changes": {
         "pools": {
           "speed": 2

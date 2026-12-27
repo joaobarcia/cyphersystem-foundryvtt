@@ -2,7 +2,7 @@
   "_id": "Kb2TFhiKXpFSIBvF",
   "name": "Iron Punch",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/equipment/hand/tech-gauntlet-steel.webp",
   "system": {
     "description": "<p>You magnetically pick up a heavy metallic object within short range and hurl it at a target within short range. With a successful Intellect attack, you deal 10 damage to the target and the object.</p><p><em>Effort:</em> Affect an additional target that is adjacent to the first target.</p><p>Action.</p><blockquote><p>Diamagnetism supersedes Magnetize, so if you have both, you can exchange Magnetize for another equal or lower-tier ability from this focus.</p></blockquote>",
     "basic": {

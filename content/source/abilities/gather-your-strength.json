@@ -2,7 +2,7 @@
   "_id": "CfFZWreW739cu7XD",
   "name": "Gather Your Strength",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/holy/meditation-chi-focus-blue.webp",
   "system": {
     "description": "<p>Your attack this round deals an additional 2 damage if you make it as a Last action instead of as an action or a First action. Enabler.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "Zqjs5qiP6C3yytS2",
   "name": "Heavy equipment operation",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/equipment/head/helmet-hardhat.webp",
   "system": {
     "description": "<p>You’re proficient in operating various heavy machinery used in construction projects, such as bulldozers, cranes, excavators, pavers, rollers, and other equipment appropriate to your game’s setting.</p>",
     "basic": {

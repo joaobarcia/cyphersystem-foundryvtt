@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/commodities/tech/cog-steel.webp",
       "changes": {
         "pools": {
           "intellect": 2

@@ -7,6 +7,7 @@
       "genres": [
         "dungeon-fantasy"
       ],
+      "icon": "icons/magic/death/undead-skeleton-lich-armor.webp",
       "changes": {
         "wounds": {
           "minor": 2,

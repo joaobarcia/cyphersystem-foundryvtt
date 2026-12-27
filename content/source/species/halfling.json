@@ -8,6 +8,7 @@
         "dungeon-fantasy",
         "epic-fantasy"
       ],
+      "icon": "icons/environment/settlement/hut.webp",
       "changes": {
         "other": [
           "You don’t get a GM intrusion if you roll a 1 on a stealth task.",

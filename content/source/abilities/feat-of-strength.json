@@ -2,7 +2,7 @@
   "_id": "hDtLdgaIkop3AOyu",
   "name": "Feat of Strength",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/control/buff-strength-muscle-damage.webp",
   "system": {
     "description": "<p>Your physical action is impressive, inspiring an ally or intimidating a foe. After succeeding at a task that depends on brute force (such as smashing down a barred door, tearing open a locked container, lifting or moving a heavy object, or striking someone with a melee weapon), choose a creature who saw you succeed. If they are an ally, you ease their next task. If they are a foe, you can either hinder one of their tasks on their next turn or immediately attempt an eased intimidation task against them. Enabler.</p>",
     "basic": {

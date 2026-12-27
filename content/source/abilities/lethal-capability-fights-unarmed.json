@@ -2,7 +2,7 @@
   "_id": "RFnhoJSVUB37m0kZ",
   "name": "Lethal Capability (Fights Unarmed)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/weapons/fist/fist-knuckles-spiked-gold.webp",
   "system": {
     "description": "<p>You’ve mastered how to kill with a particular attack. You inflict an additional 5 damage with attacks of one specific type, such as unarmed attacks, or some other specific attack you prefer.</p><p>You can gain this ability more than once. Each time you do, choose a different specific attack.</p>",
     "basic": {

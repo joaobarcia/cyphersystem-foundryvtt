@@ -2,7 +2,7 @@
   "_id": "oTquck8ZIfyBlxHr",
   "name": "Expert Handyman",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/tools/hand/hammer-and-nail.webp",
   "system": {
     "description": "<p>When you use resource points to craft, repair, or build something, the resulting object is superior to other objects of a similar kind. Work with the GM to determine exactly how that manifests, but typically they are 2 levels higher than they’d otherwise be.</p>",
     "basic": {

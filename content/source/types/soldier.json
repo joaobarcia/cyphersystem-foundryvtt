@@ -8,6 +8,7 @@
         "hard-science-fiction",
         "space-opera"
       ],
+      "icon": "icons/weapons/guns/rifle-assault-carbine.webp",
       "changes": {
         "wounds": {
           "minor": 3,

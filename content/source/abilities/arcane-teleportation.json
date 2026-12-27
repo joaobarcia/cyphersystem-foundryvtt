@@ -2,7 +2,7 @@
   "_id": "UExAy4rJ1WtSspG4",
   "name": "Arcane Teleportation",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/movement/portal-silhouette-pink.webp",
   "system": {
     "description": "<p>You instantly teleport to any location within a short distance that you can see.</p><p><em>Effort:</em> Increase your range by a short distance. Teleport to a location you can’t see. Bring one creature (of your size or smaller) with you.</p><p><em>At tier 5:</em> If you spend 5 Intellect, your base distance and distance increment for Effort increase to long range, and each level of Effort applied lets you bring two people with you.</p><p><em>At tier 6:</em> If you spend 6 Intellect, your base distance increases to anywhere on the same planet, and each level of Effort used lets you bring three people with you.</p><p>Action.</p>",
     "basic": {

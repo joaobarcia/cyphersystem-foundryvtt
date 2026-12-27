@@ -13,6 +13,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/magic/life/heart-glowing-red.webp",
       "changes": {
         "choose": {
           "first": 2,

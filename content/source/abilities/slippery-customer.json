@@ -2,7 +2,7 @@
   "_id": "aGWIb7Gib9SL3KlD",
   "name": "Slippery Customer",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/environment/creatures/fish-smooth-grey-blue.webp",
   "system": {
     "description": "<p>You ignore all penalties from very dim light and darkness.</p><p>You ignore penalties for actions in cramped spaces.</p><p>You gain an asset on stealth tasks in dim light, very dim light, and darkness.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "4vgt6Vi28SKn1fZj",
   "name": "Dashing Defense",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/swords-parry-block-blue.webp",
   "system": {
     "description": "<p>When wielding a light or medium weapon against a foe of your size or smaller, if you fail to dodge an attack, you can still attempt to block it. Enabler.</p>",
     "basic": {

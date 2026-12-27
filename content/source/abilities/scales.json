@@ -2,7 +2,7 @@
   "_id": "q8ZWw4ynd9C1kZ1b",
   "name": "Scales",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/nature/leaf-armor-scale-green.webp",
   "system": {
     "description": "<p>You grow scales all across your body until you use a ten-minute or longer recovery, during which time your block tasks are eased. Action when in your normal form; enabler when using Beast Form.</p>",
     "basic": {

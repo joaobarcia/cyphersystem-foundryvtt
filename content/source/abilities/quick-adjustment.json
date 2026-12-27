@@ -2,7 +2,7 @@
   "_id": "VDSMUuPBDRyhkJ9x",
   "name": "Quick Adjustment",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/tools/hand/wrench-adjustable.webp",
   "system": {
     "description": "<p>Your nonlethal attack (an attempt to disarm, an attack against an inanimate object, or an attack to subdue) is a First action. Enabler.</p>",
     "basic": {

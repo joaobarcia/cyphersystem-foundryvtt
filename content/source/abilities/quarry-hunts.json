@@ -2,7 +2,7 @@
   "_id": "MMmEVVPOugQIKZQu",
   "name": "Quarry (Hunts)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/creatures/mammals/deer-antlers-green.webp",
   "system": {
     "description": "<p>You pick a creature and focus your intention on pursuing them. Choose one creature you can see to become your quarry. You gain an asset on all tasks involving following, understanding, interacting with, attacking, or defending against your quarry. This asset includes hunting-related tasks, if appropriate, such as skinning, dressing, the best way to prepare and preserve any resulting game meat, and so on. You can have only one quarry at a time. Action to initiate.</p>",
     "basic": {

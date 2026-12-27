@@ -2,7 +2,7 @@
   "_id": "LzzbyaXQWWbcsI37",
   "name": "Intimidation",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/magic/control/fear-fright-mask-orange.webp",
   "system": {
     "description": "<p>You’re good at swaying others with threatening words and/or a fearsome presence.</p><blockquote><p>Any negative social interaction is covered by intimidation.</p></blockquote>",
     "basic": {

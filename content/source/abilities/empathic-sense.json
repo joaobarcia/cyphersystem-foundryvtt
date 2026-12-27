@@ -2,7 +2,7 @@
   "_id": "PPTILegFbg4K8GI4",
   "name": "Empathic Sense",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/life/heart-pink.webp",
   "system": {
     "description": "<p>You sense the general mental state of a being within short range. You can sense their general emotion, and in particular how they feel about you. Last action.</p>",
     "basic": {

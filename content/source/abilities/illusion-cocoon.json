@@ -2,7 +2,7 @@
   "_id": "PeH884iF7wS9SeAO",
   "name": "Illusion Cocoon",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/control/encase-creature-humanoid-hold.webp",
   "system": {
     "description": "<p>With a successful Intellect attack, you wrap a target within long range in a full-sensory illusion so all‑encompassing that they are helpless, losing their turn each round until you use a ten-minute or longer recovery, or until they take direct physical damage. Action.</p>",
     "basic": {

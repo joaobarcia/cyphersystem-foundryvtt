@@ -2,7 +2,7 @@
   "_id": "GM1RHYqrOcABB6py",
   "name": "Always Mighty (Powerhouse)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/control/buff-strength-muscle-damage-orange.webp",
   "system": {
     "description": "<p>Every time you use a recovery, if your Might Pool isn’t already full, you get 1 extra point to restore to your Might Pool. You can select this ability up to three times.</p><blockquote><p>One way you could choose Always Mighty again is if your focus is Performs Feats of Strength, which includes this ability as an option.</p></blockquote>",
     "basic": {

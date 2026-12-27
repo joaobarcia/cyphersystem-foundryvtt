@@ -2,7 +2,7 @@
   "_id": "2hGpUJHc3DOZnjqF",
   "name": "Adhesive Mobility",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/creatures/webs/web-spider-moving-blue.webp",
   "system": {
     "description": "<p>You can effortlessly adhere to most physical objects and surfaces nimbly enough that you can effectively walk or run up walls and ceilings as if they were level ground, using as much or as little of your body surface as makes sense. For example, you could simply hang from a surface with one hand or lie across a wall for maximum surface contact. In addition, you rarely drop objects, and others can’t easily take objects away from you; your tasks related to retaining your grip on an object are eased.</p>",
     "basic": {

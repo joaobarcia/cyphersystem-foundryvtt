@@ -2,7 +2,7 @@
   "_id": "3j25cuzrGuYAAeDe",
   "name": "Find the Way",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/tools/navigation/map-simple-brown.webp",
   "system": {
     "description": "<p>When you are tracking a creature, have gotten lost, don’t know the first step to take to begin a journey, or are attempting to choose between two or more routes to take, you can ask your GM one question about the task and get a very short, helpful answer. Once you use this ability, you can’t use it again until after your next recovery. Action.</p>",
     "basic": {

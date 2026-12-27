@@ -8,6 +8,7 @@
         "dungeon-fantasy",
         "epic-fantasy"
       ],
+      "icon": "icons/magic/nature/leaf-elm-sparkle-glow-green.webp",
       "changes": {
         "other": [
           "You don’t get a GM intrusion if you roll a 1 on an Intellect defense roll.",

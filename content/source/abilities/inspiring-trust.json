@@ -2,7 +2,7 @@
   "_id": "NApLpXpihc3TllEZ",
   "name": "Inspiring Trust",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/social/diplomacy-handshake-gray.webp",
   "system": {
     "description": "<p>Allies in your presence that share your sense of good versus evil add +1 to their recoveries. Enabler.</p>",
     "basic": {

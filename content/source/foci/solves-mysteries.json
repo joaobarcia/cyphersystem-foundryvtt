@@ -10,6 +10,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/tools/scribal/magnifying-glass.webp",
       "changes": {
         "choose": {
           "first": 2,

@@ -2,7 +2,7 @@
   "_id": "MH1pJIhrLHbB9W2H",
   "name": "Inspiring Suggestion",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/light/orb-lightbulb-gray.webp",
   "system": {
     "description": "<p>When you make a helpful suggestion to an ally, they have a better chance of succeeding at what they’re doing. Choose an ally who can see and understand you, then suggest a specific action for them to take, such as “attack the leader” or “climb the wall.” If the ally chooses to take that exact action, they gain two assets on that task. First action.</p>",
     "basic": {

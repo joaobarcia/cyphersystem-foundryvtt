@@ -2,7 +2,7 @@
   "_id": "jVLcKTZNjxTjqbhT",
   "name": "Rival Talent",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/weapons-crossed-swords-pink.webp",
   "system": {
     "description": "<p>You can tell a lot about someone by the weapon they wield. You ease all tasks (attacking, defending, influencing, tracking, and so on) against any foe using the same kind of weapon as your chosen weapon.</p>",
     "basic": {

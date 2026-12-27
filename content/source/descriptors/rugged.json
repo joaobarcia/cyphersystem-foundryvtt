@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/equipment/feet/boots-hiking.webp",
       "changes": {
         "pools": {
           "might": 2

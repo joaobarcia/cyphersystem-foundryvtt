@@ -2,7 +2,7 @@
   "_id": "DB6VdTwOFxIvDtRh",
   "name": "Iron in the Blood",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/wounds/blood-cells-red.webp",
   "system": {
     "description": "<p>You have honed your magnetic senses, allowing you to sense and manipulate the trace amounts of iron in flesh and blood. You can now move creatures with Move Metal and attack them directly with Rend Metal (inflicting 5 damage with a successful attack) and Command Metal (inflicting 7 damage), although your Intellect attack is hindered when doing so.</p>",
     "basic": {

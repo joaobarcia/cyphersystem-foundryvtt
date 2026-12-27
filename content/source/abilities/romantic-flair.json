@@ -2,7 +2,7 @@
   "_id": "YcV3zhfzw4a9782b",
   "name": "Romantic Flair",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/life/heart-pink.webp",
   "system": {
     "description": "<p>Your accompanying exuberant charm, bold confidence, perfectly timed bow, or suggestive wink means if your roll to charm or impress is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.)</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p>",
     "basic": {

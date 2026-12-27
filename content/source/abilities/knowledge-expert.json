@@ -2,7 +2,7 @@
   "_id": "Z0r8BtEkS8VXeFu1",
   "name": "Knowledge Expert",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/sundries/books/book-stack.webp",
   "system": {
     "description": "<p>You are trained as an expert in two broad science and/or knowledge skills (such as mathematics, physics, engineering, geology, history, hacking, and the like) that you are already specialized in. Alternatively, you can increase your skill in two science or knowledge skills (from no skill to trained, or from trained to specialized). Enabler.</p>",
     "basic": {

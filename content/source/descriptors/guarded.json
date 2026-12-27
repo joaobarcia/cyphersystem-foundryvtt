@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/skills/melee/shield-block-gray-orange.webp",
       "changes": {
         "pools": {
           "intellect": 2

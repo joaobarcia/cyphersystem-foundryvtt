@@ -2,7 +2,7 @@
   "_id": "ZPCgEkPAzpzIrZMO",
   "name": "Lethal Strike",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/strike-sword-stabbed-brown.webp",
   "system": {
     "description": "<p>With a swift and sudden melee or ranged weapon attack, you strike a foe in a vital spot. If you hit, you inflict an additional 7 damage. Action.</p>",
     "basic": {

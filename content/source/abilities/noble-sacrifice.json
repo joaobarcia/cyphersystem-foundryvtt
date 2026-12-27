@@ -2,7 +2,7 @@
   "_id": "jc5WsSxtSB0uUNvd",
   "name": "Noble Sacrifice",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/life/heart-broken-red.webp",
   "system": {
     "description": "<p><em>2 Might or Speed</em></p><p>When you take the attack meant for another character, you gain a benefit for your selflessness. The attack automatically hits you and inflicts its normal damage (plus the additional minor wound for taking the attack). You can immediately retaliate with an attack against a foe within range. If you took the attack for a person you are protecting with Noble Defender, this attack is eased. Enabler.</p>",
     "basic": {

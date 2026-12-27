@@ -2,7 +2,7 @@
   "_id": "Shz3Pw6sITfvaJVr",
   "name": "Power Cypher Use",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/light/orb-shadow-blue.webp",
   "system": {
     "description": "<p>You can bear one additional cypher or power boost cypher at a time.</p>",
     "basic": {

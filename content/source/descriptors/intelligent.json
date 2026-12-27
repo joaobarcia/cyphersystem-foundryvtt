@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/commodities/biological/organ-brain-pink.webp",
       "changes": {
         "pools": {
           "intellect": 2

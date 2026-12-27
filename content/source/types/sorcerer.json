@@ -7,6 +7,7 @@
       "genres": [
         "swords-and-sorcery"
       ],
+      "icon": "icons/magic/fire/flame-burning-hand-purple.webp",
       "changes": {
         "wounds": {
           "minor": 2,

@@ -10,6 +10,7 @@
         "space-opera",
         "superheroes"
       ],
+      "icon": "icons/magic/defensive/illusion-evasion-echo-purple.webp",
       "changes": {
         "choose": {
           "first": 2,

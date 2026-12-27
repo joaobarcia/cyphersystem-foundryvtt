@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/magic/perception/eye-ringed-green.webp",
       "changes": {
         "pools": {
           "intellect": 2

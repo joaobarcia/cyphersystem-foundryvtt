@@ -2,7 +2,7 @@
   "_id": "urWWka9o0lshmwza",
   "name": "Physics",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/environment/cosmos/astronomy-planetary-orbits.webp",
   "system": {
     "description": "<p>You’re knowledgeable about scientifically derived laws of the physical universe and can use that knowledge to devise experiments to probe natural phenomena.</p>",
     "basic": {

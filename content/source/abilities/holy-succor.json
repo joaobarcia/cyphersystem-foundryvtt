@@ -2,7 +2,7 @@
   "_id": "1l4l03NgUdFB6IEy",
   "name": "Holy Succor",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/holy/prayer-hands-glowing-yellow-green.webp",
   "system": {
     "description": "<p>While an ally within immediate range of you has at least three moderate wounds or at least one major wound, you can extend your divine grace, granting them one free level of Effort they can apply each round to an attack or defense roll. The divine grace they are afforded lasts until the wounds are healed or they use a ten-minute or longer recovery.</p><p>Each time you use Holy Succor, the Intellect cost increases by 1. The cost returns to 1 after you take a recovery.</p><p>Enabler.</p>",
     "basic": {

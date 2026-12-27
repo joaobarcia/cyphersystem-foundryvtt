@@ -2,7 +2,7 @@
   "_id": "XBK0KTimlxLpVWhh",
   "name": "Heavy Hands",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/weapons/fist/fist-knuckles-stone.webp",
   "system": {
     "description": "<p>Your unarmed attacks deal an additional 2 damage.</p>",
     "basic": {

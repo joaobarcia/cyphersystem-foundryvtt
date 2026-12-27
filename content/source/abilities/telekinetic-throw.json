@@ -2,7 +2,7 @@
   "_id": "KbnIuidrYxF0Q1rc",
   "name": "Telekinetic Throw",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/earth/projectile-stone-ball-purple.webp",
   "system": {
     "description": "<p>You telekinetically grab an object within short range and hurl it at a target within short range. (To throw a creature instead of an object, you first have to telekinetically grab them with a successful Intellect attack.) Make an Intellect attack against your target. If you succeed, your target and whatever you throw each take 6 damage. Action.</p>",
     "basic": {

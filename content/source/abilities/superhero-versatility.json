@@ -2,7 +2,7 @@
   "_id": "hKgAJXK2Mzi9fUDc",
   "name": "Superhero Versatility",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/light/explosion-star-large-orange-purple.webp",
   "system": {
     "description": "<p>Gain 12 Pool points, dividing them among your Pools as you wish.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "NUztAvsagpPTQ9g9",
   "name": "Identify Psionics",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/perception/hand-eye-pink.webp",
   "system": {
     "description": "<p>If you have sensed psionics using the tier 1 ability, you can gain more specifics about what you sense: the level of the effect, the source of the effect (a creature or an ongoing psychic effect), and the general effects of the psionics at play. Last action.</p>",
     "basic": {

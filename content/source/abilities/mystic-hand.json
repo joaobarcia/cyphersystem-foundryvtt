@@ -2,7 +2,7 @@
   "_id": "vNTBQLl7eQbba9QM",
   "name": "Mystic Hand",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/unholy/hand-light-green.webp",
   "system": {
     "description": "<p>You inflict an additional 1 damage with unarmed attacks with your mystic source.</p><p>Once per round, if you take a wound and are not helpless, you can spend 3 Speed to reduce the wound’s severity by one step. Enabler.</p>",
     "basic": {

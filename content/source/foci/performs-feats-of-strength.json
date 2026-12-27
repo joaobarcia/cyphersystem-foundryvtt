@@ -13,6 +13,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/magic/control/buff-strength-muscle-damage-orange.webp",
       "changes": {
         "choose": {
           "first": 2,

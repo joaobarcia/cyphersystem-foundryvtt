@@ -9,6 +9,7 @@
         "space-opera",
         "superheroes"
       ],
+      "icon": "icons/commodities/tech/electronics-tech-interface-crystal-yellow.webp",
       "changes": {
         "choose": {
           "first": 2,

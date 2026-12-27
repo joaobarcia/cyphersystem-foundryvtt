@@ -2,7 +2,7 @@
   "_id": "iFCIUeL56L0pzyAo",
   "name": "Reveal Illusion",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/perception/hand-eye-black.webp",
   "system": {
     "description": "<p>When you roll to find an illusion or invisible target within short range and your roll is less than a 12, treat the roll as a 12. (This means you don’t get a GM intrusion if you roll a 1.) This ability lasts until you use a ten‑minute or longer recovery. Action to initiate.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 15.</p>",
     "basic": {

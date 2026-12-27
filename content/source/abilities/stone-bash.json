@@ -2,7 +2,7 @@
   "_id": "If5H7Qgji6LscHcs",
   "name": "Stone Bash",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/earth/strike-fist-stone-gray.webp",
   "system": {
     "description": "<p>Your unarmed attack this round inflicts an additional 2 damage if you make it as a Last action.</p>",
     "basic": {

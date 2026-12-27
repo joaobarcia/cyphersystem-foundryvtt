@@ -2,7 +2,7 @@
   "_id": "Q1AL58i0cXrxeXN6",
   "name": "Puncturing Attack",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/ranged/projectile-strike-impale-gray.webp",
   "system": {
     "description": "<p>Your attacks ignore 2 points of your opponent’s armor.</p>",
     "basic": {

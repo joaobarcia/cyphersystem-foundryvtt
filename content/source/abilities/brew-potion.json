@@ -2,7 +2,7 @@
   "_id": "erRyU66BAWziWiaF",
   "name": "Brew Potion",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/tools/laboratory/alembic-glass-ball-blue.webp",
   "system": {
     "description": "<p>You brew a potion. You can choose its effect from the Low-Power Manifest Cyphers table. Your brewed potion cypher counts toward your cypher limit (or to the limit of anyone you give the potion to), plus the allowance granted by Potion Cyphers. If you are already at your cypher limit, your choice of one of your current cyphers loses its magic so you can have the new potion cypher.</p><p>Ten minutes to brew.</p><p><em>At tier 3:</em> You can choose a low or medium‑power manifest cypher as your brewed potion.</p><p><em>At tier 6:</em> You can choose a low, medium-, or advanced-power manifest cypher as your brewed potion.</p>",
     "basic": {

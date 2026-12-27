@@ -2,7 +2,7 @@
   "_id": "f7UEatHyg7OVuf13",
   "name": "Disappear Into Shadow",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
   "system": {
     "description": "<p>Even if in full view of up to three creatures, your successful stealth task allows you to slip away from them and hide from view in a nearby shadow, behind a tree or furnishing, or in the next room as your action.</p><p><em>Effort</em>: Attempt to slip away from one additional target looking directly at you (attempt a separate stealth task against each).</p><p>Enabler.</p>",
     "basic": {

@@ -8,6 +8,7 @@
         "hard-science-fiction",
         "space-opera"
       ],
+      "icon": "icons/tools/medical/medkit-white-red.webp",
       "changes": {
         "wounds": {
           "minor": 2,

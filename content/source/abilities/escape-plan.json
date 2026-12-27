@@ -2,7 +2,7 @@
   "_id": "XJT2A5g0a2MtNbY7",
   "name": "Escape Plan",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/tools/navigation/map-marked-red.webp",
   "system": {
     "description": "<p>When you kill a foe, you can attempt a stealth task as an extra action on your turn to hide from anyone around, assuming that a suitable hiding place is nearby. Enabler.</p>",
     "basic": {

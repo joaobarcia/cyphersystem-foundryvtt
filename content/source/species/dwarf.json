@@ -8,6 +8,7 @@
         "dungeon-fantasy",
         "epic-fantasy"
       ],
+      "icon": "icons/weapons/hammers/hammer-double-engraved.webp",
       "changes": {
         "other": [
           "You add +1 on recoveries.",

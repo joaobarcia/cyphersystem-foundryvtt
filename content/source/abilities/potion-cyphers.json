@@ -2,7 +2,7 @@
   "_id": "R3yQMep96t1Peg0o",
   "name": "Potion Cyphers",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/tools/laboratory/vials-blue-pink.webp",
   "system": {
     "description": "<p>You can bear two additional cyphers at a time as long as they are cyphers you created with Brew Potion.</p>",
     "basic": {

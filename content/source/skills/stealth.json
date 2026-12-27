@@ -2,7 +2,7 @@
   "_id": "mLjhF9PyaaHif3O7",
   "name": "Stealth",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
   "system": {
     "description": "<p>You’re adept at sneaking and hiding, staying out of sight, and keeping all noise of your presence to a minimum.</p>",
     "basic": {

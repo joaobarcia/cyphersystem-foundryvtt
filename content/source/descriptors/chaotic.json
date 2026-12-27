@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/magic/air/wind-vortex-swirl-purple.webp",
       "changes": {
         "pools": {
           "speed": 2

@@ -2,7 +2,7 @@
   "_id": "kIE6L0IxAtPQu6Zd",
   "name": "Healing Hand",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/life/heart-hand-gold-green-light.webp",
   "system": {
     "description": "<p>With a touch, you reduce one wound’s severity. A healed minor wound is gone completely, one moderate wound becomes a minor wound, or one major wound becomes a moderate wound. (If the character is at their limit of lower-severity wounds, you can’t use this ability to reduce the severity of their wounds.)</p><p>Each time you use Healing Hand, the Intellect cost increases by 1. The cost returns to 1 after you take a recovery.</p><p>Last action.</p><blockquote><p>An NPC recipient of Healing Hand regains 5 health.</p></blockquote>",
     "basic": {

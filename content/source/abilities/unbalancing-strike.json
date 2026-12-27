@@ -2,7 +2,7 @@
   "_id": "dkjrlvpkp7EikVeN",
   "name": "Unbalancing Strike",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/strike-chain-whip-blue.webp",
   "system": {
     "description": "<p>Make a melee attack to knock your foe off balance. This attack is eased by two steps. If you succeed, you inflict damage and all actions they attempt on their next turn are hindered. Action.</p>",
     "basic": {

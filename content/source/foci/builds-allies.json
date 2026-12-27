@@ -9,6 +9,7 @@
         "space-opera",
         "superheroes"
       ],
+      "icon": "icons/commodities/tech/robotics-frame-steel-blue.webp",
       "changes": {
         "choose": {
           "first": 2,

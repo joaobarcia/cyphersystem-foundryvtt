@@ -2,7 +2,7 @@
   "_id": "gJNRQVt3Frg0JpjZ",
   "name": "Throw Weapon",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/weapons/thrown/throwing-axe.webp",
   "system": {
     "description": "<p>You throw your light or medium melee weapon at a foe within short range as if it were a medium thrown weapon. Whether the weapon hits or misses, it rebounds back to your grasp if you succeed on a difficulty 3 Speed task (or difficulty 4 if the weapon is edged).</p><p><em>Effort:</em> Throw a heavy weapon (instead of a light or medium weapon) as a Last action.</p><p>Action; Last action to throw heavy weapon.</p><blockquote><p>If you throw your weapon and fail to catch it after it rebounds, it most likely ends up a short distance from you.</p></blockquote>",
     "basic": {

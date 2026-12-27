@@ -13,6 +13,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/skills/melee/strike-weapons-orange.webp",
       "changes": {
         "choose": {
           "first": 2,

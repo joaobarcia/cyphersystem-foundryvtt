@@ -2,7 +2,7 @@
   "_id": "IV6G8vUj2qajeJsU",
   "name": "Psychic Suggestion (Reveres a Supernatural Force)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/control/hypnosis-mesmerism-pendulum.webp",
   "system": {
     "description": "<p>If your Intellect attack succeeds, a target within short range takes the action you indicate on their next turn. If this action would cause direct harm to the creature or their allies, your mental attack is hindered. Action.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "Mkp6Va9A2QTCkzhf",
   "name": "Confusion Ray",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/perception/eye-tendrils-web-purple.webp",
   "system": {
     "description": "<p>You project a grey beam of disruptive mental energy at a creature within short range. Make an Intellect attack against your foe; success means you deal 1 damage (ignores armor) and their tasks are hindered until your next turn. Action.</p>",
     "basic": {

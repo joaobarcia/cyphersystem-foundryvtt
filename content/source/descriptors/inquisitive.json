@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/magic/symbols/question-stone-yellow.webp",
       "changes": {
         "pools": {
           "intellect": 2

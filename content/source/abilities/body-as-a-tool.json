@@ -2,7 +2,7 @@
   "_id": "aldG4ZmXaMcMa2X5",
   "name": "Body as a Tool",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/tech/claw-mechanical.webp",
   "system": {
     "description": "<p>In addition to making your body a weapon, you can use it as a tool. You gain an asset to athletics and gymnastics tasks.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "fP7zZCOeL3lQOevY",
   "name": "Mind for Speed",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
   "system": {
     "description": "<p>When performing a task that would normally require spending points from your Intellect Pool, you can spend points from your Speed Pool instead, and vice versa.</p>",
     "basic": {

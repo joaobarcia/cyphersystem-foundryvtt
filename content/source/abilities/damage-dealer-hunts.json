@@ -2,7 +2,7 @@
   "_id": "HETrnfy4EMkATeRQ",
   "name": "Damage Dealer (Hunts)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/ranged/arrow-barbed-flying-gray.webp",
   "system": {
     "description": "<p>You’ve become better at killing with one kind of weapon. Choose one melee or ranged weapon. You inflict an additional 3 damage with this weapon. You can select this ability up to two times for any particular weapon (for a total of 6 damage).</p>",
     "basic": {

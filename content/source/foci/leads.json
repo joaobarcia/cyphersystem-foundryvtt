@@ -13,6 +13,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/sundries/flags/banner-flag-blue.webp",
       "changes": {
         "choose": {
           "first": 2,

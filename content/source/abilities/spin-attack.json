@@ -2,7 +2,7 @@
   "_id": "XJlAJllCSrH1cSYY",
   "name": "Spin Attack",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/air/wind-vortex-swirl-red.webp",
   "system": {
     "description": "<p>You stand in one place and attack up to five foes, each as an extra action on your turn. All of the attacks have to be the same sort of attack (melee or ranged attacks). Make a separate attack roll for each foe.</p><p><em>Effort:</em> Attack one additional creature with this ability.</p><p>Action.</p>",
     "basic": {

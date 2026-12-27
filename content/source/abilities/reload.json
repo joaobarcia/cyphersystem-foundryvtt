@@ -2,7 +2,7 @@
   "_id": "yXyFeIMq7LyD3WvQ",
   "name": "Reload",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/weapons/ammunition/ammo-magazine-clip.webp",
   "system": {
     "description": "<p>You can reload a firearm as an extra action on your turn. Enabler.</p>",
     "basic": {

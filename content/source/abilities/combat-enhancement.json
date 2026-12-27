@@ -2,7 +2,7 @@
   "_id": "5MoNl7RZXQHXP1Lc",
   "name": "Combat Enhancement",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/tech/plating-metal-armor-tech-red.webp",
   "system": {
     "description": "<p><em>2+ Speed or Intellect</em></p><p>Your military combat enhancement—likely some kind of nerve implant, subdermal hardware, or genetic modification—lowers your reaction time in response to unexpected threats so that you’re rarely surprised. Roll initiative as normal, but if your roll is less than a 15, treat the roll as a 15. (This means you don’t get a GM intrusion if you roll a 1.)</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 18.</p>",
     "basic": {

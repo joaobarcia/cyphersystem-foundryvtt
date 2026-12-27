@@ -2,7 +2,7 @@
   "_id": "ArJUsEgRRg3wbWYy",
   "name": "Connected",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/social/diplomacy-unity-alliance.webp",
   "system": {
     "description": "<p>You know people who get things done—not just respected people in positions of authority, but also a variety of online hackers and regular street criminals. These people are not necessarily your friends and might not be trustworthy, but they owe you a favor or two. When you use this ability, you remember or otherwise establish a level 2 contact you can reach out to in a specific location. You and your GM can work out the specifics.</p><p><em>Effort:</em> Increase the level of the new contact by 1.</p><p>This ability renews when you access a new location or when at least a month has elapsed in the same location where you last used this ability.</p><p>Enabler.</p><p><em>At tier 3:</em> You can establish two contacts in a specific location simultaneously.</p>",
     "basic": {

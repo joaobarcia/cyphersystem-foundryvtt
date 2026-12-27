@@ -2,7 +2,7 @@
   "_id": "eGEoAHs15FCrG4F9",
   "name": "Willing Sacrifice",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/wounds/blood-drip-droplet-red.webp",
   "system": {
     "description": "<p>When you successfully draw the attack or take the attack meant for another character and you fail to dodge or block the attack, reduce the severity of the attack’s wound by one step (major to moderate, moderate to minor, minor to none).</p><p>You can draw or take more than one attack in a given round if all of the attacks were meant for one target.</p><p>Enabler.</p>",
     "basic": {

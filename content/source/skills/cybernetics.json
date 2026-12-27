@@ -2,7 +2,7 @@
   "_id": "JIZzSZiBLTp8aAPH",
   "name": "Cybernetics",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/commodities/tech/robotics-frame-steel-blue.webp",
   "system": {
     "description": "<p>You’re knowledgeable about cybernetic prosthetics, enhancements, and related machine-body and machine-mind devices, with some practice in installing, maintaining, repairing, and removing them.</p>",
     "basic": {

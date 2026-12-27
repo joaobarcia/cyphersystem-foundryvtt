@@ -2,7 +2,7 @@
   "_id": "WXtlMrUWsT00LBcN",
   "name": "Multiple Quarries",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/targeting/target-strike-triple-blue.webp",
   "system": {
     "description": "<p>When you activate Quarry, you can select four creatures you can see to be your quarry instead of just one. Each additional quarry you select adds 2 Intellect to the cost of Quarry. Enabler.</p>",
     "basic": {

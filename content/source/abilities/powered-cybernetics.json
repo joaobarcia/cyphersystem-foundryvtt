@@ -2,7 +2,7 @@
   "_id": "bOheRCUH4whpFcTm",
   "name": "Powered Cybernetics",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/tech/battery-coil-tesla.webp",
   "system": {
     "description": "<p>You can use your cybernetics to support and enhance your physical actions. When you roll on a task to carry, climb, jump, or smash and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) This ability renews when you take a recovery.</p><p>Enabler; action to carry, climb, jump, or smash.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p>",
     "basic": {

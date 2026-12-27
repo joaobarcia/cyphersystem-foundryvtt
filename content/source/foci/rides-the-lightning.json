@@ -9,6 +9,7 @@
         "space-opera",
         "superheroes"
       ],
+      "icon": "icons/magic/lightning/bolt-strike-streak-yellow.webp",
       "changes": {
         "choose": {
           "first": 2,

@@ -2,7 +2,7 @@
   "_id": "OIQVlSGEMS5z96z0",
   "name": "Defensive Cybernetics",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/tech/plating-metal-armor-tech-energy-white.webp",
   "system": {
     "description": "<p>Some of your body is made of durable machine parts, some internal, some external. Work with your GM to decide your exact form and configuration.</p><p>If you have a minor or moderate wound, you can rally to remove it as an action without using any Might points. This ability renews each time you take a recovery.</p>",
     "basic": {

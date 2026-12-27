@@ -2,7 +2,7 @@
   "_id": "fMCUAtnqaiz6eTBb",
   "name": "Call the Storm",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/lightning/bolts-salvo-clouds-sky.webp",
   "system": {
     "description": "<p>You create dark, rumbling storm clouds in a very long area. As an action, you can make an Intellect attack to strike a foe with lightning, inflicting 4 damage (you can use Effort on the attack or damage normally). This ability lasts until you use a ten-minute or longer recovery.</p><p>Three actions to initiate; action to call a lightning strike.</p>",
     "basic": {

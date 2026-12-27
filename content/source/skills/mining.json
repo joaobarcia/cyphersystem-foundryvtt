@@ -2,7 +2,7 @@
   "_id": "mnQoFIbABAeI4qG9",
   "name": "Mining",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/skills/trades/mining-pickaxe-stone-blue.webp",
   "system": {
     "description": "<p>You have experience with methods for extracting valuable geological materials and minerals from the ground, including the use of mining tools appropriate to the genre.</p><blockquote><p>Mining techniques vary widely by genre. For example, in a fantasy or real-world historical genre, pickaxes feature prominently. In more modern real-world and horror settings, dynamite comes into the picture. In science fiction settings, a miner might know how to use laser boring devices.</p></blockquote>",
     "basic": {

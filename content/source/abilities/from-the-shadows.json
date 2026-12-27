@@ -2,7 +2,7 @@
   "_id": "wEPaXgBPh8uyU8vc",
   "name": "From the Shadows",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/creatures/magical/humanoid-silhouette-dashing-blue.webp",
   "system": {
     "description": "<p>Your successful attack against a creature that was previously unaware of your presence deals +3 damage. Enabler.</p>",
     "basic": {

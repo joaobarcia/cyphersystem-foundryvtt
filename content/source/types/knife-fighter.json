@@ -7,6 +7,7 @@
       "genres": [
         "swords-and-sorcery"
       ],
+      "icon": "icons/skills/melee/weapons-crossed-daggers-orange.webp",
       "changes": {
         "wounds": {
           "minor": 3,

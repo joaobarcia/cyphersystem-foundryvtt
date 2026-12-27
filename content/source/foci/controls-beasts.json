@@ -12,6 +12,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/creatures/abilities/lion-roar-yellow.webp",
       "changes": {
         "choose": {
           "first": 2,

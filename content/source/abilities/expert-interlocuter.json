@@ -2,7 +2,7 @@
   "_id": "7zN353SEUeeSv1Nt",
   "name": "Expert Interlocuter",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/social/handshake.webp",
   "system": {
     "description": "<p>You are trained in your choice of charm, deception, or intimidation.</p><p><em>At tier 6:</em> You can become an expert in that same skill if you are already specialized, but you must gain the skill normally (such as from a character advancement).</p>",
     "basic": {

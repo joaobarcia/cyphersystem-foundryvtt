@@ -10,6 +10,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/equipment/shield/heater-steel-gold.webp",
       "changes": {
         "choose": {
           "first": 2,

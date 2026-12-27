@@ -2,7 +2,7 @@
   "_id": "H08LFyQlmKAgNB3B",
   "name": "Scary Big",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/creatures/unholy/demon-fire-horned-winged-roar.webp",
   "system": {
     "description": "<p>Even when you’re not larger than normal, your presence is compelling; you have an asset to charm and intimidation tasks. If you have grown larger than your normal size, you have two assets. Enabler.</p>",
     "basic": {

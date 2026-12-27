@@ -2,7 +2,7 @@
   "_id": "Qg0iPJr3RR28XsIL",
   "name": "Power Prowess",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/lightning/fist-unarmed-strike-blue.webp",
   "system": {
     "description": "<p>You inflict +1 damage with any attack you make involving your powers.</p>",
     "basic": {

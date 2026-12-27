@@ -2,7 +2,7 @@
   "_id": "qcFxt2nqUbLCmtIe",
   "name": "Safe Fall",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/control/silhouette-fall-slip-prone.webp",
   "system": {
     "description": "<p>When you take a wound from a fall, reduce its severity by one step. Enabler.</p>",
     "basic": {

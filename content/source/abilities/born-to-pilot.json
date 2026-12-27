@@ -2,7 +2,7 @@
   "_id": "U50GykOHwbYzFbaD",
   "name": "Born to Pilot",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/equipment/head/hat-flight-goggles.webp",
   "system": {
     "description": "<p>When you roll to pilot a spacecraft and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) Spacecraft piloting tasks include specific maneuvers like safely docking the craft, turning or accelerating the ship gradually enough to avoid dangerously high gravity for sustained periods, noticing something unusual come up on the sensors, and so on.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>This ability renews when you take a recovery.</p><p>Action.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p>",
     "basic": {

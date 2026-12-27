@@ -2,7 +2,7 @@
   "_id": "DGzmDJPy73ttHZ8l",
   "name": "Piloting",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/environment/vehicles/plane.webp",
   "system": {
     "description": "<p>You’re adept at piloting planes, boats, submersibles, or craft appropriate to your game’s setting.</p>",
     "basic": {

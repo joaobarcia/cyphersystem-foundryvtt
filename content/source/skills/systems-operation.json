@@ -2,7 +2,7 @@
   "_id": "lV1yM686cUVGkO9x",
   "name": "Systems operation",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/commodities/tech/console-steel.webp",
   "system": {
     "description": "<p>You can operate a variety of different complex systems—including computers, robots, spacecraft drives, environmental systems, communication systems, scanning systems, and so on—to achieve their intended functions. This operation could extend to generating simple code for legitimate programming purposes.</p>",
     "basic": {

@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/creatures/mammals/humanoid-fox-cat-archer.webp",
       "changes": {
         "pools": {
           "intellect": 2

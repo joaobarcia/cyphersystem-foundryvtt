@@ -2,7 +2,7 @@
   "_id": "8Q02bUGdyFA1eD9S",
   "name": "Faster Phase",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/air/wind-swirl-purple-blue.webp",
   "system": {
     "description": "<p>When you use Walk Through Walls, you pass through physical barriers faster, increasing your base rate by an additional 3 feet (1 m) per round, and doing so is an action rather than a Last action (you can take your normal movement before or after you use your phasing action). Enabler.</p>",
     "basic": {

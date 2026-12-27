@@ -7,6 +7,7 @@
       "genres": [
         "space-opera"
       ],
+      "icon": "icons/tools/hand/wrench-mechanical-heal-blue.webp",
       "changes": {
         "other": [
           "You gain 1 extra point to your Intellect Pool each time you use a recovery.",

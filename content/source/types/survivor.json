@@ -7,6 +7,7 @@
       "genres": [
         "postapocalypse"
       ],
+      "icon": "icons/tools/medical/bandage-worn.webp",
       "changes": {
         "wounds": {
           "minor": 3,

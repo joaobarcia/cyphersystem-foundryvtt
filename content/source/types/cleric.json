@@ -7,6 +7,7 @@
       "genres": [
         "dungeon-fantasy"
       ],
+      "icon": "icons/environment/people/cleric-orange.webp",
       "changes": {
         "wounds": {
           "minor": 2,

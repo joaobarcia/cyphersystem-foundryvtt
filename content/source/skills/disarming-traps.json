@@ -2,7 +2,7 @@
   "_id": "W0Ul3Ch0lVSPmkqN",
   "name": "Disarming traps",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/environment/traps/trap-jaw-steel.webp",
   "system": {
     "description": "<p>You have a knack for figuring out how devious mechanisms and traps function, giving you better odds in your attempt to defuse them, if not permanently then at least long enough to bypass them.</p>",
     "basic": {

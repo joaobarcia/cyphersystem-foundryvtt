@@ -9,6 +9,7 @@
         "space-opera",
         "superheroes"
       ],
+      "icon": "icons/magic/earth/construct-stone.webp",
       "changes": {
         "choose": {
           "first": 2,

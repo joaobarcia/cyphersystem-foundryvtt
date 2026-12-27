@@ -9,6 +9,7 @@
         "space-opera",
         "superheroes"
       ],
+      "icon": "icons/commodities/tech/claw-mechanical.webp",
       "changes": {
         "choose": {
           "first": 2,

@@ -2,7 +2,7 @@
   "_id": "46ZhZ68ImzWBCtDj",
   "name": "Black Thumb",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/tools/hand/wrench-iron-grey.webp",
   "system": {
     "description": "<p>When repairing, modifying, or building machines or devices of any kind, your task takes you half as long as normal.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "lUHOL4rHUPUQszNW",
   "name": "Weapon Master",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
   "system": {
     "description": "<p>You’re proficient in using one kind of weapon (such as medium blades, light bashing, or heavy ranged) that would otherwise be unfamiliar to you. You can freely use this kind of weapon and suffer no penalty when using one.</p><p>You inflict an additional 1 damage with this kind of weapon.</p><p>You are trained in crafting your chosen kind of weapon. (Crafting training allows you to easily craft and repair weapons of that type using your resources.)</p><p>You can gain this ability multiple times. Each time you do so, pick a new kind of weapon to master.</p>",
     "basic": {

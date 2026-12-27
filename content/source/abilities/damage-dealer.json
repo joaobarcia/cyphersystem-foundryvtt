@@ -2,7 +2,7 @@
   "_id": "5zFBUJJ8nzDtYgze",
   "name": "Damage Dealer",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/strike-axe-blood-red.webp",
   "system": {
     "description": "<p>You’ve become better at killing with firearms, inflicting an additional 3 damage with them.</p>",
     "basic": {

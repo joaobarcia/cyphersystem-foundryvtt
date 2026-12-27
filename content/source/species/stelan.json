@@ -7,6 +7,7 @@
       "genres": [
         "space-opera"
       ],
+      "icon": "icons/sundries/gaming/chess-bishop-gray.webp",
       "changes": {
         "other": [
           "You don’t get a GM intrusion if you roll a 1 on an Intellect defense task.",

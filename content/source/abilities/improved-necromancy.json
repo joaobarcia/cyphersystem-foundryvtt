@@ -2,7 +2,7 @@
   "_id": "Q8PtPE8Xa3S2IphY",
   "name": "Improved Necromancy",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/death/undead-skeleton-worn-blue.webp",
   "system": {
     "description": "<p>You can use Basic Necromancy to animate multiple bodies at the same time. Each animated creature beyond the first costs 1 additional Intellect point (so 4 points for two bodies, 5 points for three, and so on).</p><p>Your range for Basic Necromancy (including when animating multiple bodies) increases to short.</p>",
     "basic": {

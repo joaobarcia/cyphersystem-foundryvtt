@@ -2,7 +2,7 @@
   "_id": "SUhtwYSIjsU0N7VJ",
   "name": "Improved Dashing Defense",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/weapons-crossed-swords-teal.webp",
   "system": {
     "description": "<p>One ally within immediate range who is using a light or medium weapon gains the benefit of Dashing Defense until your next turn. Enabler.</p>",
     "basic": {

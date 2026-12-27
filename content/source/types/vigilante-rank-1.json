@@ -7,6 +7,7 @@
       "genres": [
         "superheroes"
       ],
+      "icon": "icons/magic/symbols/mask-metal-silver-white.webp",
       "changes": {
         "wounds": {
           "minor": 3,

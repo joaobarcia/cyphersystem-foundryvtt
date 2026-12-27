@@ -2,7 +2,7 @@
   "_id": "Z9KAHoqNpa5uiMR1",
   "name": "Nothing but Defend",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/equipment/shield/wardoor-wooden-plank-boss-steel.webp",
   "system": {
     "description": "<p>When guarding, you gain an asset to all defense tasks. Action.</p>",
     "basic": {

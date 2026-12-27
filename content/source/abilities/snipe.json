@@ -2,7 +2,7 @@
   "_id": "5eIICQIXsi4hWZsv",
   "name": "Snipe",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/weapons/guns/rifle-sniper-long.webp",
   "system": {
     "description": "<p>You spend one action aiming at a foe. If you attack that foe on your next turn, your attack is eased, and if you hit you inflict an additional 5 damage. First action.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "zQeQHm41jB6Brqlb",
   "name": "Horde Fighting",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/strikes-sword-triple-gray.webp",
   "system": {
     "description": "<p>When two or more foes attack you at once in melee, you can use them against each other. Each round, choose whether you gain an asset to block and dodge rolls against them or to attack rolls against them. Enabler.</p>",
     "basic": {

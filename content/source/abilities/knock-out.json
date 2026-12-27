@@ -2,7 +2,7 @@
   "_id": "7uDrDFT16yaJKCs4",
   "name": "Knock Out",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/wounds/injury-face-impact-orange.webp",
   "system": {
     "description": "<p>Make a hindered melee attack against a foe of level 3 or lower. If the attack hits, instead of inflicting damage you knock them unconscious until you use a ten-minute or longer recovery (or someone uses an action to bring them back around).</p><p><em>Effort</em>: Increase the maximum level of the foe you can affect by 1.</p><p>Action.</p>",
     "basic": {

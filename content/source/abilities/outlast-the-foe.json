@@ -2,7 +2,7 @@
   "_id": "qTwe7AOzwYaNzIt4",
   "name": "Outlast the Foe",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/time/hourglass-tilted-gray.webp",
   "system": {
     "description": "<p>If you have been in combat for five full rounds, you have an asset for all tasks in the remainder of the combat, and you deal an additional 1 damage per attack. Enabler.</p>",
     "basic": {

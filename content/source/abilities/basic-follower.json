@@ -2,7 +2,7 @@
   "_id": "O1vIvPe50Ve8Fvsj",
   "name": "Basic Follower",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/environment/people/commoner.webp",
   "system": {
     "description": "<p>You gain a level 2 follower who has two level 3 modifications (one of which is charm).</p><p>You can take this ability multiple times, each time gaining another follower.</p>",
     "basic": {

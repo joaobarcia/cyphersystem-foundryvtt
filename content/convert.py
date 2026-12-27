@@ -17,7 +17,6 @@ from collections import defaultdict
 from pathlib import Path
 
 SOURCE = Path(__file__).parent / "source"
-ICONS = "systems/cyphersystem/icons/items/"
 FOUNDRY_ICONS = json.loads((Path(__file__).parent / "icons.json").read_text(encoding="utf-8"))
 ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
 WORD = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
@@ -208,6 +207,12 @@ def link(pack, name, label=None):
     return f"@UUID[{uuid(pack, name)}]{{{label or name}}}"
 
 
+def foundry_icon(pack, name):
+    """Icon of an entry. Versions with their source in parentheses share the icon, unless they have their own."""
+    icons = FOUNDRY_ICONS[pack]
+    return f"icons/{icons.get(name) or icons[re.sub(r' [(][^)]*[)]$', '', name)]}.webp"
+
+
 def write(pack, name, data, genres, **flags):
     folder = SOURCE / pack
     folder.mkdir(parents=True, exist_ok=True)
@@ -318,7 +323,7 @@ class Ability:
         remarks = "".join(f"<p><em>{remark[0].upper() + remark[1:]}</em></p>" for remark in others)
         write("abilities", self.item_name, {
             "type": "ability",
-            "img": ICONS + "ability.svg",
+            "img": foundry_icon("abilities", self.item_name),
             "system": {
                 "description": remarks + self.text(),
                 "basic": {"cost": self.cost, "pool": self.pool},
@@ -387,7 +392,7 @@ class Entry:
                 content = content.replace(name + " list", link("genre-abilities", name) + " list")
         if self.abilities:
             self.changes["abilities"] = [{"tier": a.tier, "uuid": uuid("abilities", a.item_name)} for a in self.abilities]
-        write(self.pack, self.name, {"content": content}, self.genres, changes=self.changes)
+        write(self.pack, self.name, {"content": content}, self.genres, icon=foundry_icon(self.pack, self.name), changes=self.changes)
 
 
 def read_benefits(entry, paragraphs):
@@ -621,7 +626,7 @@ def convert_skills(document):
         found = [genre for key, value in genres.items() if key == name.lower() or len(key) > 10 and name.lower().startswith(key) and len(name) - len(key) == 1 for genre in value]
         write("skills", name, {
             "type": "skill",
-            "img": ICONS + "skill.svg",
+            "img": foundry_icon("skills", name),
             "system": {
                 "description": description,
                 "basic": {"rating": "Trained"},

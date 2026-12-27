@@ -2,7 +2,7 @@
   "_id": "xG4y2HS9CTa0H8xa",
   "name": "Discerning Mind",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/biological/organ-brain-pink.webp",
   "system": {
     "description": "<p>Your mind resists injury from one mental attack, psychic trauma, or similar effect, reducing its wound severity by one step (major to moderate, moderate to minor, minor to none). Enabler.</p>",
     "basic": {

@@ -10,6 +10,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/weapons/guns/pistol-sci-fi.webp",
       "changes": {
         "abilities": [
           {

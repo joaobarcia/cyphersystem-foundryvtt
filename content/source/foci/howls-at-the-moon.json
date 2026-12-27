@@ -10,6 +10,7 @@
         "epic-fantasy",
         "superheroes"
       ],
+      "icon": "icons/creatures/mammals/wolf-howl-moon-forest-blue.webp",
       "changes": {
         "choose": {
           "first": 2,

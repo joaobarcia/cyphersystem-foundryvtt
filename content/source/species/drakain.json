@@ -7,6 +7,7 @@
       "genres": [
         "space-opera"
       ],
+      "icon": "icons/skills/wounds/anatomy-bone-joint.webp",
       "changes": {
         "wounds": {
           "minor": 1

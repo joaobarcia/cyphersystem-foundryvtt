@@ -2,7 +2,7 @@
   "_id": "mQd9LpBSkkdtRR01",
   "name": "Wings",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/creatures/abilities/wings-birdlike-blue.webp",
   "system": {
     "description": "<p>You sprout wings massive enough to give you the power to fly up to a long distance each round. You can carry a creature your size or smaller (if using Bigger Beast Form, you can carry up to three creatures of your normal size or smaller). Action when in your normal form; enabler when using Beast Form.</p>",
     "basic": {

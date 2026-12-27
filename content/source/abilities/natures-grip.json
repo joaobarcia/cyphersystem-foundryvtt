@@ -2,7 +2,7 @@
   "_id": "2FG4kf6oMzPRj3D4",
   "name": "Nature’s Grip",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/nature/root-vine-entangled-humanoid.webp",
   "system": {
     "description": "<p>Make an Intellect attack against a foe within short range. Success means branches, grass, or other natural foliage snags and holds the foe until you use a ten-minute or longer recovery. The foe can’t move from their current position, and their physical tasks (including attacks and defense) are hindered.</p><p>If the foe tries to break free, you can continue to restrain them with another Intellect roll.</p><p>You can use this ability to repel entangling plants in an immediate area within short range, leaving a clear space with no obstructions.</p><p><em>Effort:</em> Inflict 3 damage on the round the foe is first held.</p><p>Action.</p>",
     "basic": {

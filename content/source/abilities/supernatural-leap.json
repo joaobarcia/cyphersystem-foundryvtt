@@ -2,7 +2,7 @@
   "_id": "Kr3umT5vymkPvx8z",
   "name": "Supernatural Leap",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/movement/feet-winged-boots-glowing-yellow.webp",
   "system": {
     "description": "<p>When you jump, you move twice as far as normal, either horizontally or vertically. Enabler.</p>",
     "basic": {

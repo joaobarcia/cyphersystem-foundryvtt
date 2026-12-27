@@ -2,7 +2,7 @@
   "_id": "CMTgedO3NeNETAbb",
   "name": "Awareness (Fuses Mind and Machine)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/tech/electronics-sensor-eye.webp",
   "system": {
     "description": "<p>You become hyperaware of your surroundings until you use a ten-minute or longer recovery. You are aware of all living things within long range (including their general position). By using an action to concentrate, you can choose one of them and attempt to learn their general health and power level. Action.</p><blockquote><p>When you use Awareness, you are also aware of thinking machines in long range.</p></blockquote>",
     "basic": {

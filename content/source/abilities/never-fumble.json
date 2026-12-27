@@ -2,7 +2,7 @@
   "_id": "dTsWFPgXcWNW246n",
   "name": "Never Fumble",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/equipment/hand/glove-tooled-leather-brown.webp",
   "system": {
     "description": "<p>If you roll a natural 1 when attacking with your chosen weapon, you can ignore or countermand the GM intrusion for that roll.</p><p>You can never be disarmed of your chosen weapon, nor will you ever drop it accidentally.</p>",
     "basic": {

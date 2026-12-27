@@ -7,6 +7,7 @@
       "genres": [
         "epic-fantasy"
       ],
+      "icon": "icons/equipment/head/hat-cocked-feather-green.webp",
       "changes": {
         "wounds": {
           "minor": 3,

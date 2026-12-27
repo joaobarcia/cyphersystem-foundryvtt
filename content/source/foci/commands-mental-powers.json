@@ -9,6 +9,7 @@
         "space-opera",
         "superheroes"
       ],
+      "icon": "icons/magic/perception/third-eye-blue-red.webp",
       "changes": {
         "choose": {
           "first": 2,

@@ -8,6 +8,7 @@
         "space-opera",
         "superheroes"
       ],
+      "icon": "icons/magic/control/sihouette-hold-beam-green.webp",
       "changes": {
         "choose": {
           "first": 2,

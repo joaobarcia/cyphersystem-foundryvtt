@@ -2,7 +2,7 @@
   "_id": "2KjWK4DQiFgKIaxZ",
   "name": "Coaxing Power",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/tech/electronics-battery-energy-white-green.webp",
   "system": {
     "description": "<p>You boost the power or function of a machine so that it operates at one level higher than normal, lasting until you use a one-hour or longer recovery. Action to initiate.</p>",
     "basic": {

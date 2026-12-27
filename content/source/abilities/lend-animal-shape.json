@@ -2,7 +2,7 @@
   "_id": "qE3kWKMXxJji2Sf2",
   "name": "Lend Animal Shape",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/nature/wolf-paw-glow-orange.webp",
   "system": {
     "description": "<p>You change into an animal as if using Animal Shape, and one willing creature within immediate range also transforms into an animal of that type (bear, tiger, wolf, and so on) until you use a ten-minute or longer recovery, as if they were using your Animal Shape ability. All creatures transforming with you must be your size or smaller. A creature can revert to its normal form as an action, but it cannot then change back into the animal form. One creature (whether you or someone else) changing form does not affect any other creature affected by this ability.</p><p><em>Effort:</em> Affect an additional creature.</p><p>Action.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "Srur84fJetwdxKO5",
   "name": "Lightning Hand",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/lightning/bolt-strike-hand-gray.webp",
   "system": {
     "description": "<p>Your hands crackle with electricity, allowing you to make either one touch attack or one long-range lightning blast attack, inflicting 4 damage.</p><p>Alternatively, if you wield a weapon, it crackles with electricity and inflicts an additional 1 damage. This version of the ability lasts until you use a ten-minute or longer recovery.</p><p>Action for touch; enabler for weapon.</p><blockquote><p>Touch attacks are effectively light unarmed attacks, and therefore are eased.</p></blockquote>",
     "basic": {

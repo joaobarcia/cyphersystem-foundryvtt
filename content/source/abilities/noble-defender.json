@@ -2,7 +2,7 @@
   "_id": "wvc8SrR90iGi9ETV",
   "name": "Noble Defender",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/equipment/shield/heater-steel-sword-yellow-black.webp",
   "system": {
     "description": "<p><em>2 Might or Speed</em></p><p>Choose one character you can see. That character comes under your protection. You gain an asset on all tasks involving finding, healing, interacting with, and protecting them. When you use the help action to aid their block or dodge, you give them two assets instead of one. You can use the help action to aid their Intellect defense (including direct attacks like fear and mind control and subtle influences like charm and intimidation) and give them two assets when you do so. You can only protect one character at a time.</p><p>First action.</p><p><em>At tier 3:</em> Two characters at a time can be under your protection.</p>",
     "basic": {

@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/creatures/birds/dove-pigeon-flying-white.webp",
       "changes": {
         "pools": {
           "speed": 2

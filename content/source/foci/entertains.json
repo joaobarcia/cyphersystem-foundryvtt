@@ -13,6 +13,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/tools/instruments/harp-gold-glowing.webp",
       "changes": {
         "choose": {
           "first": 2,

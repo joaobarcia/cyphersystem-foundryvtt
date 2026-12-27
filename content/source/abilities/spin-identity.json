@@ -2,7 +2,7 @@
   "_id": "ENgkbTyJQNhzjU9R",
   "name": "Spin Identity",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/symbols/mask-yellow-orange.webp",
   "system": {
     "description": "<p>When you roll to convince an intelligent creature (including computers and surveillance systems) that you are someone or something other than who you actually are, and your roll is less than a 6, treat the roll as a 6. (This means you don’t get a GM intrusion if you roll a 1.)</p><p>This ability doesn’t let you impersonate a specific individual. Instead, you convince onlookers that you are someone they do not know belonging to a certain category of people. “I’m with the government.” “I’m just a simple traveler going about my business.” “Your commander sent me.”</p><p>Successful uses of Spin Identity persist until you use a ten-minute or longer recovery, unless your actions or other circumstances reveal your true identity earlier.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "2yFitigiWPfSz6nQ",
   "name": "Illusory Disguise",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/symbols/mask-yellow-orange.webp",
   "system": {
     "description": "<p>You appear to be someone or something else, roughly of your size and shape, until you use a one-hour or longer recovery. Once created, the disguise requires no concentration.</p><p><em>Effort:</em> Disguise one additional creature (1 Intellect); if you lose sight of a disguised creature, they lose their disguise.</p><p>Action.</p>",
     "basic": {

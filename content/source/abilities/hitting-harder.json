@@ -2,7 +2,7 @@
   "_id": "D4gAQeYmDye1iWBz",
   "name": "Hitting Harder",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/unarmed-punch-fist-yellow-red.webp",
   "system": {
     "description": "<p>You inflict an additional 1 damage with unarmed attacks.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "QpCwVOYheCft9Ir4",
   "name": "Divert Attacks",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/light/beam-deflect-path-yellow.webp",
   "system": {
     "description": "<p>Until you use a ten-minute or longer recovery, you automatically deflect, block, or dodge any ranged projectile attacks (no roll required). However, on your next turn after you’re attacked with ranged projectiles, all your other actions are hindered. Action to initiate.</p>",
     "basic": {

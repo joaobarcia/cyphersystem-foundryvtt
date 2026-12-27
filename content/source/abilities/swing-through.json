@@ -2,7 +2,7 @@
   "_id": "9USOnZseOzLFHA7Q",
   "name": "Swing Through",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/strike-axe-red.webp",
   "system": {
     "description": "<p>You attack with a sword in a way that has a greater risk of making an error but gains an additional benefit. Your GM intrusion range for this attack increases by 2 (from 1 on a d20 to 1–3 on a d20), but if you hit you can choose one of the following additional effects:</p><p><em>Eat Steel:</em> The foe takes +2 damage.</p><p><em>Slice and Step:</em> You reposition your foe or yourself an immediate distance away, easing your attack on your next turn (whether against that foe or a different one).</p><p>Action.</p><blockquote><p><strong>Swing Through GM intrusions:</strong> Your sword chips or bends, reducing its damage by 1 until repaired. Your sword goes flying, landing a short distance away. Your foe deflects your attack, and you inflict a moderate wound on yourself.</p></blockquote>",
     "basic": {

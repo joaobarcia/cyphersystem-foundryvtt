@@ -2,7 +2,7 @@
   "_id": "KS091BKItktiOGWF",
   "name": "Astronomy",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/skills/trades/academics-astronomy-navigation-blue.webp",
   "system": {
     "description": "<p>You are well-versed in the study of the stars, planets, and cosmology in general.</p>",
     "basic": {

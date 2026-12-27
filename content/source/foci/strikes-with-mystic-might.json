@@ -10,6 +10,7 @@
         "space-opera",
         "superheroes"
       ],
+      "icon": "icons/magic/lightning/fist-unarmed-strike-blue.webp",
       "changes": {
         "choose": {
           "first": 2,

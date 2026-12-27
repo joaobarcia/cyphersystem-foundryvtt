@@ -2,7 +2,7 @@
   "_id": "3iiX0akR1gOej4yW",
   "name": "Lethal Capability (Reveres a Supernatural Force)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/strike-dagger-arcane-pink.webp",
   "system": {
     "description": "<p>You inflict an additional 5 damage with attacks of one specific type, such as a thrown knife, a shot with a blaster, unarmed attacks, or some other specific attack you prefer.</p><p>You can gain this ability more than once. Each time you do, choose a different specific attack.</p>",
     "basic": {

@@ -13,6 +13,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/tools/navigation/compass-brass-blue-red.webp",
       "changes": {
         "choose": {
           "first": 2,

@@ -2,7 +2,7 @@
   "_id": "YSQDGQyunaxRmMLj",
   "name": "Blink of an Eye",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/creatures/eyes/human-single-blue.webp",
   "system": {
     "description": "<p>You move up to 1,000 feet (300 m). (This movement doesn’t hinder your tasks.) Last action.</p>",
     "basic": {

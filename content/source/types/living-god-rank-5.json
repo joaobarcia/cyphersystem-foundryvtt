@@ -7,6 +7,7 @@
       "genres": [
         "superheroes"
       ],
+      "icon": "icons/magic/holy/saint-glass-portrait-halo.webp",
       "changes": {
         "wounds": {
           "minor": 3,

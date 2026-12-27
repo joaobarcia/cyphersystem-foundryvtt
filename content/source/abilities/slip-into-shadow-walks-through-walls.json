@@ -2,7 +2,7 @@
   "_id": "W5Hb1tXVnIhKxbk5",
   "name": "Slip Into Shadow (Walks Through Walls)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/creatures/magical/humanoid-silhouette-dashing-blue.webp",
   "system": {
     "description": "<p>Even if in full view of a target, your successful stealth task allows you to slip away from that creature and hide from view in a nearby shadow, behind a tree or furnishing, or in the next room as your action.</p><p><em>Effort:</em> Increase the number of creatures you can hide from by one (attempt a separate stealth task against each).</p><p>Enabler.</p><p><em>At tier 3:</em> The base number of targets you can attempt to hide from increases to three.</p><blockquote><p>Slipping into shadow and other stealth-based tasks for someone who Walks Through Walls is partly enabled by their ability to phase into translucence.</p></blockquote>",
     "basic": {

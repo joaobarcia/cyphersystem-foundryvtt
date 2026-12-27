@@ -8,6 +8,7 @@
         "hard-science-fiction",
         "space-opera"
       ],
+      "icon": "icons/skills/social/diplomacy-handshake.webp",
       "changes": {
         "wounds": {
           "minor": 2,

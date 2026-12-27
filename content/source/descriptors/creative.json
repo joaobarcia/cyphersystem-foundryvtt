@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/tools/hand/paint-palette.webp",
       "changes": {
         "pools": {
           "intellect": 2

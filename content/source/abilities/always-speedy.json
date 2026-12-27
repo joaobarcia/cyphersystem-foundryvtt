@@ -2,7 +2,7 @@
   "_id": "dJu6OUaXgpKvtUwg",
   "name": "Always Speedy",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
   "system": {
     "description": "<p>Every time you use a recovery, if your Speed Pool isn’t already full, you get 1 extra point to restore to your Speed Pool. You can select this ability up to three times.</p>",
     "basic": {

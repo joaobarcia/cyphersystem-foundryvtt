@@ -2,7 +2,7 @@
   "_id": "mTIfxIkwwjmbbrC3",
   "name": "Recognizing motive",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/creatures/eyes/human-single-blue.webp",
   "system": {
     "description": "<p>You’re practiced at determining someone else’s lies, motives, and disposition.</p>",
     "basic": {

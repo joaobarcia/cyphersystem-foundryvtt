@@ -2,7 +2,7 @@
   "_id": "oDPHfiwNJryhqU0V",
   "name": "Enhanced Self-Repair",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/tech/motor-rotating.webp",
   "system": {
     "description": "<p>You reduce the Might cost of rallying to remove wounds by 2.</p>",
     "basic": {

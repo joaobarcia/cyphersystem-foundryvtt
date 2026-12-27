@@ -2,7 +2,7 @@
   "_id": "iBg50kGrHfSceeT3",
   "name": "Sense Metal",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/metal/ingot-steel.webp",
   "system": {
     "description": "<p>If there is ferromagnetic metal of any kind within short range, you are aware of that fact, as well as the amount, type, and general location. Last action.</p>",
     "basic": {

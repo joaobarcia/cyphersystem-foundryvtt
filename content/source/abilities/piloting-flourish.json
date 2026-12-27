@@ -2,7 +2,7 @@
   "_id": "xmSqOy55TbHtm3t8",
   "name": "Piloting Flourish",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/environment/vehicles/plane.webp",
   "system": {
     "description": "<p>When you handle a spacecraft, your impressive piloting chops, your diverting quips, and/or a certain something in the way you accomplish a maneuver entertains or impresses others. One creature you choose on or near the spacecraft who can see you or is otherwise aware of your maneuver gains an asset to their next task if taken within a round or two.</p><p><em>At tier 3:</em> You can impress up to three chosen creatures simultaneously.</p><p>Enabler.</p>",
     "basic": {

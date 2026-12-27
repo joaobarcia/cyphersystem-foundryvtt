@@ -9,6 +9,7 @@
         "space-opera",
         "superheroes"
       ],
+      "icon": "icons/magic/fire/elemental-fire-humanoid.webp",
       "changes": {
         "choose": {
           "first": 2,

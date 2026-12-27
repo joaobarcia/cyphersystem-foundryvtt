@@ -7,6 +7,7 @@
       "genres": [
         "space-opera"
       ],
+      "icon": "icons/magic/perception/hand-eye-fire-blue.webp",
       "changes": {
         "other": [
           "You can’t produce vocal sounds but instead telepathically communicate with one, some, or all intelligent creatures within short range as easily as if you were talking back and forth out loud."

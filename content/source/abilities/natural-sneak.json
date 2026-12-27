@@ -2,7 +2,7 @@
   "_id": "d3fN2pcThQavNvQ6",
   "name": "Natural Sneak",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/equipment/feet/boots-simple-leather-brown.webp",
   "system": {
     "description": "<p>When you roll for a lockpicking, perception, pickpocketing, or stealth task and your roll is less than a 6, treat the roll as a 6. (This means you don’t get a GM intrusion if you roll a 1.) This ability renews when you take a recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 9.</p>",
     "basic": {

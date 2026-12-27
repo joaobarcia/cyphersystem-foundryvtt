@@ -2,7 +2,7 @@
   "_id": "1Cg9GnClAyuDhC4U",
   "name": "Keen Eye",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/creatures/birds/raptor-owl-flying-moon.webp",
   "system": {
     "description": "<p>You can see perfectly well half again as far as normal. You ignore attack and perception penalties for fog, smoke, mist, dim light, and very dim light.</p>",
     "basic": {

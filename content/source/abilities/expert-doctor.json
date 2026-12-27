@@ -2,7 +2,7 @@
   "_id": "CqxDykZAr8guva2w",
   "name": "Expert Doctor",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/tools/medical/toolkit-surgical-pink.webp",
   "system": {
     "description": "<p>You are trained in healing.</p><p><em>At tier 6:</em> You can become an expert in healing if you are already specialized, but you must gain the skill normally (such as from a character advancement).</p>",
     "basic": {

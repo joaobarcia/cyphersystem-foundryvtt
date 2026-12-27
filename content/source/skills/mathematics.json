@@ -2,7 +2,7 @@
   "_id": "IvpOKCl8eBL3vQ8V",
   "name": "Mathematics",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/sundries/gaming/dice-pair-white-green.webp",
   "system": {
     "description": "<p>You’re a whiz with numbers, calculations, and pattern analysis.</p>",
     "basic": {

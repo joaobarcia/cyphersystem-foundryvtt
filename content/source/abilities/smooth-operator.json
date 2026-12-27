@@ -2,7 +2,7 @@
   "_id": "tr1Re4juFgMRIg8B",
   "name": "Smooth Operator",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/equipment/head/hat-tophat.webp",
   "system": {
     "description": "<p>You purchase an expensive item for the cost of a moderately priced item. You can only use this ability in a location where services and items are routinely bought and sold.</p><p><em>Effort:</em> Purchase a very expensive item for the cost of an expensive item (this requires two levels of Effort). Purchase an exorbitant item for the cost of a very expensive item (this requires four levels of Effort).</p><p>This ability renews when you access a new market or when at least a month has elapsed at the same market where you last used this ability.</p><p>Enabler.</p><p><em>At tier 3:</em> You can use this ability twice before it must be renewed by going somewhere else or letting enough time pass.</p>",
     "basic": {

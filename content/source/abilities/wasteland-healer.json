@@ -2,7 +2,7 @@
   "_id": "p03js1KuDpusHdBD",
   "name": "Wasteland Healer",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/tools/medical/bandages-gauze-rough.webp",
   "system": {
     "description": "<p>With access to a scavenged doctor’s bag (or similar equipment), you can use treatment in half the normal amount of time or treat twice as many wounds for one character in the normal time. Enabler.</p>",
     "basic": {

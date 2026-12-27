@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/magic/holy/angel-wings-gray.webp",
       "changes": {
         "pools": {
           "might": 2

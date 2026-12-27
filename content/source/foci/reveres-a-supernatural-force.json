@@ -10,6 +10,7 @@
         "space-opera",
         "superheroes"
       ],
+      "icon": "icons/magic/holy/prayer-hands-glowing-yellow-white.webp",
       "changes": {
         "choose": {
           "first": 2,

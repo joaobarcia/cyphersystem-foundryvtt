@@ -2,7 +2,7 @@
   "_id": "P4xoUg8xYEBofHc0",
   "name": "Strategize",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/sundries/gaming/chess-rook-gray.webp",
   "system": {
     "description": "<p>Having an action plan in place before facing a challenge improves the odds of success, even if that plan is eventually changed or discarded once it’s put into play. If you and your allies spend at least ten minutes going over a plan of action and you try to enact the plan before you use a ten-hour recovery, your GM provides a useful piece of information about the situation, either immediately if you’ve missed something or as it comes up sometime during the execution of the plan. The plan of action must be something concrete and executable in order to gain this benefit. Ten minutes to activate.</p>",
     "basic": {

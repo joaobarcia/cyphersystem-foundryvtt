@@ -2,7 +2,7 @@
   "_id": "H6IHZat80YFVdkmN",
   "name": "Psychic Burst",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/sonic/explosion-shock-wave-teal.webp",
   "system": {
     "description": "<p>You blast waves of mental force into the minds of three targets within short range (make an Intellect roll against each target). This burst inflicts 3 Intellect damage (ignores armor).</p><p><em>Effort:</em> Attack an additional target.</p><p>Action.</p>",
     "basic": {

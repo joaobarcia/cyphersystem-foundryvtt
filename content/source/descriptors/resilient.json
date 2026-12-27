@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/magic/defensive/armor-shield-barrier-steel.webp",
       "changes": {
         "pools": {
           "might": 2

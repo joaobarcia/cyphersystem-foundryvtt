@@ -2,7 +2,7 @@
   "_id": "WByCO2Hr9WqnV7nF",
   "name": "Arc Spray",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/lightning/bolts-forked-large-blue.webp",
   "system": {
     "description": "<p>If a weapon has the ability to fire rapid shots without reloading (usually called a rapid-fire weapon, such as a crank crossbow or submachine gun), you can fire your weapon at three targets (all next to one another) at once. Make a separate hindered attack roll against each target. Action.</p>",
     "basic": {

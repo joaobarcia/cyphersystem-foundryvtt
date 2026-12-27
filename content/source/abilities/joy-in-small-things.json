@@ -2,7 +2,7 @@
   "_id": "bl2Q0j166z03pT4c",
   "name": "Joy in Small Things",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/nature/plant-sprout-hand-flower-pink.webp",
   "system": {
     "description": "<p>When you learn or figure out something important (as determined by your GM), you regain 4 points to your Intellect Pool. Each use of this ability after the first time restores 1 fewer Pool point; this renews after you take a ten-hour recovery. Enabler.</p>",
     "basic": {

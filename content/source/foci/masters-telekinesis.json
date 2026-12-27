@@ -9,6 +9,7 @@
         "space-opera",
         "superheroes"
       ],
+      "icon": "icons/magic/unholy/orb-hands-pink.webp",
       "changes": {
         "choose": {
           "first": 2,

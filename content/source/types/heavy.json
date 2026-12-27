@@ -7,6 +7,7 @@
       "genres": [
         "postapocalypse"
       ],
+      "icon": "icons/equipment/head/helm-armored-tech-heavy.webp",
       "changes": {
         "wounds": {
           "minor": 3,

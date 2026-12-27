@@ -7,6 +7,7 @@
       "genres": [
         "space-opera"
       ],
+      "icon": "icons/commodities/tech/plating-metal-armor-tech-blue.webp",
       "changes": {
         "other": [
           "You don’t get a GM intrusion if you roll a 1 on a Might defense task.",

@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/magic/nature/plant-sprout-hand-flower-pink.webp",
       "changes": {
         "pools": {
           "intellect": 2

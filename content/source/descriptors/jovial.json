@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/creatures/abilities/mouth-teeth-human.webp",
       "changes": {
         "pools": {
           "intellect": 2

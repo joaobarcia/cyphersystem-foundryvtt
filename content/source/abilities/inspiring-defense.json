@@ -2,7 +2,7 @@
   "_id": "t4swcscDTOLbHzm4",
   "name": "Inspiring Defense",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/equipment/shield/heater-steel-gold.webp",
   "system": {
     "description": "<p>When you succeed on a defense roll against an attack that would have dealt you an especially powerful blow or effect as determined by your GM, you regain 4 points to your Might Pool. Each use of this ability after the first time restores 1 fewer Pool point; this renews after you take a ten-hour recovery. Enabler.</p>",
     "basic": {

@@ -13,6 +13,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/skills/melee/blade-tip-chipped-blood-red.webp",
       "changes": {
         "choose": {
           "first": 2,

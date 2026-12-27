@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/magic/control/buff-strength-muscle-damage.webp",
       "changes": {
         "pools": {
           "might": 2

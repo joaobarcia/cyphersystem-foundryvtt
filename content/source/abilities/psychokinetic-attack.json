@@ -2,7 +2,7 @@
   "_id": "BiyFCdkfWInRtji4",
   "name": "Psychokinetic Attack",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/unholy/projectile-missile-green.webp",
   "system": {
     "description": "<p>You can use this ability in one of two ways.</p><p><em>Heavy Throw:</em> You telekinetically grab an object within short range and hurl it at a target within short range. (To throw a creature instead of an object, you first have to telekinetically grab them with a successful Intellect attack.) Make an Intellect attack against your target. If you succeed, your target and whatever you throw take 6 damage.</p><p><em>Shattering Burst:</em> You unleash your power directly against an object up to half your size within short range. Make an Intellect attack (this is eased by three steps compared to using physical strength to attack the object). If you succeed, you instantly destroy the object.</p><p>Action.</p>",
     "basic": {

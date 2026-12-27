@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/skills/social/diplomacy-handshake-yellow.webp",
       "changes": {
         "pools": {
           "intellect": 2

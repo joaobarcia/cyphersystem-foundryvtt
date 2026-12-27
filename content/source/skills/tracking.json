@@ -2,7 +2,7 @@
   "_id": "lbMjOhzW1DtZ41Da",
   "name": "Tracking",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/creatures/abilities/paw-print-orange.webp",
   "system": {
     "description": "<p>You are better able to follow a target through all sorts of landscapes and environments and in identifying tracks.</p>",
     "basic": {

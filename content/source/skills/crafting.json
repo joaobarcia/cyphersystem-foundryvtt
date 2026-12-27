@@ -2,7 +2,7 @@
   "_id": "vyt36QVyT9xngmas",
   "name": "Crafting",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/skills/trades/smithing-anvil-brown.webp",
   "system": {
     "description": "<p>You’re well-versed in one aspect of crafting, as appropriate to your game’s setting. Options include cooking; weaving; metalworking or blacksmithing; leatherworking; brewing, vinting, and/or distilling; woodworking; pottery; gun and ammunition smithing; or something else available for the genre.</p><blockquote><p>Crafting training allows you to craft (and, if appropriate, repair) related items using your resources.</p></blockquote>",
     "basic": {

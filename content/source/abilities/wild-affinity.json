@@ -2,7 +2,7 @@
   "_id": "W5FOSds6jheyxvvq",
   "name": "Wild Affinity",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/nature/leaf-hand-green.webp",
   "system": {
     "description": "<p>A natural wild animal in its right mind and in its natural environment will not attack you unless provoked or controlled.</p>",
     "basic": {

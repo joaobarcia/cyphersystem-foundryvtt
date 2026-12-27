@@ -2,7 +2,7 @@
   "_id": "jxnIFz7bAXLvwZkf",
   "name": "Elemental Protection",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
   "system": {
     "description": "<p><em>Magic</em></p><p>You and every creature you designate within immediate range gains protection against one kind of energy damage (such as fire, electricity, or cold). The creatures reduce the severity of wounds from that energy by one step (major to moderate, moderate to minor, minor to none). This protection lasts for a creature until they use a one-hour or longer recovery; one individual ending the ability doesn’t affect the duration for other creatures.</p><p><em>Effort:</em> Reduce the wound severity by another step.</p><p>Action.</p>",
     "basic": {

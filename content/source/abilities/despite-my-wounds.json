@@ -2,7 +2,7 @@
   "_id": "N6Izemd4pbRp5TTG",
   "name": "Despite My Wounds",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/wounds/injury-body-pain-gray.webp",
   "system": {
     "description": "<p>While you have two or more moderate wounds or one major wound, you get a free reroll on one action each round (as if you had spent 1 XP). Enabler.</p>",
     "basic": {

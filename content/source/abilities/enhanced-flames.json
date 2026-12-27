@@ -2,7 +2,7 @@
   "_id": "KXFz47RFyxv1Q1Yv",
   "name": "Enhanced Flames",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/fire/flame-burning-hand-white.webp",
   "system": {
     "description": "<p>Fire damage you deal using special abilities increases by 2 damage per attack.</p>",
     "basic": {

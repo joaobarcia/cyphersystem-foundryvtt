@@ -10,6 +10,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/weapons/guns/pistol-revolver-steel.webp",
       "changes": {
         "choose": {
           "first": 2,

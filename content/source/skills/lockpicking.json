@@ -2,7 +2,7 @@
   "_id": "htZZ86cxmLLbe6on",
   "name": "Lockpicking",
   "type": "skill",
-  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "img": "icons/tools/hand/lockpicks-steel-grey.webp",
   "system": {
     "description": "<p>You are proficient at unlocking a locked mechanism without the key.</p>",
     "basic": {

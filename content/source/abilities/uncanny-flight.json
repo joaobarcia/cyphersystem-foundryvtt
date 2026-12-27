@@ -2,7 +2,7 @@
   "_id": "zN1rudZvyqUqPxh4",
   "name": "Uncanny Flight",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/control/buff-flight-wings-blue.webp",
   "system": {
     "description": "<p>You can fly. You can move a short distance and take an action, or move a long distance as your action. You have fine control over your flight, can hover in place, and can attempt complicated flight maneuvers. You can carry one creature of your size or smaller (or possibly much more, depending on your strength).</p>",
     "basic": {

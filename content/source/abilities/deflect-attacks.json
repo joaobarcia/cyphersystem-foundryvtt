@@ -2,7 +2,7 @@
   "_id": "z2L2vyT385xRn2Q2",
   "name": "Deflect Attacks",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/defensive/shield-barrier-deflect-teal.webp",
   "system": {
     "description": "<p>You automatically block, deflect, or dodge any ranged projectile attacks (no roll required). However, on your next turn after you’re attacked with ranged projectiles, all your other actions are hindered. This ability lasts until you use a ten-minute or longer recovery. Action to initiate.</p>",
     "basic": {

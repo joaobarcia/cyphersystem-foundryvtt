@@ -2,7 +2,7 @@
   "_id": "E0zvLaRJNWzaVykb",
   "name": "Burgle",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/trades/security-lockpicking-chest-blue.webp",
   "system": {
     "description": "<p>When you succeed on a stealth task, you can also undertake one of the following tasks as an extra action on your turn, even if the task is usually a Last action: attempt to pick a lock, grab a loose object up to a fifth of your size and conceal it on your person, move up to a long distance, or attack a target in immediate range with a light weapon. Enabler.</p>",
     "basic": {

@@ -13,6 +13,7 @@
         "postapocalypse",
         "superheroes"
       ],
+      "icon": "icons/magic/perception/silhouette-stealth-shadow.webp",
       "changes": {
         "choose": {
           "first": 2,

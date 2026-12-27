@@ -5,6 +5,7 @@
   "flags": {
     "cyphersystem": {
       "genres": [],
+      "icon": "icons/magic/light/orb-lightbulb-gray.webp",
       "changes": {
         "pools": {
           "intellect": 2

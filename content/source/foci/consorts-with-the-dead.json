@@ -9,6 +9,7 @@
         "epic-fantasy",
         "superheroes"
       ],
+      "icon": "icons/magic/death/undead-ghosts-trio-blue.webp",
       "changes": {
         "choose": {
           "first": 2,

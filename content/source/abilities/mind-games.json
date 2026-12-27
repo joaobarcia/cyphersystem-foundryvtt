@@ -2,7 +2,7 @@
   "_id": "GYnjh7vGRQsMHJqC",
   "name": "Mind Games",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/sundries/gaming/chess-knight-white.webp",
   "system": {
     "description": "<p>You use lies and trickery, mockery, and perhaps even hateful, obscene language against a foe that can understand you. If you succeed, the foe is confused, enraged, or otherwise distracted enough that they lose their next turn, and on the turn thereafter, their tasks are hindered. Action.</p>",
     "basic": {

@@ -7,6 +7,7 @@
       "genres": [
         "space-opera"
       ],
+      "icon": "icons/creatures/slimes/slime-blob-pseudopods-green.webp",
       "changes": {
         "wounds": {
           "minor": 1

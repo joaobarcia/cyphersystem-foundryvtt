@@ -2,7 +2,7 @@
   "_id": "RpEDBHTkjuDmUO1R",
   "name": "Warm Air",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/air/wind-swirl-red-orange.webp",
   "system": {
     "description": "<p>While your Shroud of Flame is active, you heat the air beneath you, allowing you to fall up to 10 feet (3.5 m) safely. Falls of greater than 10 feet are treated as 10 feet less. Enabler.</p>",
     "basic": {

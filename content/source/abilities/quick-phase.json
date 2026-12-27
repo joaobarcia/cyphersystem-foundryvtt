@@ -2,7 +2,7 @@
   "_id": "A9k1G4eZcvj8X7bi",
   "name": "Quick Phase",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/air/wind-vortex-swirl-purple.webp",
   "system": {
     "description": "<p>When you use Walk Through Walls, you pass through physical barriers much more quickly, increasing your base rate by an additional 10 feet (3.5 m) per round.</p><p>Alternatively, you can phase up to 10 feet (3.5 m) as a First action.</p><p>Enabler.</p>",
     "basic": {

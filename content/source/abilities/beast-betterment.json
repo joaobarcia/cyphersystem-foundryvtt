@@ -2,7 +2,7 @@
   "_id": "VuSqnMSsyCMIvYOg",
   "name": "Beast Betterment",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/nature/wolf-paw-glow-green.webp",
   "system": {
     "description": "<p>When you take a recovery within immediate range of your beast companion, you gain an additional 3 Pool points. Enabler.</p>",
     "basic": {

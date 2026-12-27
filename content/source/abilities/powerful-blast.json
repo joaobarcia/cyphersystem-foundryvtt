@@ -2,7 +2,7 @@
   "_id": "yw3HWgXInpCtvtVj",
   "name": "Powerful Blast",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/light/beam-explosion-orange.webp",
   "system": {
     "description": "<p>You can emit a long-range blast of energy inflicting 4 damage with a successful attack roll, or 6 points if you use a Last action to attack. Work with your GM to determine the type of energy comprising your blast (cold, electricity, fire, and so on). Action or Last action.</p>",
     "basic": {

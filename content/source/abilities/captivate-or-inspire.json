@@ -2,7 +2,7 @@
   "_id": "9D7JjvjPwntq7cC2",
   "name": "Captivate or Inspire",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/trades/music-singing-voice-blue.webp",
   "system": {
     "description": "<p>You can use this ability in one of two ways.</p><p><em>Captivate:</em> Your words keep the attention of all NPCs in immediate range that hear them for as long as you speak, if you succeed on a persuasion, deception, or intimidation skill roll against a difficulty level equal to the highest level of an NPC in the crowd.</p><p><em>Inspire:</em> Your words inspire all NPCs that hear them, allowing them to perform tasks as if one level higher until you use a one-hour or longer recovery.</p><p>In either case, you choose which NPCs are affected. If anyone in the crowd is attacked while you’re trying to speak to them, you lose the crowd’s attention.</p><p>Action to initiate.</p>",
     "basic": {

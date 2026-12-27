@@ -2,7 +2,7 @@
   "_id": "OnINKGjMovVo6jz3",
   "name": "Hurl Flame",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/fire/projectile-fireball-embers-yellow.webp",
   "system": {
     "description": "<p>While your Shroud of Flame is active, you can reach into your halo and hurl a handful of fire at a target within short range, inflicting 4 fire damage if you succeed on an Intellect attack. Action.</p>",
     "basic": {

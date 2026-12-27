@@ -2,7 +2,7 @@
   "_id": "E88nAtuI1MPRKOGs",
   "name": "High and Low",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/movement/arrow-down-pink.webp",
   "system": {
     "description": "<p>You and an ally tag-team a foe for greater effectiveness. Choose one ally you can see. If you hit a foe that they’ve hit with a melee attack this turn, your attack inflicts an additional 2 damage. Enabler.</p>",
     "basic": {

@@ -2,7 +2,7 @@
   "_id": "DulWbcqWGKvS98lK",
   "name": "Calm (Leads)",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/creatures/birds/dove-pigeon-flying-white.webp",
   "system": {
     "description": "<p>Through jokes, song, or other art, you prevent a living foe from attacking anyone or anything for one round. Action.</p>",
     "basic": {

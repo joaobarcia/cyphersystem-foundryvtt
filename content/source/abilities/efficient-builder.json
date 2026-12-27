@@ -2,7 +2,7 @@
   "_id": "NzYLRXopdrcMNDkW",
   "name": "Efficient Builder",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/sundries/documents/blueprints.webp",
   "system": {
     "description": "<p>Anytime you gain resource points, you gain 1 additional point, but that point can be spent only on repairing or crafting.</p>",
     "basic": {

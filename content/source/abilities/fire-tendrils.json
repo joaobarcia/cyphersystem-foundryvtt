@@ -2,7 +2,7 @@
   "_id": "J0cVBGdHSEQUQJEx",
   "name": "Fire Tendrils",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/fire/beam-strike-whip-red.webp",
   "system": {
     "description": "<p>Your Shroud of Flame sprouts three tendrils of flame that last until you use a ten-minute or longer recovery. You can attack with each tendril as an extra action on your turn. Each tendril inflicts 3 damage (5 damage with Enhanced Flames). If you don’t use the tendrils to attack, they remain but do nothing. Action to initiate.</p><blockquote><p>Following the round in which you initiate Fire Tendrils, attacking with them—as extra actions on your turn—counts as your overall action for that round.</p></blockquote>",
     "basic": {

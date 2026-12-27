@@ -2,7 +2,7 @@
   "_id": "PnpdErKJcvyy9r7E",
   "name": "Defensive Precognition",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/perception/third-eye-blue-red.webp",
   "system": {
     "description": "<p>You automatically dodge all ranged attacks (no roll required). However, on your next turn after you’re attacked with a ranged attack, all your other actions are hindered. This ability lasts until you use a ten-minute or longer recovery. Action to initiate.</p>",
     "basic": {

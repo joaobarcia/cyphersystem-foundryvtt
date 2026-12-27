@@ -2,7 +2,7 @@
   "_id": "VnmYm1zDkQ3a1RVI",
   "name": "Combat Prowess",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
   "system": {
     "description": "<p>You add +1 damage to one type of weapon attack of your choice: melee weapon attacks or ranged weapon attacks.</p>",
     "basic": {

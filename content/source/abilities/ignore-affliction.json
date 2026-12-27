@@ -2,7 +2,7 @@
   "_id": "y8RSPuKAI65RdxM6",
   "name": "Ignore Affliction",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/life/cross-embers-glow-yellow-purple.webp",
   "system": {
     "description": "<p>Until you use a one-hour or longer recovery, you ignore any unwanted condition or affliction (such as disease, paralysis, mind control, broken limb, and so on, but not damage) and act as if it does not affect you. If the condition would normally last less than an hour, it is entirely negated. You can use this ability even if the condition prevents you from taking actions. Action.</p>",
     "basic": {

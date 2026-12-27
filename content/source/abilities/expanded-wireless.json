@@ -2,7 +2,7 @@
   "_id": "kOu9N6rboljT7Knj",
   "name": "Expanded Wireless",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/commodities/tech/communications-dish-tan.webp",
   "system": {
     "description": "<p>The base range for Wireless Interface increases to anywhere on the planet.</p>",
     "basic": {

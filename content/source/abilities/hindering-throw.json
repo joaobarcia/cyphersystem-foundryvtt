@@ -2,7 +2,7 @@
   "_id": "MPqGqVrvdXxP4GEg",
   "name": "Hindering Throw",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/weapons/thrown/bolas-stone.webp",
   "system": {
     "description": "<p>Your successful ranged knife attack sticks in the target, catching in their clothing, their flesh, the floor, or another adjacent surface in a way that deals normal damage and hinders their tasks on their next turn.</p><p>Action.</p>",
     "basic": {

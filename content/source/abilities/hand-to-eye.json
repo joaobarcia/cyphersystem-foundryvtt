@@ -2,7 +2,7 @@
   "_id": "eB4JLuph2JfeCTGy",
   "name": "Hand to Eye",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/creatures/abilities/paw-glowing-yellow.webp",
   "system": {
     "description": "<p><em>2 Speed or Intellect</em></p><p>When you roll to accomplish a task involving manual dexterity or mental agility—pickpocketing, lockpicking, games involving agility, and so on—and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.)</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p>",
     "basic": {

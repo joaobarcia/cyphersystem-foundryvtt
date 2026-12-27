@@ -2,7 +2,7 @@
   "_id": "5FXLcFYV3UBOYrFZ",
   "name": "Hidden Reserves",
   "type": "ability",
-  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "img": "icons/magic/life/heart-shadow-red.webp",
   "system": {
     "description": "<p>When you use a one-action recovery, you add +1 to your Might Edge and your Speed Edge until you use a ten-minute or longer recovery. Enabler.</p>",
     "basic": {
