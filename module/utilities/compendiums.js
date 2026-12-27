@@ -1,13 +1,15 @@
 import {styledCypher} from "./cypher-style.js";
+import {prepareGenres} from "./genres.js";
 import {isNewCypher} from "./rules-edition.js";
 
 /**
  * The compendiums with content of the new Cypher don't fit the classic rules, so they are left out of the list.
- * They still exist, so links to them keep working.
+ * The lists of genre abilities are always left out, because they are only for links in the types, and the abilities have
+ * their own compendium. The compendiums still exist, so links to them keep working.
  */
 export function hideNewCypherCompendiums(html) {
-  if (isNewCypher()) return;
-  for (const pack of html.querySelectorAll("[data-pack^='cyphersystem.new-cypher-']")) {
+  const hidden = isNewCypher() ? "cyphersystem.new-cypher-genre-abilities" : "cyphersystem.new-cypher-";
+  for (const pack of html.querySelectorAll(`[data-pack^='${hidden}']`)) {
     const folder = pack.closest(".folder");
     pack.remove();
     if (folder && !folder.querySelector("[data-pack]")) folder.remove();
@@ -20,6 +22,7 @@ export function hideNewCypherCompendiums(html) {
  */
 export async function prepareNewCypherCompendiums() {
   if (!isNewCypher()) return;
+  await prepareGenres();
   for (const pack of game.packs) {
     if (!pack.collection.startsWith("cyphersystem.new-cypher-")) continue;
     if (pack.documentName == "JournalEntry") await pack.getIndex({fields: ["flags.cyphersystem.icon"]});

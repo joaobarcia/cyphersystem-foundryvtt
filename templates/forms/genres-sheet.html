@@ -1,0 +1,14 @@
+<div class="edition-body">
+  <div class="edition-content">
+    <p>{{localize "CYPHERSYSTEM.SettingGenresHint"}}</p>
+    <div class="genre-list">
+      {{#each genres as |genre|}}
+        <label><input type="checkbox" name="genre" value="{{genre.value}}" {{checked genre.chosen}} />{{genre.label}}</label>
+      {{/each}}
+    </div>
+  </div>
+
+  <footer class="edition-footer">
+    <button type="submit" class="edition-button">{{localize "CYPHERSYSTEM.SettingGenresSave"}}</button>
+  </footer>
+</div>

@@ -5,7 +5,7 @@ import {isNewCypher} from "./rules-edition.js";
  * followed by a group with the settings for the new Cypher. The group is only shown if the new Cypher is chosen.
  */
 
-const NEW_CYPHER_SETTINGS = ["editionChecklistMenu", "interfaceStyle", "cypherStyle", "treatmentTime", "roundActions", "useSpecies"];
+const NEW_CYPHER_SETTINGS = ["editionChecklistMenu", "interfaceStyle", "cypherStyle", "sheetCustomizationMenu", "genresMenu", "treatmentTime", "roundActions", "useSpecies"];
 
 export function groupSettings(html) {
   const category = html.querySelector("section[data-category=system]");
@@ -15,7 +15,8 @@ export function groupSettings(html) {
   if (!edition) return;  // players don't see it
 
   const editionSetting = edition.closest(".form-group");
-  const newSettings = NEW_CYPHER_SETTINGS
+  // The classic rules also use some of them, such as the logo
+  const newSettings = (isNewCypher() ? NEW_CYPHER_SETTINGS : NEW_CYPHER_SETTINGS.filter(key => key != "sheetCustomizationMenu"))
     .map(key => category.querySelector(`[name="cyphersystem.${key}"], [data-key="cyphersystem.${key}"]`)?.closest(".form-group"))
     .filter(Boolean);
   const otherSettings = [...category.querySelectorAll(".form-group")]

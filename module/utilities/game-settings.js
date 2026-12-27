@@ -1,3 +1,5 @@
+import {GenresSheet} from "../forms/genres-sheet.js";
+import {updateGenres} from "./genres.js";
 import {EditionChecklistSheet} from "../forms/edition-checklist-sheet.js";
 import {RulesEditionSheet} from "../forms/rules-edition-sheet.js";
 import {SheetCustomization} from "../forms/sheet-customization.js";
@@ -81,6 +83,23 @@ export async function registerGameSettings() {
     },
     config: true,
     requiresReload: true
+  });
+
+  game.settings.registerMenu("cyphersystem", "genresMenu", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingGenres"),
+    label: game.i18n.localize("CYPHERSYSTEM.SettingGenresChoose"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingGenresHint"),
+    icon: "fa-solid fa-masks-theater",
+    type: GenresSheet,
+    restricted: true
+  });
+
+  game.settings.register("cyphersystem", "genres", {
+    scope: "world",
+    type: new foundry.data.fields.SetField(new foundry.data.fields.StringField()),
+    default: [],
+    config: false,
+    onChange: updateGenres
   });
 
   // The interface depends on the rules edition and the interface style

@@ -18,9 +18,11 @@ The document sometimes has different versions of an ability. They are separate i
 
 ## Data for each entry
 
-Entries have more data in `flags.cyphersystem`. The system uses `icon`, `names`, and `icons` (the setting “Item Style”), but not yet the rest.
+Entries have more data in `flags.cyphersystem`. The system uses `icon`, `names` and `icons` (the setting “Item Style”), and `genres` (the setting “Genres”), but not yet the rest.
 
 `genres` lists the genres an entry fits: `real-world`, `dungeon-fantasy`, `swords-and-sorcery`, `epic-fantasy`, `hard-science-fiction`, `space-opera`, `postapocalypse`, and `superheroes`. It is empty if the entry fits all of them. The genres come from the lists in the document. Abilities have the genres of all types and foci that offer them.
+
+New content can have new genres, such as `weird-west`. The setting “Genres” offers every genre that is in a compendium, also from modules and worlds. The compendium has to contain items or journal entries, and a module has to set `"system": "cyphersystem"` for it. The setting shows the genre as “Weird West”, unless a language file has the key `CYPHERSYSTEM.Genre.weird-west`. If `convert.py` reads the new content, add the genre to its list `GENRES`.
 
 `changes` is what a type, focus, descriptor, or species changes on a character:
 

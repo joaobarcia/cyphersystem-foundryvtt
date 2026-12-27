@@ -2,7 +2,7 @@
  * New UI: the sections and options in the settings tab of a character.
  *
  * An option can have these parts: a toggle, a text, selects, a sort toggle, or several checks or texts.
- * Children depend on the option above them. The hint is the key of the tooltip.
+ * Children depend on the option above them. The hint is the key of the tooltip, which an icon after the name shows.
  */
 
 const SEVERITIES = {minor: "CYPHERSYSTEM.WoundMinor", moderate: "CYPHERSYSTEM.WoundModerate", major: "CYPHERSYSTEM.WoundMajor"};
@@ -71,7 +71,7 @@ export function settingsSections(actor, context) {
 
     return [
       {
-        label: "CYPHERSYSTEM.Skills", hint: "SkillsSortByRating",
+        label: "CYPHERSYSTEM.Skills",
         sort: field("settings.skills.sortByRating", {label: "CYPHERSYSTEM.Options.SortByRating", hint: "SkillsSortByRating"})
       },
       !teen && list("settings.skills.powerShifts", "PowerShifts", "SkillsPowerShifts", "PowerShifts"),

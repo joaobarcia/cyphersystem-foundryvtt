@@ -2218,6 +2218,26 @@ select.settings-input {
 
 /* Groups of settings. An empty group is hidden while searching. */
 
+/* Window to choose genres */
+
+.genre-list {
+  margin-top: 16px;
+}
+
+.genre-list label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.genre-list input {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
 .cypher-settings {
   margin-top: 16px;
 }
@@ -3541,8 +3561,27 @@ section.cypher-note > p {
     margin: 0;
   }
 
+  .cyphersystem .pc-option-label,
+  .cyphersystem .pc-option-sort {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
   .cyphersystem .pc-option-label {
     flex: 1 1 0;
+  }
+
+  .cyphersystem .pc-hint {
+    padding: 4px;
+    color: var(--cypher-text-muted);
+    font-size: 13px;
+    opacity: 0.6;
+    cursor: help;
+  }
+
+  .cyphersystem .pc-hint:hover {
+    opacity: 1;
   }
 
   .cyphersystem .pc-option.wide .pc-option-label {

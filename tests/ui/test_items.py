@@ -262,10 +262,19 @@ def test(t):
         equal(sheet.locator("[class*='plain red']").count(), 0)  # only the Classic UI has custom designs
         equal(sheet.locator(".background-image.cypher-blue").count(), 1)
         # Every option has a description
-        hints = options.evaluate_all("list => list.map(e => [e.innerText.trim(), e.title || e.dataset.tooltipText || ''])")
-        equal([name for name, hint in hints if len(hint) < 20 or "CYPHERSYSTEM" in hint], [])
-        hints = tab.locator(".pc-option-sort").evaluate_all("list => list.map(e => e.title || e.dataset.tooltipText || '')")
-        equal([len(hint) > 20 and "CYPHERSYSTEM" not in hint for hint in hints], [True] * 3)
+        hints = tab.locator(".pc-hint").evaluate_all("list => list.map(e => e.title || e.dataset.tooltipText || '')")
+        equal([hint for hint in hints if len(hint) < 20 or "CYPHERSYSTEM" in hint], [])
+        equal(options.evaluate_all("list => list.filter(e => !e.querySelector('.pc-hint')).length"), 0)
+        # Only the icon shows it
+        tooltip = lambda: page.locator("#tooltip.active").count()
+        options.first.locator(".pc-option-label > span").hover()
+        t.wait(700)
+        equal(tooltip(), 0)
+        options.first.locator(".pc-hint").hover()
+        t.wait(700)
+        equal(tooltip(), 1)
+        t.shot(page, "sheet-settings-hint")
+        move_mouse_away()
         # Sections stay open while options are changed, and all of them can be changed
         for number in range(5):
             section = sections.nth(number)
@@ -276,6 +285,15 @@ def test(t):
             section.locator("summary").evaluate("e => e.scrollIntoView()")
             move_mouse_away()
             t.shot(sheet, f"sheet-settings-{number}")
+        # Changing an option doesn't scroll
+        box = tab.locator("[name='system.settings.equipment.currency.active']")
+        box.scroll_into_view_if_needed()
+        for _ in range(2):
+            before = [tab.evaluate("e => e.scrollTop"), box.bounding_box()["y"]]
+            assert before[0] > 200, before
+            box.click()
+            t.wait()
+            equal([tab.evaluate("e => e.scrollTop"), box.bounding_box()["y"]], before)
         tab.locator("[name='system.settings.general.showPrice']").select_option("both")
         t.wait()
         tab.locator("[name='system.settings.equipment.currency.labelCategory2']").fill("Marks")

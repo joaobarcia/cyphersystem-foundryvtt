@@ -263,7 +263,7 @@ def test(t):
         groups = window.locator(".cypher-settings")
         equal(groups.locator("legend").all_inner_texts(), ["New Cypher (2026)", "Other Settings"])
         equal(groups.first.locator("[name], [data-key]").evaluate_all("list => list.map(e => (e.name || e.dataset.key).split('.')[1])"),
-              ["editionChecklistMenu", "interfaceStyle", "cypherStyle", "treatmentTime", "roundActions", "useSpecies"])
+              ["editionChecklistMenu", "interfaceStyle", "cypherStyle", "sheetCustomizationMenu", "genresMenu", "treatmentTime", "roundActions", "useSpecies"])
         t.shot(window, "content-settings")
         window.locator("input[type=search]").fill("dice tray")
         t.wait(600)
@@ -271,9 +271,83 @@ def test(t):
         t.js("game.settings.sheet.close({animate: false})")
     t.check("settings of the new Cypher have their own group", settings)
 
+    def genres():
+        # A compendium with a genre that the system doesn't know
+        t.js("""async () => {
+            const pack = await foundry.documents.collections.CompendiumCollection.createCompendium({label: 'Western', type: 'Item'});
+            const create = (name, genres) => Item.create({name, type: 'equipment', flags: {cyphersystem: {genres}}}, {pack: pack.collection});
+            await create('Haunted saddle', ['weird-west']);
+            await create('Moon saddle', ['space-opera']);
+            if (!game.users.getName('Pat')) await User.create({name: 'Pat', role: 1});
+        }""")
+        t.reload()
+        gm = t.page
+        t.wait(1500)
+        gm.evaluate("game.settings.sheet.render({force: true})")
+        window = gm.locator("#settings-config")
+        window.locator("nav [data-tab=system], button[data-tab=system]").first.click()
+        t.wait()
+        window.locator("[data-key='cyphersystem.genresMenu']").click()
+        dialog = gm.locator("#cypher-genres")
+        boxes = dialog.locator(".genre-list label")
+        boxes.first.wait_for()
+        equal([name.strip() for name in boxes.all_inner_texts()], ["Dungeon Fantasy", "Epic Fantasy", "Hard Science Fiction",
+              "Postapocalypse", "Real World", "Space Opera", "Superheroes", "Swords & Sorcery", "Weird West"])
+        boxes.filter(has_text="Weird West").locator("input").check()
+        boxes.filter(has_text="Real World").locator("input").check()
+        t.shot(dialog, "content-genres")
+        dialog.locator("button[type=submit]").click()
+        t.wait(800)
+        chosen = "[...game.settings.get('cyphersystem', 'genres')].sort()"
+        equal(gm.evaluate(chosen), ["real-world", "weird-west"])
+
+        player = t.login("Pat")
+        t.wait(2500)
+        equal(player.evaluate(chosen), ["real-world", "weird-west"])
+        listed = """name => {
+            const names = [];
+            const add = node => { names.push(...node.entries.map(entry => entry.name)); node.children.forEach(add); };
+            add(game.packs.find(pack => pack.collection == name || pack.metadata.label == name).tree);
+            return names;
+        }"""
+        names = lambda page, pack: page.evaluate(listed, pack)
+        equal(names(player, "Western"), ["Haunted saddle"])
+        equal(sorted(names(gm, "Western")), ["Haunted saddle", "Moon saddle"])
+        equipment = names(player, "cyphersystem.new-cypher-equipment")
+        equal(["Crowbar" in equipment, "Advanced scanner" in equipment, len(equipment)], [True, False, 60])
+        equal(len(names(player, "cyphersystem.new-cypher-types")), 49)  # there are none for the real world
+        # The search only finds what is in the lists, but links still work
+        found = "name => Object.values(game.documentIndex.lookup(name, {limit: 50})).flat().map(result => result.entry.name)"
+        equal([player.evaluate(found, "saddle"), sorted(gm.evaluate(found, "saddle"))], [["Haunted saddle"], ["Haunted saddle", "Moon saddle"]])
+        equal(player.evaluate("fromUuidSync('Compendium.cyphersystem.new-cypher-equipment.Item.NYxoDNeylAAAlaHo').name"), "Advanced scanner")
+        # The window changes at once, and its own search stays filtered
+        player.evaluate("game.packs.get('cyphersystem.new-cypher-equipment').render(true, {left: 20, top: 20})")
+        directory = player.locator(".application.compendium-directory, .application.compendium").last
+        directory.wait_for()
+        scanner = directory.locator("[data-entry-id=NYxoDNeylAAAlaHo]")
+        equal(scanner.count(), 0)
+        gm.evaluate("game.settings.set('cyphersystem', 'genres', ['space-opera'])")
+        t.wait(1200)
+        equal(scanner.count(), 1)
+        t.shot(directory, "content-genres-player")
+        gm.evaluate("game.settings.set('cyphersystem', 'genres', [])")
+        t.wait(1200)
+        equal(len(names(player, "cyphersystem.new-cypher-equipment")), 210)
+        # Foundry can't load anymore if a user is deleted while they are connected
+        player.context.close()
+        t.page = gm
+        gm.wait_for_function("!game.users.getName('Pat').active")
+        gm.evaluate("""async () => {
+            await game.packs.find(pack => pack.metadata.label == 'Western').deleteCompendium();
+            await game.users.getName('Pat').delete();
+        }""")
+        gm.evaluate("ui.sidebar.changeTab('compendium', 'primary')")
+    t.check("players only see the chosen genres", genres)
+
     def classic():
         listed = lambda: t.js("document.querySelectorAll('#compendium [data-pack^=\\'cyphersystem.new-cypher-\\']').length")
-        equal(listed(), len(PACKS))
+        equal(listed(), len(PACKS) - 1)  # without the lists of genre abilities
+        equal(page.locator("#compendium [data-pack='cyphersystem.new-cypher-genre-abilities']").count(), 0)
         t.set_edition(False)
         t.reload()
         t.js("() => { ui.sidebar.expand(); ui.sidebar.changeTab('compendium', 'primary'); }")

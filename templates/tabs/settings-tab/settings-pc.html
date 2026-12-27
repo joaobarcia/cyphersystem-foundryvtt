@@ -4,14 +4,20 @@
     <details class="pc-settings" data-sync="{{section.id}}" {{#if section.open}}open{{/if}}>
       <summary><i class="fas fa-angle-right"></i>{{localize section.label}}</summary>
       {{#each section.options as |option|}}
-        <div class="pc-option {{#if option.child}}child{{/if}} {{#if option.texts}}wide{{/if}} {{#if option.checks}}wide{{/if}}" title="{{localize (concat 'CYPHERSYSTEM.SettingHint.' option.hint)}}">
-          {{#if option.toggle}}
-            <label class="pc-option-label"><input type="checkbox" name="{{option.toggle.name}}" {{checked option.toggle.value}} />{{localize option.label}}</label>
-          {{else}}
-            <span class="pc-option-label">{{localize option.label}}</span>
-          {{/if}}
+        <div class="pc-option {{#if option.child}}child{{/if}} {{#if option.texts}}wide{{/if}} {{#if option.checks}}wide{{/if}}">
+          <div class="pc-option-label">
+            {{#if option.toggle}}
+              <label><input type="checkbox" name="{{option.toggle.name}}" {{checked option.toggle.value}} />{{localize option.label}}</label>
+            {{else}}
+              <span>{{localize option.label}}</span>
+            {{/if}}
+            {{#if option.hint}}<i class="fas fa-circle-info pc-hint" title="{{localize (concat 'CYPHERSYSTEM.SettingHint.' option.hint)}}"></i>{{/if}}
+          </div>
           {{#if option.sort}}
-            <label class="pc-option-sort" title="{{localize (concat 'CYPHERSYSTEM.SettingHint.' option.sort.hint)}}"><input type="checkbox" name="{{option.sort.name}}" {{checked option.sort.value}} />{{localize option.sort.label}}</label>
+            <div class="pc-option-sort">
+              <label><input type="checkbox" name="{{option.sort.name}}" {{checked option.sort.value}} />{{localize option.sort.label}}</label>
+              <i class="fas fa-circle-info pc-hint" title="{{localize (concat 'CYPHERSYSTEM.SettingHint.' option.sort.hint)}}"></i>
+            </div>
           {{/if}}
           {{#if option.text}}
             <input class="pc-option-text" type="text" name="{{option.text.name}}" value="{{option.text.value}}" placeholder="{{localize option.text.placeholder}}" />
