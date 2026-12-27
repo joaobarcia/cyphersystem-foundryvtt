@@ -12,12 +12,14 @@ import {
   byNameAscending,
   bySkillRating,
   byArchiveStatus,
+  byEquippedStatus,
   byIdentifiedStatus,
   byItemLevel,
   byFavoriteStatus,
   byCypherType,
   byPriceCategory
 } from "../utilities/sorting.js";
+import { useHint, useItem } from "../utilities/item-use.js";
 import { useRecoveries } from "../utilities/actor-utilities.js";
 import { taggingEngineMain } from "../utilities/tagging-engine/tagging-engine-main.js";
 import {
@@ -73,6 +75,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
       rollForLevel: this.#onRollForLevel,
       itemRoll: this.#onItemRoll,
       itemRollPay: this.#onItemRollPay,
+      itemUse: this.#onItemUse,
       castSpell: this.#onCastSpell,
       incField: this.#onIncField,
       decField: this.#onDecField,
@@ -445,6 +448,10 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     teenAbilities.sort(byFavoriteStatus);
     teenAttacks.sort(byFavoriteStatus);
     teenArmor.sort(byFavoriteStatus);
+    if (isNewUI() && this.actor.type == "pc") {
+      armor.sort(byEquippedStatus);
+      teenArmor.sort(byEquippedStatus);
+    }
     teenLastingDamage.sort(byFavoriteStatus);
     materials.sort(byFavoriteStatus);
     ammo.sort(byFavoriteStatus);
@@ -920,6 +927,10 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     itemRollMacro(this.actor, item.id, "", "", "", "", "", "", "", "", "", "", "", "", false, "", macroUuid, "", true);
   }
 
+  static async #onItemUse(event, target) {
+    await useItem(this.actor.items.get(target.closest('.item').dataset.itemId));
+  }
+
   // Item pay pool points buttons
   static async #onItemRollPay(event, target) {
     const item = this.actor.items.get(target.closest('.item').dataset.itemId);
@@ -964,7 +975,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
 
   async _onRender(context, options) {
     await super._onRender(context, options);
-    if (isNewUI()) this.#addDice();
+    if (isNewUI()) this.#addRowActions();
   }
 
   // Classic UI: show what the buttons do while the Alt key is pressed
@@ -1064,13 +1075,20 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     this.#keyHandler = undefined;
   }
 
-  // The die that appears in rows that roll
-  #addDice() {
-    for (const row of this.element.querySelectorAll("li.item[data-action*='Roll']:not(:has(> .row-die))")) {
-      const die = document.createElement("span");
-      die.className = "row-die";
-      die.title = game.i18n.localize("CYPHERSYSTEM.Roll");
-      row.append(die);
+  // What a click on a row does, shown when the mouse is over it. The name shows the description, which the arrow makes clear.
+  #addRowActions() {
+    for (const name of this.element.querySelectorAll(".item-name [data-action=clickItemDescription]")) name.removeAttribute("title");
+    for (const row of this.element.querySelectorAll("li.item:is([data-action*='Roll'], [data-action=itemUse]):not(:has(> .row-action))")) {
+      const uses = (row.dataset.action == "itemUse");
+      const hint = uses ? useHint(this.actor.items.get(row.dataset.itemId)) : { icon: "row-die", label: "CYPHERSYSTEM.Roll" };
+      const action = document.createElement("span");
+      const icon = document.createElement("i");
+      const text = document.createElement("span");
+      action.className = "row-action";
+      text.textContent = game.i18n.localize(hint.label);
+      icon.className = hint.icon;
+      action.append(icon, text);
+      row.append(action);
     }
   }
 

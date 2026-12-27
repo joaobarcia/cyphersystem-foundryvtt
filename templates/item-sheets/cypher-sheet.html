@@ -18,9 +18,12 @@
           <div class="resource-content flexrow flex-center">
             <input name="name" type="text" value="{{item.name}}" placeholder="{{localize 'CYPHERSYSTEM.Name'}}" />
             &nbsp;
-            <div class="item-quantity" style="flex: 0 0 80px; margin-right: 5px;">
-              <input name="system.basic.level" type="text" value="{{item.system.basic.level}}" placeholder="{{localize 'CYPHERSYSTEM.Level'}}" title="{{localize 'CYPHERSYSTEM.Level'}}" />
-            </div>
+            {{!-- In the new Cypher, the level depends on the type and rarely matters --}}
+            {{#unless sheetSettings.c2Damage}}
+              <div class="item-quantity" style="flex: 0 0 80px; margin-right: 5px;">
+                <input name="system.basic.level" type="text" value="{{item.system.basic.level}}" placeholder="{{localize 'CYPHERSYSTEM.Level'}}" title="{{localize 'CYPHERSYSTEM.Level'}}" />
+              </div>
+            {{/unless}}
             {{#if sheetSettings.isGM}}
               {{#if sheetSettings.identified}}
                 <a class="item identify-item {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.MarkUnidentified'}}" style="flex: 0 0 20px;" data-action="identifyItem">

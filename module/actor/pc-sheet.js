@@ -283,12 +283,7 @@ export class CypherActorSheetPC extends CypherActorSheet {
     ];
     for (const defense of context.defenses) Object.assign(defense, rollSteps(this.actor, defense.use, defense.pool, teen));
     context.treatment = rollSteps(this.actor, "treatment", "Intellect", teen);
-    context.rallies = ["minor", "moderate"].map((severity) => ({
-      severity: severity,
-      label: "CYPHERSYSTEM.Wound" + severity.capitalize(),
-      cost: RALLY_COSTS[severity],
-      hint: game.i18n.format(`CYPHERSYSTEM.RallyHint.${severity}`, {cost: RALLY_COSTS[severity]})
-    }));
+    context.rallies = this.#rallies(context.wounds, teen);
     context.recoveryFormula = recoveryFormula(this.actor);
     context.recoveries = this.#recoveries();
     context.advancements = this.#advancements(context.sheetSettings.c2Damage);
@@ -331,6 +326,24 @@ export class CypherActorSheetPC extends CypherActorSheet {
       });
     }
     return pools;
+  }
+
+  // Ways to rally. The tooltip explains why one isn't available.
+  #rallies(wounds, teen) {
+    const might = (teen ? this.actor.system.teen.pools : this.actor.system.pools).might.value;
+    return ["minor", "moderate"].map((severity) => {
+      const cost = RALLY_COSTS[severity];
+      let problem = "";
+      if (wounds[severity].value < 1) problem = `CYPHERSYSTEM.NoWoundToRally.${severity}`;
+      else if (might < cost) problem = "CYPHERSYSTEM.NotEnoughMight";
+      return {
+        severity: severity,
+        label: "CYPHERSYSTEM.Wound" + severity.capitalize(),
+        cost: cost,
+        unavailable: Boolean(problem),
+        hint: problem ? game.i18n.localize(problem) : game.i18n.format(`CYPHERSYSTEM.RallyHint.${severity}`, {cost: cost})
+      };
+    });
   }
 
   // The recoveries with their checkboxes

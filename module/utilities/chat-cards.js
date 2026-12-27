@@ -66,10 +66,11 @@ export function chatCardRegainPoints(actor, cost, pool, teen) {
 }
 
 // Name, type, most important values, and description of an item
-export function chatCardItem(item) {
+// The additional facts are shown before those of the item
+export function chatCardItem(item, additionalFacts = []) {
   const basic = item.system.basic;
   const localize = (key) => game.i18n.localize("CYPHERSYSTEM." + key);
-  const facts = [game.i18n.localize("TYPES.Item." + item.type)];
+  const facts = [...additionalFacts, game.i18n.localize("TYPES.Item." + item.type)];
 
   if (item.type == "skill") {
     facts.push(basic.rating);
@@ -84,7 +85,7 @@ export function chatCardItem(item) {
   } else if (item.type == "lasting-damage") {
     facts.push(basic.pool);
     if (basic.type == "Permanent") facts.push(localize("permanent"));
-  } else if (basic.level) {
+  } else if (basic.level && !(item.type == "cypher" && isNewCypher())) {
     facts.push(localize("level") + " " + basic.level);
   }
 

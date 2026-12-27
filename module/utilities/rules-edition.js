@@ -212,6 +212,16 @@ export function isShieldBroken(item) {
   return item.system.shield.major.value >= item.system.shield.major.max;
 }
 
+export function isLastShieldBox(item, severity) {
+  const {value, max} = item.system.shield.major;
+  return severity == "major" && value + 1 >= max;
+}
+
+// The wound the character takes after blocking an attack. Nothing if there is no wound.
+export function reducedWound(severity) {
+  return {major: "moderate", moderate: "minor"}[severity];
+}
+
 export function recoveryFormula(actor, extra = 0) {
   if (!isNewCypher()) return actor.system.combat.recoveries.roll;
   const bonus = actor.system.basic.tier + (actor.system.combat.recoveries.bonus || 0) + extra;

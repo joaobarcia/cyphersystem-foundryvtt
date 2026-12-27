@@ -1,0 +1,28 @@
+<div class="{{sheetSettings.backgroundImageBaseSetting}} {{sheetSettings.backgroundImage}} flexcol" style="background-image: url({{sheetSettings.backgroundImagePath}})" autocomplete="off">
+
+  {{!-- Transparent Overlay --}}
+  <div class="background-image-rectangle {{sheetSettings.backgroundImage}}" style="opacity: {{sheetSettings.backgroundOverlayOpacity}};"></div>
+
+  <section class="sheet-body roll-engine">
+    <h2 class="roll-engine-title"><i class="fas fa-shield"></i> <span>{{localize "CYPHERSYSTEM.BlockedAttack"}}</span></h2>
+
+    <div class="roll-engine-rows">
+      <span>{{localize "CYPHERSYSTEM.AttackSeverity"}}</span>
+      <div class="roll-engine-numbers" role="radiogroup" aria-label="{{localize 'CYPHERSYSTEM.AttackSeverity'}}">
+        {{#each severities as |severity|}}
+          <input type="radio" name="severity" id="blocked-{{severity.value}}" value="{{severity.value}}" {{checked severity.selected}} />
+          <label for="blocked-{{severity.value}}">{{localize severity.label}}</label>
+        {{/each}}
+      </div>
+    </div>
+
+    <div class="blocked-attack-choices">
+      <span>{{selfResult}}</span>
+      <button type="submit" name="target" value="self" class="dialog-button roll-engine-roll">{{localize "CYPHERSYSTEM.ReduceWoundLevel"}}</button>
+      {{#if shieldResult}}
+        <span>{{shieldResult}}</span>
+        <button type="submit" name="target" value="shield" class="dialog-button roll-engine-roll">{{localize "CYPHERSYSTEM.ShieldTakesWound"}}</button>
+      {{/if}}
+    </div>
+  </section>
+</div>

@@ -20,6 +20,21 @@ export async function registerGameSettings() {
   // The interface depends on the rules edition
   applyUIStyle();
 
+  game.settings.register("cyphersystem", "cypherStyle", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyle"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleHint"),
+    scope: "world",
+    type: String,
+    default: "standard",
+    choices: {
+      standard: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleStandard"),
+      fantasy: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleFantasy"),
+      scienceFiction: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleScienceFiction")
+    },
+    config: true,
+    requiresReload: true
+  });
+
   game.settings.register("cyphersystem", "treatmentTime", {
     name: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTime"),
     hint: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTimeHint"),

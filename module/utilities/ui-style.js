@@ -4,6 +4,7 @@
  */
 
 import {isNewCypher} from "./rules-edition.js";
+import {activateTextEditors} from "./text-editors.js";
 import {activateTooltips} from "./tooltips.js";
 
 export function isNewUI() {
@@ -22,8 +23,10 @@ export function applyUIStyle() {
   Hooks.on("openDetachedWindow", (id, win) => win.document.body.classList.add(style));
 
   if (!isNewUI()) return;
-  activateTooltips(document.body);
-  Hooks.on("openDetachedWindow", (id, win) => activateTooltips(win.document.body));
+  for (const activate of [activateTooltips, activateTextEditors]) {
+    activate(document.body);
+    Hooks.on("openDetachedWindow", (id, win) => activate(win.document.body));
+  }
 
   // Some texts are different, for example because the New UI doesn't use the Alt key
   Hooks.once("i18nInit", () => {
@@ -31,4 +34,15 @@ export function applyUIStyle() {
       Object.assign(translations.CYPHERSYSTEM ?? {}, translations.CYPHERSYSTEM?.NewUI);
     }
   });
+  Hooks.on("hotReload", keepTexts);
+}
+
+// Only for development: Foundry loads the texts again after they are changed
+function keepTexts(data) {
+  if (data.packageId != "cyphersystem" || data.extension != "json") return;
+  const texts = JSON.parse(data.content);
+  for (const [key, text] of Object.entries(texts)) {
+    if (key.startsWith("CYPHERSYSTEM.NewUI.")) texts[key.replace("NewUI.", "")] = text;
+  }
+  data.content = JSON.stringify(texts);
 }

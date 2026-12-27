@@ -41,7 +41,7 @@ def test(t):
         equal(inputs, ["Brash", "Barbarian", "Blazes With Fire"])
         equal(sheet.locator(".sheet-header .pc-facts input").evaluate_all("list => list.map(e => e.value)"), ["2", "3"])
         labels = sheet.locator(".pc-advancement-numbers label").evaluate_all("list => list.map(e => e.textContent.trim())")
-        equal(labels, ["Effort", "Resources", "Recovery roll bonus"])
+        equal(labels, ["Effort", "Resource Points", "Recovery roll bonus"])
         equal(sheet.locator(".pc-advancement-numbers input").evaluate_all("list => list.map(e => e.value)"), ["2", "4", "0"])
         equal(sheet.locator(".pc-pool-value").evaluate_all("list => list.map(e => e.value)"), ["11", "9", "6"])
         equal(sheet.locator(".pc-wounds .wound-box.filled").count(), 3)
@@ -122,15 +122,15 @@ def test(t):
         assert t.js("window.tooltipDelay") < 200, t.js("window.tooltipDelay")
         row = sheet.locator("#Skill li.item", has_text="Athletics")
         row.hover(position={"x": 260, "y": 14})
-        die = lambda: row.locator(".row-die").is_visible()
-        equal((shown(), die()), (False, True))
+        die = lambda: row.locator(".row-action").is_visible()
+        equal((shown(), die(), row.locator(".row-action").inner_text()), (False, True, "roll"))
         t.wait()
-        row.locator(".row-die").hover()
-        equal(shown(), "Roll")
+        row.locator(".row-action").hover()
+        equal(shown(), False)
         t.wait()
         t.shot(sheet, "sheet-die")
         row.get_by_text("Athletics").hover()
-        equal((shown(), die()), ("Show Description", False))
+        equal((shown(), die()), (False, False))
         # Tabs, the header, and everything else on the sheet
         for selector in ("nav [data-tab=notes]", ".pc-pool a.pc-label", ".pc-wounds [title]", ".window-header [data-action=close]"):
             element = sheet.locator(selector).first.element_handle()
@@ -224,6 +224,14 @@ def test(t):
         t.wait()
     t.check("roll with the picture of a weapon", weapon_icon)
 
+    def pictures():
+        t.open_tab(sheet, "skills")
+        for name in ("Athletics", "Frenzy"):
+            row = sheet.locator(".tab.skills li.item", has_text=name).first
+            equal(row.locator(".item-icon img").get_attribute("src"), t.js(
+                "name => game.actors.getName('Tess').items.getName(name).img", name))
+    t.check("skills and abilities show their picture", pictures)
+
     def rows():
         def rolls(row):
             row.click(position={"x": min(260, row.bounding_box()["width"] - 5), "y": 14})
@@ -241,11 +249,109 @@ def test(t):
         equal(sheet.locator(".tab.skills li.item-desc").count(), 1)
         equal(page.locator(".roll-engine").count(), 0)
         t.open_tab(sheet, "items")
-        sheet.locator("li.item", has_text="Backpack").click(position={"x": 260, "y": 14})
+        sheet.locator("li.item", has_text="Backpack").get_by_text("Backpack").click()
         t.wait()
         equal(sheet.locator(".tab.items li.item-desc").count(), 1)
         t.open_tab(sheet, "combat")
-    t.check("a click on a row rolls or shows the description", rows)
+    t.check("a click on a row rolls, a click on the name shows the description", rows)
+
+    def use():
+        item = lambda name, path: t.js("([name, path]) => foundry.utils.getProperty(game.actors.getName('Tess').items.getName(name), path)", [name, path])
+        def click(tab, name, label):
+            t.open_tab(sheet, tab)
+            row = sheet.locator(f".tab.{tab} li.item", has_text=name).first
+            row.hover(position={"x": 290, "y": 14})
+            t.wait(200)
+            equal((row.locator(".row-action").is_visible(), row.locator(".row-action").inner_text()), (True, label.lower()))
+            t.shot(sheet, f"sheet-use-{name}")
+            row.click(position={"x": 290, "y": 14})
+            t.wait(500)
+        t.js("game.actors.getName('Tess').update({'system.settings.combat.ammo.active': true})")
+        t.js("game.actors.getName('Tess').createEmbeddedDocuments('Item', [{name: 'Arrows', type: 'ammo', system: {basic: {quantity: 1}}}])")
+        t.wait()
+        note = lambda: t.js("""() => {
+            const message = new DOMParser().parseFromString(game.messages.contents.at(-1).content, 'text/html');
+            return message.querySelector('.roll-card-title').textContent.trim() + ': ' + message.querySelector('.roll-card-note').textContent;
+        }""")
+        messages = lambda: t.js("game.messages.size")
+
+        click("items", "Backpack", "Use")
+        equal((note(), item("Backpack", "system.basic.quantity")), ("Backpack: Used, 0 left, Equipment", 0))
+        t.js("game.actors.getName('Tess').items.getName('Backpack').update({'system.basic.quantity': 1})")
+        ammo_tab = sheet.locator("li.item", has_text="Arrows").first.evaluate("e => e.closest('.tab').dataset.tab")
+        click(ammo_tab, "Arrows", "Use")
+        equal((note(), item("Arrows", "system.basic.quantity")), ("Arrows: Used, 0 left, Ammo", 0))
+        count = messages()
+        click(ammo_tab, "Arrows", "Use")
+        equal(messages(), count)
+        click("items", "Instant Healing", "Use")
+        assert "Instant Healing: Used, Cypher" in note(), note()
+        equal(item("Instant Healing", "system.archived"), True)
+        row = sheet.locator("li.item", has_text="Instant Healing").first
+        equal(row.get_attribute("data-action"), "clickItemDescription")
+        equal(row.locator(".item-name").evaluate("e => [getComputedStyle(e).opacity, getComputedStyle(e).textDecorationLine]"), ["0.45", "line-through"])
+        t.js("game.actors.getName('Tess').items.getName('Frenzy').update({'system.archived': true})")
+        t.open_tab(sheet, "skills")
+        frenzy = sheet.locator("li.item", has_text="Frenzy").first
+        equal(frenzy.locator(".item-name").evaluate("e => getComputedStyle(e).textDecorationLine"), "line-through")
+        move_mouse_away()
+        t.shot(sheet, "sheet-archived")
+        t.js("game.actors.getName('Tess').items.getName('Frenzy').update({'system.archived': false})")
+
+        active = item("Chainmail", "system.active")
+        armor_tab = sheet.locator("li.item", has_text="Chainmail").first.evaluate("e => e.closest('.tab').dataset.tab")
+        click(armor_tab, "Chainmail", "Unequip" if active else "Equip")
+        equal(item("Chainmail", "system.active"), not active)
+        equipped = lambda: sheet.locator("li.item", has_text="Chainmail").first.locator(".armor-equipped").count() == 1
+        equal(equipped(), not active)
+        chainmail = sheet.locator("li.item", has_text="Chainmail").first
+        equal(chainmail.locator(".attack-type, .item-quantity").all_inner_texts(), ["medium", "+2/−2"])
+        number_left = lambda name: sheet.locator("li.item", has_text=name).first.locator(".item-quantity").bounding_box()["x"]
+        equal(number_left("Chainmail"), number_left("Battleaxe"))
+        middle = lambda e: (lambda box: box["x"] + box["width"] / 2)(e.bounding_box())
+        for name in ["Chainmail", "Battleaxe"]:
+            row = sheet.locator("li.item", has_text=name).first
+            assert abs(middle(row.locator(".row-action")) - middle(row)) < 1, "not in the middle"
+            assert abs(middle(row.locator(".item-quantity")) - middle(row)) < 4, "number not in the middle"
+        t.js("game.actors.getName('Tess').items.getName('Chainmail').update({'system.basic.notes': 'encumbers as light armor'})")
+        chainmail.locator(".item-name a").click()
+        t.wait()
+        equal(sheet.locator(".armor-note").inner_text().lower(), "encumbers as light armor")
+        t.shot(sheet.locator(".armor-list"), "sheet-armor-note")
+        chainmail.locator(".item-name a").click()
+        t.js("game.actors.getName('Tess').items.getName('Chainmail').update({'system.basic.notes': ''})")
+        t.wait()
+        t.js("game.actors.getName('Tess').updateEmbeddedDocuments('Item', ['Chainmail', 'Shield'].map(name => ({_id: game.actors.getName('Tess').items.getName(name).id, 'system.active': name == 'Shield'})))")
+        t.wait()
+        order = sheet.locator("li.item[data-action=itemUse]").evaluate_all("list => list.map(e => e.querySelector('.item-name').innerText.trim().split(' ')[0]).filter(name => ['Chainmail', 'Shield'].includes(name))")
+        equal(order, ["Shield", "Chainmail"])
+        # The wounds of a shield are in its row, and clicks there don't unequip it
+        wounds = sheet.locator("li.item", has_text="Shield").locator(".shield-wounds").first
+        state = lambda: [item("Shield", "system.shield.minor.value"), item("Shield", "system.active")]
+        before = state()[0]
+        wounds.locator(".wound-box[data-severity=minor]:not(.filled)").first.click()
+        t.wait()
+        equal(state(), [before + 1, True])
+        wounds.locator(".shield-severity").first.click()
+        t.wait()
+        equal(state(), [before + 1, True])
+        sheet.locator("li.item", has=t.page.locator(".shield-wounds")).first.locator(".item-name a").click()
+        t.wait()
+        equal(state(), [before + 1, True])
+        t.shot(sheet, "sheet-equipped")
+        t.js("value => game.actors.getName('Tess').items.getName('Shield').update({'system.shield.minor.value': value})", before)
+        t.js("active => game.actors.getName('Tess').updateEmbeddedDocuments('Item', ['Chainmail', 'Shield'].map(name => ({_id: game.actors.getName('Tess').items.getName(name).id, 'system.active': name == 'Shield' || !active})))", active)
+        t.wait()
+        click(armor_tab, "Chainmail", "Equip" if active else "Unequip")
+        equal(equipped(), active)
+        t.js("""async () => {
+            const tess = game.actors.getName('Tess');
+            await tess.items.getName('Instant Healing').update({'system.archived': false});
+            await tess.items.getName('Arrows').delete();
+            await tess.update({'system.settings.combat.ammo.active': false});
+        }""")
+        t.open_tab(sheet, "combat")
+    t.check("a click on a row uses the item", use)
 
     def defenses():
         rows = sheet.locator(".tab.combat .pc-action").evaluate_all("list => list.map(e => e.innerText.trim().split(/\\s+/))")

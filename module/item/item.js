@@ -1,3 +1,4 @@
+import {restoreStandardCypher, styledCypher} from "../utilities/cypher-style.js";
 import {attackSteps, isNewCypher, skillLevel, weaponDefaults} from "../utilities/rules-edition.js";
 
 /**
@@ -22,6 +23,7 @@ export class CypherItem extends Item {
   /** @override */
   async _preUpdate(changes, options, user) {
     if (await super._preUpdate(changes, options, user) === false) return false;
+    if (this.type == "cypher") restoreStandardCypher(this.flags, changes);
 
     // Fill in the standard values if the type of a weapon changes
     const basic = changes.system?.basic;
@@ -51,6 +53,7 @@ export class CypherItem extends Item {
     // Make separate methods for each Item type (character, npc, etc.) to keep
     // things organized.
     this._prepareAttackData(itemData);
+    if (this.type == "cypher") Object.assign(this, styledCypher(this._source));
   }
 
   _prepareAttackData(itemData) {

@@ -1,5 +1,6 @@
 // Import actors & items
-import {hideNewCypherCompendiums} from "./utilities/compendiums.js";
+import {addJournalPictures, hideNewCypherCompendiums, prepareNewCypherCompendiums} from "./utilities/compendiums.js";
+import {groupSettings} from "./utilities/settings-groups.js";
 import { CypherActor } from "./actor/actor.js";
 import { CypherItem } from "./item/item.js";
 
@@ -263,6 +264,8 @@ Hooks.on("canvasReady", function (canvas) {
 });
 
 Hooks.once("ready", async function () {
+  prepareNewCypherCompendiums();
+
   // Wait to register hotbar drop hook on ready so that modules could register earlier if they want to
   Hooks.on("hotbarDrop", (bar, data, slot) => {
     if (data.type === "Item") {
@@ -362,6 +365,14 @@ Hooks.on("getSceneControlButtons", (controls) => {
 
 Hooks.on("renderCompendiumDirectory", function (directory, html) {
   hideNewCypherCompendiums(html);
+});
+
+Hooks.on("renderSettingsConfig", function (settings, html) {
+  groupSettings(html);
+});
+
+Hooks.on("renderCompendium", function (compendium, html) {
+  addJournalPictures(compendium, html);
 });
 
 Hooks.on("preCreateActor", function (actor, data) {

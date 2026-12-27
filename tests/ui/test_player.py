@@ -28,7 +28,7 @@ def test(t):
     def shield():
         t.roll_with(sheet.locator("[data-defense=block]"))
         player.locator(".blocked-wound:visible").last.click()
-        t.dialog().locator("button[data-action=shield]").click()
+        player.locator("#cypher-blocked-attack button[value=shield]").click()
         t.wait(600)
         equal(t.js("game.actors.getName('Tess').items.getName('Buckler').system.shield.minor.value"), 1)
     t.check("block with a shield", shield)
@@ -39,7 +39,7 @@ def test(t):
         equal(t.wounds(), [1, 0, 0])
         t.open_tab(sheet, "healing")
         sheet.locator("[data-action=treatment]").click()
-        t.dialog().locator("button[data-action=quick]").click()
+        t.roll_dialog().locator("button[type=submit]").click()
         t.wait(600)
         equal(t.wounds(), [0, 0, 0])
     t.check("take and treat a wound", treat_self)
@@ -48,10 +48,16 @@ def test(t):
         t.js("() => { CONFIG.Dice.randomUniform = () => 0.03; }")  # rolls a 20
         t.open_tab(sheet, "healing")
         sheet.locator("[data-action=treatment]").click()
-        dialog = t.dialog()
+        dialog = t.roll_dialog()
+        assert "Tess has no wounds" in dialog.inner_text() and dialog.locator("button[type=submit]").is_disabled(), "wounds shown"
         dialog.locator("[name=patient]").select_option(label="Friend")
-        dialog.locator("[name=severity]").select_option("moderate")
-        t.new_message(dialog.locator("button[data-action=quick]").click)
+        t.wait()
+        dialog.locator("label[for=treatment-moderate]").click()
+        t.wait()
+        t.shot(dialog, "player-treatment")
+        dialog.locator("button[type=submit]").click()
+        player.locator("#cypher-treatment").wait_for(state="detached")
+        t.new_message(t.roll_dialog().locator("[data-action=roll]").first.click)
         player.locator(".remove-treated-wound:visible").last.click()
         t.wait(500)
         equal(friend_wounds(), 1)  # only owners can remove the wound
@@ -91,16 +97,56 @@ def test(t):
     def description():
         t.js("game.actors.getName('Tess').items.getName('Rope').sheet.render(true)")
         item = player.locator(".application.item-sheet").last
-        item.locator("prose-mirror").first.hover()
-        t.wait(300)
-        item.locator("prose-mirror button.toggle").first.click()
-        item.locator(".ProseMirror").first.click()
+        item.locator("prose-mirror").first.click()
+        item.locator(".ProseMirror").first.wait_for()
+        t.wait()
         player.keyboard.type("Fifty feet of rope.")
-        item.locator("prose-mirror button[data-action=save]").first.click()
+        item.locator(".window-header").click(position={"x": 60, "y": 10})
         t.wait(700)
         assert "Fifty feet" in t.js("game.actors.getName('Tess').items.getName('Rope').system.description"), "not saved"
         assert "Fifty feet" in item.inner_text(), "not displayed"
+        t.js("game.actors.getName('Tess').items.getName('Rope').sheet.close({animate: false})")
     t.check("edit an item description", description)
+
+    def notes():
+        t.js("game.actors.getName('Tess').update({'system.notes': '<p>First line</p><p>Second line</p>'})")
+        t.wait()
+        t.open_tab(sheet, "notes")
+        editor = sheet.locator(".tab.notes prose-mirror")
+        t.shot(sheet, "player-notes")
+        editor.locator("p").first.click(position={"x": 2, "y": 8})
+        editor.locator(".ProseMirror").first.wait_for()
+        t.wait()
+        player.keyboard.type("My ")
+        t.shot(sheet, "player-notes-editing")
+        t.wait(2300)
+        for page in (player, gm):  # saved while still typing
+            assert "My First" in page.evaluate("game.actors.getName('Tess').system.notes"), "not saved automatically"
+        equal(editor.locator(".ProseMirror").count() > 0, True)
+        t.open_tab(sheet, "combat")
+        t.wait(600)
+        t.open_tab(sheet, "notes")
+        # Below the text, the cursor is at the end
+        editor.click(position={"x": 200, "y": editor.bounding_box()["height"] - 30})
+        editor.locator(".ProseMirror").first.wait_for()
+        t.wait()
+        player.keyboard.type("!")
+        t.open_tab(sheet, "combat")
+        t.wait(600)
+        equal(t.js("game.actors.getName('Tess').system.notes"), "<p>My First line</p><p>Second line!</p>")
+        t.open_tab(sheet, "notes")
+        assert "Second line!" in editor.inner_text(), "not displayed"
+
+        # Closing the sheet saves the text too
+        editor.locator("p").first.click(position={"x": 2, "y": 8})
+        editor.locator(".ProseMirror").first.wait_for()
+        t.wait()
+        player.keyboard.type("Oh ")
+        sheet.locator(".window-header [data-action=close]").click()
+        t.wait(700)
+        assert "Oh My First" in t.js("game.actors.getName('Tess').system.notes"), "not saved when closing"
+        t.open_sheet("Tess")
+    t.check("click anywhere in the notes to edit them", notes)
 
     # Classic rules
     t.page = gm

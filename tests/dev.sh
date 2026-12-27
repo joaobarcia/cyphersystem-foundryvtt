@@ -27,7 +27,7 @@ cp -r "$repo"/{packs,system.json} "$system/"
 for folder in assets css icons lang module templates; do
   ln -s "$repo/$folder" "$system/$folder"
 done
-cp "$here/ui/dev-world.js" "$world/"
+cp "$here"/ui/{dev-world.js,barbarian.webp} "$world/"
 cat > "$world/world.json" <<WORLD
 {"id": "test", "title": "Development", "system": "cyphersystem", "systemVersion": "0", "coreVersion": "14", "compatibility": {"minimum": "14"}, "esmodules": ["dev-world.js"]}
 WORLD

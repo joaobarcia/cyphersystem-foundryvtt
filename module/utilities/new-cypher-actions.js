@@ -1,8 +1,10 @@
+import {BlockedAttackSheet} from "../forms/blocked-attack-sheet.js";
 import {RecoveryDialogSheet} from "../forms/recovery-dialog-sheet.js";
+import {TreatmentDialogSheet} from "../forms/treatment-dialog-sheet.js";
 import {diceDetails, messageCard} from "./chat-cards.js";
 import {classicRecovery} from "./classic-chat.js";
 import {rollEngineMain} from "./roll-engine/roll-engine-main.js";
-import {defenseModifiers, isShieldBroken, markedSkillLevel, RALLY_COSTS, recoveryFormula, TREATMENT_DIFFICULTIES, usableShield, woundsAfterRest} from "./rules-edition.js";
+import {defenseModifiers, isShieldBroken, markedSkillLevel, RALLY_COSTS, recoveryFormula, reducedWound, TREATMENT_DIFFICULTIES, usableShield, woundsAfterRest} from "./rules-edition.js";
 import {applyPoolDamage, applyWound, determineWoundTarget, getWounds} from "./wound-utilities.js";
 
 const RECOVERY_LABELS = {
@@ -46,32 +48,17 @@ export function initiativeRoll(actor, options = {}) {
 }
 
 // After a successful block, the character takes a less severe wound or their shield takes the whole wound
-export async function blockedWoundDialog(actor) {
-  const shield = usableShield(actor, isTeen(actor));
-  const localize = (key) => game.i18n.localize(key);
-  const callback = (event, button) => ({target: button.dataset.action, severity: button.form.elements.severity.value});
-  const buttons = [{action: "self", label: localize("CYPHERSYSTEM.TakeReducedWound"), default: true, callback}];
-  if (shield) buttons.push({action: "shield", label: localize("CYPHERSYSTEM.ShieldTakesWound"), callback});
-
-  const choice = await foundry.applications.api.DialogV2.wait({
-    classes: ["cypher-dialog"],
-    window: {title: localize("CYPHERSYSTEM.BlockedAttack")},
-    content: `<div class="form-group"><label>${localize("CYPHERSYSTEM.AttackSeverity")}</label><select name="severity">${severityOptions()}</select></div>`,
-    rejectClose: false,
-    buttons: buttons
-  });
-  if (!choice) return;
-  if (choice.target == "shield") return shieldTakesWound(actor, shield, choice.severity);
-
-  const reduced = {major: "moderate", moderate: "minor"}[choice.severity];
-  if (!reduced) return ui.notifications.info(localize("CYPHERSYSTEM.WoundNegated"));
-  return takeWound(actor, reduced);
+export function blockedWoundDialog(actor) {
+  return new BlockedAttackSheet({actor: actor}).render(true);
 }
 
-function severityOptions(label = (severity, name) => name) {
-  return ["minor", "moderate", "major"]
-    .map(severity => `<option value="${severity}">${label(severity, game.i18n.localize("CYPHERSYSTEM.Wound" + severity.capitalize()))}</option>`)
-    .join("");
+export async function resolveBlock(actor, severity, target) {
+  const shield = usableShield(actor, isTeen(actor));
+  if (target == "shield" && shield) return shieldTakesWound(actor, shield, severity);
+
+  const reduced = reducedWound(severity);
+  if (!reduced) return ui.notifications.info(game.i18n.localize("CYPHERSYSTEM.WoundNegated"));
+  return takeWound(actor, reduced);
 }
 
 export async function shieldTakesWound(actor, shield, severity) {
@@ -91,41 +78,8 @@ export async function shieldTakesWound(actor, shield, severity) {
 }
 
 // Treat a wound of this character or another PC. The character treating the wound makes the roll.
-export async function treatmentDialog(actor) {
-  const localize = (key) => game.i18n.localize(key);
-  const pace = game.settings.get("cyphersystem", "treatmentTime");
-  const patients = [actor, ...game.actors.filter(other => other.type == "pc" && other.hasPlayerOwner && other.uuid != actor.uuid)];
-  const patientOptions = patients
-    .map(patient => `<option value="${patient.uuid}">${foundry.utils.escapeHTML(patient.name)}</option>`)
-    .join("");
-  const woundOptions = severityOptions((severity, name) => game.i18n.format("CYPHERSYSTEM.TreatmentOption", {
-    wound: name,
-    difficulty: TREATMENT_DIFFICULTIES[severity],
-    time: localize(`CYPHERSYSTEM.TreatmentTime.${pace}.${severity}`)
-  }));
-
-  const allInOne = game.settings.get("cyphersystem", "itemMacrosUseAllInOne");
-  const callback = (event, button) => ({
-    patient: button.form.elements.patient.value,
-    severity: button.form.elements.severity.value,
-    skipDialog: button.dataset.action == "quick"
-  });
-
-  const choice = await foundry.applications.api.DialogV2.wait({
-    classes: ["cypher-dialog"],
-    window: {title: localize("CYPHERSYSTEM.Treatment")},
-    position: {width: 480},
-    content: `
-      <div class="form-group"><label>${localize("CYPHERSYSTEM.Patient")}</label><select name="patient">${patientOptions}</select></div>
-      <div class="form-group"><label>${localize("CYPHERSYSTEM.Wound")}</label><select name="severity">${woundOptions}</select></div>`,
-    rejectClose: false,
-    buttons: [
-      {action: "quick", label: localize("CYPHERSYSTEM.Treat"), default: !allInOne, callback},
-      {action: "allInOne", label: localize("CYPHERSYSTEM.AllInOneRoll"), default: allInOne, callback}
-    ]
-  });
-  if (!choice) return;
-  return treatWound(actor, patients.find(patient => patient.uuid == choice.patient), choice.severity, choice.skipDialog);
+export function treatmentDialog(actor) {
+  return new TreatmentDialogSheet({actor: actor}).render(true);
 }
 
 export async function treatWound(actor, patient, severity, skipDialog = !game.settings.get("cyphersystem", "itemMacrosUseAllInOne")) {

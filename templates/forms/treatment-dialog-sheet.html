@@ -1,0 +1,39 @@
+<div class="{{sheetSettings.backgroundImageBaseSetting}} {{sheetSettings.backgroundImage}} flexcol" style="background-image: url({{sheetSettings.backgroundImagePath}})" autocomplete="off">
+
+  {{!-- Transparent Overlay --}}
+  <div class="background-image-rectangle {{sheetSettings.backgroundImage}}" style="opacity: {{sheetSettings.backgroundOverlayOpacity}};"></div>
+
+  <section class="sheet-body roll-engine">
+    <h2 class="roll-engine-title"><i class="fas fa-kit-medical"></i> <span>{{localize "CYPHERSYSTEM.Treatment"}}</span></h2>
+
+    <div class="roll-engine-rows">
+      <span>{{localize "CYPHERSYSTEM.Patient"}}</span>
+      <select name="patient" aria-label="{{localize 'CYPHERSYSTEM.Patient'}}">
+        {{#each patients as |patient|}}
+          <option value="{{patient.uuid}}" {{#if patient.selected}}selected{{/if}}>{{patient.name}}</option>
+        {{/each}}
+      </select>
+
+      <span>{{localize "CYPHERSYSTEM.Wound"}}</span>
+      <div class="roll-engine-numbers" role="radiogroup" aria-label="{{localize 'CYPHERSYSTEM.Wound'}}">
+        {{#each severities as |severity|}}
+          <input type="radio" name="severity" id="treatment-{{severity.value}}" value="{{severity.value}}" {{checked severity.selected}} {{disabled severity.disabled}} />
+          <label for="treatment-{{severity.value}}">{{localize severity.label}}</label>
+        {{/each}}
+      </div>
+    </div>
+
+    <div class="roll-engine-result">
+      <div class="roll-engine-heading">{{summary}}</div>
+      {{#if time}}<div>{{time}}</div>{{/if}}
+    </div>
+
+    <button type="submit" class="dialog-button roll-engine-roll" {{disabled nothingToTreat}}>
+      {{#if needsRoll}}
+        <i class="cypher-die"></i> {{localize "CYPHERSYSTEM.RollPool" pool=(localize "CYPHERSYSTEM.Intellect")}}
+      {{else}}
+        {{localize "CYPHERSYSTEM.Treat"}}
+      {{/if}}
+    </button>
+  </section>
+</div>

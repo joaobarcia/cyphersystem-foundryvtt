@@ -1,5 +1,5 @@
 {{#each itemLists.cyphers as |item id|}}
-  <li class="item draggable flexrow {{#if item.system.archived}}archived{{/if}}" data-item-id="{{item._id}}" data-action="clickItemDescription">
+  <li class="item draggable flexrow {{#if item.system.archived}}archived{{/if}}" data-item-id="{{item._id}}" {{rowAction 'itemUse' item}}>
     {{> systems/cyphersystem/templates/item-lists/item-icon.html item=item}}
     <h6 class="item-name {{#if item.system.archived}}archived{{/if}}">
       <a class="item-control" title="{{localize 'CYPHERSYSTEM.ShowDescription'}}" data-action="clickItemDescription">
@@ -12,21 +12,8 @@
           {{~localize 'CYPHERSYSTEM.UnidentifiedCypher' ~}}
         {{~/if ~}}
       </a>
+      {{#if item.system.basic.identified}}<small class="standard-name">{{standardName item}}</small>{{/if}}
     </h6>
-    <div class="item-quantity">
-      {{#if item.system.basic.identified}}
-        {{#if item.system.rollForLevel}}
-          <a title="{{localize 'CYPHERSYSTEM.RollForLevelButton'}}" data-action="rollForLevel">
-            <i class="fa-item fas fa-question"></i>
-            {{item.system.basic.level}}
-          </a>
-        {{else}}
-          {{item.system.basic.level}}
-        {{/if}}
-      {{else}}
-        {{localize 'CYPHERSYSTEM.?'}}
-      {{/if}}
-    </div>
     <div class="item-controls flexrow {{{@root.sheetSettings.showOnHover}}}">
       {{#unless item.system.basic.identified}}
         <a class="item-control {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.MarkIdentified'}}" data-action="identifyItem">

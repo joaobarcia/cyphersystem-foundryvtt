@@ -1,5 +1,16 @@
+import {canUse} from "./item-use.js";
+import {standardName} from "./cypher-style.js";
 import {byNameAscending} from "./sorting.js";
 import {actionTiming, ARMOR_STEPS, isShieldBroken} from "./rules-edition.js";
+
+const ARMOR_TYPES = {
+  "light armor": "CYPHERSYSTEM.AttackTypeLight",
+  "medium armor": "CYPHERSYSTEM.AttackTypeMedium",
+  "heavy armor": "CYPHERSYSTEM.AttackTypeHeavy",
+  "shield": "CYPHERSYSTEM.Shield",
+  "artifact": "CYPHERSYSTEM.AttackTypeArtifact",
+  "special ability": "CYPHERSYSTEM.AttackTypeAbility"
+};
 
 const ATTACK_TYPES = {
   "light weapon": "CYPHERSYSTEM.AttackTypeLight",
@@ -71,11 +82,12 @@ export async function registerHandlebars() {
     return new Handlebars.SafeString(input.outerHTML);
   });
 
-  // What a click on the row of an item does: roll, or show the description without roll buttons
-  Handlebars.registerHelper("rowAction", function (roll, options) {
+  // New UI: a click on a row rolls or uses the item, a click on its name shows the description
+  Handlebars.registerHelper("rowAction", function (action, ...args) {
+    const options = args.pop();
     const settings = options.data.root.sheetSettings;
-    const action = (settings.rollButtons == 1 && !settings.isObserver) ? roll : "clickItemDescription";
-    return new Handlebars.SafeString(`data-action="${action}"`);
+    const possible = (action == "itemUse") ? canUse(args[0]) : settings.rollButtons == 1;
+    return new Handlebars.SafeString(`data-action="${(possible && !settings.isObserver) ? action : "clickItemDescription"}"`);
   });
 
   Handlebars.registerHelper("enrichedHTMLItems", function (sheetData, type, itemID) {
@@ -93,6 +105,14 @@ export async function registerHandlebars() {
     const key = ATTACK_TYPES[item.system.basic.type];
     return (key) ? game.i18n.localize(key) : "–";
   });
+
+  Handlebars.registerHelper("armorType", function (item) {
+    const key = ARMOR_TYPES[item.system.basic.type];
+    return (key) ? game.i18n.localize(key) : "–";
+  });
+
+  // Standard name of a manifest cypher that is shown with its fantasy or science fiction name
+  Handlebars.registerHelper("standardName", standardName);
 
   // For example "3 Might"
   Handlebars.registerHelper("abilityCost", function (item) {

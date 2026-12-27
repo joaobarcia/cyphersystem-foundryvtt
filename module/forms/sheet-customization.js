@@ -143,6 +143,19 @@ export function getBackgroundImageOverlayOpacity() {
   return game.settings.get("cyphersystem", "sheetCustomizationBackgroundImageOverlayOpacity");
 }
 
+// Background of the smaller windows, such as recoveries
+export function getDialogBackground() {
+  const background = {
+    backgroundImageBaseSetting: "background-image",
+    backgroundImage: getBackgroundImage()
+  };
+  if (background.backgroundImage == "custom") {
+    background.backgroundImagePath = "/" + getBackgroundImagePath();
+    background.backgroundOverlayOpacity = getBackgroundImageOverlayOpacity();
+  }
+  return background;
+}
+
 export function getBackgroundIcon() {
   return game.settings.get("cyphersystem", "sheetCustomizationBackgroundIcon");
 }

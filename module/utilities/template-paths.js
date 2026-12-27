@@ -40,6 +40,7 @@ const CLASSIC_TEMPLATES = [
   "item-lists/tags-list-04.html",
   "tabs/abilities-tab/abilities.html",
   "tabs/abilities-tab/spells.html",
+  "tabs/combat-tab/armor.html",
   "tabs/combat-tab/attacks.html",
   "tabs/combat-tab/damage-track.html",
   "tabs/equipment-tab/equipment.html",

@@ -436,26 +436,20 @@ await T("shield absorbs, overflows, breaks; gives no armor steps", async () => {
   actor.items.push(s);
   assert.equal(E.armorSteps(actor).steps, 0);
   const v = () => [s.system.shield.minor.value, s.system.shield.moderate.value, s.system.shield.major.value];
-  promptAnswer = {target: "shield", severity: "moderate"};
-  await N.blockedWoundDialog(actor);
-  assert.equal(lastDialog.buttons.length, 2);
-  await N.blockedWoundDialog(actor);
+  await N.resolveBlock(actor, "moderate", "shield");
+  await N.resolveBlock(actor, "moderate", "shield");
   assert.deepEqual(v(), [0, 2, 0]);
-  await N.blockedWoundDialog(actor);
+  await N.resolveBlock(actor, "moderate", "shield");
   assert.deepEqual(v(), [0, 2, 1]);
   assert.match(msgs.at(-1).content, /breaks/);
   assert.equal(actor.system.combat.wounds.moderate.value, 0);
-  promptAnswer = null;
-  await N.blockedWoundDialog(actor);
-  assert.equal(lastDialog.buttons.length, 1);
+  assert.equal(E.usableShield(actor, false), undefined);
 });
 await T("block reduces wound", async () => {
   const x = actor.system.combat.wounds;
-  promptAnswer = {target: "self", severity: "major"};
-  await N.blockedWoundDialog(actor);
+  await N.resolveBlock(actor, "major", "self");
   assert.deepEqual([x.moderate.value, x.major.value], [1, 0]);
-  promptAnswer = {target: "self", severity: "minor"};
-  await N.blockedWoundDialog(actor);
+  await N.resolveBlock(actor, "minor", "self");
   assert.equal(x.minor.value, 0);
 });
 await T("block button hidden only on known failure", async () => {
@@ -500,17 +494,6 @@ await T("treatment", async () => {
   msgs.length = 0;
   await N.treatWound(actor, actor, "minor");
   assert.match(msgs[0].content, /remove-treated-wound/);
-});
-await T("treatment dialog strings", async () => {
-  settings.treatmentTime = "heroic";
-  promptAnswer = null;
-  let o;
-  promptAnswer = null;
-  await N.treatmentDialog(actor);
-  o = lastDialog;
-  assert.equal(o.buttons.length, 2);
-  assert.match(o.content, /Moderate \(difficulty 3, one minute\)/);
-  assert.ok(!/CYPHERSYSTEM/.test(o.content));
 });
 await T("initiative skill", () => {
   assert.equal(E.markedSkillLevel(actor, "initiative", false), 0);

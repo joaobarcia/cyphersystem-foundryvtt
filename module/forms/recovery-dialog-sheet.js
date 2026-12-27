@@ -5,11 +5,7 @@
 import { availableRecoveries, removedWounds, takeRecovery } from "../utilities/new-cypher-actions.js";
 import { recoveryFormula, woundsAfterRest } from "../utilities/rules-edition.js";
 import { getWounds } from "../utilities/wound-utilities.js";
-import {
-  getBackgroundImage,
-  getBackgroundImageOverlayOpacity,
-  getBackgroundImagePath
-} from "./sheet-customization.js";
+import { getDialogBackground } from "./sheet-customization.js";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api
 
@@ -65,14 +61,7 @@ export class RecoveryDialogSheet extends HandlebarsApplicationMixin(ApplicationV
     context.newDay = (chosen.type == "tenHours");
     context.formula = recoveryFormula(actor, (chosen.value == "lastAction") ? 2 : 0);
 
-    context.sheetSettings = {
-      backgroundImageBaseSetting: "background-image",
-      backgroundImage: getBackgroundImage()
-    };
-    if (context.sheetSettings.backgroundImage == "custom") {
-      context.sheetSettings.backgroundImagePath = "/" + getBackgroundImagePath();
-      context.sheetSettings.backgroundOverlayOpacity = getBackgroundImageOverlayOpacity();
-    }
+    context.sheetSettings = getDialogBackground();
     return context;
   }
 

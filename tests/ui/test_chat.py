@@ -53,7 +53,7 @@ def test(t):
         message = roll(12, title="Attack: Battleaxe", item="Battleaxe", damage=4, effortDamage=1)
         equal(outcome(message), ["Rolled 12", "Beats difficulty 4", "Deals damage 7"])
         equal(picture(message), "icons/svg/sword.svg")
-        message.locator(".chat-description").click()
+        message.get_by_text("Description", exact=True).click()
         t.wait(600)
         equal(message.locator(".chat-card-item-description").inner_text().strip(), "A heavy blade.")
         t.shot(message, "chat-description")

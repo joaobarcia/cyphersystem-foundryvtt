@@ -564,6 +564,10 @@ select.bar-attribute {
     text-align: left;
   }
 
+  .roll-card details + details {
+    margin-top: 4px;
+  }
+
   .roll-card-note {
     color: #555;
   }
@@ -1821,6 +1825,17 @@ select.settings-input {
   }
 }
 
+/* Groups of settings. An empty group is hidden while searching. */
+
+.cypher-settings {
+  margin-top: 16px;
+}
+
+.cypher-settings[hidden],
+.cypher-settings:not(:has(> .form-group:not([hidden]))) {
+  display: none;
+}
+
 :where(.cypher-new-ui) {
   /* Lets the options scroll if the window is higher than the screen */
 
@@ -2013,6 +2028,17 @@ select.settings-input {
     box-shadow: none;
     color: white;
     font-size: 17px;
+  }
+
+  .cyphersystem .blocked-attack-choices {
+    display: grid;
+    grid-template-columns: 1fr 190px;
+    align-items: center;
+    gap: 14px 16px;
+    margin-top: 20px;
+    padding-top: 26px;
+    border-top: 1px solid #bbb;
+    font-size: 16px;
   }
 
   .cyphersystem .roll-engine-roll:hover {
@@ -2399,8 +2425,10 @@ section.cypher-note > p {
   }
 
   .cyphersystem .pc-facts {
+    display: flex;
+    gap: 12px;
     color: #555;
-    font-size: 13px;
+    font-size: 15px;
   }
 
   .cyphersystem .pc-advancement-numbers {
@@ -2418,18 +2446,29 @@ section.cypher-note > p {
   }
 
   .cyphersystem .pc-facts label {
-    display: grid;
-    grid-template-columns: 30px 32px;
+    display: flex;
     align-items: baseline;
-    margin-top: 4px;
+    gap: 4px;
+  }
+
+  .cyphersystem .pc-edge input {
+    width: 28px;
   }
 
   .cyphersystem :is(.pc-facts, .pc-edge) input {
-    width: 28px;
     color: var(--color-text-dark-primary);
     font-size: 14px;
     font-weight: bold;
     text-align: left;
+  }
+
+  .cyphersystem .pc-facts input {
+    field-sizing: content;
+    width: auto;
+    min-width: 12px;
+    max-width: 40px;
+    padding: 0;
+    font-size: 18px;
   }
 
   .cyphersystem .pc-pools {
@@ -2629,6 +2668,30 @@ section.cypher-note > p {
     background: rgb(0, 0, 0, 0.12);
   }
 
+  /* Unlike disabled buttons, these have a tooltip that explains why */
+
+  .cyphersystem .pc-action.unavailable {
+    background: rgb(0, 0, 0, 0.06);
+    cursor: default;
+    opacity: 0.4;
+    text-shadow: none;
+  }
+
+  .cyphersystem .pc-actions-title {
+    flex: 1;
+  }
+
+  .cyphersystem .pc-actions-title b {
+    font-size: 18px;
+  }
+
+  .cyphersystem .pc-actions-title small {
+    display: block;
+    margin-top: 4px;
+    color: #555;
+    font-size: 14px;
+  }
+
   /* The icon turns into the die, because a click rolls */
 
   .cyphersystem .pc-action-icon {
@@ -2733,12 +2796,6 @@ section.cypher-note > p {
     object-fit: contain;
   }
 
-  /* A click on the row shows the description, so there is no arrow, except in rows that roll */
-
-  .cyphersystem.pc .item[data-action="clickItemDescription"] .item-icon + .item-name .item-angle {
-    display: none;
-  }
-
   .cyphersystem.pc .items-list .item-icon + .item-name {
     align-self: center;
     padding-left: 0;
@@ -2759,6 +2816,14 @@ section.cypher-note > p {
     background: rgb(0, 0, 0, 0.1);
   }
 
+  /* Rows glow if a click rolls or uses the item */
+
+  .cyphersystem .items-list li.item:has(> .row-action):hover:not(:has([data-action]:hover)) {
+    z-index: 1;
+    border-radius: 3px;
+    box-shadow: 0 0 10px rgb(255, 0, 0, 0.125), inset 0 0 10px rgb(255, 0, 0, 0.09);
+  }
+
   .cyphersystem.pc .item-icon + .item-name .item-angle {
     margin: 0 4px 0 0;
   }
@@ -2771,25 +2836,51 @@ section.cypher-note > p {
     cursor: pointer;
   }
 
-  /* A die in the center of rows that roll, unless the mouse is over the name or a button */
+  /* What a click on the row does, unless the mouse is over the name or a button */
 
-  .cyphersystem .items-list li.item[data-action*="Roll"] {
+  .cyphersystem .items-list li.item:has(> .row-action) {
     position: relative;
   }
 
-  .cyphersystem .items-list .row-die {
+  .cyphersystem .items-list .row-action {
+    display: grid;
     visibility: hidden;
     position: absolute;
     top: 50%;
     left: 50%;
-    width: 30px;
-    height: 30px;
+    place-items: center;
     transform: translate(-50%, -50%);
-    background: url("../../../icons/svg/d20-black.svg") center / contain no-repeat;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1;
+    text-shadow: 0 0 2px black, 0 0 2px black, 0 0 3px black, 0 0 4px black;
+    text-transform: lowercase;
+    white-space: nowrap;
+  }
+
+  /* The word is written over the icon */
+
+  .cyphersystem .items-list .row-action > i {
+    grid-area: 1 / 1;
+    color: black;
+    font-size: 28px;
+    text-shadow: none;
     filter: drop-shadow(0 0 4px var(--color-shadow-primary));
   }
 
-  .cyphersystem .items-list li.item:hover:not(:has([data-action]:hover)) > .row-die {
+  .cyphersystem .items-list .row-action > .row-die {
+    width: 32px;
+    height: 32px;
+    background: url("../../../icons/svg/d20-black.svg") center / contain no-repeat;
+  }
+
+  .cyphersystem .items-list .row-action > span {
+    grid-area: 1 / 1;
+    z-index: 1;
+  }
+
+  .cyphersystem .items-list li.item:hover:not(:has([data-action]:hover)) > .row-action {
     visibility: visible;
   }
 
@@ -2832,32 +2923,146 @@ section.cypher-note > p {
     order: 1;
   }
 
-  /* Attacks have columns for the type and for notes */
+  /* Attacks and armor have the same columns, but armor has no notes */
 
-  .cyphersystem .attacks-list > .item {
+  .cyphersystem :is(.attacks-list, .armor-list) > .item {
     display: grid;
-    grid-template-columns: 22px minmax(0, 5fr) 64px minmax(0, 6fr) 56px 84px;
+    grid-template-columns: 22px calc(50% - 145px) 60px 78px minmax(0, 1fr) 84px;
     align-items: center;
     column-gap: 8px;
   }
 
-  .cyphersystem .attacks-list .item-name {
+  .cyphersystem :is(.attacks-list, .armor-list) .item-name {
     grid-column: 1 / 3;
   }
 
-  .cyphersystem .attacks-list .item-icon {
+  .cyphersystem :is(.attacks-list, .armor-list, .skills-list, .abilities-list) .item-icon {
     margin: 0;
   }
 
-  .cyphersystem .attacks-list .item-icon + .item-name {
+  .cyphersystem :is(.attacks-list, .armor-list) .item-icon + .item-name {
     grid-column: 2;
   }
 
-  .cyphersystem .attacks-list .attack-notes {
+  .cyphersystem :is(.attacks-list, .armor-list) .attack-notes {
     overflow-wrap: anywhere;
   }
 
-  .cyphersystem .attacks-list .item-header :is(.attack-type, .attack-notes) {
+  .cyphersystem :is(.attacks-list, .armor-list) .item-header :is(.attack-type, .attack-notes) {
+    color: #555;
+    font-size: 12px;
+    font-weight: normal;
+  }
+
+  .cyphersystem .armor-list .item-controls {
+    grid-column: 6;
+  }
+
+  /* The number is in the middle of the row, so what a click does replaces it */
+
+  .cyphersystem :is(.attacks-list, .armor-list) > li.item:has(> .row-action):hover:not(:has([data-action]:hover)) > .item-quantity {
+    visibility: hidden;
+  }
+
+  /* Tabs with a title and a text that fills the rest */
+
+  .cyphersystem .tab.active:has(> .pc-text-title) {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .cyphersystem .pc-text-title {
+    flex: none;
+    margin: 10px 5px 8px 0;
+    padding: 5px;
+    border-bottom: 1px solid #999;
+    font-family: var(--cypher-font);
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  .cyphersystem .pc-text-title + prose-mirror {
+    flex: 1;
+    min-height: 0;
+  }
+
+  /* A click anywhere in a text edits it. The button is still there for the keyboard. */
+
+  .cyphersystem prose-mirror[toggled].inactive:not([disabled]) {
+    cursor: text;
+  }
+
+  .cyphersystem prose-mirror[toggled].inactive:not([disabled]):hover {
+    background: rgb(0, 0, 0, 0.04);
+  }
+
+  .cyphersystem prose-mirror[toggled] > button.toggle:not(:focus-visible) {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  /* The wounds of a shield are a second line in its row, below the name */
+
+  .cyphersystem .items-list .shield-wounds {
+    grid-column: 1 / -1;
+    align-items: center;
+    margin: 8px 0 4px;
+    padding-left: 46px;
+    color: #555;
+    font-size: 12px;
+    cursor: default;
+  }
+
+  .cyphersystem .shield-wounds .wound-box {
+    width: 14px;
+    height: 14px;
+  }
+
+  .cyphersystem .shield-wounds .wound-box + .shield-severity {
+    margin-left: 24px;
+  }
+
+  .cyphersystem .shield-wounds .wound-dead {
+    margin-left: 8px;
+  }
+
+  .cyphersystem .items-list li.item:has(> .shield-wounds) > .row-action {
+    top: 17px;
+  }
+
+  .cyphersystem .armor-note {
+    margin-top: 0;
+    font-weight: bold;
+  }
+
+  .cyphersystem .armor-note::first-letter {
+    text-transform: uppercase;
+  }
+
+  .cyphersystem .armor-equipped {
+    margin-left: 6px;
+    color: #555;
+    font-size: 13px;
+  }
+
+  /* Archived items are faded and crossed out. The buttons stay the same. */
+
+  .cyphersystem .items-list li.item.archived > :not(.item-controls, .row-action) {
+    opacity: 0.45;
+  }
+
+  .cyphersystem .items-list li.item.archived .item-icon img {
+    filter: grayscale(1);
+  }
+
+  .cyphersystem .items-list li.item.archived .item-name {
+    text-decoration: line-through;
+  }
+
+  /* The rules use the standard name of a cypher */
+
+  .cyphersystem .standard-name {
+    margin-left: 6px;
     color: #555;
     font-size: 12px;
     font-weight: normal;
@@ -2878,6 +3083,14 @@ section.cypher-note > p {
 
   .cyphersystem .spells-list > .item:not(.item-header) .item-name {
     grid-column: 1 / 3;
+  }
+
+  .cyphersystem :is(.skills-list, .abilities-list) > .item:has(> .item-icon) {
+    grid-template-columns: 22px minmax(0, 1fr) 100px 84px;
+  }
+
+  .cyphersystem .spells-list > .item:not(.item-header) .item-icon + .item-name {
+    grid-column: 2;
   }
 
   .cyphersystem .prepared-spells {
@@ -2941,8 +3154,9 @@ section.cypher-note > p {
 
   .cyphersystem.pc .sheet-header img.pc-logo {
     flex: none;
-    height: 72px;
-    margin: -10px -3px -8px;
+    height: 90px;
+    max-height: none;
+    margin: -13px -4px -9px;
     border: none;
     pointer-events: none;
   }

@@ -10,7 +10,7 @@ def test(t):
     t.reload()
     t.js("""async () => {
         const pat = await User.create({name: 'Pat', role: 1});
-        const tess = await Actor.create({name: 'Tess', type: 'pc', ownership: {default: 0, [pat.id]: 3}, system: {
+        const tess = await Actor.create({name: 'Tess', type: 'pc', img: 'worlds/test/barbarian.webp', ownership: {default: 0, [pat.id]: 3}, system: {
             settings: {combat: {freelyUse: {mediumWeapon: true, heavyWeapon: true, lightArmor: true, mediumArmor: true}}},
             basic: {descriptor: 'Brash', type: 'Barbarian', focus: 'Blazes With Fire', tier: 2, effort: 2, xp: 3},
             pools: {might: {value: 11, max: 14, edge: 1}, speed: {value: 9, max: 10, edge: 0}, intellect: {value: 6, max: 8, edge: 0}}

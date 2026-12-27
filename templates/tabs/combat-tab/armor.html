@@ -1,8 +1,9 @@
 {{#if (or actor.system.settings.combat.armor.active actor.system.settings.equipment.armor.active)}}
   <div class="flexrow">
-    <ol class="items-list">
+    <ol class="items-list armor-list">
       <li class="item flexrow item-header">
         <div class="item-name">{{localize 'CYPHERSYSTEM.Armor'}}</div>
+        <div class="attack-type">{{localize 'CYPHERSYSTEM.AttackType'}}</div>
         <div class="item-quantity">{{#if sheetSettings.c2Damage}}{{localize 'CYPHERSYSTEM.BlockDodge'}}{{else}}{{localize 'CYPHERSYSTEM.Rating/Cost'}}{{/if}}</div>
         <div class="item-controls flexrow">
           <a class="item-control {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.CreateItem'}}" data-type="armor" data-action="itemCreate">

@@ -2,7 +2,7 @@
   {{!-- What was rolled --}}
   <div class="roll-card-title">
     {{#if image}}<img src="{{image}}" />{{else if icon}}<i class="{{icon}}"></i>{{/if}}
-    {{#if description}}<a class="chat-description">{{title}}</a>{{else}}<span>{{title}}</span>{{/if}}
+    <span>{{title}}</span>
     {{#unless skipRoll}}
       <div class="chat-card-buttons" data-actor-uuid="{{actorUuid}}">
         {{#if regainPoints}}
@@ -13,11 +13,6 @@
     {{/unless}}
   </div>
   {{#each notes as |note|}}<div class="roll-card-note">{{note}}</div>{{/each}}
-  {{#if description}}
-    <div class="chat-card-item-description {{#if showDescription}}expanded{{/if}}" {{#unless showDescription}}style="display: none"{{/unless}}>
-      {{{description}}}
-    </div>
-  {{/if}}
 
   {{!-- The most important numbers --}}
   <div class="roll-card-numbers">
@@ -31,6 +26,14 @@
   {{{extraButtons}}}
 
   {{!-- Everything else --}}
+  {{#if description}}
+    <details {{#if showDescription}}open{{/if}}>
+      <summary>{{localize "CYPHERSYSTEM.Description"}}</summary>
+      <div class="chat-card-item-description">
+        {{{description}}}
+      </div>
+    </details>
+  {{/if}}
   {{#if details}}
     <details {{#if showDetails}}open{{/if}}>
       <summary>{{localize "CYPHERSYSTEM.Details"}}</summary>

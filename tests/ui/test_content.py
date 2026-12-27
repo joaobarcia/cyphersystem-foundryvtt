@@ -157,6 +157,99 @@ def test(t):
         equal(pools, ["Speed", "Speed", "Pool", "Pool"])
     t.check("ranged weapons use Speed", ranged)
 
+    def pictures():
+        missing = t.js("""async () => {
+            const missing = [];
+            for (const pack of game.packs.filter(pack => pack.collection.startsWith('cyphersystem.new-cypher-'))) {
+                for (const entry of await pack.getDocuments()) {
+                    const picture = entry.img ?? entry.flags.cyphersystem.icon;
+                    if (!picture?.startsWith('icons/')) missing.push(entry.name);
+                }
+            }
+            return missing;
+        }""")
+        equal(missing, [])
+        for pack in ("abilities", "types"):
+            t.js("pack => game.packs.get('cyphersystem.new-cypher-' + pack).render(true, {left: 20, top: 20})", pack)
+            directory = page.locator(".application.compendium-directory, .application.compendium").last
+            directory.locator("[data-entry-id] img").first.wait_for()
+            t.wait(500)
+            t.shot(directory, "content-pictures-" + pack)
+            equal(directory.locator("[data-entry-id]:not(:has(img)), [data-entry-id] i").count(), 0)
+            t.js("pack => game.packs.get('cyphersystem.new-cypher-' + pack).apps.forEach(app => app.close({animate: false}))", pack)
+    t.check("every entry has a picture", pictures)
+
+    def cypher_style():
+        def set_style(style):
+            t.js("style => game.settings.set('cyphersystem', 'cypherStyle', style)", style)
+            t.reload()
+        shown = lambda: t.js("(({name, img}) => [name, img])(game.actors.getName('Tess').items.get(id))".replace("id", repr(bomb)))
+        saved = lambda: t.js("game.actors.getName('Tess').items.get(id)._source.name".replace("id", repr(bomb)))
+        bomb = t.js("""async () => {
+            const cypher = (await game.packs.get('cyphersystem.new-cypher-cyphers').getDocuments()).find(i => i.name == 'Adhesion Bomb');
+            return (await game.actors.getName('Tess').createEmbeddedDocuments('Item', [cypher.toObject()]))[0].id;
+        }""")
+        equal(shown()[0], "Adhesion Bomb")
+
+        set_style("fantasy")
+        equal(shown(), ["Scroll of Web", "icons/sundries/scrolls/scroll-bound-white-tan.webp"])
+        equal(saved(), "Adhesion Bomb")
+        sheet = t.open_sheet("Tess", "items")
+        row = sheet.locator("li.item", has_text="Scroll of Web")
+        equal(row.locator(".standard-name").inner_text(), "Adhesion Bomb")
+        t.shot(sheet, "content-cypher-style")
+
+        # Saving the sheet of the item keeps the standard name
+        t.js("id => game.actors.getName('Tess').items.get(id).sheet.render(true)", bomb)
+        item_sheet = page.locator(".application.item-sheet").last
+        item_sheet.wait_for()
+        equal(item_sheet.locator("[name=name]").input_value(), "Scroll of Web")
+        equal(item_sheet.locator("[name='system.basic.level']").count(), 0)
+        t.js("id => game.actors.getName('Tess').items.get(id).update({'system.basic.level': '8'})", bomb)
+        t.wait()
+        equal(t.js("id => game.actors.getName('Tess').items.get(id).system.basic.level", bomb), "8")
+        equal(saved(), "Adhesion Bomb")
+        t.js("id => game.actors.getName('Tess').items.get(id).sheet.close({animate: false})", bomb)
+
+        # The compendium can be searched by both names
+        t.js("game.packs.get('cyphersystem.new-cypher-cyphers').render(true, {left: 20, top: 20})")
+        directory = page.locator(".application.compendium-directory, .application.compendium").last
+        for text in ("adhesion", "scroll of web"):
+            directory.locator("input[type=search]").fill(text)
+            t.wait(600)
+            assert "Scroll of Web · Adhesion Bomb" in directory.locator(".directory-list").inner_text(), text
+        t.shot(directory, "content-cypher-search")
+
+        set_style("scienceFiction")
+        equal(shown()[0], "Restraint Grenade")
+        t.js("id => game.actors.getName('Tess').items.get(id).update({name: 'Sticky Surprise'})", bomb)
+        equal([shown()[0], saved()], ["Sticky Surprise", "Sticky Surprise"])
+        set_style("standard")
+        equal(shown()[0], "Sticky Surprise")
+    t.check("cyphers have the name and picture of the chosen style", cypher_style)
+
+    def settings():
+        t.js("game.settings.sheet.render({force: true})")
+        window = page.locator("#settings-config")
+        window.locator("nav [data-tab=system], button[data-tab=system]").first.click()
+        t.wait()
+        groups = window.locator(".cypher-settings")
+        equal(groups.locator("legend").all_inner_texts(), ["New Cypher (2026)", "Other Settings"])
+        equal(groups.first.locator("[name]").evaluate_all("list => list.map(e => e.name.split('.')[1])"),
+              ["cypherStyle", "treatmentTime", "roundActions", "useSpecies"])
+        t.shot(window, "content-settings")
+        edition = window.locator("[name='cyphersystem.damageRules']")
+        edition.select_option("classic")
+        equal([group.is_visible() for group in groups.all()], [False, True])
+        t.shot(window, "content-settings-classic")
+        edition.select_option("c2")
+        equal([group.is_visible() for group in groups.all()], [True, True])
+        window.locator("input[type=search]").fill("dice tray")
+        t.wait(600)
+        equal([group.is_visible() for group in groups.all()], [False, True])
+        t.js("game.settings.sheet.close({animate: false})")
+    t.check("settings of the new Cypher have their own group", settings)
+
     def classic():
         listed = lambda: t.js("document.querySelectorAll('#compendium [data-pack^=\\'cyphersystem.new-cypher-\\']').length")
         equal(listed(), len(PACKS))

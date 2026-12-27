@@ -52,6 +52,11 @@ export function byItemLevel(itemA, itemB) {
   return 0;
 }
 
+// Sort armor: equipped first
+export function byEquippedStatus(itemA, itemB) {
+  return Number(itemB.system.active) - Number(itemA.system.active);
+}
+
 // Sort items by archive status
 export function byArchiveStatus(itemA, itemB) {
   let ratingA;

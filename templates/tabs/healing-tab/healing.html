@@ -1,6 +1,9 @@
 {{!-- Recovery --}}
 <div class="pc-actions stat-block">
-  <b title="{{localize 'CYPHERSYSTEM.RecoveryHelp'}}">{{localize 'CYPHERSYSTEM.Recovery'}}</b>
+  <div class="pc-actions-title">
+    <b>{{localize 'CYPHERSYSTEM.Recovery'}}</b>
+    <small>{{localize 'CYPHERSYSTEM.RecoveryHelp'}}</small>
+  </div>
   <a class="hover-button {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ResetRecovery'}}" data-action="resetRecoveryRolls"><i class="fas fa-sync-alt"></i></a>
   <a class="pc-action {{disabled sheetSettings.isObserver}}" data-action="recoveryRoll">
     <span class="pc-action-icon"><i class="fas fa-heart"></i><i class="cypher-die"></i></span>
@@ -23,7 +26,11 @@
 
 {{!-- Treatment --}}
 <div class="pc-actions">
-  <b title="{{localize 'CYPHERSYSTEM.TreatmentHelp'}}">{{localize 'CYPHERSYSTEM.Treatment'}}</b>
+  <div class="pc-actions-title">
+    <b>{{localize 'CYPHERSYSTEM.Treatment'}}</b>
+    <small>{{localize 'CYPHERSYSTEM.TreatmentHelp'}}</small>
+    <small>{{localize 'CYPHERSYSTEM.TreatmentHelpTime'}}</small>
+  </div>
   <a class="pc-action {{disabled sheetSettings.isObserver}}" title="{{treatment.hint}}" data-action="treatment">
     <span class="pc-action-icon"><i class="fas fa-kit-medical"></i><i class="cypher-die"></i></span>
     {{localize 'CYPHERSYSTEM.TreatWound'}}
@@ -33,9 +40,13 @@
 
 {{!-- Rally --}}
 <div class="pc-actions">
-  <b title="{{localize 'CYPHERSYSTEM.RallyHelp'}}">{{localize 'CYPHERSYSTEM.RallyTitle'}}</b>
+  <div class="pc-actions-title">
+    <b>{{localize 'CYPHERSYSTEM.RallyTitle'}}</b>
+    <small>{{localize 'CYPHERSYSTEM.RallyHelp'}}</small>
+    <small>{{localize 'CYPHERSYSTEM.RallyHelpTime'}}</small>
+  </div>
   {{#each rallies as |rally|}}
-    <a class="pc-action {{disabled @root.sheetSettings.isObserver}}" title="{{rally.hint}}" data-action="rally" data-severity="{{rally.severity}}">
+    <a class="pc-action {{disabled @root.sheetSettings.isObserver}} {{#if rally.unavailable}}unavailable{{/if}}" title="{{rally.hint}}" data-severity="{{rally.severity}}" {{#if rally.unavailable}}aria-disabled="true"{{else}}data-action="rally"{{/if}}>
       <span class="pc-action-icon"><i class="fas fa-hand-fist"></i></span>
       {{localize rally.label}} <span>({{rally.cost}})</span>
     </a>
