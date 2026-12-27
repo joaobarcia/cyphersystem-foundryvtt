@@ -85,7 +85,7 @@ export async function registerGameSettings() {
     hint: game.i18n.localize("CYPHERSYSTEM.SettingShowButtonsOnHoverHint"),
     scope: "world",
     type: Boolean,
-    default: false,
+    default: isNewCypher(),
     config: true
   });
 
@@ -94,7 +94,7 @@ export async function registerGameSettings() {
     hint: game.i18n.localize("CYPHERSYSTEM.SettingMacroAllInOneHint"),
     scope: "world",
     type: Boolean,
-    default: isNewCypher(),
+    default: true,
     config: true
   });
 

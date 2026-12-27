@@ -11,8 +11,15 @@ import {
 import { isExclusiveTagActive } from "../utilities/actor-utilities.js";
 import { rollEngineMain } from "../utilities/roll-engine/roll-engine-main.js";
 import { disableMultiRoll } from "../forms/roll-engine-dialog-sheet.js";
-import { applyWound, clearWounds } from "../utilities/wound-utilities.js";
+import { recoveryFormula, usualSteps } from "../utilities/rules-edition.js";
+import { applyWound, clearWounds, getWounds } from "../utilities/wound-utilities.js";
 import { defenseRoll, initiativeRoll, poolDamageDialog, rally, takeWound, treatmentDialog } from "../utilities/new-cypher-actions.js";
+
+// For example "+2" or "−1"
+function signed(steps) {
+  if (steps == 0) return "–";
+  return (steps > 0) ? `+${steps}` : `−${-steps}`;
+}
 
 export class CypherActorSheetPC extends CypherActorSheet {
 
@@ -60,10 +67,10 @@ export class CypherActorSheetPC extends CypherActorSheet {
   static TABS = {
     primary: {
       tabs: [
-        { id: 'skills', cssClass: "item", label: "CYPHERSYSTEM.Skills" }, // not limited
+        { id: 'skills', cssClass: "item", label: "CYPHERSYSTEM.SkillsAndAbilities" }, // not limited
         { id: 'combat', cssClass: "item", label: "CYPHERSYSTEM.Combat" }, // not limited
-        { id: 'abilities', cssClass: "item", label: "CYPHERSYSTEM.Abilities" }, // not limited
         { id: 'items', cssClass: "item", label: "CYPHERSYSTEM.Equipment" }, // not limited
+        { id: 'advancement', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.Advancement", icon: "fa-item fa-solid fa-arrow-trend-up" }, // not limited
         { id: 'notes', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.Notes", icon: "fa-item fa-regular fa-file-pen" },
         { id: 'description', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.Description", icon: "fa-item fa-regular fa-file-circle-info" },
         { id: 'tags', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.Tags", icon: "fa-item fa-solid fa-hashtag" }, // might change to Recursions
@@ -73,10 +80,10 @@ export class CypherActorSheetPC extends CypherActorSheet {
     },
     gm: {
       tabs: [
-        { id: 'skills', cssClass: "item", label: "CYPHERSYSTEM.Skills" }, // not limited
+        { id: 'skills', cssClass: "item", label: "CYPHERSYSTEM.SkillsAndAbilities" }, // not limited
         { id: 'combat', cssClass: "item", label: "CYPHERSYSTEM.Combat" }, // not limited
-        { id: 'abilities', cssClass: "item", label: "CYPHERSYSTEM.Abilities" }, // not limited
         { id: 'items', cssClass: "item", label: "CYPHERSYSTEM.Equipment" }, // not limited
+        { id: 'advancement', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.Advancement", icon: "fa-item fa-solid fa-arrow-trend-up" }, // not limited
         { id: 'notes', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.Notes", icon: "fa-item fa-regular fa-file-pen" },
         { id: 'gm-notes', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.GMNotes", icon: "fa-item fa-regular fa-file-shield" },
         { id: 'description', cssClass: "item narrow", tooltip: "CYPHERSYSTEM.Description", icon: "fa-item fa-regular fa-file-circle-info" },
@@ -226,6 +233,26 @@ export class CypherActorSheetPC extends CypherActorSheet {
       major: "CYPHERSYSTEM.WoundMajor",
     };
 
+    // Header
+    const teen = (this.actor.system.basic.unmaskedForm == "Teen");
+    context.pools = this.#pools(context, teen);
+    context.wounds = getWounds(this.actor, teen);
+    const sentence = this.actor.system.settings.general.additionalSentence;
+    const strange = (this.actor.system.settings.general.gameMode == "Strange");
+    context.sheetSettings.additionalSentenceLabel = sentence.label || (strange ? "CYPHERSYSTEM.Recursion" : "CYPHERSYSTEM.AdditionalSentence");
+
+    // Combat and advancement
+    context.defenses = [
+      {use: "block", action: "defenseRoll", label: "CYPHERSYSTEM.Block", hint: "CYPHERSYSTEM.BlockHint", icon: "fas fa-shield"},
+      {use: "dodge", action: "defenseRoll", label: "CYPHERSYSTEM.Dodge", hint: "CYPHERSYSTEM.DodgeHint", icon: "fas fa-person-running"},
+      {use: "initiative", action: "initiativeRoll", label: "CYPHERSYSTEM.Initiative", hint: "CYPHERSYSTEM.InitiativeHint", icon: "fas fa-swords"}
+    ];
+    for (const defense of context.defenses) defense.steps = signed(usualSteps(this.actor, defense.use, teen));
+    context.treatmentSteps = signed(usualSteps(this.actor, "treatment", teen));
+    context.recoveryFormula = recoveryFormula(this.actor);
+    context.recoveries = this.#recoveries();
+    context.advancements = this.#advancements(context.sheetSettings.c2Damage);
+
     context.woundExtraChoices = {
       "0": 0,
       "1": 1,
@@ -234,6 +261,63 @@ export class CypherActorSheetPC extends CypherActorSheet {
     }
 
     return context;
+  }
+
+  // The Pools shown in the header
+  #pools(context, teen) {
+    const system = (teen) ? this.actor.system.teen : this.actor.system;
+    const path = (teen) ? "system.teen.pools" : "system.pools";
+    const pools = [];
+    for (const name of ["Might", "Speed", "Intellect"]) {
+      pools.push({
+        name: name,
+        label: game.i18n.localize("CYPHERSYSTEM." + name),
+        path: `${path}.${name.toLowerCase()}`,
+        values: system.pools[name.toLowerCase()],
+        hasEdge: true,
+        edgeClass: (teen) ? "" : context.sheetSettings[`multiRoll${name}Edge`],
+        canRoll: true,
+        rollHint: `CYPHERSYSTEM.${name}RollButton`
+      });
+    }
+
+    const additional = system.settings.general.additionalPool;
+    if (additional.active) {
+      pools.push({
+        label: additional.label || game.i18n.localize("CYPHERSYSTEM.AdditionalPool"),
+        path: `${path}.additional`,
+        values: system.pools.additional,
+        hasEdge: additional.hasEdge
+      });
+    }
+    return pools;
+  }
+
+  // The recoveries with their checkboxes
+  #recoveries() {
+    const recoveries = this.actor.system.combat.recoveries;
+    const settings = this.actor.system.settings.combat;
+    const boxes = (name, amount) => Array.from({length: amount}, (_, i) => {
+      const field = (i == 0) ? name : name + (i + 1);
+      return {name: field, used: recoveries[field]};
+    });
+    return [
+      {label: "CYPHERSYSTEM.RecoveryAction", hint: "CYPHERSYSTEM.RecoveryActionHint", boxes: boxes("oneAction", settings.numberOneActionRecoveries)},
+      {label: "CYPHERSYSTEM.RecoveryMinutes", hint: "CYPHERSYSTEM.RecoveryMinutesHint", boxes: boxes("tenMinutes", settings.numberTenMinuteRecoveries)},
+      {label: "CYPHERSYSTEM.RecoveryHour", hint: "CYPHERSYSTEM.RecoveryHourHint", boxes: boxes("oneHour", 1)},
+      {label: "CYPHERSYSTEM.RecoveryHours", hint: "CYPHERSYSTEM.RecoveryHoursHint", boxes: boxes("tenHours", 1)}
+    ].filter((recovery) => recovery.boxes.length > 0);
+  }
+
+  #advancements(newCypher) {
+    const taken = this.actor.system.basic.advancement;
+    return [
+      {name: "stats", label: "CYPHERSYSTEM.AdvancementPool", taken: taken.stats},
+      {name: "effort", label: "CYPHERSYSTEM.AdvancementEffort", taken: taken.effort},
+      {name: "edge", label: "CYPHERSYSTEM.AdvancementEdge", taken: taken.edge},
+      {name: "skill", label: "CYPHERSYSTEM.AdvancementSkill", taken: taken.skill},
+      {name: "other", label: "CYPHERSYSTEM.AdvancementOther", taken: taken.other, hint: (newCypher) ? "CYPHERSYSTEM.AdvancementOtherHint" : ""}
+    ];
   }
 
   /**
@@ -246,16 +330,14 @@ export class CypherActorSheetPC extends CypherActorSheet {
   // Add to stress points
   static async #onIncStress(event, target) {
     if (!this.isEditable) return;
-    let amount = (game.keyboard.isModifierActive('Alt')) ? 3 : 1;
-    let newValue = this.actor.system.combat.stress.quantity + amount;
+    let newValue = this.actor.system.combat.stress.quantity + 1;
     this.actor.update({ "system.combat.stress.quantity": newValue });
   };
 
   // Subtract from stress points
   static async #onDecStress(event, target) {
     if (!this.isEditable) return;
-    let amount = (game.keyboard.isModifierActive('Alt')) ? 3 : 1;
-    let newValue = Math.max(this.actor.system.combat.stress.quantity - amount, 0);
+    let newValue = Math.max(this.actor.system.combat.stress.quantity - 1, 0);
     this.actor.update({ "system.combat.stress.quantity": newValue });
   };
 
@@ -369,7 +451,7 @@ export class CypherActorSheetPC extends CypherActorSheet {
     if (!isCombatant && this.actor.getActiveTokens().length == 0) {
       return ui.notifications.warn(game.i18n.format("CYPHERSYSTEM.NoTokensOnScene", {name: this.actor.name}));
     }
-    initiativeRoll(this.actor);
+    initiativeRoll(this.actor, {ignoreAlt: true});
   }
 
   // Spend Might points to remove a wound
@@ -404,12 +486,12 @@ export class CypherActorSheetPC extends CypherActorSheet {
 
   // Might/Speed/Intellect roll button
   static async #onRollPool(event, target) {
-    rollEngineMain({ actorUuid: this.actor.uuid, pool: target.dataset.pool });
+    rollEngineMain({ actorUuid: this.actor.uuid, pool: target.dataset.pool, ignoreAlt: true });
   };
 
   // Recovery roll button
   static async #onRecoveryRoll(event, target) {
-    recoveryRollMacro(this.actor, "", true);
+    recoveryRollMacro(this.actor, "", true, true);
   };
 
   // d6 roll button
@@ -423,16 +505,14 @@ export class CypherActorSheetPC extends CypherActorSheet {
   // Increase XP
   static async #onIncreaseXp(event, target) {
     if (!this.isEditable) return;
-    let amount = (game.keyboard.isModifierActive('Alt')) ? 10 : 1;
-    let newValue = this.actor.system.basic.xp + amount;
+    let newValue = this.actor.system.basic.xp + 1;
     this.actor.update({ "system.basic.xp": newValue });
   };
 
   // Decrease XP
   static async #onDecreaseXp(event, target) {
     if (!this.isEditable) return;
-    let amount = (game.keyboard.isModifierActive('Alt')) ? 10 : 1;
-    let newValue = this.actor.system.basic.xp - amount;
+    let newValue = this.actor.system.basic.xp - 1;
     this.actor.update({ "system.basic.xp": newValue });
   };
 

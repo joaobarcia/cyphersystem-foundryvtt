@@ -1,6 +1,6 @@
 <div class="roll-card">
   <div class="roll-card-title">
-    {{#if icon}}<i class="{{icon}}"></i>{{/if}}
+    {{#if image}}<img src="{{image}}" />{{else if icon}}<i class="{{icon}}"></i>{{/if}}
     <span>{{title}}</span>
     {{#if reroll}}
       <div class="chat-card-buttons">
@@ -9,9 +9,9 @@
     {{/if}}
   </div>
   {{#if note}}<div class="roll-card-note">{{note}}</div>{{/if}}
-  {{#if image}}
+  {{#if description}}
     <div class="chat-card-item-description">
-      <img class="description-image-chat" src="{{image}}" width="50" height="50"/>{{{description}}}
+      {{{description}}}
     </div>
   {{/if}}
 

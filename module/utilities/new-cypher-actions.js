@@ -21,6 +21,7 @@ export function defenseRoll(actor, defense) {
     actorUuid: actor.uuid,
     teen: teen,
     defense: defense,
+    ignoreAlt: true,
     title: game.i18n.localize((defense == "block") ? "CYPHERSYSTEM.Block" : "CYPHERSYSTEM.Dodge"),
     pool: (defense == "block") ? "Might" : "Speed",
     skillLevel: markedSkillLevel(actor, defense, teen),
@@ -146,6 +147,7 @@ export async function treatWound(actor, patient, severity, skipDialog = !game.se
   return rollEngineMain({
     actorUuid: actor.uuid,
     teen: teen,
+    ignoreAlt: true,
     title: game.i18n.localize("CYPHERSYSTEM.Treatment"),
     pool: "Intellect",
     baseDifficulty: difficulty,

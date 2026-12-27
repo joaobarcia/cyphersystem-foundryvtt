@@ -195,6 +195,8 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
         title = game.i18n.localize("CYPHERSYSTEM.ManifestFantasticCypher");
       }
 
+      title += "\n" + game.i18n.localize("CYPHERSYSTEM.FantasticCypherHint");
+
       if (this.item.system.basic.type[0] == 0) {
         // No type
         context.cypherType[this.item.id] = `<i class="fa-item fa-regular fa-circle cypher-type" style="${color}" title="${title}"></i>`;

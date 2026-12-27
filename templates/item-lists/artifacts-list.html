@@ -1,5 +1,6 @@
 {{#each itemLists.artifacts as |item id|}}
-  <li class="item draggable flexrow {{#if item.system.archived}}archived{{/if}}" data-item-id="{{item._id}}">
+  <li class="item draggable flexrow {{#if item.system.archived}}archived{{/if}}" data-item-id="{{item._id}}" data-action="clickItemDescription">
+    {{> systems/cyphersystem/templates/item-lists/item-icon.html item=item}}
     <h6 class="item-name {{#if item.system.archived}}archived{{/if}}">
       <a class="item-control" title="{{localize 'CYPHERSYSTEM.ShowDescription'}}" data-action="clickItemDescription">
         <i id="arrow-{{item._id}}" class="fas fa-angle-{{#if (expanded item._id)}}down{{else}}right{{/if}} item-angle" aria-hidden="true"></i>
@@ -13,15 +14,6 @@
       </a>
       {{#if (and item.system.basic.depletion item.system.basic.identified) ~}}
         ({{localize 'CYPHERSYSTEM.depletion' ~}}: {{{enrichedHTMLItems ../this "depletion" item._id}}}&hairsp;)
-      {{/if}}
-      {{#if (and item.system.favorite (eq ../this.actor.system.settings.general.hideFavoriteButton false))}}
-        <a class="item-favorite {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ItemFavorite'}}" data-action="itemFavorite">
-          <i class="fa-item fa-solid fa-star"></i>
-        </a>
-      {{else}}
-        <a class="item-favorite show-on-hover {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ItemFavorite'}}" data-action="itemFavorite">
-          <i class="fa-item {{ifThen item.system.favorite 'fa-solid' 'fa-regular'}} fa-star"></i>
-        </a>
       {{/if}}
     </h6>
     <div class="item-quantity">
@@ -55,6 +47,7 @@
         {{else}}
           <i class="fa-item unarchived fa-solid fa-archive"></i>
         {{/if}}</a>
+      {{> systems/cyphersystem/templates/item-lists/item-favorite.html item=item}}
     </div>
   </li>
 

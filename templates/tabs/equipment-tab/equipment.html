@@ -8,14 +8,6 @@
           {{localize 'CYPHERSYSTEM.Items'}}
         {{/if}}
       </div>
-      {{#if (and sheetSettings.c2Damage (eq actor.type "pc"))}}
-        <div class="item-cypher-limit-label" title="{{localize 'CYPHERSYSTEM.ResourcePointsHint'}}">
-          <label class="resource-label {{disabled sheetSettings.isObserver}}">{{localize 'CYPHERSYSTEM.ResourcePoints'}}:&nbsp;</label>
-        </div>
-        <div class="item-cypher-limit">
-          <input class="input-cypher-limit" type="number" name="system.equipment.resourcePoints" value="{{actor.system.equipment.resourcePoints}}" title="{{localize 'CYPHERSYSTEM.ResourcePointsHint'}}" />
-        </div>
-      {{/if}}
       <div class="item-quantity">{{localize 'CYPHERSYSTEM.Quantity'}}</div>
       <div class="item-controls flexrow">
         <a class="item-control {{disabled ./sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.CreateItem'}}" data-type="equipment" data-action="itemCreate">

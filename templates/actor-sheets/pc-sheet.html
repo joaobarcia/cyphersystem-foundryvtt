@@ -1,4 +1,4 @@
-<div class="{{sheetSettings.backgroundImageBaseSetting}} {{sheetSettings.backgroundImage}} flexcol" style="background-image: url({{sheetSettings.backgroundImagePath}});" autocomplete="off">
+<div class="{{sheetSettings.backgroundImageBaseSetting}} {{sheetSettings.backgroundImage}} flexcol {{#if sheetSettings.showOnHover}}buttons-on-hover{{/if}}" style="background-image: url({{sheetSettings.backgroundImagePath}});" autocomplete="off">
 
   {{!-- Dice Tray --}}
   {{#unless (or sheetSettings.isLimited sheetSettings.isObserver)}}
@@ -34,31 +34,32 @@
   {{!-- Sheet Body --}}
   <section class="sheet-body pc {{#if sheetSettings.isLimited}}limited{{/if}}">
 
-    {{!-- Skills Tab --}}
+    {{!-- Skills and Abilities Tab --}}
     <div class="tab skills {{tabs.skills.cssClass}} scrollable" data-group="{{tabs.skills.group}}" data-tab="{{tabs.skills.id}}">
-      {{!-- Skills --}}
       {{> systems/cyphersystem/templates/tabs/skills-tab/skills.html}}
-
-      {{!-- Power Shifts --}}
       {{> systems/cyphersystem/templates/tabs/skills-tab/power-shifts.html}}
+      {{> systems/cyphersystem/templates/tabs/abilities-tab/abilities.html}}
+      {{> systems/cyphersystem/templates/tabs/abilities-tab/spells.html}}
     </div>
 
     {{!-- Combat Tab --}}
     <div class="tab combat {{tabs.combat.cssClass}} scrollable" data-group="{{tabs.combat.group}}" data-tab="{{tabs.combat.id}}">
-      {{!-- Damage Track --}}
-      {{> systems/cyphersystem/templates/tabs/combat-tab/damage-track.html}}
-
-      {{!-- Lasting Damage --}}
-      {{> systems/cyphersystem/templates/tabs/combat-tab/lasting-damage.html}}
-
-      {{!-- Attacks --}}
+      {{#unless sheetSettings.c2Damage}}
+        {{> systems/cyphersystem/templates/tabs/combat-tab/damage-track.html}}
+      {{/unless}}
       {{> systems/cyphersystem/templates/tabs/combat-tab/attacks.html}}
-
-      {{!-- Ammo --}}
       {{> systems/cyphersystem/templates/tabs/combat-tab/ammo.html}}
-
-      {{!-- Armor --}}
+      {{#if sheetSettings.c2Damage}}
+        {{> systems/cyphersystem/templates/tabs/combat-tab/defense.html}}
+      {{/if}}
       {{> systems/cyphersystem/templates/tabs/combat-tab/armor.html}}
+      {{#if sheetSettings.c2Damage}}
+        {{> systems/cyphersystem/templates/tabs/combat-tab/recovery.html}}
+        {{#if (and (eq actor.system.basic.unmaskedForm "Mask") actor.system.settings.combat.stress.active)}}
+          {{> systems/cyphersystem/templates/tabs/combat-tab/damage-track.html}}
+        {{/if}}
+      {{/if}}
+      {{> systems/cyphersystem/templates/tabs/combat-tab/lasting-damage.html}}
     </div>
 
     {{!-- Equipment Tab --}}
@@ -90,13 +91,9 @@
       {{/if}}
     </div>
 
-    {{!-- Abilities Tab --}}
-    <div class="tab abilities {{tabs.abilities.cssClass}} scrollable" data-group="{{tabs.abilities.group}}" data-tab="{{tabs.abilities.id}}">
-      {{!-- Abilities --}}
-      {{> systems/cyphersystem/templates/tabs/abilities-tab/abilities.html}}
-
-      {{!-- Spells --}}
-      {{> systems/cyphersystem/templates/tabs/abilities-tab/spells.html}}
+    {{!-- Advancement Tab --}}
+    <div class="tab advancement {{tabs.advancement.cssClass}} scrollable" data-group="{{tabs.advancement.group}}" data-tab="{{tabs.advancement.id}}">
+      {{> systems/cyphersystem/templates/tabs/advancement-tab/advancement.html}}
     </div>
 
     {{!-- Notes Tab --}}
@@ -152,4 +149,9 @@
     {{> systems/cyphersystem/templates/tabs/settings-tab/settings-pc.html}}
 
   </section>
+
+  {{!-- Logo --}}
+  {{#unless (or sheetSettings.isLimited (eq sheetSettings.logoImage "none"))}}
+    <img class="pc-logo" style="opacity: {{sheetSettings.logoImageOpacity}};" src="{{sheetSettings.logoPath}}" />
+  {{/unless}}
 </div>

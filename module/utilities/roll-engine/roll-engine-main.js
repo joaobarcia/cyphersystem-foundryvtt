@@ -12,6 +12,7 @@ export async function rollEngineMain(data) {
       teen: undefined,
       skipDialog: !game.settings.get("cyphersystem", "itemMacrosUseAllInOne"),
       ultimateDamage: game.settings.get("cyphersystem", "ultimateDamage"),
+      ignoreAlt: false,
       skipRoll: false,
       initiativeRoll: false,
       reroll: false,
@@ -48,11 +49,12 @@ export async function rollEngineMain(data) {
     return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.MacroOnlyAppliesToPC"));
 
   // Skip dialog?
-  if (game.keyboard.isModifierActive("Alt")) data.skipDialog = !data.skipDialog;
+  if (!data.ignoreAlt && game.keyboard.isModifierActive("Alt")) data.skipDialog = !data.skipDialog;
   if (actor.getFlag("cyphersystem", "multiRoll.active")) data.skipDialog = false;
   if (data.reroll) data.skipDialog = true;
 
-  // Check whether pool == XP
+  // The All-in-One Roll can't use XP, so the sheet goes on without it
+  if (data.pool == "XP" && data.ignoreAlt) data.skipDialog = true;
   if (data.pool == "XP" && !data.skipDialog)
     return ui.notifications.warn(
       game.i18n.localize("CYPHERSYSTEM.CantUseAIOMacroWithAbilitiesUsingXP")

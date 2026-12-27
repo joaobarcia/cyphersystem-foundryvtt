@@ -95,7 +95,7 @@ def test(t):
         t.wait(500)
         return sheet
 
-    actor = t.open_sheet("Tess", "abilities")
+    actor = t.open_sheet("Tess", "skills")
     t.js("game.actors.getName('Tess').sheet.setPosition({left: 680, top: 20})")
 
     def drag(pack, name, links):
@@ -133,7 +133,8 @@ def test(t):
     t.check("drag a cypher", cypher)
 
     def pay():
-        actor.locator("li.item", has_text="Gentle Warmth").locator("[data-action=itemRollPay]").first.click(modifiers=["Alt"])
+        actor.locator("li.item", has_text="Gentle Warmth").click(position={"x": 300, "y": 14})
+        t.roll_dialog().locator("[data-action=pay]").first.click()
         t.wait(700)
         equal(t.js("game.actors.getName('Tess').system.pools.intellect.value"), 7)
     t.check("pay for an ability", pay)

@@ -46,7 +46,7 @@ def test(t):
     t.check("changing the type updates the weapon", heavy_weapon)
 
     def attack(steps):
-        sheet.locator("li.item", has_text="Axe").locator("[data-action=itemRoll]").click()
+        sheet.locator("li.item", has_text="Axe").click(position={"x": 300, "y": 14})
         t.new_message(t.roll_dialog().locator("[data-action=roll]").click)
         data = t.roll_data()
         equal((data["difficultyModifierTotal"], data["damage"]), (steps, 6))
@@ -64,7 +64,7 @@ def test(t):
     t.check("attack isn't hindered with a freely used weapon", freely_use)
 
     def ability():
-        t.open_tab(sheet, "abilities")
+        t.open_tab(sheet, "skills")
         assert "Last action" in sheet.locator("li.item", has_text="Slow Spell").inner_text(), "no label"
         t.js("game.actors.getName('Tess').items.getName('Slow Spell').sheet.render(true)")
         item = page.locator(".application.item-sheet").last

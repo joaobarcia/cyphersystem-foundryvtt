@@ -26,7 +26,7 @@ def test(t):
     friend_wounds = lambda: gm.evaluate("game.actors.getName('Friend').system.combat.wounds.moderate.value")
 
     def shield():
-        t.new_message(lambda: sheet.locator("[data-defense=block]").click(modifiers=["Alt"]))
+        t.roll_with(sheet.locator("[data-defense=block]"))
         player.locator(".blocked-wound:visible").last.click()
         t.dialog().locator("button[data-action=shield]").click()
         t.wait(600)

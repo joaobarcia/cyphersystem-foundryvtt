@@ -55,7 +55,7 @@ def test(t):
             await game.actors.getName('Tess').createEmbeddedDocuments('Item', [{name: 'Athletics', type: 'skill', system}]);
         }""")
         sheet = t.open_sheet("Tess", "skills")
-        sheet.locator("li.item", has_text="Athletics").locator("[data-action=itemRoll]").click()
+        sheet.locator("li.item", has_text="Athletics").click(position={"x": 300, "y": 14})
         dialog = t.roll_dialog()
         equal(rows(dialog), ["pool", "assets", "effortToEase"])
         equal(dialog.locator("input[name=pool]:checked").get_attribute("value"), "Might")
@@ -76,7 +76,7 @@ def test(t):
         }""")
         sheet = t.open_sheet("Tess", "combat")
         for name, pool in {"Dagger": "Speed", "Mace": "Might", "Greataxe": "Might", "Blast": None, "Rapier": "Speed"}.items():
-            sheet.locator("li.item", has_text=name).locator("[data-action=itemRoll]").click()
+            sheet.locator("li.item", has_text=name).click(position={"x": 300, "y": 14})
             selected = t.roll_dialog().locator("input[name=pool]:checked")
             equal((name, selected.get_attribute("value") if selected.count() else None), (name, pool))
             t.js("[...foundry.applications.instances.values()].find(app => app.element?.querySelector('.roll-engine')).close({animate: false})")
@@ -168,8 +168,8 @@ def test(t):
         equal(setting(), True)
         t.set_edition(False)
         t.reload()
-        equal(setting(), False)
-    t.check("opens by default only with the new Cypher", default)
+        equal(setting(), True)
+    t.check("opens by default", default)
 
 
 run(test)

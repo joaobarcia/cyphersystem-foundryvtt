@@ -461,6 +461,18 @@ select.bar-attribute {
   color: #555;
 }
 
+.roll-card-title > img {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  margin-right: 6px;
+  border: none;
+  border-radius: 3px;
+  background: #555;
+  object-fit: contain;
+  vertical-align: middle;
+}
+
 .roll-card-title .chat-card-buttons {
   display: flex;
   position: absolute;
@@ -1036,9 +1048,9 @@ select.bar-attribute {
 }
 
 .cyphersystem .items-list .item-controls {
-  -webkit-box-flex: 0 0 6em;
-  -ms-flex: 0 0 6em;
-  flex: 0 0 6em;
+  -webkit-box-flex: 0 0 7.5em;
+  -ms-flex: 0 0 7.5em;
+  flex: 0 0 7.5em;
   text-align: right;
   line-height: 1.4;
   column-gap: 2px;
@@ -1049,27 +1061,23 @@ select.bar-attribute {
   }
 }
 
-.cyphersystem li.item .item-controls.show-on-hover,
-.cyphersystem li.item .item-favorite.show-on-hover,
-.cyphersystem div.stat-block .stat-roll-button.show-on-hover,
-.cyphersystem div.stat-block .stat-controls.show-on-hover {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transition: opacity 150ms ease, visibility 150ms ease;
-}
+/* Buttons that only appear with the mouse. Devices without a mouse always show them. */
+@media (hover: hover) {
+  .cyphersystem .show-on-hover:not(.item-controls),
+  .cyphersystem .item-controls.show-on-hover > :not(.starred),
+  .cyphersystem .buttons-on-hover .hover-button,
+  .cyphersystem .buttons-on-hover .item-controls > :not(.starred) {
+    opacity: 0;
+    transition: opacity 150ms ease;
+  }
 
-.cyphersystem li.item:hover .item-controls.show-on-hover,
-.cyphersystem li.item:focus-within .item-controls.show-on-hover,
-.cyphersystem li.item:hover .item-favorite.show-on-hover,
-.cyphersystem li.item:focus-within .item-favorite.show-on-hover,
-.cyphersystem div.stat-block:hover .stat-roll-button.show-on-hover,
-.cyphersystem div.stat-block:focus-within .stat-roll-button.show-on-hover,
-.cyphersystem div.stat-block:hover .stat-controls.show-on-hover,
-.cyphersystem div.stat-block:focus-within .stat-controls.show-on-hover {
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
+  .cyphersystem :is(li.item, .stat-block):is(:hover, :focus-within) .show-on-hover:not(.item-controls),
+  .cyphersystem li.item:is(:hover, :focus-within) .item-controls.show-on-hover > :not(.starred),
+  .cyphersystem .buttons-on-hover .stat-block:is(:hover, :focus-within) > .hover-button,
+  .cyphersystem .buttons-on-hover .stat-block:is(:hover, :focus-within) > :not(.stat-block) .hover-button,
+  .cyphersystem .buttons-on-hover li.item:is(:hover, :focus-within) .item-controls > :not(.starred) {
+    opacity: 1;
+  }
 }
 
 .cyphersystem .fa-item.archived,
@@ -1082,21 +1090,6 @@ select.bar-attribute {
 .cyphersystem .fa-item.aio-pay-pool-points {
   width: 14px;
 }
-
-.cyphersystem .item-favorite,
-.cyphersystem .item-favorite.alt {
-  text-indent: 0px;
-  font-size: smaller;
-}
-
-.cyphersystem .item-favorite.alt {
-  visibility: hidden;
-}
-
-/* .cyphersystem .item:hover .item-favorite .fa-regular.fa-star {
-  visibility: visible;
-  opacity: 1;
-} */
 
 .cyphersystem .items-list .item-quantity {
   -webkit-box-flex: 0 0 6.8em;
@@ -1382,11 +1375,6 @@ select.bar-attribute {
   background: rgba(0, 0, 0, 0.05);
   border: 1px solid rgb(122, 121, 113);
   border-radius: 3px;
-}
-
-.description-image-chat {
-  float: right;
-  margin: 0 0 0 5px;
 }
 
 .cyphersystem .label-basic-info {
@@ -2065,4 +2053,428 @@ section.cypher-note > p {
 .combat-tracker .cypher-round-section.empty {
     font-weight: normal;
     opacity: 0.4;
+}
+
+/* Character sheet */
+.cyphersystem.pc .sheet-header {
+  flex: 0 0 auto;
+  padding: 12px 16px 0;
+}
+
+.cyphersystem .pc-top {
+  display: flex;
+  gap: 16px;
+}
+
+.cyphersystem .pc-top .profile-img-container {
+  flex: 0 0 96px;
+  height: 96px;
+  margin: 0;
+}
+
+.cyphersystem .pc-top .profile-img {
+  width: 96px;
+  min-width: 96px;
+  height: 96px;
+  margin: 0;
+}
+
+.cyphersystem .pc-identity {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+/* Values look like text until the mouse is over them */
+.cyphersystem :is(.pc-identity, .pc-pools) input {
+  height: auto;
+  margin: 0;
+  padding: 0 2px;
+  border: 1px solid transparent;
+  background: none;
+  box-shadow: none;
+  color: inherit;
+  line-height: 1.3;
+}
+
+.cyphersystem :is(.pc-identity, .pc-pools) input:not(:disabled):is(:hover, :focus) {
+  border-color: #999;
+  background: rgb(255, 255, 255, 0.4);
+}
+
+.cyphersystem .pc-name {
+  display: flex;
+  gap: 8px;
+}
+
+.cyphersystem .pc-name input {
+  flex: 1;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.cyphersystem .pc-name select {
+  width: 90px;
+}
+
+.cyphersystem .pc-sentence {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 2px;
+  font-size: 22px;
+}
+
+.cyphersystem .pc-sentence label {
+  padding: 0 2px;
+  color: #555;
+}
+
+.cyphersystem .pc-sentence input {
+  field-sizing: content;
+  width: auto;
+  max-width: 100%;
+  font-size: inherit;
+  text-align: left;
+}
+
+.cyphersystem .pc-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  padding-left: 2px;
+  color: #555;
+  font-size: 12px;
+}
+
+.cyphersystem .pc-facts label {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.cyphersystem :is(.pc-facts, .pc-edge) input {
+  width: 28px;
+  color: var(--color-text-dark-primary);
+  font-size: 14px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.cyphersystem .pc-pools {
+  display: flex;
+  margin-top: 16px;
+}
+
+.cyphersystem .pc-pool {
+  display: flex;
+  position: relative;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  margin: 0;
+}
+
+.cyphersystem .pc-label {
+  color: #555;
+  font-size: 13px;
+}
+
+.cyphersystem .pc-label .hover-button {
+  margin-left: 6px;
+}
+
+.cyphersystem a.pc-label .hover-button {
+  position: absolute;
+}
+
+.cyphersystem .pc-pool-points {
+  display: flex;
+  align-items: baseline;
+  color: #555;
+}
+
+.cyphersystem .pc-pool-points a {
+  padding: 0 4px;
+}
+
+.cyphersystem .pc-pool-points input.pc-pool-value {
+  width: 52px;
+  color: var(--color-text-dark-primary);
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 1.1;
+  text-align: right;
+}
+
+.cyphersystem .pc-pool-points input.pc-pool-max {
+  width: 34px;
+  font-size: 16px;
+  text-align: left;
+}
+
+.cyphersystem .pc-edge {
+  display: flex;
+  align-items: baseline;
+  color: #555;
+  font-size: 12px;
+}
+
+.cyphersystem .pc-edge input {
+  width: 24px;
+}
+
+.cyphersystem .pc-pool-reset {
+  position: absolute;
+  right: 22px;
+  bottom: 2px;
+  font-size: 12px;
+}
+
+/* One strip with its own background, so that wounds don't look like a part of the Pools */
+.cyphersystem .pc-wounds {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  margin: 18px 0 4px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  background: rgb(0, 0, 0, 0.06);
+}
+
+.cyphersystem .pc-wound {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+
+.cyphersystem .pc-wound .wound-boxes {
+  flex: 0 0 auto;
+}
+
+.cyphersystem .pc-wound .hover-button {
+  font-size: 12px;
+}
+
+.cyphersystem .pc-wounds-controls {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+  font-size: 12px;
+}
+
+.cyphersystem .pc-wounds-effect {
+  color: #b3201b;
+  text-align: center;
+}
+
+.cyphersystem.pc nav.sheet-tabs {
+  flex: 0 0 auto;
+  gap: 18px;
+  margin: 12px 16px 0;
+  border-bottom: 1px solid #bbb;
+}
+
+.cyphersystem.pc nav.sheet-tabs .item,
+.cyphersystem.pc nav.sheet-tabs .item ~ .item {
+  flex: 0 0 auto;
+  width: auto;
+  height: 30px;
+  padding: 0;
+  border: none;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  background: none;
+  color: #555;
+  line-height: 28px;
+}
+
+.cyphersystem.pc nav.sheet-tabs .item.active {
+  border-bottom-color: #5a5c80;
+  color: var(--color-text-dark-primary);
+}
+
+/* The first tab with only an icon */
+.cyphersystem.pc nav.sheet-tabs .item:not(.narrow) + .item.narrow {
+  margin-left: auto;
+}
+
+.cyphersystem.pc .sheet-body .tab {
+  padding: 6px 11px;
+  border: none;
+}
+
+.cyphersystem.pc .items-list {
+  margin: 10px 0 20px;
+}
+
+.cyphersystem.pc .tab:not(.settings) .items-list .item {
+  padding: 5px;
+  border-color: rgb(0, 0, 0, 0.1);
+}
+
+.cyphersystem.pc .tab:not(.settings) .items-list .item-header {
+  border-bottom: 1px solid #999;
+}
+
+.cyphersystem.pc .tab:not(.settings) .items-list .item-header .item-name {
+  font-size: 16px;
+}
+
+.cyphersystem.pc .tab:not(.settings) .items-list .item-header .item-quantity {
+  color: #555;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.cyphersystem.pc .item-icon {
+  flex: 0 0 22px;
+  width: 22px;
+  margin: auto 8px auto 0;
+  text-align: center;
+}
+
+.cyphersystem.pc .items-list .item .item-icon img {
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  border: none;
+  border-radius: 3px;
+  background: #555;
+  object-fit: contain;
+}
+
+/* A click on the row shows the description, so there is no arrow, except in rows that roll */
+.cyphersystem.pc .item[data-action="clickItemDescription"] .item-icon + .item-name .item-angle {
+  display: none;
+}
+
+.cyphersystem.pc .items-list .item-icon + .item-name {
+  align-self: center;
+  padding-left: 0;
+  text-indent: 0;
+}
+
+.cyphersystem.pc .items-list .pc-roll {
+  display: flex;
+  padding-left: 0;
+  text-indent: 0;
+}
+
+.cyphersystem.pc .pc-roll .item-icon {
+  color: #555;
+}
+
+.cyphersystem.pc .tab:not(.settings) .items-list li.item:not(.item-header):hover {
+  background: rgb(0, 0, 0, 0.1);
+}
+
+.cyphersystem.pc .item-icon + .item-name .item-angle {
+  margin: 0 4px 0 0;
+}
+
+.cyphersystem .items-list .item-favorite {
+  flex: 0 0 auto;
+}
+
+.cyphersystem .items-list li.item[data-action] {
+  cursor: pointer;
+}
+
+/* A die in the center of rows that roll, unless the mouse is over the name or a button */
+.cyphersystem .items-list li.item[data-action*="Roll"] {
+  position: relative;
+}
+
+.cyphersystem .items-list .row-die {
+  visibility: hidden;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 30px;
+  height: 30px;
+  transform: translate(-50%, -50%);
+  background: url("../../../icons/svg/d20-black.svg") center / contain no-repeat;
+  filter: drop-shadow(0 0 4px var(--color-shadow-primary));
+}
+
+.cyphersystem .items-list li.item:hover:not(:has([data-action]:hover)) > .row-die {
+  visibility: visible;
+}
+
+/* The levels of skills are a column right after the longest name */
+.cyphersystem.pc .tab.skills .items-list[id^="Skill"] {
+  display: grid;
+  grid-template-columns: fit-content(60%) auto 1fr;
+}
+
+.cyphersystem.pc .tab.skills .items-list[id^="Skill"] > li {
+  grid-column: 1 / -1;
+}
+
+.cyphersystem.pc .tab.skills .items-list[id^="Skill"] > .item:not(.item-header) {
+  display: grid;
+  grid-template-columns: subgrid;
+}
+
+.cyphersystem.pc .tab.skills .items-list[id^="Skill"] .item-quantity {
+  margin-left: 12px;
+  text-align: left;
+}
+
+.cyphersystem.pc .tab.skills .items-list[id^="Skill"] .item-controls {
+  justify-self: end;
+}
+
+.cyphersystem .items-list .item.pc-recoveries {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 8px;
+  padding: 8px 5px;
+}
+
+.cyphersystem .pc-recovery > div {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.cyphersystem .pc-recovery input {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.cyphersystem :is(.pc-recovery, .pc-advancement) small {
+  display: block;
+  margin-top: 2px;
+  color: #555;
+  font-size: 12px;
+}
+
+.cyphersystem .pc-advancement {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.cyphersystem .pc-advancement input {
+  flex: 0 0 auto;
+  margin: 1px 0 0;
+}
+
+.cyphersystem .pc-logo {
+  flex: 0 0 auto;
+  align-self: flex-end;
+  height: 20px;
+  margin: 4px 12px;
+  border: none;
+  object-fit: contain;
 }

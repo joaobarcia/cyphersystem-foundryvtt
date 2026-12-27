@@ -16,7 +16,7 @@ def test(t):
 
     def dodge(expected):
         t.wait()
-        t.new_message(lambda: dodge_button.click(modifiers=["Alt"]))
+        t.roll_with(dodge_button)
         data = t.roll_data()
         equal((data["pool"], data["difficultyModifierTotal"]), ("Speed", expected))
 

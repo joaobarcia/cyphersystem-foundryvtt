@@ -35,6 +35,7 @@ def test(t):
         return message.locator(".roll-card-numbers > div").evaluate_all("list => list.map(e => e.firstChild.textContent + ' ' + e.lastChild.textContent)")
 
     icon = lambda message: message.locator(".roll-card-title > i").get_attribute("class")
+    picture = lambda message: message.locator(".roll-card-title > img").get_attribute("src")
     results = lambda message: message.locator(".roll-card-result").all_inner_texts()
 
     def task():
@@ -51,6 +52,7 @@ def test(t):
     def attack():
         message = roll(12, title="Attack: Battleaxe", item="Battleaxe", damage=4, effortDamage=1)
         equal(outcome(message), ["Rolled 12", "Beats difficulty 4", "Deals damage 7"])
+        equal(picture(message), "icons/svg/sword.svg")
         message.locator(".chat-description").click()
         t.wait(600)
         equal(message.locator(".chat-card-item-description").inner_text().strip(), "A heavy blade.")
@@ -195,9 +197,9 @@ def test(t):
         }""", [name, action])
         t.js("() => { CONFIG.Dice.randomUniform = () => 0.5; }")
         message = last_message(lambda: item("Adhesion Bomb", "rollForLevel"), "chat-level")
-        equal((title(message), outcome(message), icon(message)), ("Adhesion Bomb", ["Level 5"], "fas fa-question"))
+        equal((title(message), outcome(message), picture(message)), ("Adhesion Bomb", ["Level 5"], t.js("game.actors.getName('Tess').items.getName('Adhesion Bomb').img")))
         message = last_message(lambda: item("Fireball", "castSpell"), "chat-spell")
-        equal((title(message), icon(message)), ("Fireball", "fas fa-book-dead"))
+        equal((title(message), picture(message)), ("Fireball", t.js("game.actors.getName('Tess').items.getName('Fireball').img")))
         assert "to cast Fireball" in text(message), text(message)
         t.js("game.actors.getName('Tess').sheet.close({animate: false})")
     t.check("level of an item and spell", sheet_messages)

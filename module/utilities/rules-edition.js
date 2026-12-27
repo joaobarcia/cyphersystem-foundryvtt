@@ -164,6 +164,13 @@ export function markedSkillLevel(actor, use, teen) {
   return (levels.length > 0) ? Math.max(...levels) : 0;
 }
 
+// Steps by which skills, armor, and wounds usually ease or hinder (if negative) a "block", "dodge", "initiative", or "treatment" roll
+export function usualSteps(actor, use, teen) {
+  const pools = {block: "Might", dodge: "Speed", initiative: "Speed", treatment: "Intellect"};
+  const armor = (use == "block") ? armorSteps(actor, teen).steps : -armorHindrance(actor, {teen: teen, defense: use, pool: pools[use]});
+  return markedSkillLevel(actor, use, teen) + armor - woundHindrance(actor, teen);
+}
+
 // The active shield, unless it's broken
 export function usableShield(actor, teen) {
   return actor.items.find(item => item.type == "armor" && item.system.basic.type == "shield"

@@ -50,6 +50,26 @@ export async function registerHandlebars() {
     return output;
   });
 
+  // Input that is as wide as its text, for the sentence of a character
+  Handlebars.registerHelper("sentenceInput", function (name, value, placeholder, disabled) {
+    const input = document.createElement("input");
+    const text = game.i18n.localize(placeholder);
+    input.type = "text";
+    input.name = name;
+    input.placeholder = text;
+    input.size = Math.max(3, (value || text).length);
+    input.setAttribute("value", value ?? "");
+    input.toggleAttribute("disabled", disabled === true);
+    return new Handlebars.SafeString(input.outerHTML);
+  });
+
+  // What a click on the row of an item does: roll, or show the description without roll buttons
+  Handlebars.registerHelper("rowAction", function (roll, options) {
+    const settings = options.data.root.sheetSettings;
+    const action = (settings.rollButtons == 1 && !settings.isObserver) ? roll : "clickItemDescription";
+    return new Handlebars.SafeString(`data-action="${action}"`);
+  });
+
   Handlebars.registerHelper("enrichedHTMLItems", function (sheetData, type, itemID) {
     if (type == "description") return sheetData.enrichedHTML.itemDescription[itemID];
     if (type == "level") return sheetData.enrichedHTML.itemLevel[itemID];

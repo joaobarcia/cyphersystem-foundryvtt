@@ -335,7 +335,8 @@ export async function itemRollMacro(
   noRoll,
   bonus,
   macroUuid,
-  freeEffort
+  freeEffort,
+  ignoreAlt = false
 ) {
   // Find actor based on item ID
   const owner = game.actors.find((actor) => actor.items.get(itemID));
@@ -449,6 +450,7 @@ export async function itemRollMacro(
     actorUuid: actor.uuid,
     itemID: itemID,
     macroUuid: macroUuid,
+    ignoreAlt: ignoreAlt,
     teen: teen,
     skipRoll: noRoll,
     initiative: initiativeRoll,
@@ -473,7 +475,7 @@ export async function itemRollMacro(
 /*  Utility Macros                              */
 /* -------------------------------------------- */
 
-export async function recoveryRollMacro(actor, dice, useRecovery) {
+export async function recoveryRollMacro(actor, dice, useRecovery, ignoreAlt = false) {
   // Check for dice
   if (!dice) {
     // Check for PC actor
@@ -487,7 +489,7 @@ export async function recoveryRollMacro(actor, dice, useRecovery) {
   // Check if recovery should be used
   if (!useRecovery) useRecovery = false;
 
-  if (game.keyboard.isModifierActive("Alt")) {
+  if (!ignoreAlt && game.keyboard.isModifierActive("Alt")) {
     useRecovery = useRecovery ? false : true;
   }
 

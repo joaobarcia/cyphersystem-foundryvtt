@@ -1,4 +1,4 @@
-<div class="flexrow">
+<div class="pc-top">
   <div class="profile-img-container">
     {{#if (eq actor.system.basic.unmaskedForm "Teen")}}
       <img class="profile-img" src="{{actor.system.teen.basic.img}}" data-edit="system.teen.basic.img" title="{{actor.system.teen.basic.name}}" />
@@ -21,99 +21,58 @@
       </div>
     {{/if}}
   </div>
-  <div class="centered-fields">
-    <div class="resource-content flexrow flex-center">
+
+  <div class="pc-identity">
+    <div class="pc-name">
       {{#if (eq actor.system.basic.unmaskedForm "Teen")}}
         <input name="system.teen.basic.name" type="text" value="{{actor.system.teen.basic.name}}" placeholder="{{localize 'CYPHERSYSTEM.Name'}}" />
       {{else}}
         <input name="name" type="text" value="{{actor.name}}" placeholder="{{localize 'CYPHERSYSTEM.Name'}}" />
       {{/if}}
       {{#if (eq actor.system.settings.general.gameMode "Unmasked")}}
-        &nbsp;
-        <div class="item-quantity" style="flex: 0 0 80px;">
-          <select name="system.basic.unmaskedForm" style="width: 80px;">
-            {{selectOptions unmaskedFormChoices selected=actor.system.basic.unmaskedForm localize=true}}
-          </select>
-        </div>
+        <select name="system.basic.unmaskedForm">
+          {{selectOptions unmaskedFormChoices selected=actor.system.basic.unmaskedForm localize=true}}
+        </select>
       {{/if}}
-      {{#unless sheetSettings.isLimited}}
-        <label class="label-basic-info {{disabled sheetSettings.isObserver}}">
-          {{localize 'CYPHERSYSTEM.Tier'}}
-        </label>
-        <input style="flex:0 0 30px" type="number" name="system.basic.tier" value="{{#if sheetSettings.isLimited}}{{localize 'CYPHERSYSTEM.?'}}{{else}}{{actor.system.basic.tier}}{{/if}}" {{sheetSettings.disabledStaticStats}} />
-      {{/unless}}
-    </div>
-    <div class="resource-content flexrow flex-center">
-      <label class="{{disabled sheetSettings.isObserver}}" style="flex: 0 0 55px;">
-        {{#if (eq actor.system.basic.unmaskedForm "Teen")}}
-          {{localize 'CYPHERSYSTEM.Is'}}
-        {{else}}
-          {{localize 'CYPHERSYSTEM.IsA'}}
-        {{/if}}
-      </label>
-      {{#if (eq actor.system.basic.unmaskedForm "Teen")}}
-        <input name="system.teen.basic.descriptor" type="text" value="{{actor.system.teen.basic.descriptor}}" placeholder="{{localize 'CYPHERSYSTEM.Descriptor'}}" />
-      {{else}}
-        <input name="system.basic.descriptor" type="text" value="{{actor.system.basic.descriptor}}" placeholder="{{localize 'CYPHERSYSTEM.Descriptor'}}" />
-      {{/if}}
-      {{#if (and sheetSettings.useSpecies (ne actor.system.basic.unmaskedForm "Teen"))}}
-        &nbsp;
-        <input name="system.basic.species" type="text" value="{{actor.system.basic.species}}" placeholder="{{localize 'CYPHERSYSTEM.Species'}}" />
-      {{/if}}
-      {{#unless (eq actor.system.basic.unmaskedForm "Teen")}}
-        &nbsp;
-        <input name="system.basic.type" type="text" value="{{actor.system.basic.type}}" placeholder="{{localize 'CYPHERSYSTEM.Type'}}" />
-      {{/unless}}
-      {{#unless sheetSettings.isLimited}}
-        <label class="label-basic-info {{disabled sheetSettings.isObserver}}">
-          {{localize 'CYPHERSYSTEM.Effort'}}
-        </label>
-        <input class="{{sheetSettings.multiRollEffort}}" style="flex:0 0 30px" type="number" name="system.basic.effort" value="{{#if sheetSettings.isLimited}}{{localize 'CYPHERSYSTEM.?'}}{{else}}{{actor.system.basic.effort}}{{/if}}" title="{{#if sheetSettings.multiRollEffort}}{{localize 'CYPHERSYSTEM.MultiRollValueChanged'}}{{/if}}" {{sheetSettings.disabledStaticStats}} />
-      {{/unless}}
-    </div>
-    <div class="resource-content flexrow flex-center">
-      {{#if (eq actor.system.basic.unmaskedForm "Teen")}}
-        <div></div>
-      {{else}}
-        <label class="{{disabled sheetSettings.isObserver}}" style="flex: 0 0 55px;">
-          {{localize 'CYPHERSYSTEM.Who'}}
-        </label>
-        <input name="system.basic.focus" type="text" value="{{actor.system.basic.focus}}" placeholder="{{localize 'CYPHERSYSTEM.Focus'}}" {{disabled (eq actor.system.settings.general.gameMode 'Strange')}} />
-        {{#if actor.system.settings.general.additionalSentence.active}}
-          &nbsp;
-          <input name="system.basic.additionalSentence" type="text" value="{{actor.system.basic.additionalSentence}}" placeholder="{{#if (eq actor.system.settings.general.additionalSentence.label '')}}{{#if (eq actor.system.settings.general.gameMode 'Strange')}}{{localize 'CYPHERSYSTEM.Recursion'}}{{else}}{{localize 'CYPHERSYSTEM.AdditionalSentence'}}{{/if}}{{else}}{{actor.system.settings.general.additionalSentence.label}}{{/if}}" {{disabled (eq actor.system.settings.general.gameMode 'Strange')}} />
-        {{/if}}
-      {{/if}}
-      {{#unless sheetSettings.isLimited}}
-        <label class="label-basic-info {{disabled sheetSettings.isObserver}}">
-          {{localize 'CYPHERSYSTEM.XP'}}
-        </label>
-        <input style="flex:0 0 30px" type="number" name="system.basic.xp" value="{{#if sheetSettings.isLimited}}{{localize 'CYPHERSYSTEM.?'}}{{else}}{{actor.system.basic.xp}}{{/if}}" />
-      {{/unless}}
     </div>
 
-    <div class="resource-content flexrow flex-center" style="margin-top: 4px">
-      <div class="advancement {{disabled sheetSettings.isObserver}}" style="padding-left: 0px; display: flex; justify-content: center">
-        {{#unless sheetSettings.isLimited}}
-          <input type="checkbox" name="system.basic.advancement.stats" {{checked actor.system.basic.advancement.stats}} {{sheetSettings.disabledStaticStats}}>
-          <label for="system.basic.advancement.stats">{{localize 'CYPHERSYSTEM.AdvancementPool'}}</label>
-          <input type="checkbox" name="system.basic.advancement.effort" {{checked actor.system.basic.advancement.effort}} {{sheetSettings.disabledStaticStats}}>
-          <label for="system.basic.advancement.effort">{{localize 'CYPHERSYSTEM.AdvancementEffort'}}</label>
-          <input type="checkbox" name="system.basic.advancement.edge" {{checked actor.system.basic.advancement.edge}} {{sheetSettings.disabledStaticStats}}>
-          <label for="system.basic.advancement.edge">{{localize 'CYPHERSYSTEM.AdvancementEdge'}}</label>
-          <input type="checkbox" name="system.basic.advancement.skill" {{checked actor.system.basic.advancement.skill}} {{sheetSettings.disabledStaticStats}}>
-          <label for="system.basic.advancement.skill">{{localize 'CYPHERSYSTEM.AdvancementSkill'}}</label>
-          <input type="checkbox" name="system.basic.advancement.other" {{checked actor.system.basic.advancement.other}} {{sheetSettings.disabledStaticStats}}>
-          <label for="system.basic.advancement.other"{{#if sheetSettings.c2Damage}} title="{{localize 'CYPHERSYSTEM.AdvancementOtherHint'}}"{{/if}}>{{localize 'CYPHERSYSTEM.AdvancementOther'}}</label>
-        {{/unless}}
-      </div>
-      {{#unless sheetSettings.isLimited}}
-        <div style="max-width: 20px">
-          <a class="item-control {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ResetAdvancement'}}" data-action="resetAdvancement">
-            <i class="fa-item fas fa-sync-alt"></i>
-          </a>
-        </div>
-      {{/unless}}
+    {{!-- For example "is a Brash Barbarian who Blazes With Fire" --}}
+    <div class="pc-sentence">
+      {{#if (eq actor.system.basic.unmaskedForm "Teen")}}
+        <label>{{localize 'CYPHERSYSTEM.Is'}}</label>
+        {{sentenceInput "system.teen.basic.descriptor" actor.system.teen.basic.descriptor "CYPHERSYSTEM.Descriptor"}}
+      {{else}}
+        <label>{{localize 'CYPHERSYSTEM.IsA'}}</label>
+        {{sentenceInput "system.basic.descriptor" actor.system.basic.descriptor "CYPHERSYSTEM.Descriptor"}}
+        {{#if sheetSettings.useSpecies}}
+          {{sentenceInput "system.basic.species" actor.system.basic.species "CYPHERSYSTEM.Species"}}
+        {{/if}}
+        {{sentenceInput "system.basic.type" actor.system.basic.type "CYPHERSYSTEM.Type"}}
+        <label>{{localize 'CYPHERSYSTEM.Who'}}</label>
+        {{sentenceInput "system.basic.focus" actor.system.basic.focus "CYPHERSYSTEM.Focus" (eq actor.system.settings.general.gameMode "Strange")}}
+        {{#if actor.system.settings.general.additionalSentence.active}}
+          {{sentenceInput "system.basic.additionalSentence" actor.system.basic.additionalSentence sheetSettings.additionalSentenceLabel (eq actor.system.settings.general.gameMode "Strange")}}
+        {{/if}}
+      {{/if}}
     </div>
+
+    {{#unless sheetSettings.isLimited}}
+      <div class="pc-facts">
+        <label>{{localize 'CYPHERSYSTEM.Tier'}}
+          <input type="number" name="system.basic.tier" value="{{actor.system.basic.tier}}" {{sheetSettings.disabledStaticStats}} />
+        </label>
+        <label title="{{#if sheetSettings.multiRollEffort}}{{localize 'CYPHERSYSTEM.MultiRollValueChanged'}}{{/if}}">{{localize 'CYPHERSYSTEM.Effort'}}
+          <input class="{{sheetSettings.multiRollEffort}}" type="number" name="system.basic.effort" value="{{actor.system.basic.effort}}" {{sheetSettings.disabledStaticStats}} />
+        </label>
+        <label>{{localize 'CYPHERSYSTEM.XP'}}
+          <input type="number" name="system.basic.xp" value="{{actor.system.basic.xp}}" />
+        </label>
+        {{#if sheetSettings.c2Damage}}
+          <label title="{{localize 'CYPHERSYSTEM.ResourcePointsHint'}}">{{localize 'CYPHERSYSTEM.Resources'}}
+            <input type="number" name="system.equipment.resourcePoints" value="{{actor.system.equipment.resourcePoints}}" />
+          </label>
+        {{/if}}
+      </div>
+    {{/unless}}
   </div>
 </div>

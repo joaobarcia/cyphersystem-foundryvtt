@@ -30,10 +30,9 @@ export async function rollCard(actor, data, success, initiative) {
   return foundry.applications.handlebars.renderTemplate("systems/cyphersystem/templates/chat/roll.html", context);
 }
 
-// Not empty if there is only a picture, so that it can still be shown
 async function enrichDescription(item) {
   const options = {async: true, relativeTo: item};
-  return await foundry.applications.ux.TextEditor.implementation.enrichHTML(item.system.description, options) || " ";
+  return await foundry.applications.ux.TextEditor.implementation.enrichHTML(item.system.description, options);
 }
 
 // The icon of the button on the character sheet

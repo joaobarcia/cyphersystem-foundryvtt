@@ -138,91 +138,9 @@
             </div>
           {{/if}}
         </li>
-    {{/unless}}
-     {{#if sheetSettings.c2Damage}}
-      <li class="item flexrow non-draggable">
-        <div class="item-name">{{localize 'CYPHERSYSTEM.Wounds'}}</div>
-        <div class="item-controls wound-controls">
-          <a data-action="defenseRoll" data-defense="block" class="item-control {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.BlockHint'}}">
-            <i class="fa-item fas fa-shield"></i>&nbsp;{{localize 'CYPHERSYSTEM.Block'}}
-          </a>
-          <a data-action="defenseRoll" data-defense="dodge" class="item-control {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.DodgeHint'}}">
-            <i class="fa-item fas fa-person-running"></i>&nbsp;{{localize 'CYPHERSYSTEM.Dodge'}}
-          </a>
-          <a data-action="initiativeRoll" class="item-control {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.InitiativeHint'}}">
-            <i class="fa-item fas fa-swords"></i>&nbsp;{{localize 'CYPHERSYSTEM.Initiative'}}
-          </a>
-          <a data-action="treatment" class="item-control {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.TreatmentHint'}}">
-            <i class="fa-item fas fa-kit-medical"></i>&nbsp;{{localize 'CYPHERSYSTEM.Treatment'}}
-          </a>
-          <a data-action="poolDamage" class="item-control {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.PoolDamageHint'}}">
-            <i class="fa-item fas fa-heart-crack"></i>&nbsp;{{localize 'CYPHERSYSTEM.PoolDamage'}}
-          </a>
-          <a data-action="clearAllWounds" class="item-control {{#if sheetSettings.isObserver}}disabled{{/if}}" title="{{localize 'CYPHERSYSTEM.ClearWounds'}}">
-            <i class="fa-item fas fa-sync-alt"></i>
-          </a>
-        </div>
-      </li>
-      {{#if (eq actor.system.basic.unmaskedForm "Teen")}}
-        {{#each woundSeverityList as |severity|}}
-          <li class="item flexrow non-draggable wound-track">
-            <div class="item-name wound-label">{{localize (lookup ../woundSeverityLocalizations severity)}}</div>
-            <div class="wound-boxes">{{{woundBoxes ../actor.system.teen.combat.wounds severity ../sheetSettings.isObserver}}}</div>
-            <div class="item-quantity wound-count">{{lookup (lookup ../actor.system.teen.combat.wounds severity) "value"}}/{{lookup (lookup ../actor.system.teen.combat.wounds severity) "max"}}</div>
-            <div class="item-controls">
-              <a data-action="takeWound" data-severity="{{severity}}" class="item-control {{disabled ../sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.TakeWoundHint'}}"><i class="fa-item fas fa-plus"></i></a>
-              {{#unless (eq severity "major")}}
-                <a data-action="rally" data-severity="{{severity}}" class="item-control {{disabled ../sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.Rally'}}"><i class="fa-item fas fa-hand-fist"></i></a>
-              {{/unless}}
-            </div>
-          </li>
-        {{/each}}
-        {{#if actor.system.teen.combat.wounds.dead}}
-          <li class="item flexrow non-draggable wound-dead">
-            <div class="item-name">{{localize 'CYPHERSYSTEM.DeadEffect'}}</div>
-          </li>
-        {{/if}}
-        {{#if actor.system.teen.combat.wounds.hindered}}
-          <li class="item flexrow non-draggable wound-hindered">
-              <div class="item-name">{{localize 'CYPHERSYSTEM.WoundHinderedLabel'}}</div>
-              <div class="item-quantity">-{{actor.system.teen.combat.wounds.hindered}}</div>
-          </li>
-        {{/if}}
-      {{else}}
-        {{#each woundSeverityList as |severity|}}
-          <li class="item flexrow non-draggable wound-track">
-            <div class="item-name wound-label">{{localize (lookup ../woundSeverityLocalizations severity)}}</div>
-            <div class="wound-boxes">{{{woundBoxes ../actor.system.combat.wounds severity ../sheetSettings.isObserver}}}</div>
-            <div class="item-quantity wound-count">{{lookup (lookup ../actor.system.combat.wounds severity) "value"}}/{{lookup (lookup ../actor.system.combat.wounds severity) "max"}}</div>
-            <div class="item-controls">
-              <a data-action="takeWound" data-severity="{{severity}}" class="item-control {{disabled ../sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.TakeWoundHint'}}"><i class="fa-item fas fa-plus"></i></a>
-              {{#unless (eq severity "major")}}
-                <a data-action="rally" data-severity="{{severity}}" class="item-control {{disabled ../sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.Rally'}}"><i class="fa-item fas fa-hand-fist"></i></a>
-              {{/unless}}
-            </div>
-          </li>
-        {{/each}}
-        {{#if actor.system.combat.wounds.dead}}
-          <li class="item flexrow non-draggable wound-dead">
-            <div class="item-name">{{localize 'CYPHERSYSTEM.DeadEffect'}}</div>
-          </li>
-        {{/if}}
-        {{#if actor.system.combat.wounds.hindered}}
-          <li class="item flexrow non-draggable wound-hindered">
-              <div class="item-name">{{localize 'CYPHERSYSTEM.WoundHinderedLabel'}}</div>
-              <div class="item-quantity">-{{actor.system.combat.wounds.hindered}}</div>
-          </li>
-        {{/if}}
-      {{/if}}
-    {{/if}}
     <li class="item flexrow non-draggable">
       <div class="item-quantity">
-        {{#if sheetSettings.c2Damage}}
-          <span title="{{localize 'CYPHERSYSTEM.RecoveryBonus'}}">1d6+{{actor.system.basic.tier}}+</span>
-          <input style="line-height: normal; margin: auto; width: 35px;" name="system.combat.recoveries.bonus" type="number" value="{{actor.system.combat.recoveries.bonus}}" title="{{localize 'CYPHERSYSTEM.RecoveryBonus'}}" {{sheetSettings.disabledStaticStats}} />
-        {{else}}
-          <input style="line-height: normal; margin: auto; width: 95px; display: flex; align-content: center;" name="system.combat.recoveries.roll" type="text" value="{{actor.system.combat.recoveries.roll}}" placeholder="1d6+1" {{sheetSettings.disabledStaticStats}} />
-        {{/if}}
+        <input style="line-height: normal; margin: auto; width: 95px; display: flex; align-content: center;" name="system.combat.recoveries.roll" type="text" value="{{actor.system.combat.recoveries.roll}}" placeholder="1d6+1" {{sheetSettings.disabledStaticStats}} />
       </div>
       <div class="resource-content flexrow flex-center" style="margin-top: auto; margin-bottom: auto;">
         <div class="recovery-rolls">
@@ -274,5 +192,6 @@
         </div>
       </div>
     </li>
+    {{/unless}}
   </ol>
 </div>

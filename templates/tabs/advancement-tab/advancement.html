@@ -1,0 +1,29 @@
+<ol class="items-list">
+  <li class="item flexrow item-header">
+    <div class="item-name">{{localize 'CYPHERSYSTEM.Advancement'}}</div>
+    <div class="item-controls">
+      <a class="{{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ResetAdvancement'}}" data-action="resetAdvancement"><i class="fa-item fas fa-sync-alt"></i></a>
+    </div>
+  </li>
+  {{#each advancements as |advancement|}}
+    <li class="item non-draggable">
+      <label class="pc-advancement">
+        <input type="checkbox" name="system.basic.advancement.{{advancement.name}}" {{checked advancement.taken}} {{@root.sheetSettings.disabledStaticStats}} />
+        <span>{{localize advancement.label}}{{#if advancement.hint}}<small>{{localize advancement.hint}}</small>{{/if}}</span>
+      </label>
+    </li>
+  {{/each}}
+</ol>
+{{#if sheetSettings.c2Damage}}
+  <ol class="items-list">
+    <li class="item flexrow item-header">
+      <div class="item-name">{{localize 'CYPHERSYSTEM.Recovery'}}</div>
+    </li>
+    <li class="item flexrow non-draggable">
+      <div class="item-name">{{localize 'CYPHERSYSTEM.AdditionalRecoveryBonus'}}</div>
+      <div class="item-quantity">
+        <input name="system.combat.recoveries.bonus" type="number" value="{{actor.system.combat.recoveries.bonus}}" {{sheetSettings.disabledStaticStats}} />
+      </div>
+    </li>
+  </ol>
+{{/if}}

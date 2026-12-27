@@ -47,9 +47,9 @@ export async function archiveItems(actor, taggingData) {
   const updates = [];
   let active = (taggingData.item.type == "recursion" && taggingData.item.system.active) ? taggingData.item.system.active : !taggingData.item.system.active;
 
-  if (game.keyboard.isModifierActive("Alt") && taggingData.item.type == "tag") {
+  if (taggingData.alt && taggingData.item.type == "tag") {
     active = !active;
-  } else if (game.keyboard.isModifierActive("Alt") && taggingData.item.type == "recursion") {
+  } else if (taggingData.alt && taggingData.item.type == "recursion") {
     return;
   }
 
@@ -85,7 +85,7 @@ export async function archiveItems(actor, taggingData) {
   return updates;
 }
 
-export async function applyRecursion(actor, item) {
+export async function applyRecursion(actor, item, keepFocus) {
   // If the character is an unlinked token
   if (actor?.actorLink == false) {
     actor = actor.actor;
@@ -96,7 +96,7 @@ export async function applyRecursion(actor, item) {
     actor = await game.packs.get(actor.pack).getDocument(actor._id);
   }
 
-  let focus = (game.keyboard.isModifierActive("Alt")) ? actor.system.basic.focus : item.system.basic.focus;
+  let focus = (keepFocus) ? actor.system.basic.focus : item.system.basic.focus;
 
   await actor.update({
     "system.basic.focus": focus,

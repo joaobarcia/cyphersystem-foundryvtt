@@ -116,6 +116,12 @@ class Tester:
         self.page.wait_for_function("n => game.messages.size > n", arg=count)
         self.wait(300)
 
+    def roll_with(self, button):
+        """Click a roll button of the sheet and roll without changing the All-in-One Roll window."""
+        button.click()
+        dialog = self.roll_dialog()
+        self.new_message(dialog.locator("[data-action=roll]").first.click)
+
     def roll_data(self):
         return self.js("game.messages.contents.at(-1).flags.data")
 

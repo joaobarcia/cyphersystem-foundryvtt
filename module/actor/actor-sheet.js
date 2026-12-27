@@ -716,10 +716,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
   /** @override */
   static async #onClickItemDescription(event, target) {
     const itemID = target.closest('.item').dataset.itemId;
-    if (game.keyboard.isModifierActive("Alt"))
-      return this.#sendItemToChat(itemID);
-    else
-      return this.#expandItem(itemID);
+    return this.#expandItem(itemID);
   }
 
   async #expandItem(itemID) {
@@ -776,29 +773,65 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     }
   }
 
-  // Delete Inventory Item
+  // (Un)Archive Inventory Item
   static async #onItemDelete(event, target) {
     const item = this.actor.items.get(target.closest('.item').dataset.itemId);
-    if (game.keyboard.isModifierActive("Alt")) {
-      if (["tag", "recursion"].includes(item.type)) {
-        if (item.system.active) {
-          await changeTagStats(this.actor, {
-            mightModifier: item.system.settings.statModifiers.might.value,
-            mightEdgeModifier: item.system.settings.statModifiers.might.edge,
-            speedModifier: item.system.settings.statModifiers.speed.value,
-            speedEdgeModifier: item.system.settings.statModifiers.speed.edge,
-            intellectModifier: item.system.settings.statModifiers.intellect.value,
-            intellectEdgeModifier: item.system.settings.statModifiers.intellect.edge,
-            itemActive: item.system.active
-          });
-        }
-        await removeTagFromItem(this.actor, item._id);
+    await item.update({ "system.archived": !item.system.archived });
+  }
+
+  // Menu that opens with a right-click on an item
+  #itemMenu() {
+    const getItem = (element) => this.actor.items.get(element.dataset.itemId);
+    return [
+      {
+        label: "CYPHERSYSTEM.SendToChat",
+        icon: "fa-solid fa-comment",
+        onClick: (event, element) => this.#sendItemToChat(element.dataset.itemId)
+      },
+      {
+        label: "CYPHERSYSTEM.ToggleFantasticCypher",
+        icon: "fa-solid fa-fire-flame-curved",
+        visible: (element) => this.isEditable && getItem(element)?.type == "cypher",
+        onClick: (event, element) => this.#toggleFantastic(getItem(element))
+      },
+      {
+        label: "CYPHERSYSTEM.Delete",
+        icon: "fa-solid fa-trash",
+        visible: () => this.isEditable,
+        onClick: (event, element) => this.#deleteItem(getItem(element))
       }
-      await item.delete();
-    } else {
-      let archived = (item.system.archived) ? false : true;
-      await item.update({ "system.archived": archived });
+    ];
+  }
+
+  async #toggleFantastic(item) {
+    const [type, fantastic] = item.system.basic.type;
+    await item.update({ "system.basic.type": [type, fantastic ? 0 : 1] });
+  }
+
+  async #deleteItem(item) {
+    const confirmed = await foundry.applications.api.DialogV2.confirm({
+      window: { title: `${game.i18n.localize("CYPHERSYSTEM.Delete")}: ${item.name}` },
+      content: `<p>${game.i18n.localize("COMMON.AreYouSure")}</p>`,
+      rejectClose: false
+    });
+    if (!confirmed) return;
+
+    if (["tag", "recursion"].includes(item.type)) {
+      if (item.system.active) {
+        const modifiers = item.system.settings.statModifiers;
+        await changeTagStats(this.actor, {
+          mightModifier: modifiers.might.value,
+          mightEdgeModifier: modifiers.might.edge,
+          speedModifier: modifiers.speed.value,
+          speedEdgeModifier: modifiers.speed.edge,
+          intellectModifier: modifiers.intellect.value,
+          intellectEdgeModifier: modifiers.intellect.edge,
+          itemActive: true
+        });
+      }
+      await removeTagFromItem(this.actor, item._id);
     }
+    await item.delete();
   }
 
   // (Un)Archive tag
@@ -806,6 +839,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     const item = this.actor.items.get(target.closest('.item').dataset.itemId);
     await taggingEngineMain(this.actor, {
       item: item,
+      ignoreAlt: true,
       macroUuid: item.system.settings.macroUuid,
       statChanges: {
         mightModifier: item.system.settings.statModifiers.might.value,
@@ -829,11 +863,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     let fantastic = typeArray[1];
 
     // New state
-    if (game.keyboard.isModifierActive("Alt")) {
-      fantastic = (fantastic === 1) ? 0 : 1;
-    } else {
-      type = (type === 2) ? 0 : type + 1;
-    }
+    type = (type === 2) ? 0 : type + 1;
 
     // Update
     typeArray[0] = type;
@@ -848,7 +878,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     roll.toMessage({
       speaker: ChatMessage.getSpeaker(),
       flavor: await messageCard({
-        icon: "fas fa-question",
+        image: item.img,
         title: item.name,
         numbers: [{ label: "CYPHERSYSTEM.Level", value: roll.total, class: "main" }],
         details: diceDetails(roll, item.system.basic.level)
@@ -866,7 +896,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     const item = this.actor.items.get(target.closest('.item').dataset.itemId);
     const macroUuid = item.system.settings.rollButton.macroUuid;
 
-    itemRollMacro(this.actor, item.id, "", "", "", "", "", "", "", "", "", "", "", "", false, "", macroUuid, "");
+    itemRollMacro(this.actor, item.id, "", "", "", "", "", "", "", "", "", "", "", "", false, "", macroUuid, "", true);
   }
 
   // Item pay pool points buttons
@@ -874,7 +904,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     const item = this.actor.items.get(target.closest('.item').dataset.itemId);
     const macroUuid = item.system.settings.rollButton.macroUuid;
 
-    itemRollMacro(this.actor, item.id, "", "", "", "", "", "", "", "", "", "", "", "", true, "", macroUuid, "");
+    itemRollMacro(this.actor, item.id, "", "", "", "", "", "", "", "", "", "", "", "", true, "", macroUuid, "", true);
   }
 
   // Item cast spell button
@@ -887,7 +917,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor: this.actor }),
       content: await messageCard({
-        icon: "fas fa-book-dead",
+        image: item.img,
         title: item.name,
         texts: [game.i18n.format("CYPHERSYSTEM.CastingASpell", {
           name: this.actor.name,
@@ -903,105 +933,45 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
   * General sheet functions
   */
 
-  // Toggle item visibility
-  #keyHandler;
-
-  #swapClass(selector, removeClass, addClass) {
-    const elements = this.element.querySelectorAll(selector);
-    if (!elements) return;
-    for (const element of elements) {
-      element.classList.remove(removeClass.split(' '));
-      element.classList.add(addClass.split(' '));
-    }
-  }
-
-  #setStyle(selector, attribute, value) {
-    const elements = this.element.querySelectorAll(selector);
-    if (!elements) return;
-    for (const element of elements) {
-      element.style[attribute] = value;
-    }
-  }
-
-  #showAlt() {
-    // Favorite star
-    this.#setStyle('.item-favorite.alt', 'visibility', 'visible');
-
-    // Archive icons
-    this.#swapClass('.fa-item.archived', 'fa-arrow-rotate-left', 'fa-trash-xmark');
-    this.#swapClass('.fa-item.unarchived', 'fa-archive', 'fa-trash-xmark');
-
-    // Cypher icons
-    this.#swapClass('.fa-item.cypher.no-type', 'fa-regular fa-circle', 'fa-solid fa-fire-flame-curved');
-    this.#swapClass('.fa-item.cypher.subtle', 'fa-circle-half-stroke', 'fa-fire-flame-curved');
-    this.#swapClass('.fa-item.cypher.manifest', 'fa-circle', 'fa-fire-flame-curved');
-
-    // Roll buttons
-    this.#swapClass('.fa-item.initiative', 'fa-sword', 'fa-ballot');
-    this.#swapClass('.fa-item.pay-pool-points', 'fa-coins', 'fa-ballot');
-    this.#swapClass('.fa-item.stat-roll', 'fa-dice-d20', 'fa-ballot');
-    this.#swapClass('.fa-item.aio-initiative', 'fa-ballot', 'fa-swords');
-    this.#swapClass('.fa-item.aio-stat-roll', 'fa-ballot', 'fa-dice-d20');
-    this.#swapClass('.fa-item.aio-pay-pool-points', 'fa-ballot', 'fa-coins');
-
-    // Recovery roll icon
-    this.#swapClass('.fa-recovery', 'fa-solid', 'fa-regular');
-
-    // Quantity
-    this.#swapClass('.fa-item.quantity', 'fa-regular', 'fa-solid');
-  }
-
-  #unshowAlt() {
-    // Favorite star
-    this.#setStyle('.item-favorite.alt', 'visibility', 'hidden');
-
-    // Archive icons
-    this.#swapClass('.fa-item.archived', 'fa-trash-xmark', 'fa-arrow-rotate-left');
-    this.#swapClass('.fa-item.unarchived', 'fa-trash-xmark', 'fa-archive');
-
-    // Cypher icons
-    this.#swapClass('.fa-item.cypher.no-type', 'fa-solid fa-fire-flame-curved', 'fa-regular fa-circle');
-    this.#swapClass('.fa-item.cypher.subtle', 'fa-fire-flame-curved', 'fa-circle-half-stroke');
-    this.#swapClass('.fa-item.cypher.manifest', 'fa-fire-flame-curved', 'fa-circle');
-
-    // Roll buttons
-    this.#swapClass('.fa-item.initiative', 'fa-ballot', 'fa-swords');
-    this.#swapClass('.fa-item.pay-pool-points', 'fa-ballot', 'fa-coins');
-    this.#swapClass('.fa-item.stat-roll', 'fa-ballot', 'fa-dice-d20');
-    this.#swapClass('.fa-item.aio-initiative', 'fa-swords', 'fa-ballot');
-    this.#swapClass('.fa-item.aio-stat-roll', 'fa-dice-d20', 'fa-ballot');
-    this.#swapClass('.fa-item.aio-pay-pool-points', 'fa-coins', 'fa-ballot');
-
-    // Recovery roll icon
-    this.#swapClass('.fa-recovery', 'fa-regular', 'fa-solid');
-
-    // Quantity
-    this.#swapClass('.fa-item.quantity', 'fa-solid', 'fa-regular');
-  }
-
   async _onFirstRender(context, options) {
     await super._onFirstRender(context, options);
-
-    if (game.keyboard.isModifierActive("Alt"))
-      this.#showAlt();
-
-    this.#keyHandler ??= this.#onKeyUpDown.bind(this);
-    document.addEventListener('keydown', this.#keyHandler);
-    document.addEventListener('keyup', this.#keyHandler);
-  };
-
-  #onKeyUpDown(event) {
-    if (event.type === 'keydown' && event.altKey)
-      this.#showAlt();
-    else if (event.type === 'keyup' && !event.altKey)
-      this.#unshowAlt();
+    this._createContextMenu(this.#itemMenu, ".item[data-item-id]", { fixed: true });
+    this.element.addEventListener("pointerenter", this.#showTooltip, true);
+    this.element.addEventListener("pointerleave", this.#hideTooltip, true);
   }
 
-  _onClose(options) {
-    super._onClose(options);
-    document.removeEventListener('keydown', this.#keyHandler);
-    document.removeEventListener('keyup', this.#keyHandler);
-    this.#keyHandler = undefined;
+  // Use the tooltips of Foundry, because the ones of the browser always appear with a delay
+  async _onRender(context, options) {
+    await super._onRender(context, options);
+    this.#addDice();
+    for (const element of this.element.querySelectorAll("[title]:not(prose-mirror *)")) {
+      if (element.title) {
+        element.dataset.tooltipText = element.title;
+        if (!element.textContent.trim()) element.ariaLabel = element.title;
+      }
+      element.removeAttribute("title");
+    }
+  }
+
+  // The die that appears in rows that roll
+  #addDice() {
+    for (const row of this.element.querySelectorAll("li.item[data-action*='Roll']:not(:has(> .row-die))")) {
+      const die = document.createElement("span");
+      die.className = "row-die";
+      die.title = game.i18n.localize("CYPHERSYSTEM.Roll");
+      row.append(die);
+    }
+  }
+
+  // Without the usual delay of Foundry
+  #showTooltip(event) {
+    if (!event.target.dataset?.tooltipText) return;
+    game.tooltip.clearPending();
+    game.tooltip.activate(event.target);
+  }
+
+  #hideTooltip(event) {
+    if (event.target === game.tooltip.element) game.tooltip.deactivate();
   }
 
   /**
@@ -1014,8 +984,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     const field = target.dataset.field;
     const item = this.actor.items.get(target.closest('.item')?.dataset.itemId);
     const document = item ?? this.actor;
-    let amount = (game.keyboard.isModifierActive("Alt")) ? 10 : 1;
-    let newValue = foundry.utils.getProperty(document, field) + amount;
+    let newValue = foundry.utils.getProperty(document, field) + 1;
     return document.update({ [field]: newValue });
   };
 
@@ -1025,8 +994,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     const field = target.dataset.field;
     const item = this.actor.items.get(target.closest('.item')?.dataset.itemId);
     const document = item ?? this.actor;
-    let amount = (game.keyboard.isModifierActive("Alt")) ? 10 : 1;
-    let newValue = foundry.utils.getProperty(document, field) - amount;
+    let newValue = foundry.utils.getProperty(document, field) - 1;
     return document.update({ [field]: newValue });
   }
 
