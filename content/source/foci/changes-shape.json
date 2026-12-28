@@ -72,7 +72,143 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.M4chMdwntBfcpvJG"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Keen Eye",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.AZcMeeTGNavAQaig"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.1Cg9GnClAyuDhC4U"
+        },
+        {
+          "name": "Animal Shape",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.1Cg9GnClAyuDhC4U",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8qbpru5xBSflsoam",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ezwx86KVsurleaxa",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.958CulJVbvLMDZ0E"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.AZcMeeTGNavAQaig"
+        },
+        {
+          "name": "Scent Transformation",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.AZcMeeTGNavAQaig"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8qbpru5xBSflsoam"
+        },
+        {
+          "name": "Beast Communication",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.c2IDyPD7Pckzx0x5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ib9wyLBPEVnkoAx9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ezwx86KVsurleaxa"
+        },
+        {
+          "name": "Soothe the Savage",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.c2IDyPD7Pckzx0x5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ib9wyLBPEVnkoAx9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.958CulJVbvLMDZ0E"
+        },
+        {
+          "name": "Bigger Animal Shape",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VXna2gaIkhaXqyv6",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7XZgexm0U80JyqHZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.c2IDyPD7Pckzx0x5"
+        },
+        {
+          "name": "Shapechanger Healing",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7XZgexm0U80JyqHZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ib9wyLBPEVnkoAx9"
+        },
+        {
+          "name": "Movement Adaptation",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7XZgexm0U80JyqHZ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.v2UeOwr7owPfum4H",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lJxT7EPZGfCQc2Lt"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VXna2gaIkhaXqyv6"
+        },
+        {
+          "name": "Animal Scrying",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VXna2gaIkhaXqyv6",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lJxT7EPZGfCQc2Lt"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7XZgexm0U80JyqHZ"
+        },
+        {
+          "name": "Enhanced Animal Shape",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lJxT7EPZGfCQc2Lt",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qE3kWKMXxJji2Sf2",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.M4chMdwntBfcpvJG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.JgYz7iXpO7QT5NWg"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.v2UeOwr7owPfum4H"
+        },
+        {
+          "name": "Not Dead Yet",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.v2UeOwr7owPfum4H",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.M4chMdwntBfcpvJG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.JgYz7iXpO7QT5NWg"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lJxT7EPZGfCQc2Lt"
+        },
+        {
+          "name": "Lend Animal Shape",
+          "tier": 6,
+          "column": 0,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qE3kWKMXxJji2Sf2"
+        },
+        {
+          "name": "Lethal Capability",
+          "tier": 6,
+          "column": 2,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.M4chMdwntBfcpvJG"
+        },
+        {
+          "name": "Hard to See",
+          "tier": 6,
+          "column": 4,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.JgYz7iXpO7QT5NWg"
+        }
+      ]
     }
   }
 }

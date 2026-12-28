@@ -70,7 +70,133 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.JKyXpUwKVmdUioFc"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Control Electric Device",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.XJGnqKBM4kjmV4oY",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gcSKYqCt3Ms48jGI",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.F8AH6TWqbvWyE2Jm"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gW93IiMakYxlaNTQ"
+        },
+        {
+          "name": "Charm Machine",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gW93IiMakYxlaNTQ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ynlG7YGTAUoNpPU5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gcSKYqCt3Ms48jGI",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.F8AH6TWqbvWyE2Jm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2KjWK4DQiFgKIaxZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.XJGnqKBM4kjmV4oY"
+        },
+        {
+          "name": "Friend to Intelligent Machines",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.XJGnqKBM4kjmV4oY",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.F8AH6TWqbvWyE2Jm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2KjWK4DQiFgKIaxZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ynlG7YGTAUoNpPU5"
+        },
+        {
+          "name": "Locate Machine",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xwgXRd155eGuY7Ab"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gcSKYqCt3Ms48jGI"
+        },
+        {
+          "name": "Machine Control",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xwgXRd155eGuY7Ab",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.yWBCZSyHB6wtAUql"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.F8AH6TWqbvWyE2Jm"
+        },
+        {
+          "name": "Coaxing Power",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.yWBCZSyHB6wtAUql"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2KjWK4DQiFgKIaxZ"
+        },
+        {
+          "name": "Disable Mechanism",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2tUs1xcgTcekq38b",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.j61fFfMJ7WwcdLkV"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xwgXRd155eGuY7Ab"
+        },
+        {
+          "name": "Quick Control",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.j61fFfMJ7WwcdLkV"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.yWBCZSyHB6wtAUql"
+        },
+        {
+          "name": "Machine Companion",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MxdmC1d0JSqKmOuh"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2tUs1xcgTcekq38b"
+        },
+        {
+          "name": "Compile Robotic Offense",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MxdmC1d0JSqKmOuh"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.j61fFfMJ7WwcdLkV"
+        },
+        {
+          "name": "Information Gathering",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OJtAU5TluCgTUcoG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.JKyXpUwKVmdUioFc"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MxdmC1d0JSqKmOuh"
+        },
+        {
+          "name": "Improved Machine Companion",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OJtAU5TluCgTUcoG"
+        },
+        {
+          "name": "Recompile Machine",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.JKyXpUwKVmdUioFc"
+        }
+      ]
     }
   }
 }

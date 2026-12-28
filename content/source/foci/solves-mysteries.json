@@ -66,7 +66,121 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gZz35Wi0GZhRa8sq"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Sleuthing",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.IdZ2Q3mxigQtVBPj",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LY3ySxsFjREjAcqM"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LH5lmSkwic7lM67A"
+        },
+        {
+          "name": "Sense Weakness",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LH5lmSkwic7lM67A",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SSWLXp4Gk4B7TK14",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LY3ySxsFjREjAcqM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.QEwE0fWiY0xEWNC8"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.IdZ2Q3mxigQtVBPj"
+        },
+        {
+          "name": "Investigative Knack",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.IdZ2Q3mxigQtVBPj",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.QEwE0fWiY0xEWNC8"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SSWLXp4Gk4B7TK14"
+        },
+        {
+          "name": "Out of Harm’s Way",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VnmYm1zDkQ3a1RVI",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qB2IOSmdHpox4FqF"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LY3ySxsFjREjAcqM"
+        },
+        {
+          "name": "Master of Disguise",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VnmYm1zDkQ3a1RVI",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qB2IOSmdHpox4FqF"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QEwE0fWiY0xEWNC8"
+        },
+        {
+          "name": "Combat Prowess",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.mC2aWXAE63nhs0mx"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VnmYm1zDkQ3a1RVI"
+        },
+        {
+          "name": "Ditch Assumption",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZdXbxWrwwoHayQDt"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qB2IOSmdHpox4FqF"
+        },
+        {
+          "name": "Defend and Respond",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dKrtzlZbRevO4MB9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.mC2aWXAE63nhs0mx"
+        },
+        {
+          "name": "Lead by Inquiry",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dKrtzlZbRevO4MB9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZdXbxWrwwoHayQDt"
+        },
+        {
+          "name": "Defuse Situation",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.UT9WAoPyF2JJTPoS",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gZz35Wi0GZhRa8sq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dKrtzlZbRevO4MB9"
+        },
+        {
+          "name": "Infer Thoughts",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.UT9WAoPyF2JJTPoS"
+        },
+        {
+          "name": "Knowing the Unknown",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gZz35Wi0GZhRa8sq"
+        }
+      ]
     }
   }
 }

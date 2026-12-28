@@ -81,7 +81,155 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WXtlMrUWsT00LBcN"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Hunter’s Determination",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LmZ6TmgSBjuCKVsp",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MMmEVVPOugQIKZQu",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.mu0kkx25wpQ9L1gz"
+        },
+        {
+          "name": "Knowledge of Nature",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.mu0kkx25wpQ9L1gz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LmZ6TmgSBjuCKVsp"
+        },
+        {
+          "name": "Sneak Attack",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LmZ6TmgSBjuCKVsp",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MMmEVVPOugQIKZQu",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w"
+        },
+        {
+          "name": "Quarry",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dMT25CpNFXkHNn4g",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.zQeQHm41jB6Brqlb"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MMmEVVPOugQIKZQu"
+        },
+        {
+          "name": "Fast Kill",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.zQeQHm41jB6Brqlb",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BdtJtgYnXjzJvUIW"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+        },
+        {
+          "name": "Poison Crafter",
+          "tier": 3,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lRU0sjPPJw4feUww"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dMT25CpNFXkHNn4g"
+        },
+        {
+          "name": "Horde Fighting",
+          "tier": 3,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lRU0sjPPJw4feUww",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sr28NSO0B1A31xgv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zQeQHm41jB6Brqlb"
+        },
+        {
+          "name": "Awareness",
+          "tier": 3,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sr28NSO0B1A31xgv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BdtJtgYnXjzJvUIW"
+        },
+        {
+          "name": "Sprint and Grab",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sr28NSO0B1A31xgv",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lDiItDH8smt1b5uG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.HETrnfy4EMkATeRQ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lRU0sjPPJw4feUww"
+        },
+        {
+          "name": "Better Sneak Attack",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lRU0sjPPJw4feUww",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.HETrnfy4EMkATeRQ"
+          ],
+          "note": "Requires Sneak Attack",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sr28NSO0B1A31xgv"
+        },
+        {
+          "name": "Hunter’s Drive",
+          "tier": 5,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WXtlMrUWsT00LBcN",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.XJT2A5g0a2MtNbY7"
+          ],
+          "note": "Requires Quarry",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lDiItDH8smt1b5uG"
+        },
+        {
+          "name": "Damage Dealer",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.XJT2A5g0a2MtNbY7"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HETrnfy4EMkATeRQ"
+        },
+        {
+          "name": "Multiple Quarries",
+          "tier": 6,
+          "column": 0,
+          "to": [],
+          "note": "Requires Quarry",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WXtlMrUWsT00LBcN"
+        },
+        {
+          "name": "Lethal Strike",
+          "tier": 6,
+          "column": 2,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+        },
+        {
+          "name": "Escape Plan",
+          "tier": 6,
+          "column": 4,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.XJT2A5g0a2MtNbY7"
+        }
+      ]
     }
   }
 }

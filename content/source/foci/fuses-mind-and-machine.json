@@ -65,7 +65,124 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YCDu1WXh2fMpGmFv"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Wireless Interface",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.UKrq02r8yt7edtL0",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fCrysaHPZvc4thhH",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.R9C5jJMp5cirLoFN"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0H9Xmvx5G4WYbbfz"
+        },
+        {
+          "name": "Data Processor",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0H9Xmvx5G4WYbbfz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Zt6VcuGSz12QKqkk"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.UKrq02r8yt7edtL0"
+        },
+        {
+          "name": "Think Fast",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.UKrq02r8yt7edtL0",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fCrysaHPZvc4thhH",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.R9C5jJMp5cirLoFN"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Zt6VcuGSz12QKqkk"
+        },
+        {
+          "name": "Machine Reading",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.CMTgedO3NeNETAbb",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5XbZ7p2vznUzR17M"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fCrysaHPZvc4thhH"
+        },
+        {
+          "name": "Analytic Processor",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5XbZ7p2vznUzR17M"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.R9C5jJMp5cirLoFN"
+        },
+        {
+          "name": "Awareness",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5XbZ7p2vznUzR17M",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kOu9N6rboljT7Knj"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.CMTgedO3NeNETAbb"
+        },
+        {
+          "name": "Action Processor",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.CMTgedO3NeNETAbb",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.K55js0xmIhr9gzln"
+          ],
+          "note": "Requires Data Processor",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5XbZ7p2vznUzR17M"
+        },
+        {
+          "name": "Expanded Wireless",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.FrXUoYJ0Hz3g6PaW"
+          ],
+          "note": "Requires Wireless Interface",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kOu9N6rboljT7Knj"
+        },
+        {
+          "name": "Locked Skill",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.FrXUoYJ0Hz3g6PaW"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.K55js0xmIhr9gzln"
+        },
+        {
+          "name": "Precognition",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7A6E8bcIBuqn4PI3",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YCDu1WXh2fMpGmFv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.FrXUoYJ0Hz3g6PaW"
+        },
+        {
+          "name": "Machine Enhancement",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7A6E8bcIBuqn4PI3"
+        },
+        {
+          "name": "Mind Surge",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YCDu1WXh2fMpGmFv"
+        }
+      ]
     }
   }
 }

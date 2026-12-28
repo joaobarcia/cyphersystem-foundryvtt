@@ -65,7 +65,122 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.orO1gI3A9nezYCHS"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Push",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KgRbVvoBcPwz0ka1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.z2L2vyT385xRn2Q2"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8uRis3GjI5FZP6vc"
+        },
+        {
+          "name": "Telekinesis",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8uRis3GjI5FZP6vc",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hsA1DtTrcxKQ01mD",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.z2L2vyT385xRn2Q2",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.aCk8B6pTBPDtu9gL"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KgRbVvoBcPwz0ka1"
+        },
+        {
+          "name": "Steady Hand",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KgRbVvoBcPwz0ka1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.aCk8B6pTBPDtu9gL"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hsA1DtTrcxKQ01mD"
+        },
+        {
+          "name": "Deflect Attacks",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OSMcJ9rFlf1Uagbp"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.z2L2vyT385xRn2Q2"
+        },
+        {
+          "name": "Energize Object",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5hv7AON0PKCdqnE5"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aCk8B6pTBPDtu9gL"
+        },
+        {
+          "name": "Enhance Strength",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DkV42jNanZQADMGI",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fP7zZCOeL3lQOevY"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OSMcJ9rFlf1Uagbp"
+        },
+        {
+          "name": "Armoring Debris",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DkV42jNanZQADMGI",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fP7zZCOeL3lQOevY"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5hv7AON0PKCdqnE5"
+        },
+        {
+          "name": "Apportation",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BiyFCdkfWInRtji4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DkV42jNanZQADMGI"
+        },
+        {
+          "name": "Mind for Speed",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BiyFCdkfWInRtji4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fP7zZCOeL3lQOevY"
+        },
+        {
+          "name": "Psychokinetic Attack",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.RmoS2LkgqpYJ4vZD",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.orO1gI3A9nezYCHS"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BiyFCdkfWInRtji4"
+        },
+        {
+          "name": "Improved Apportation",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "note": "Requires Apportation",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.RmoS2LkgqpYJ4vZD"
+        },
+        {
+          "name": "Reshape",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.orO1gI3A9nezYCHS"
+        }
+      ]
     }
   }
 }

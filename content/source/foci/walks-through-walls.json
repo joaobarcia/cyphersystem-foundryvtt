@@ -72,7 +72,141 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6lrUKbkOvtJmadKU"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Light Step",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YlQ6H3J54zGWRUKB"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ggL4sDTXrHqQJyaP"
+        },
+        {
+          "name": "Walk Through Walls",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ggL4sDTXrHqQJyaP",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.TGbiP40MfJ97BxNS",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9MzmQwgLDKHslJpR",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.EWalZX7BHjDe8SKy",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.W5Hb1tXVnIhKxbk5"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YlQ6H3J54zGWRUKB"
+        },
+        {
+          "name": "Soft Whisper",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YlQ6H3J54zGWRUKB"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.TGbiP40MfJ97BxNS"
+        },
+        {
+          "name": "Defensive Phasing",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8Q02bUGdyFA1eD9S"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9MzmQwgLDKHslJpR"
+        },
+        {
+          "name": "Phase Grasp",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8Q02bUGdyFA1eD9S",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.rhltiw2Z3T2fZSkl"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.EWalZX7BHjDe8SKy"
+        },
+        {
+          "name": "Slip Into Shadow",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.rhltiw2Z3T2fZSkl"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.W5Hb1tXVnIhKxbk5"
+        },
+        {
+          "name": "Faster Phase",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.04RTxeH8Dn8k8pNi",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sA6pKcDcJvG6O0rw"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8Q02bUGdyFA1eD9S"
+        },
+        {
+          "name": "Phased Attack",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.04RTxeH8Dn8k8pNi",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sA6pKcDcJvG6O0rw"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.rhltiw2Z3T2fZSkl"
+        },
+        {
+          "name": "Phase Friend",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.A9k1G4eZcvj8X7bi"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.04RTxeH8Dn8k8pNi"
+        },
+        {
+          "name": "Phase Door",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.c9UXGEocKgBq1iWI"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sA6pKcDcJvG6O0rw"
+        },
+        {
+          "name": "Quick Phase",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6lrUKbkOvtJmadKU",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Y08oLscb9f7Aa6Y3"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.A9k1G4eZcvj8X7bi"
+        },
+        {
+          "name": "Untouchable",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6lrUKbkOvtJmadKU",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Y08oLscb9f7Aa6Y3"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.c9UXGEocKgBq1iWI"
+        },
+        {
+          "name": "Selective Phase Attack",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "note": "Requires Phased Attack",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6lrUKbkOvtJmadKU"
+        },
+        {
+          "name": "Phase Foe",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Y08oLscb9f7Aa6Y3"
+        }
+      ]
     }
   }
 }

@@ -73,7 +73,128 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.4c5oYxbogXJi4LnD"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Resilience",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.68RzgUIaTHJvkl9H"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.A0l9sr00AbJmtOVr"
+        },
+        {
+          "name": "No Need for Weapons",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.A0l9sr00AbJmtOVr",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.aldG4ZmXaMcMa2X5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.1mn0NzWZrBlOuV1D",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.E88nAtuI1MPRKOGs",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lLINcIFSbv3Cga3K"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.68RzgUIaTHJvkl9H"
+        },
+        {
+          "name": "Body as a Tool",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.68RzgUIaTHJvkl9H"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aldG4ZmXaMcMa2X5"
+        },
+        {
+          "name": "Advantage to Disadvantage",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6kwng2zpZrWu1tm4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.1mn0NzWZrBlOuV1D"
+        },
+        {
+          "name": "High and Low",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6kwng2zpZrWu1tm4",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.HwOn09qRLbkgaB22"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.E88nAtuI1MPRKOGs"
+        },
+        {
+          "name": "Fearsome Reputation",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.HwOn09qRLbkgaB22"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lLINcIFSbv3Cga3K"
+        },
+        {
+          "name": "Moving Like Water",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.QpCwVOYheCft9Ir4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6kwng2zpZrWu1tm4"
+        },
+        {
+          "name": "Throw",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7uDrDFT16yaJKCs4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HwOn09qRLbkgaB22"
+        },
+        {
+          "name": "Divert Attacks",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fID5YgjR6SpqOkA4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QpCwVOYheCft9Ir4"
+        },
+        {
+          "name": "Knock Out",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fID5YgjR6SpqOkA4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7uDrDFT16yaJKCs4"
+        },
+        {
+          "name": "Stunning Attack",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.4c5oYxbogXJi4LnD",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.RFnhoJSVUB37m0kZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fID5YgjR6SpqOkA4"
+        },
+        {
+          "name": "Master of Unarmed Fighting Style",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.4c5oYxbogXJi4LnD"
+        },
+        {
+          "name": "Lethal Capability",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.RFnhoJSVUB37m0kZ"
+        }
+      ]
     }
   }
 }

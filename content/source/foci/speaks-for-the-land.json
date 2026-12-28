@@ -65,7 +65,125 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cNxccU7NbNhZgO7e"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Healing Fruit",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.W5FOSds6jheyxvvq",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SHGonzb10QsCpsP7",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NEU6fAT92LYZzfCX"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zuE58bPNa6bkphdQ"
+        },
+        {
+          "name": "Wild Affinity",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.zuE58bPNa6bkphdQ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SzAYNEyKNKSft0ic",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SHGonzb10QsCpsP7",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NEU6fAT92LYZzfCX"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.W5FOSds6jheyxvvq"
+        },
+        {
+          "name": "Seeds of Fury",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.W5FOSds6jheyxvvq",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SHGonzb10QsCpsP7",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NEU6fAT92LYZzfCX"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SzAYNEyKNKSft0ic"
+        },
+        {
+          "name": "Communication",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2FG4kf6oMzPRj3D4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SHGonzb10QsCpsP7"
+        },
+        {
+          "name": "Wilderness Experience",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NxS3RKG1qOrRmk3v"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NEU6fAT92LYZzfCX"
+        },
+        {
+          "name": "Nature’s Grip",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NxS3RKG1qOrRmk3v",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.XL3dJ4Oqt3xsCdhy",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.keVpWj3FOZjD9A0U"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2FG4kf6oMzPRj3D4"
+        },
+        {
+          "name": "Nature’s Voice",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2FG4kf6oMzPRj3D4",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.XL3dJ4Oqt3xsCdhy",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.keVpWj3FOZjD9A0U"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NxS3RKG1qOrRmk3v"
+        },
+        {
+          "name": "Moon Shape",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.L3p8R9ALsBoiZ9dP"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.XL3dJ4Oqt3xsCdhy"
+        },
+        {
+          "name": "Wilderness Encouragement",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.L3p8R9ALsBoiZ9dP"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.keVpWj3FOZjD9A0U"
+        },
+        {
+          "name": "Insect Eruption",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fMCUAtnqaiz6eTBb",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cNxccU7NbNhZgO7e"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.L3p8R9ALsBoiZ9dP"
+        },
+        {
+          "name": "Call the Storm",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fMCUAtnqaiz6eTBb"
+        },
+        {
+          "name": "Earthshake",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cNxccU7NbNhZgO7e"
+        }
+      ]
     }
   }
 }

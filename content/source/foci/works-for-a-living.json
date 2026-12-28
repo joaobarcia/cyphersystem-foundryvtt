@@ -65,7 +65,121 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.uJVtv8vMsQcJDcAO"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Handy",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.IhDzEZSeSVYLLfIC",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WPIdE97Q61uDPSem"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oWhxkQBopZiLVfEh"
+        },
+        {
+          "name": "Fitting In",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.oWhxkQBopZiLVfEh",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SRSM2j9jDdDIBalM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WPIdE97Q61uDPSem",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Hx3X7zjOs61S9s98"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.IhDzEZSeSVYLLfIC"
+        },
+        {
+          "name": "Muscles of Iron",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.IhDzEZSeSVYLLfIC",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Hx3X7zjOs61S9s98"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SRSM2j9jDdDIBalM"
+        },
+        {
+          "name": "Endurance",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LNEkqFG2MDXu76IA",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WWgeDN5iW2LSDVPL"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WPIdE97Q61uDPSem"
+        },
+        {
+          "name": "Danger Instinct",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LNEkqFG2MDXu76IA",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WWgeDN5iW2LSDVPL"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Hx3X7zjOs61S9s98"
+        },
+        {
+          "name": "Eye for Detail",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.U8UVxvmwfhJMyVun"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LNEkqFG2MDXu76IA"
+        },
+        {
+          "name": "Improvise",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9ZbHWzgo3Kz6glAA"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WWgeDN5iW2LSDVPL"
+        },
+        {
+          "name": "Device Insight",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.iemorrUzv6vLibZX"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.U8UVxvmwfhJMyVun"
+        },
+        {
+          "name": "Hard-Won Resilience",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.iemorrUzv6vLibZX"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9ZbHWzgo3Kz6glAA"
+        },
+        {
+          "name": "Polymath",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.oTquck8ZIfyBlxHr",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.uJVtv8vMsQcJDcAO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.iemorrUzv6vLibZX"
+        },
+        {
+          "name": "Expert Handyman",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oTquck8ZIfyBlxHr"
+        },
+        {
+          "name": "On the Crew",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.uJVtv8vMsQcJDcAO"
+        }
+      ]
     }
   }
 }

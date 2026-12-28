@@ -77,7 +77,150 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.igLmFcYLG4YkdjTw"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Intimidating Presence",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Y7TcKTvp9RcPWIQd",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.If5H7Qgji6LscHcs"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.4JL1mKPPQdUVj8DP"
+        },
+        {
+          "name": "Stone Body",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.4JL1mKPPQdUVj8DP",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MyBfUXGce4rr5psE",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.If5H7Qgji6LscHcs",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Te2M59QuyHbm4IRZ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fDotstAW8w5AictR"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Y7TcKTvp9RcPWIQd"
+        },
+        {
+          "name": "Stoneknowing",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Y7TcKTvp9RcPWIQd",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fDotstAW8w5AictR"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MyBfUXGce4rr5psE"
+        },
+        {
+          "name": "Stone Bash",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.D8zPD9nqkWi9JgUt"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.If5H7Qgji6LscHcs"
+        },
+        {
+          "name": "Golem Grip",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.D8zPD9nqkWi9JgUt",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.HjUK3cn9eMaKTEMT"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Te2M59QuyHbm4IRZ"
+        },
+        {
+          "name": "Field of Stones",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.HjUK3cn9eMaKTEMT"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fDotstAW8w5AictR"
+        },
+        {
+          "name": "Improved Stone Body",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.XBK0KTimlxLpVWhh",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.D8zPD9nqkWi9JgUt"
+        },
+        {
+          "name": "Golem Stomp",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.86wfjtOivRtUYGC5"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HjUK3cn9eMaKTEMT"
+        },
+        {
+          "name": "Heavy Hands",
+          "tier": 4,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.wQUw9XCsgzTkR7u8"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.XBK0KTimlxLpVWhh"
+        },
+        {
+          "name": "Deep Reserves",
+          "tier": 4,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.wQUw9XCsgzTkR7u8",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.b3rAji4hKdU0du76"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr"
+        },
+        {
+          "name": "Rolling Stone",
+          "tier": 4,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.b3rAji4hKdU0du76"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.86wfjtOivRtUYGC5"
+        },
+        {
+          "name": "Still As a Statue",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.igLmFcYLG4YkdjTw"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.wQUw9XCsgzTkR7u8"
+        },
+        {
+          "name": "Structural Brace",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.QGTbGjnix5rU4TTv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.b3rAji4hKdU0du76"
+        },
+        {
+          "name": "Mineralization",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.igLmFcYLG4YkdjTw"
+        },
+        {
+          "name": "Earthshake",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QGTbGjnix5rU4TTv"
+        }
+      ]
     }
   }
 }

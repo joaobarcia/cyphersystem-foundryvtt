@@ -66,7 +66,124 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.efHJIgRmMf4YNuW1"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "No Need for Weapons",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.vNTBQLl7eQbba9QM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OawRPVwNG6DhZQus"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fCvwygKxyhbqYySF"
+        },
+        {
+          "name": "Mystic Hand",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fCvwygKxyhbqYySF",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Kr3umT5vymkPvx8z",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OawRPVwNG6DhZQus"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.vNTBQLl7eQbba9QM"
+        },
+        {
+          "name": "Supernatural Leap",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.vNTBQLl7eQbba9QM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OawRPVwNG6DhZQus"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Kr3umT5vymkPvx8z"
+        },
+        {
+          "name": "Safe Fall",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.STlw3SyAA2UEVgjC"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe"
+        },
+        {
+          "name": "Surging Hand",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.eyus7w7PmmHJGgaq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OawRPVwNG6DhZQus"
+        },
+        {
+          "name": "Perfecting the Body",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.eyus7w7PmmHJGgaq",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.TWyFbIPyVx5Z65ee"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.STlw3SyAA2UEVgjC"
+        },
+        {
+          "name": "Mystic Flurry",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.STlw3SyAA2UEVgjC",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.TWyFbIPyVx5Z65ee"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.eyus7w7PmmHJGgaq"
+        },
+        {
+          "name": "Mystic Step",
+          "tier": 4,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.wWrL9ccHEeqyiFSr",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VlFaW3wOqat9lSPs"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.TWyFbIPyVx5Z65ee"
+        },
+        {
+          "name": "Exploding Hand",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.efHJIgRmMf4YNuW1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.wWrL9ccHEeqyiFSr"
+        },
+        {
+          "name": "Resonant Palm",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.efHJIgRmMf4YNuW1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VlFaW3wOqat9lSPs"
+        },
+        {
+          "name": "Perfected Form",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.efHJIgRmMf4YNuW1"
+        },
+        {
+          "name": "Lethal Strike",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+        }
+      ]
     }
   }
 }

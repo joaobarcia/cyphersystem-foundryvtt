@@ -73,7 +73,135 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xSrj5mG94ZWdS6VI"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Always Speedy",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.IGupCPk2SIKibRAS",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.alkRAAGaj0CnAlXh"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dJu6OUaXgpKvtUwg"
+        },
+        {
+          "name": "Natural Sneak",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dJu6OUaXgpKvtUwg",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2SwdYz9KaXcCwRAM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.alkRAAGaj0CnAlXh",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.IGupCPk2SIKibRAS"
+        },
+        {
+          "name": "Eyes Adjusted",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.IGupCPk2SIKibRAS",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2SwdYz9KaXcCwRAM"
+        },
+        {
+          "name": "Underworld Contacts",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3J6UKqpWiePJnNYm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0ZPUju8DdkbEpuig"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.alkRAAGaj0CnAlXh"
+        },
+        {
+          "name": "Safe Fall",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3J6UKqpWiePJnNYm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0ZPUju8DdkbEpuig"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe"
+        },
+        {
+          "name": "Retaliatory Swipe",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0ZPUju8DdkbEpuig",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dkjrlvpkp7EikVeN"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3J6UKqpWiePJnNYm"
+        },
+        {
+          "name": "Nine Lives",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3J6UKqpWiePJnNYm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9ZbHWzgo3Kz6glAA"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0ZPUju8DdkbEpuig"
+        },
+        {
+          "name": "Unbalancing Strike",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.npuYIHez38IvIC6N"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dkjrlvpkp7EikVeN"
+        },
+        {
+          "name": "Hard-Won Resilience",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.npuYIHez38IvIC6N",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.aGWIb7Gib9SL3KlD"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9ZbHWzgo3Kz6glAA"
+        },
+        {
+          "name": "Dirty Fighter",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Zj4WXoXcfawtLu8k",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xSrj5mG94ZWdS6VI"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.npuYIHez38IvIC6N"
+        },
+        {
+          "name": "Slippery Customer",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Zj4WXoXcfawtLu8k",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xSrj5mG94ZWdS6VI"
+          ],
+          "note": "Requires Eyes Adjusted",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aGWIb7Gib9SL3KlD"
+        },
+        {
+          "name": "Again and Again",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Zj4WXoXcfawtLu8k"
+        },
+        {
+          "name": "Alley Rat",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xSrj5mG94ZWdS6VI"
+        }
+      ]
     }
   }
 }

@@ -61,7 +61,110 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qUJVKp324My3LdAL"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Lower Temperature",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.yTpTs0vIPgmVPtMu"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.vQtyb69P3Qg2C6rN"
+        },
+        {
+          "name": "Ice Armor",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.vQtyb69P3Qg2C6rN",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.H02U5yNB7h9R5iQK",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WmwXGvObuSsIwteB",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ypiAmsPIYw1TlYGi"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.yTpTs0vIPgmVPtMu"
+        },
+        {
+          "name": "Cool Water",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.yTpTs0vIPgmVPtMu"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.H02U5yNB7h9R5iQK"
+        },
+        {
+          "name": "Ice Slide",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.oTNXrFbWlKchr3tz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.GkwFtR4QaT3gmaDg"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WmwXGvObuSsIwteB"
+        },
+        {
+          "name": "Frost Bolt",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.oTNXrFbWlKchr3tz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.GkwFtR4QaT3gmaDg"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ypiAmsPIYw1TlYGi"
+        },
+        {
+          "name": "Winter’s Grip",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.iZ4z8MKJ9cSBSUPZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oTNXrFbWlKchr3tz"
+        },
+        {
+          "name": "Ice Creation",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.iZ4z8MKJ9cSBSUPZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.GkwFtR4QaT3gmaDg"
+        },
+        {
+          "name": "Improved Ice Armor",
+          "tier": 4,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.l7OkVywJrlsP5mIF"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.iZ4z8MKJ9cSBSUPZ"
+        },
+        {
+          "name": "Cold Burst",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8H7wHy84RibHSmWa",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qUJVKp324My3LdAL"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.l7OkVywJrlsP5mIF"
+        },
+        {
+          "name": "Ice Monster",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8H7wHy84RibHSmWa"
+        },
+        {
+          "name": "Winter Gauntlets",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qUJVKp324My3LdAL"
+        }
+      ]
     }
   }
 }

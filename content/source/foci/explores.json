@@ -73,7 +73,135 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.itOTHRwtjGOe1BOT"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Exploration Survivor",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.pFYNw0oxRedQVBdc",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0ATfsfE0sNBz8Py1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KPAsm49DkbFdpmYl"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zkf9BSdwOVjM1fCb"
+        },
+        {
+          "name": "Tough",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.zkf9BSdwOVjM1fCb",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fkgvg4k3UQciXJT4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.pFYNw0oxRedQVBdc"
+        },
+        {
+          "name": "Untamed Recovery",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.pFYNw0oxRedQVBdc",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0ATfsfE0sNBz8Py1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KPAsm49DkbFdpmYl"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fkgvg4k3UQciXJT4"
+        },
+        {
+          "name": "Experienced Explorer",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.p6ob3hrd9jTpYYCQ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0ATfsfE0sNBz8Py1"
+        },
+        {
+          "name": "Beast Companion",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VRlSUcL0HsrwFvHz"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KPAsm49DkbFdpmYl"
+        },
+        {
+          "name": "Animal Senses and Sensibilities",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VRlSUcL0HsrwFvHz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LYa2WIV1PbMkXOtx",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lkyVyFqrsPPXojZK"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.p6ob3hrd9jTpYYCQ"
+        },
+        {
+          "name": "Wilderness Encouragement",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.p6ob3hrd9jTpYYCQ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LYa2WIV1PbMkXOtx",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lkyVyFqrsPPXojZK"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VRlSUcL0HsrwFvHz"
+        },
+        {
+          "name": "Wild Camouflage",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.osoOOSDRBbs4uPZ0"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LYa2WIV1PbMkXOtx"
+        },
+        {
+          "name": "Wilderness Awareness",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YxhZICUBsGmlulsi"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lkyVyFqrsPPXojZK"
+        },
+        {
+          "name": "The Wild Is on Your Side",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YxhZICUBsGmlulsi",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hkrLTHiOM6bEoskT",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.itOTHRwtjGOe1BOT"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.osoOOSDRBbs4uPZ0"
+        },
+        {
+          "name": "Explorer’s Awareness",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.osoOOSDRBbs4uPZ0",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hkrLTHiOM6bEoskT",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.itOTHRwtjGOe1BOT"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YxhZICUBsGmlulsi"
+        },
+        {
+          "name": "One With the Wild",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hkrLTHiOM6bEoskT"
+        },
+        {
+          "name": "Survivor",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.itOTHRwtjGOe1BOT"
+        }
+      ]
     }
   }
 }

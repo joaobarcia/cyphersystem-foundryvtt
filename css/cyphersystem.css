@@ -4586,3 +4586,542 @@ section.cypher-note > p {
     pointer-events: none;
   }
 }
+
+/* Pages of the compendiums, in the window of journal entries */
+
+.journal-entry-page:has(.content-page) {
+  padding: 0;
+}
+
+/* The page has the name itself */
+
+.journal-entry:has(.content-page) .journal-header {
+  display: none;
+}
+
+.content-page {
+  container-type: inline-size;
+  padding: 28px 32px 36px;
+  border-radius: var(--cypher-corner-large);
+  background: var(--cypher-sheet);
+  background-size: cover;
+  color: #222;
+  font-family: var(--cypher-font);
+  font-size: 16px;
+  font-variant-numeric: var(--cypher-numbers);
+  line-height: 1.5;
+}
+
+.content-page :is(h2, h3) {
+  margin: 0;
+  border: none;
+  color: inherit;
+  font-family: var(--cypher-title-font);
+  font-weight: bold;
+  text-shadow: none;
+}
+
+.content-page-title {
+  display: block;
+  margin-bottom: 4px;
+  font-family: var(--cypher-title-font);
+  font-size: 34px;
+  line-height: 1.1;
+}
+
+.content-page-heading {
+  position: relative;
+}
+
+.content-page-heading > :is(button, .content-page-tag) {
+  position: absolute;
+  right: 0;
+  bottom: 8px;
+}
+
+.content-page h2 {
+  margin: 40px 0 18px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--cypher-line);
+  font-size: 22px;
+}
+
+.content-page h3 {
+  font-size: 18px;
+}
+
+.content-page-ability-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin-bottom: 6px;
+}
+
+.content-page p {
+  margin: 0 0 12px;
+}
+
+.content-page small {
+  color: var(--cypher-text-muted);
+  font-size: 14px;
+}
+
+.content-page img {
+  border: none;
+}
+
+.content-page button {
+  width: auto;
+  height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--cypher-line-button);
+  border-radius: var(--cypher-corner);
+  background: transparent;
+  color: inherit;
+  font-family: var(--cypher-font);
+  font-size: 15px;
+}
+
+.content-page button:hover {
+  background: var(--cypher-row-hover);
+}
+
+.content-page-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.content-page-header > img {
+  width: 76px;
+  height: 76px;
+  border-radius: var(--cypher-corner-large);
+}
+
+.content-page-header > div {
+  flex: 1;
+}
+
+.content-page-panel {
+  margin-top: 24px;
+  padding: 20px 22px;
+  border-radius: var(--cypher-corner-large);
+  background: var(--cypher-panel);
+}
+
+.content-page-pools {
+  display: grid;
+  grid-auto-columns: 1fr;
+  grid-auto-flow: column;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.content-page-pools :is(b, small) {
+  display: block;
+}
+
+.content-page-pools b {
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.content-page .none {
+  opacity: 0.4;
+}
+
+.content-page-panel dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 10px 24px;
+  margin: 0;
+}
+
+.content-page-pools + :is(dl, ul) {
+  padding-top: 18px;
+  border-top: 1px solid var(--cypher-line);
+}
+
+.content-page-panel :is(dt, dd) {
+  margin: 0;
+}
+
+.content-page-panel dt {
+  color: inherit;
+  text-shadow: none;
+  font-weight: bold;
+}
+
+.content-page-panel dd > span {
+  display: inline-block;
+  margin-right: 22px;
+}
+
+.content-page-panel dd > span > .fas {
+  width: 14px;
+  font-size: 13px;
+}
+
+.content-page-wounds i {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  margin-left: 3px;
+  border: 1px solid currentcolor;
+  border-radius: 2px;
+  vertical-align: -2px;
+}
+
+.content-page-tier {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 20px;
+}
+
+.content-page-tier + .content-page-tier {
+  margin-top: 16px;
+}
+
+.content-page-tier-label {
+  align-self: start;
+  padding: 8px 0;
+  border-radius: var(--cypher-corner);
+  background: var(--cypher-accent);
+  color: white;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.content-page-tier-label :is(b, small) {
+  display: block;
+  color: inherit;
+}
+
+.content-page-tier-label b {
+  font-size: 20px;
+}
+
+.content-page-ability {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 14px;
+  padding: 16px 18px;
+  border-radius: var(--cypher-corner);
+  background: var(--cypher-panel);
+}
+
+.content-page-ability > .content-page-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.content-page-ability > img {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--cypher-corner);
+}
+
+.content-page-cost {
+  color: var(--cypher-text-muted);
+  font-family: var(--cypher-font);
+  font-size: 15px;
+}
+
+/* Flowchart of a focus. The sizes match those in content-page-sheet.js. */
+
+.content-page-chart {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 14px;
+}
+
+.content-page-chart-tiers,
+.content-page-chart-abilities {
+  display: grid;
+  grid-auto-rows: 78px;
+  row-gap: 42px;
+}
+
+.content-page-chart-tiers > div {
+  align-self: center;
+}
+
+.content-page-chart-abilities,
+.content-page-chart-row {
+  position: relative;
+}
+
+.content-page-chart svg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.content-page-chart path {
+  fill: none;
+  stroke: var(--cypher-text-muted);
+  stroke-width: 1.5px;
+  opacity: 0.6;
+  vector-effect: non-scaling-stroke;
+}
+
+.content-page-chart path.active {
+  stroke: var(--cypher-accent);
+  stroke-width: 3px;
+  opacity: 1;
+}
+
+.content-page-chart-node {
+  position: absolute;
+  height: 100%;
+  padding: 0 11px;
+}
+
+.content-page-chart-node.unlocked::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: calc(50% - 5px);
+  border: 5px solid transparent;
+  border-top: 7px solid var(--cypher-text-muted);
+  border-bottom: none;
+}
+
+.content-page-chart-node > i {
+  position: absolute;
+  top: calc(50% - 6px);
+  left: calc(100% - 8px);
+  width: 16px;
+  color: var(--cypher-text-muted);
+  font-size: 12px;
+  line-height: 1;
+  text-align: center;
+}
+
+.content-page .content-page-chart-node button {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  height: 100%;
+  padding: 6px 9px;
+  background: var(--cypher-panel);
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.2;
+  text-align: left;
+  white-space: normal;
+}
+
+.content-page-chart-node span {
+  min-width: 0;
+  hyphens: auto;
+}
+
+.content-page-chart.wide .content-page-chart-node {
+  padding: 0 9px;
+}
+
+.content-page .content-page-chart.wide button {
+  gap: 7px;
+  padding: 6px;
+}
+
+.content-page-chart.wide img {
+  flex-basis: 26px;
+  width: 26px;
+  height: 26px;
+}
+
+.content-page .content-page-chart-node button:is(:hover, :focus-visible) {
+  border-color: var(--cypher-accent);
+  background: var(--cypher-panel-hover);
+}
+
+.content-page-chart-node img {
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--cypher-corner);
+}
+
+.content-page-chart-node small {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+/* Abilities of the flowchart have their description in a tooltip */
+
+#tooltip.content-page-tooltip-frame {
+  max-width: 440px;
+  padding: 0;
+  border: none;
+  background: none;
+  text-align: left;
+}
+
+.content-page.content-page-tooltip {
+  container-type: normal;
+  padding: 18px 20px;
+  border: 1px solid var(--cypher-line-button);
+  font-size: 15px;
+}
+
+/* Lists, tables, and advice in the text */
+
+.content-page-text > :last-child {
+  margin-bottom: 0;
+}
+
+.content-page :is(.content-page-text, .content-page-panel) ul {
+  margin: 0 0 12px;
+  padding-left: 22px;
+}
+
+.content-page :is(.content-page-text, .content-page-panel) li {
+  margin: 0 0 6px;
+}
+
+.content-page .content-page-panel > ul {
+  margin: 0;
+}
+
+.content-page:is(.content-page-text, :has(.content-page-text)) blockquote {
+  margin: 16px 0;
+  padding: 14px 18px;
+  border: 1px solid var(--cypher-line-button);
+  border-radius: var(--cypher-corner);
+  background: none;
+  color: inherit;
+  font-family: inherit;
+  font-size: 15px;
+  font-style: normal;
+}
+
+.content-page blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+.content-page table {
+  margin: 0 0 12px;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+.content-page table :is(th, thead) {
+  background: none;
+  color: inherit;
+  font-weight: bold;
+  text-align: left;
+  text-shadow: none;
+}
+
+.content-page table :is(th, td) {
+  padding: 8px 12px 8px 0;
+  border-bottom: 1px solid var(--cypher-line);
+  vertical-align: top;
+}
+
+.content-page table tr {
+  background: none;
+}
+
+.content-page-tag {
+  padding: 1px 8px;
+  border: 1px solid var(--cypher-line-button);
+  border-radius: var(--cypher-corner);
+  color: var(--cypher-text-muted);
+  font-family: var(--cypher-font);
+  font-size: 13px;
+  font-weight: normal;
+}
+
+.content-page-note {
+  padding-left: 12px;
+  border-left: 3px solid var(--cypher-accent);
+}
+
+.content-page-note em:first-child {
+  font-style: normal;
+  font-weight: bold;
+}
+
+.content-page .content-page-choose {
+  margin: 0;
+  padding: 12px 18px;
+  border-radius: var(--cypher-corner);
+  background: var(--cypher-panel);
+}
+
+.content-page a.content-link {
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font-size: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--cypher-line-button);
+  text-underline-offset: 3px;
+}
+
+.content-page a.content-link i {
+  display: none;
+}
+
+.content-page h3 a.content-link {
+  text-decoration: none;
+}
+
+.content-page h3 a.content-link:hover {
+  text-decoration: underline;
+}
+
+.content-page a.content-link img {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  margin-right: 5px;
+  border-radius: 3px;
+  vertical-align: -6px;
+}
+
+.content-page-backgrounds {
+  margin: 0;
+  padding: 0;
+  columns: 2;
+  column-gap: 28px;
+  list-style: none;
+}
+
+.content-page-backgrounds li {
+  margin: 0 0 8px;
+  padding: 8px 12px;
+  border-left: 3px solid var(--cypher-line);
+  break-inside: avoid;
+}
+
+.content-page-backgrounds li.chosen {
+  border-left-color: var(--cypher-accent);
+  background: var(--cypher-panel-hover);
+}
+
+@container (width < 560px) {
+  .content-page-backgrounds {
+    columns: 1;
+  }
+
+  .content-page-header {
+    flex-wrap: wrap;
+  }
+
+  .content-page-chart-node img {
+    display: none;
+  }
+}

@@ -75,7 +75,144 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LHbaswd1cThnNbLO"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Recover Faster",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Szwdy7KdC5Qbq3dP"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.UilR4Ru8hF4hnVtG"
+        },
+        {
+          "name": "Fleet of Foot",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.UilR4Ru8hF4hnVtG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.uNclbxlx04I7q9K0",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3XHdEun1F8iDyOj3",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6L5xNTbeJb2HoNC6"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Szwdy7KdC5Qbq3dP"
+        },
+        {
+          "name": "Get Out",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Szwdy7KdC5Qbq3dP",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3XHdEun1F8iDyOj3"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.uNclbxlx04I7q9K0"
+        },
+        {
+          "name": "Obstacle Running",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2RlEcozxRKIWw4AC",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lSNuz5vHjQcC5qVG"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3XHdEun1F8iDyOj3"
+        },
+        {
+          "name": "Escape",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lSNuz5vHjQcC5qVG"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6L5xNTbeJb2HoNC6"
+        },
+        {
+          "name": "Incredible Running Speed",
+          "tier": 3,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YSQDGQyunaxRmMLj",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.FWKgnvDoFfyTnL5i"
+          ],
+          "note": "Genre restricted",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2RlEcozxRKIWw4AC"
+        },
+        {
+          "name": "Speedy Threat",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.FWKgnvDoFfyTnL5i",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3V9nyZkoRzI1z6ln"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lSNuz5vHjQcC5qVG"
+        },
+        {
+          "name": "Blink of an Eye",
+          "tier": 4,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.I0CV7WLRzmRCq2r3",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.l1qhwKsb4Naz2k4h"
+          ],
+          "note": "Genre restricted",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YSQDGQyunaxRmMLj"
+        },
+        {
+          "name": "Increasing Determination",
+          "tier": 4,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.l1qhwKsb4Naz2k4h"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.FWKgnvDoFfyTnL5i"
+        },
+        {
+          "name": "Speed for Mind",
+          "tier": 4,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.l1qhwKsb4Naz2k4h"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3V9nyZkoRzI1z6ln"
+        },
+        {
+          "name": "Hard to See",
+          "tier": 5,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LHbaswd1cThnNbLO",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WvzWCYxX8fRNypKt"
+          ],
+          "note": "Genre restricted",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.I0CV7WLRzmRCq2r3"
+        },
+        {
+          "name": "Go to Ground",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WvzWCYxX8fRNypKt"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.l1qhwKsb4Naz2k4h"
+        },
+        {
+          "name": "Up to Speed",
+          "tier": 6,
+          "column": 0,
+          "to": [],
+          "note": "Genre restricted",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LHbaswd1cThnNbLO"
+        },
+        {
+          "name": "Speed Surge",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WvzWCYxX8fRNypKt"
+        }
+      ]
     }
   }
 }

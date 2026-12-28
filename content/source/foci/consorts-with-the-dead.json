@@ -73,7 +73,142 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Bone Lore",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xGpf3F9RGMKitgAB",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Q8PtPE8Xa3S2IphY",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.d3gm5dLQTmeA6vYJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.md0FoZAM4cZvjv64"
+        },
+        {
+          "name": "Basic Necromancy",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.md0FoZAM4cZvjv64",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.iEzAWS5UUtUgYZjx",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.d3gm5dLQTmeA6vYJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xGpf3F9RGMKitgAB"
+        },
+        {
+          "name": "Speaker for the Dead",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xGpf3F9RGMKitgAB",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.d3gm5dLQTmeA6vYJ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.K6ph6hp9BdHIDzgT"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.iEzAWS5UUtUgYZjx"
+        },
+        {
+          "name": "Improved Necromancy",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.JbxDCB6KmTcnnVQ5"
+          ],
+          "note": "Requires Basic Necromancy",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Q8PtPE8Xa3S2IphY"
+        },
+        {
+          "name": "Blood Sorcery",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.JbxDCB6KmTcnnVQ5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DCsqokb02v5hP65O"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.d3gm5dLQTmeA6vYJ"
+        },
+        {
+          "name": "Improved Speaker",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DCsqokb02v5hP65O"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.K6ph6hp9BdHIDzgT"
+        },
+        {
+          "name": "Repair Flesh",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.aneLNDY5SFiJyGAr",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.B46NicaKSKj6Z9A7"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.JbxDCB6KmTcnnVQ5"
+        },
+        {
+          "name": "Reading the Room",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.B46NicaKSKj6Z9A7"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DCsqokb02v5hP65O"
+        },
+        {
+          "name": "Greater Necromancy",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OOFIWyngvFFeX1GK"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aneLNDY5SFiJyGAr"
+        },
+        {
+          "name": "Wraith Cloak",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OOFIWyngvFFeX1GK",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZQY8BLHNqilt2xsM"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.B46NicaKSKj6Z9A7"
+        },
+        {
+          "name": "Wall of Bones",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.nCyb0E1FuwwbhOCx",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OOFIWyngvFFeX1GK"
+        },
+        {
+          "name": "Terrifying Gaze",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZQY8BLHNqilt2xsM"
+        },
+        {
+          "name": "True Necromancy",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.nCyb0E1FuwwbhOCx"
+        },
+        {
+          "name": "Word of Death",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq"
+        }
+      ]
     }
   }
 }

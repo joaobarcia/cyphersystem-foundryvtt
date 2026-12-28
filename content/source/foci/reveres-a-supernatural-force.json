@@ -74,7 +74,141 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.stnnL0dm9tDSmpif"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Defensive Precognition",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VJFSSJdV1mszW4Y6",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YvDljpM4EabY4H21"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.PnpdErKJcvyy9r7E"
+        },
+        {
+          "name": "Use the Force",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.PnpdErKJcvyy9r7E",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8uRis3GjI5FZP6vc",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YvDljpM4EabY4H21",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KgRbVvoBcPwz0ka1"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VJFSSJdV1mszW4Y6"
+        },
+        {
+          "name": "Push",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VJFSSJdV1mszW4Y6"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8uRis3GjI5FZP6vc"
+        },
+        {
+          "name": "Telepathic Message",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.IV6G8vUj2qajeJsU"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YvDljpM4EabY4H21"
+        },
+        {
+          "name": "Desperate Feat",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.IV6G8vUj2qajeJsU",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.HAErp34cRoXsaV1D"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH"
+        },
+        {
+          "name": "Telekinesis",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.HAErp34cRoXsaV1D"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KgRbVvoBcPwz0ka1"
+        },
+        {
+          "name": "Psychic Suggestion",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dkjrlvpkp7EikVeN",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Pskznke6up2FfrOL"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.IV6G8vUj2qajeJsU"
+        },
+        {
+          "name": "Acrobatic Attack",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dkjrlvpkp7EikVeN",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Pskznke6up2FfrOL"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HAErp34cRoXsaV1D"
+        },
+        {
+          "name": "Unbalancing Strike",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VMUnAgn1M6M1RQUU"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dkjrlvpkp7EikVeN"
+        },
+        {
+          "name": "Telekinetic Crush",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KbnIuidrYxF0Q1rc"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Pskznke6up2FfrOL"
+        },
+        {
+          "name": "Total Awareness",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.stnnL0dm9tDSmpif",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3iiX0akR1gOej4yW"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VMUnAgn1M6M1RQUU"
+        },
+        {
+          "name": "Telekinetic Throw",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.stnnL0dm9tDSmpif",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3iiX0akR1gOej4yW"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KbnIuidrYxF0Q1rc"
+        },
+        {
+          "name": "Return to Sender",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.stnnL0dm9tDSmpif"
+        },
+        {
+          "name": "Lethal Capability",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3iiX0akR1gOej4yW"
+        }
+      ]
     }
   }
 }

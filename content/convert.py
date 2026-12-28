@@ -18,6 +18,7 @@ from pathlib import Path
 
 SOURCE = Path(__file__).parent / "source"
 FOUNDRY_ICONS = json.loads((Path(__file__).parent / "icons.json").read_text(encoding="utf-8"))
+FLOWCHARTS = json.loads((Path(__file__).parent / "flowcharts.json").read_text(encoding="utf-8"))
 ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
 WORD = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 
@@ -376,6 +377,7 @@ class Entry:
         self.changes = {}
         self.parts = []
         self.abilities = []
+        self.flowchart = None
 
     def add_abilities(self, paragraphs, tier):
         abilities = split_abilities(paragraphs, self.name.split(" (")[0], self.genres, tier)
@@ -398,7 +400,15 @@ class Entry:
                 content = content.replace(name + " list", link("genre-abilities", name) + " list")
         if self.abilities:
             self.changes["abilities"] = [{"tier": a.tier, "uuid": uuid("abilities", a.item_name)} for a in self.abilities]
-        write(self.pack, self.name, {"content": content}, self.genres, icon=foundry_icon(self.pack, self.name), changes=self.changes)
+        flags = {"flowchart": self.link_flowchart()} if self.flowchart else {}
+        write(self.pack, self.name, {"content": content}, self.genres, icon=foundry_icon(self.pack, self.name), changes=self.changes, **flags)
+
+    def link_flowchart(self):
+        """Refer to the abilities of the flowchart by their item."""
+        uuids = {a.name: uuid("abilities", a.item_name) for a in self.abilities}
+        if set(uuids) != {node["name"] for node in self.flowchart}:
+            raise ValueError(f"The flowchart of {self.name} has other abilities than its text")
+        return [{**node, "uuid": uuids[node["name"]], "to": [uuids[name] for name in node["to"]]} for node in self.flowchart]
 
 
 def read_benefits(entry, paragraphs):
@@ -490,6 +500,7 @@ def convert_foci(document):
         entry = Entry("foci", name, genres[name.lower()])
         # Two abilities at the first tier, then one for each new tier
         entry.changes["choose"] = {"first": 2, "later": 1}
+        entry.flowchart = FLOWCHARTS[name]
         headers = [i for i, p in enumerate(paragraphs) if p.style == "TypeHeaders"]
         entry.parts += paragraphs[:headers[0]]
         for p in paragraphs[:headers[0]]:

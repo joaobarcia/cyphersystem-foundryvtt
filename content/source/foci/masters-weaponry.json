@@ -92,7 +92,168 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BBkg70GUSO0M1M9y"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Weapon Master",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Wrb1AeuZhR2HLrbS",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.m8nueE89NpIkr8Tl"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lUHOL4rHUPUQszNW"
+        },
+        {
+          "name": "Display of Skill",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lUHOL4rHUPUQszNW",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6wpKwKKcvjMmMOsd",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gJNRQVt3Frg0JpjZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Wrb1AeuZhR2HLrbS"
+        },
+        {
+          "name": "Battle Competence",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Wrb1AeuZhR2HLrbS",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.vve2ZVUlhUsUMjPh"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6wpKwKKcvjMmMOsd"
+        },
+        {
+          "name": "Careful Shot",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.f36vzHr3zYlZawo8",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Xqde9ZYpMZsZlyin",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.RZ8DgefL9PePtwfy"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.m8nueE89NpIkr8Tl"
+        },
+        {
+          "name": "Throw Weapon",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Xqde9ZYpMZsZlyin",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.RZ8DgefL9PePtwfy"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gJNRQVt3Frg0JpjZ"
+        },
+        {
+          "name": "Perfect Attack",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Xqde9ZYpMZsZlyin",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.RZ8DgefL9PePtwfy"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.vve2ZVUlhUsUMjPh"
+        },
+        {
+          "name": "Spray",
+          "tier": 3,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qrE7cHRFTQhC62CZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.f36vzHr3zYlZawo8"
+        },
+        {
+          "name": "Rapid Attack",
+          "tier": 3,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qrE7cHRFTQhC62CZ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.jVLcKTZNjxTjqbhT"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Xqde9ZYpMZsZlyin"
+        },
+        {
+          "name": "Disarming Strike",
+          "tier": 3,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dTsWFPgXcWNW246n"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.RZ8DgefL9PePtwfy"
+        },
+        {
+          "name": "Special Shot",
+          "tier": 4,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qrE7cHRFTQhC62CZ"
+        },
+        {
+          "name": "Rival Talent",
+          "tier": 4,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hcYpysCbdkr8N5MU"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jVLcKTZNjxTjqbhT"
+        },
+        {
+          "name": "Never Fumble",
+          "tier": 4,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hcYpysCbdkr8N5MU"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dTsWFPgXcWNW246n"
+        },
+        {
+          "name": "Arc Spray",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BBkg70GUSO0M1M9y"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF"
+        },
+        {
+          "name": "That Was a Feint",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BBkg70GUSO0M1M9y",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.TID8Zeg30ydNvOTP"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hcYpysCbdkr8N5MU"
+        },
+        {
+          "name": "Shot Collision",
+          "tier": 6,
+          "column": 0,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BBkg70GUSO0M1M9y"
+        },
+        {
+          "name": "Lethal Strike",
+          "tier": 6,
+          "column": 2,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+        },
+        {
+          "name": "Perfect Follow-Through",
+          "tier": 6,
+          "column": 4,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.TID8Zeg30ydNvOTP"
+        }
+      ]
     }
   }
 }

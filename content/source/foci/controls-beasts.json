@@ -72,7 +72,129 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.C4Z9hzhj0ojUnqhV"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Understand Beast",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hJGi7cKD4LuCSI9z"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VNeTCpZSZL4Cj4hx"
+        },
+        {
+          "name": "Beast Companion",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VNeTCpZSZL4Cj4hx",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.RW0GYpTPOjqkqWDR",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ezwx86KVsurleaxa",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.958CulJVbvLMDZ0E"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hJGi7cKD4LuCSI9z"
+        },
+        {
+          "name": "Friend to Small Creatures",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hJGi7cKD4LuCSI9z"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.RW0GYpTPOjqkqWDR"
+        },
+        {
+          "name": "Beast Communication",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.wSI6ikDRAZhs1XDH",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.4C7VSnAUlSUv7oKC"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ezwx86KVsurleaxa"
+        },
+        {
+          "name": "Soothe the Savage",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.4C7VSnAUlSUv7oKC"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.958CulJVbvLMDZ0E"
+        },
+        {
+          "name": "Mount",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Bvm9bA0GsPjBd1DL",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9aja5C2moxw8xRa6"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.wSI6ikDRAZhs1XDH"
+        },
+        {
+          "name": "Stronger Together",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9aja5C2moxw8xRa6"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.4C7VSnAUlSUv7oKC"
+        },
+        {
+          "name": "Beast Eyes",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VuSqnMSsyCMIvYOg",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.nr5u35tGNEcru0A1"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Bvm9bA0GsPjBd1DL"
+        },
+        {
+          "name": "Improved Companion",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.nr5u35tGNEcru0A1"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9aja5C2moxw8xRa6"
+        },
+        {
+          "name": "Beast Betterment",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.nWmNgSypNsyY29qw",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.C4Z9hzhj0ojUnqhV"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VuSqnMSsyCMIvYOg"
+        },
+        {
+          "name": "Beast Call",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.C4Z9hzhj0ojUnqhV"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.nr5u35tGNEcru0A1"
+        },
+        {
+          "name": "Armored Beast",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.nWmNgSypNsyY29qw"
+        },
+        {
+          "name": "Control the Savage",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.C4Z9hzhj0ojUnqhV"
+        }
+      ]
     }
   }
 }

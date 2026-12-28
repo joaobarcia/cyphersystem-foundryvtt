@@ -70,7 +70,135 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.V8cQUmy5zWp4c5gq"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Sense Magic",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.eRXOLAJqWcfytwtd",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.iFCIUeL56L0pzyAo"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Ws1qjZziigZip2BM"
+        },
+        {
+          "name": "Minor Illusion",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Ws1qjZziigZip2BM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ykFvUyX7YQWLvVMi",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.iFCIUeL56L0pzyAo"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.eRXOLAJqWcfytwtd"
+        },
+        {
+          "name": "Hedge Magic",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.eRXOLAJqWcfytwtd",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2yFitigiWPfSz6nQ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ykFvUyX7YQWLvVMi"
+        },
+        {
+          "name": "Reveal Illusion",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qleaErLFuMa4oZUG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cXjRZymnZHAX2V3v"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.iFCIUeL56L0pzyAo"
+        },
+        {
+          "name": "Illusory Disguise",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qleaErLFuMa4oZUG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cXjRZymnZHAX2V3v"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2yFitigiWPfSz6nQ"
+        },
+        {
+          "name": "Major Illusion",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cXjRZymnZHAX2V3v",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.PeH884iF7wS9SeAO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qleaErLFuMa4oZUG"
+        },
+        {
+          "name": "Cast Illusion",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qleaErLFuMa4oZUG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NeOyaXMx6gwNxjww"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cXjRZymnZHAX2V3v"
+        },
+        {
+          "name": "Illusion Cocoon",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.N2ATRelF45Eug1JK",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.nqT5qstANJ503wub"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.PeH884iF7wS9SeAO"
+        },
+        {
+          "name": "Illusory Selves",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.nqT5qstANJ503wub"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NeOyaXMx6gwNxjww"
+        },
+        {
+          "name": "Terrifying Image",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZcRDS4CQ3fb004dq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N2ATRelF45Eug1JK"
+        },
+        {
+          "name": "Invisibility",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.V8cQUmy5zWp4c5gq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.nqT5qstANJ503wub"
+        },
+        {
+          "name": "Grandiose Illusion",
+          "tier": 6,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.V8cQUmy5zWp4c5gq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZcRDS4CQ3fb004dq"
+        },
+        {
+          "name": "Permanent Illusion",
+          "tier": 6,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZcRDS4CQ3fb004dq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.V8cQUmy5zWp4c5gq"
+        }
+      ]
     }
   }
 }

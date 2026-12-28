@@ -81,7 +81,147 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dDlObiZkiEuYJPxn"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Imperturbable",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2gnIWtBeeE1gJrxL",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.moB7qLiLKl86DzXR"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.C3Ae5idJp2BNVxYv"
+        },
+        {
+          "name": "Battle Competence",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.C3Ae5idJp2BNVxYv",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Z9KAHoqNpa5uiMR1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.moB7qLiLKl86DzXR",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OQXTbGFZruWn8ySf"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2gnIWtBeeE1gJrxL"
+        },
+        {
+          "name": "Nothing but Defend",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2gnIWtBeeE1gJrxL",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OQXTbGFZruWn8ySf"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Z9KAHoqNpa5uiMR1"
+        },
+        {
+          "name": "Shield Master",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OuSrPks4fkKdUnXE",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2Dv4jYgcSsacep5e"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.moB7qLiLKl86DzXR"
+        },
+        {
+          "name": "Resist the Elements",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2Dv4jYgcSsacep5e",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.mC2aWXAE63nhs0mx"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OQXTbGFZruWn8ySf"
+        },
+        {
+          "name": "Throw Shield",
+          "tier": 3,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.t4swcscDTOLbHzm4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OuSrPks4fkKdUnXE"
+        },
+        {
+          "name": "Unmovable",
+          "tier": 3,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DU0CUjCmxWFs2oIW"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2Dv4jYgcSsacep5e"
+        },
+        {
+          "name": "Defend and Respond",
+          "tier": 3,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DU0CUjCmxWFs2oIW"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.mC2aWXAE63nhs0mx"
+        },
+        {
+          "name": "Inspiring Defense",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8ZQn9FH8BHJbLYx3",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5A4IYSOmyL1aqN3q"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.t4swcscDTOLbHzm4"
+        },
+        {
+          "name": "Hard-Won Resilience",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5A4IYSOmyL1aqN3q"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DU0CUjCmxWFs2oIW"
+        },
+        {
+          "name": "Tower of Will",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.IZzBgO6rBdVqRqn8",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.J27M6dauYe0G4O58"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8ZQn9FH8BHJbLYx3"
+        },
+        {
+          "name": "Weave an Iron Wall",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dDlObiZkiEuYJPxn"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5A4IYSOmyL1aqN3q"
+        },
+        {
+          "name": "Bouncing Shield",
+          "tier": 6,
+          "column": 0,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.IZzBgO6rBdVqRqn8"
+        },
+        {
+          "name": "Attenuate Threat",
+          "tier": 6,
+          "column": 2,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.J27M6dauYe0G4O58"
+        },
+        {
+          "name": "Lethal Capability",
+          "tier": 6,
+          "column": 4,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dDlObiZkiEuYJPxn"
+        }
+      ]
     }
   }
 }

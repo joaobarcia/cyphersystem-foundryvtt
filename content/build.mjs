@@ -45,6 +45,7 @@ function addItem(pack, item, batch) {
 }
 
 // Each journal entry has a single page. Its title is hidden, because it is the same as the title of the entry.
+// The sheets only exist with the new Cypher (module/forms/content-page-sheet.js). Without them, Foundry shows a normal journal.
 function addJournal(entry, batch) {
   const pageId = makeId(`${entry._id}/page`);
   batch.put(`!journal.pages!${entry._id}.${pageId}`, {
@@ -55,7 +56,7 @@ function addJournal(entry, batch) {
     text: {format: 1, content: entry.content},
     sort: 0,
     ownership: {default: -1},
-    flags: {},
+    flags: {core: {sheetClass: "cyphersystem.ContentPageSheet"}},
     _stats: stats
   });
   batch.put(`!journal!${entry._id}`, {
@@ -65,7 +66,7 @@ function addJournal(entry, batch) {
     folder: null,
     sort: 0,
     ownership: {default: 0},
-    flags: entry.flags,
+    flags: {...entry.flags, core: {sheetClass: "cyphersystem.ContentEntrySheet"}},
     _stats: stats
   });
 }

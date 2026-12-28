@@ -65,7 +65,114 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.PzUbkGuQVsZdH11C"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Life Lessons",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.bl2Q0j166z03pT4c",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hc1i4GtbGQOaDB5i",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.pVQOiZAT35LMEhVJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.bxTdO6HM7VUK4jW4"
+        },
+        {
+          "name": "Joy in Small Things",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.bxTdO6HM7VUK4jW4",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.vc12dkttR05AOgYu",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hc1i4GtbGQOaDB5i",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.pVQOiZAT35LMEhVJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.bl2Q0j166z03pT4c"
+        },
+        {
+          "name": "Picking Up the Slack",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.bl2Q0j166z03pT4c",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.pVQOiZAT35LMEhVJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.vc12dkttR05AOgYu"
+        },
+        {
+          "name": "Inspiring Ease",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WWgeDN5iW2LSDVPL"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hc1i4GtbGQOaDB5i"
+        },
+        {
+          "name": "Totally Chill",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kDi1kmq5jQE6pjjd"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.pVQOiZAT35LMEhVJ"
+        },
+        {
+          "name": "Improvise",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5wmKn3cuoGChRUdi",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.CfFZWreW739cu7XD"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WWgeDN5iW2LSDVPL"
+        },
+        {
+          "name": "Extra Padding",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5wmKn3cuoGChRUdi",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.CfFZWreW739cu7XD"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kDi1kmq5jQE6pjjd"
+        },
+        {
+          "name": "Agile Wit",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DKBSF8gTunFnwICd"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5wmKn3cuoGChRUdi"
+        },
+        {
+          "name": "Gather Your Strength",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DKBSF8gTunFnwICd"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.CfFZWreW739cu7XD"
+        },
+        {
+          "name": "Attention to Detail",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.PzUbkGuQVsZdH11C"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DKBSF8gTunFnwICd"
+        },
+        {
+          "name": "Drawing on Life’s Experiences",
+          "tier": 6,
+          "column": 2,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.PzUbkGuQVsZdH11C"
+        }
+      ]
     }
   }
 }

@@ -73,7 +73,130 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0878xhmyxQyyk3eh"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Always Mighty",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.D4gAQeYmDye1iWBz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hDtLdgaIkop3AOyu",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6Rnq6Bsgy2XkhwEK"
+        },
+        {
+          "name": "Hitting Harder",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6Rnq6Bsgy2XkhwEK",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Hnead8cAp0QJxzzA",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.D4gAQeYmDye1iWBz"
+        },
+        {
+          "name": "Inspiring Display",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.D4gAQeYmDye1iWBz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.eFqRpcpHe1dH1tKX"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Hnead8cAp0QJxzzA"
+        },
+        {
+          "name": "Feat of Strength",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hDtLdgaIkop3AOyu"
+        },
+        {
+          "name": "Desperate Feat",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Md1W1Rb6hiQ7S6ri"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH"
+        },
+        {
+          "name": "Naturally Strong",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Md1W1Rb6hiQ7S6ri"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.eFqRpcpHe1dH1tKX"
+        },
+        {
+          "name": "Deep Reserves",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.tvUzyV58Wx4y7ZgX"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr"
+        },
+        {
+          "name": "Iron Fist",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.HwOn09qRLbkgaB22"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Md1W1Rb6hiQ7S6ri"
+        },
+        {
+          "name": "Amazing Strength",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KqNQVDqmjqLb4ksB"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.tvUzyV58Wx4y7ZgX"
+        },
+        {
+          "name": "Throw",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KqNQVDqmjqLb4ksB"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HwOn09qRLbkgaB22"
+        },
+        {
+          "name": "Brute Strike",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0878xhmyxQyyk3eh",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.52omjT3FeJpHKnmO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KqNQVDqmjqLb4ksB"
+        },
+        {
+          "name": "Jump Attack",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0878xhmyxQyyk3eh"
+        },
+        {
+          "name": "Brute Squad",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.52omjT3FeJpHKnmO"
+        }
+      ]
     }
   }
 }

@@ -77,7 +77,140 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aP8cWvAeJW5Uno0k"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Scratching and Kicking",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kh6DiddiGDrXUIJY"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Z6Zplr09KL3mXk7L"
+        },
+        {
+          "name": "Dirty Trick",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Z6Zplr09KL3mXk7L",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.oRjOCqiPqQ9OVq4i",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.CMAn6HBaDnkT96FJ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.N6Izemd4pbRp5TTG"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kh6DiddiGDrXUIJY"
+        },
+        {
+          "name": "Go for the Eyes",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kh6DiddiGDrXUIJY"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oRjOCqiPqQ9OVq4i"
+        },
+        {
+          "name": "When the Deal Bombs",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.q5begsNXUbHRJvVE"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.CMAn6HBaDnkT96FJ"
+        },
+        {
+          "name": "Sneak Attack",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.q5begsNXUbHRJvVE",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w"
+        },
+        {
+          "name": "Despite My Wounds",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N6Izemd4pbRp5TTG"
+        },
+        {
+          "name": "Incapacitating Attack",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.jPBA1uKTXv1dFqju",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.GYnjh7vGRQsMHJqC"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.q5begsNXUbHRJvVE"
+        },
+        {
+          "name": "Fast Kill",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.jPBA1uKTXv1dFqju",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.GYnjh7vGRQsMHJqC"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+        },
+        {
+          "name": "Feint",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7uDrDFT16yaJKCs4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jPBA1uKTXv1dFqju"
+        },
+        {
+          "name": "Mind Games",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cFaS9PooW9vkGlCH"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.GYnjh7vGRQsMHJqC"
+        },
+        {
+          "name": "Knock Out",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.aP8cWvAeJW5Uno0k",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7uDrDFT16yaJKCs4"
+        },
+        {
+          "name": "Using the Environment",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.aP8cWvAeJW5Uno0k",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cFaS9PooW9vkGlCH"
+        },
+        {
+          "name": "Twisting the Knife",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aP8cWvAeJW5Uno0k"
+        },
+        {
+          "name": "Lethal Strike",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+        }
+      ]
     }
   }
 }

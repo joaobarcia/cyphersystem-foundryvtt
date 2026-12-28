@@ -69,7 +69,121 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.y8RSPuKAI65RdxM6"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Push on Through",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xpyknBMSEvshNid7",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6Rnq6Bsgy2XkhwEK",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ntCDSMsF0ijPSo62"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cYhtPfhHjSPBQ1Lr"
+        },
+        {
+          "name": "Determination",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cYhtPfhHjSPBQ1Lr",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xpyknBMSEvshNid7"
+        },
+        {
+          "name": "Safe Fall",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xpyknBMSEvshNid7",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6Rnq6Bsgy2XkhwEK",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ntCDSMsF0ijPSo62"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe"
+        },
+        {
+          "name": "Always Mighty",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5FXLcFYV3UBOYrFZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6Rnq6Bsgy2XkhwEK"
+        },
+        {
+          "name": "Ignore the Pain",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VRnxb4AUf0SA88aV"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ntCDSMsF0ijPSo62"
+        },
+        {
+          "name": "Hidden Reserves",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VRnxb4AUf0SA88aV",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qTwe7AOzwYaNzIt4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5FXLcFYV3UBOYrFZ"
+        },
+        {
+          "name": "Blood Fever",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5FXLcFYV3UBOYrFZ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.yR2FqL9ifGRcqY56"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VRnxb4AUf0SA88aV"
+        },
+        {
+          "name": "Outlast the Foe",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.j8sPdXu3JDmwy5hU"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qTwe7AOzwYaNzIt4"
+        },
+        {
+          "name": "Increasing Determination",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.j8sPdXu3JDmwy5hU"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.yR2FqL9ifGRcqY56"
+        },
+        {
+          "name": "Not Dead Yet",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Zwa3hOTOVl6KUwJr",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.y8RSPuKAI65RdxM6"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.j8sPdXu3JDmwy5hU"
+        },
+        {
+          "name": "Final Defiance",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Zwa3hOTOVl6KUwJr"
+        },
+        {
+          "name": "Ignore Affliction",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.y8RSPuKAI65RdxM6"
+        }
+      ]
     }
   }
 }

@@ -73,7 +73,133 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0YKJ4zPun4wKh7cR"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Easing the Pain",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NrLrrHkJYGnWW4Oy",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.nNrwXA5PxxxclgtZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VBAgYHlQ3Vz5EBfI"
+        },
+        {
+          "name": "Healing Hand",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VBAgYHlQ3Vz5EBfI",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.A0l9sr00AbJmtOVr",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.nNrwXA5PxxxclgtZ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SJLtzmdtjGmecWis"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NrLrrHkJYGnWW4Oy"
+        },
+        {
+          "name": "Resilience",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NrLrrHkJYGnWW4Oy",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SJLtzmdtjGmecWis"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.A0l9sr00AbJmtOVr"
+        },
+        {
+          "name": "Healing Beacon",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SJLtzmdtjGmecWis",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Dvw3qYSuEb4mXdxn"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.nNrwXA5PxxxclgtZ"
+        },
+        {
+          "name": "Alleviate Malady",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.nNrwXA5PxxxclgtZ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gqG2reZXh8MXyHqk"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SJLtzmdtjGmecWis"
+        },
+        {
+          "name": "Font of Healing",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.zm9sffXFFnMDjYCd",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.vrrAOJRiXGkPOpX0"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Dvw3qYSuEb4mXdxn"
+        },
+        {
+          "name": "Font of Recovery",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.zm9sffXFFnMDjYCd",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.vrrAOJRiXGkPOpX0"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gqG2reZXh8MXyHqk"
+        },
+        {
+          "name": "Resuscitate",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9jC3uJ7ZHKzTABwn"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zm9sffXFFnMDjYCd"
+        },
+        {
+          "name": "Healing Shield",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.e9zKDZfbUp4IxdsT"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.vrrAOJRiXGkPOpX0"
+        },
+        {
+          "name": "Ranged Healer",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9N6ghrrZBvTM6Xre",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0YKJ4zPun4wKh7cR"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9jC3uJ7ZHKzTABwn"
+        },
+        {
+          "name": "Rewind Time",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9N6ghrrZBvTM6Xre",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0YKJ4zPun4wKh7cR"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.e9zKDZfbUp4IxdsT"
+        },
+        {
+          "name": "Greater Healing Hand",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9N6ghrrZBvTM6Xre"
+        },
+        {
+          "name": "Superior Healer",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0YKJ4zPun4wKh7cR"
+        }
+      ]
     }
   }
 }

@@ -69,7 +69,131 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Ulzf0kZcIhxqqeeT"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Defensive Cybernetics",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.bOheRCUH4whpFcTm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.zUkfL6ohptVL1SGB"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OIQVlSGEMS5z96z0"
+        },
+        {
+          "name": "Powered Cybernetics",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OIQVlSGEMS5z96z0",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Ntsawbvi9yHyS2AO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.bOheRCUH4whpFcTm"
+        },
+        {
+          "name": "Hidden Shield",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.bOheRCUH4whpFcTm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YllFkWmGwWC1wOVs"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Ntsawbvi9yHyS2AO"
+        },
+        {
+          "name": "High-Speed Interface",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.jsLhU4suLdek1WU7",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.oDPHfiwNJryhqU0V"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zUkfL6ohptVL1SGB"
+        },
+        {
+          "name": "HUD",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.jsLhU4suLdek1WU7",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.oDPHfiwNJryhqU0V"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YllFkWmGwWC1wOVs"
+        },
+        {
+          "name": "Weaponization",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.J91DSUp7U2DiqE7j"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jsLhU4suLdek1WU7"
+        },
+        {
+          "name": "Enhanced Self-Repair",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.FKroiu5x86qqIgbQ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oDPHfiwNJryhqU0V"
+        },
+        {
+          "name": "Deep Reserves",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.FKroiu5x86qqIgbQ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6cN11ITH1m2hVRsB"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.J91DSUp7U2DiqE7j"
+        },
+        {
+          "name": "Fusion",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.J91DSUp7U2DiqE7j",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.uy4wZLI3e0EYvTV5"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.FKroiu5x86qqIgbQ"
+        },
+        {
+          "name": "Bolts of Power",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Ulzf0kZcIhxqqeeT",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fgcjBl9XHvwax5IJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6cN11ITH1m2hVRsB"
+        },
+        {
+          "name": "Closed Loop Body",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Ulzf0kZcIhxqqeeT",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fgcjBl9XHvwax5IJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.uy4wZLI3e0EYvTV5"
+        },
+        {
+          "name": "Embedded Drone",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Ulzf0kZcIhxqqeeT"
+        },
+        {
+          "name": "Cybernetic Alacrity",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fgcjBl9XHvwax5IJ"
+        }
+      ]
     }
   }
 }

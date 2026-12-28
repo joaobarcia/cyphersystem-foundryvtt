@@ -94,7 +94,186 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VHr9BMd7eu8mWpYg"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Call Upon the Beast",
+          "tier": 1,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qz2XbioCXcM6EG4K"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gYgtb3ZZ1LbzEmia"
+        },
+        {
+          "name": "Beast Form",
+          "tier": 1,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gYgtb3ZZ1LbzEmia",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.1Cg9GnClAyuDhC4U",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.q8ZWw4ynd9C1kZ1b",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8RX2xxf2x1ElRoFj",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.mmnzdgxkLC6DU8Nm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.P9niiUQGe17Aodkb"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qz2XbioCXcM6EG4K"
+        },
+        {
+          "name": "Keen Eye",
+          "tier": 1,
+          "column": 5,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qz2XbioCXcM6EG4K"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.1Cg9GnClAyuDhC4U"
+        },
+        {
+          "name": "Scales",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.GHWsUA67Ozs9maB4",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.se3zzRF9hAGJDlBv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.q8ZWw4ynd9C1kZ1b"
+        },
+        {
+          "name": "Controlled Change",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.se3zzRF9hAGJDlBv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8RX2xxf2x1ElRoFj"
+        },
+        {
+          "name": "Beast Senses",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.A3TnVX04QQE4nN9I"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.mmnzdgxkLC6DU8Nm"
+        },
+        {
+          "name": "Talons or Claws",
+          "tier": 2,
+          "column": 6,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.A3TnVX04QQE4nN9I"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.P9niiUQGe17Aodkb"
+        },
+        {
+          "name": "Wounded Fury",
+          "tier": 3,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.XKe0UG9BJv6qpnMJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.GHWsUA67Ozs9maB4"
+        },
+        {
+          "name": "Bigger Beast Form",
+          "tier": 3,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.XKe0UG9BJv6qpnMJ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MGBnmsWMfTzon2ZY",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Cspu404YwUtWH3Tu"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.se3zzRF9hAGJDlBv"
+        },
+        {
+          "name": "Sleeker Beast Form",
+          "tier": 3,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MGBnmsWMfTzon2ZY",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Cspu404YwUtWH3Tu",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.mQd9LpBSkkdtRR01"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.A3TnVX04QQE4nN9I"
+        },
+        {
+          "name": "Poison Bite",
+          "tier": 4,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.JhwWWhDuZe9OIbsG"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.XKe0UG9BJv6qpnMJ"
+        },
+        {
+          "name": "Greater Controlled Change",
+          "tier": 4,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.JhwWWhDuZe9OIbsG"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MGBnmsWMfTzon2ZY"
+        },
+        {
+          "name": "Beast Healing",
+          "tier": 4,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.52omjT3FeJpHKnmO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Cspu404YwUtWH3Tu"
+        },
+        {
+          "name": "Wings",
+          "tier": 4,
+          "column": 6,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.52omjT3FeJpHKnmO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.mQd9LpBSkkdtRR01"
+        },
+        {
+          "name": "Enhanced Beast Form",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.J1uhgdiaUrX5zOak",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VHr9BMd7eu8mWpYg"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.JhwWWhDuZe9OIbsG"
+        },
+        {
+          "name": "Brute Squad",
+          "tier": 5,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VHr9BMd7eu8mWpYg",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.jfJaJnW3N8fsQHPF"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.52omjT3FeJpHKnmO"
+        },
+        {
+          "name": "Constrict",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.J1uhgdiaUrX5zOak"
+        },
+        {
+          "name": "Perfect Control",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VHr9BMd7eu8mWpYg"
+        },
+        {
+          "name": "Lethal Capability",
+          "tier": 6,
+          "column": 5,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jfJaJnW3N8fsQHPF"
+        }
+      ]
     }
   }
 }

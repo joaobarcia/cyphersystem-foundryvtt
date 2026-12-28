@@ -73,7 +73,141 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sQx06S5qx2rPGSiq"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Thunder Crash",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Srur84fJetwdxKO5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.mWGxFuiL6lysWkiv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Gzx0pgTvws9dAZiV"
+        },
+        {
+          "name": "Lightning Hand",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Gzx0pgTvws9dAZiV",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gW93IiMakYxlaNTQ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.mWGxFuiL6lysWkiv",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Oaw03HkKyuPKz2Bx",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ATeb5CpACgybmj0a"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Srur84fJetwdxKO5"
+        },
+        {
+          "name": "Control Electric Device",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Srur84fJetwdxKO5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ATeb5CpACgybmj0a"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gW93IiMakYxlaNTQ"
+        },
+        {
+          "name": "Resist the Storm",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.4BpFCHKPLXwzUEE6"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.mWGxFuiL6lysWkiv"
+        },
+        {
+          "name": "Bolt Rider",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.4BpFCHKPLXwzUEE6",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9VDw7PI0XgXBghE8"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Oaw03HkKyuPKz2Bx"
+        },
+        {
+          "name": "Radiohead",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9VDw7PI0XgXBghE8"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ATeb5CpACgybmj0a"
+        },
+        {
+          "name": "Deafening Bolt",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.pLfZNHazhiM4Z0Xa"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.4BpFCHKPLXwzUEE6"
+        },
+        {
+          "name": "Electric Armor",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kXXP6EN6aNybtXT6"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9VDw7PI0XgXBghE8"
+        },
+        {
+          "name": "Bolts of Power",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xSezO1ZkuNzMVO8l"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.pLfZNHazhiM4Z0Xa"
+        },
+        {
+          "name": "Subsonic Rumble",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xSezO1ZkuNzMVO8l",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.rd0aTE8LuACmLlLe"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kXXP6EN6aNybtXT6"
+        },
+        {
+          "name": "Discharge",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NWquXiVZmdkknAMM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sQx06S5qx2rPGSiq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xSezO1ZkuNzMVO8l"
+        },
+        {
+          "name": "Electric Flight",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NWquXiVZmdkknAMM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sQx06S5qx2rPGSiq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.rd0aTE8LuACmLlLe"
+        },
+        {
+          "name": "Flash Across the Miles",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NWquXiVZmdkknAMM"
+        },
+        {
+          "name": "Wall of Lightning",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sQx06S5qx2rPGSiq"
+        }
+      ]
     }
   }
 }

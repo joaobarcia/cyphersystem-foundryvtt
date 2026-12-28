@@ -17,6 +17,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - New Cypher: settings for a standard, fantasy, or science fiction style. One is for the fonts, colors, and backgrounds of the interface, and one for the names and pictures of manifest cyphers.
   - The GM can choose the genres of the world. Players then only see entries of the compendiums that fit. The setting offers all genres that the compendiums have, also those of modules.
   - The lists of genre abilities aren’t in the list of compendiums. The types link to them.
+  - Types, foci, descriptors, species, and the lists of genre abilities have designed pages, with their numbers in a panel and a card for each ability. They open without the list of contents at the side.
+  - The pages of foci show the flowchart of their abilities. Its description is in a tooltip, and clicking an ability goes to it.
 - The settings for the new Cypher have their own group at the top of the system’s settings, which is only shown if the new Cypher is chosen.
 
 ### Changed

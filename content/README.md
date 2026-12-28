@@ -3,6 +3,7 @@
 - `source/` has one readable JSON file for each entry. Folders are compendiums.
 - `convert.py` creates `source/` from the Cypher Reference Document (.docx). It overwrites changes made by hand, so correct mistakes in the script.
 - `icons.json` has the icon for each entry, as a path in the `icons` folder of Foundry without `.webp`. Versions of an entry with their source in parentheses share its icon, unless they have their own. Journal entries have no picture in Foundry, so theirs is in `flags.cyphersystem.icon`, and the system adds it to the lists of the compendiums. Change icons here. The icons are part of Foundry and may not be redistributed, so never copy them to this repository.
+- `flowcharts.json` has the flowchart of each focus, which the document only has as a picture. For each ability: its tier, its column (in halves of a box), the abilities that its arrows lead `to`, and the `note` next to it, if any. Arrows between abilities of the same tier can go both ways.
 - `build.mjs` builds the compendiums in `packs/new-cypher-*` from `source/`. Run it after every change to `source/`.
 
 ```
@@ -42,6 +43,10 @@ New content can have new genres, such as `weird-west`. The setting “Genres” 
 | `chooseWeapon` | Number of weapons of the player's choice |
 | `equipmentBundle` | Items of the equipment bundle that are in the compendium. The text can mention more |
 | `other` | Text that has to be applied by hand |
+
+Foci also have their `flowchart` with the `uuid` of each ability.
+
+Journal pages use the sheet `cyphersystem.ContentPageSheet`, which arranges the text and data on a page. It only exists with the new Cypher. Otherwise, Foundry shows the text as a normal page.
 
 Nonstandard cyphers and power boosts have a `cypherKind`, which the sheets show as the type of the cypher.
 

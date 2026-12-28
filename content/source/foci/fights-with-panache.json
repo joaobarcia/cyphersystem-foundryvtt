@@ -81,7 +81,162 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.stnnL0dm9tDSmpif"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Attack Flourish",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Hqjo8BnbjElNXK29",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.4vgt6Vi28SKn1fZj",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Tc4DzI35sXBvuCLM"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.bpGgBF2bdqriezzk"
+        },
+        {
+          "name": "Roguish Smile",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.bpGgBF2bdqriezzk",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.EN3aUwoN9Zwinxif",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.4vgt6Vi28SKn1fZj",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Hqjo8BnbjElNXK29"
+        },
+        {
+          "name": "Taunting Defense",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Hqjo8BnbjElNXK29",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Tc4DzI35sXBvuCLM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.EN3aUwoN9Zwinxif"
+        },
+        {
+          "name": "Dashing Defense",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Tc4DzI35sXBvuCLM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.RnvsgIazZC7chv07"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.4vgt6Vi28SKn1fZj"
+        },
+        {
+          "name": "Wounded Fury",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.4vgt6Vi28SKn1fZj",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.RnvsgIazZC7chv07",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VDSMUuPBDRyhkJ9x",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fzHMJYbGze6YPZ7b"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Tc4DzI35sXBvuCLM"
+        },
+        {
+          "name": "Fast Kill",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Tc4DzI35sXBvuCLM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fzHMJYbGze6YPZ7b"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+        },
+        {
+          "name": "Acrobatic Attack",
+          "tier": 3,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VDSMUuPBDRyhkJ9x",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SUhtwYSIjsU0N7VJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.RnvsgIazZC7chv07"
+        },
+        {
+          "name": "Quick Adjustment",
+          "tier": 3,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.RnvsgIazZC7chv07",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fzHMJYbGze6YPZ7b"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VDSMUuPBDRyhkJ9x"
+        },
+        {
+          "name": "Flamboyant Boast",
+          "tier": 3,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VDSMUuPBDRyhkJ9x",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.JFuV95ywDmG7W7OC"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fzHMJYbGze6YPZ7b"
+        },
+        {
+          "name": "Improved Dashing Defense",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.wEbWS6Q2WGfsH1W4",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5wmKn3cuoGChRUdi"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SUhtwYSIjsU0N7VJ"
+        },
+        {
+          "name": "Misdirect",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.wEbWS6Q2WGfsH1W4",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5wmKn3cuoGChRUdi"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.JFuV95ywDmG7W7OC"
+        },
+        {
+          "name": "Using the Environment",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.stnnL0dm9tDSmpif"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.wEbWS6Q2WGfsH1W4"
+        },
+        {
+          "name": "Agile Wit",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Zj4WXoXcfawtLu8k"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5wmKn3cuoGChRUdi"
+        },
+        {
+          "name": "Return to Sender",
+          "tier": 6,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Zj4WXoXcfawtLu8k"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.stnnL0dm9tDSmpif"
+        },
+        {
+          "name": "Again and Again",
+          "tier": 6,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.stnnL0dm9tDSmpif"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Zj4WXoXcfawtLu8k"
+        }
+      ]
     }
   }
 }

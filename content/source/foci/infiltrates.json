@@ -77,7 +77,142 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oQ1UtSxBKk2nJxh2"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Natural Sneak",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.rISGspDMFwS6a1fh",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.i6Psp8HbxsfqRwRw",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BdtJtgYnXjzJvUIW"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.d3fN2pcThQavNvQ6"
+        },
+        {
+          "name": "Letting Their Guard Down",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.d3fN2pcThQavNvQ6",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9tRVwtqBSiPKj7E3"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.rISGspDMFwS6a1fh"
+        },
+        {
+          "name": "Fast Talk",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.rISGspDMFwS6a1fh",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.myO4G5yPcQVS8iSc"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9tRVwtqBSiPKj7E3"
+        },
+        {
+          "name": "Master of Disguise",
+          "tier": 1,
+          "column": 6,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9tRVwtqBSiPKj7E3",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.i6Psp8HbxsfqRwRw",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BdtJtgYnXjzJvUIW"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.myO4G5yPcQVS8iSc"
+        },
+        {
+          "name": "Flight Not Fight",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.juScmqUU9MTid0mg",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ozROnwmRcHtcxMSe"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.i6Psp8HbxsfqRwRw"
+        },
+        {
+          "name": "Awareness",
+          "tier": 2,
+          "column": 5,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ozROnwmRcHtcxMSe",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.mYdDPttBgmlwsrdJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BdtJtgYnXjzJvUIW"
+        },
+        {
+          "name": "Blend In",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ozROnwmRcHtcxMSe"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.juScmqUU9MTid0mg"
+        },
+        {
+          "name": "Scrutinize Defenses",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.juScmqUU9MTid0mg",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.mYdDPttBgmlwsrdJ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.bvRJ2RPxvLLzZekl"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ozROnwmRcHtcxMSe"
+        },
+        {
+          "name": "Defend and Respond",
+          "tier": 3,
+          "column": 5,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ozROnwmRcHtcxMSe"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.mYdDPttBgmlwsrdJ"
+        },
+        {
+          "name": "Convenient Device",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5VZJkAWROoJmPj6t",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.PrtKW7lnPRWm3prA"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.bvRJ2RPxvLLzZekl"
+        },
+        {
+          "name": "Persistence Training",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.FwmQ4q1kQk9blEQK"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5VZJkAWROoJmPj6t"
+        },
+        {
+          "name": "Invisibility",
+          "tier": 5,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.oQ1UtSxBKk2nJxh2"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.PrtKW7lnPRWm3prA"
+        },
+        {
+          "name": "Brainwashing",
+          "tier": 6,
+          "column": 2,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.FwmQ4q1kQk9blEQK"
+        },
+        {
+          "name": "Spring Away",
+          "tier": 6,
+          "column": 4,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oQ1UtSxBKk2nJxh2"
+        }
+      ]
     }
   }
 }

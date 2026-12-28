@@ -73,7 +73,135 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xQQUEYCFMIGueOvp"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Lighting a Fire Under Them",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.zALeogaCJWsiqMFR",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NLGAVnXWhVRBHYzv",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.O1vIvPe50Ve8Fvsj"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.S95aXsPBnHJQkvsp"
+        },
+        {
+          "name": "Always Witty",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.S95aXsPBnHJQkvsp",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MH1pJIhrLHbB9W2H"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zALeogaCJWsiqMFR"
+        },
+        {
+          "name": "Inspiring Suggestion",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.zALeogaCJWsiqMFR",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NLGAVnXWhVRBHYzv",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.O1vIvPe50Ve8Fvsj"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MH1pJIhrLHbB9W2H"
+        },
+        {
+          "name": "Natural Leader",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.O1vIvPe50Ve8Fvsj",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.B89qTsYZFEaX5NcA"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NLGAVnXWhVRBHYzv"
+        },
+        {
+          "name": "Basic Follower",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NLGAVnXWhVRBHYzv",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.B89qTsYZFEaX5NcA",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.FFHHZKTsIXTojleJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.O1vIvPe50Ve8Fvsj"
+        },
+        {
+          "name": "Advanced Command",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DulWbcqWGKvS98lK"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.B89qTsYZFEaX5NcA"
+        },
+        {
+          "name": "Expert Follower",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DulWbcqWGKvS98lK",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DwzQVTI0E7qhBOrp"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.FFHHZKTsIXTojleJ"
+        },
+        {
+          "name": "Calm",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qvVN078v4I2KcNud"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DulWbcqWGKvS98lK"
+        },
+        {
+          "name": "Captivate or Inspire",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qvVN078v4I2KcNud",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.EZcgzTDbAbRWTtH9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DwzQVTI0E7qhBOrp"
+        },
+        {
+          "name": "Stimulate",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xQQUEYCFMIGueOvp",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gREfLSsBXmuebScB"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qvVN078v4I2KcNud"
+        },
+        {
+          "name": "Improved Follower",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xQQUEYCFMIGueOvp",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gREfLSsBXmuebScB"
+          ],
+          "note": "Requires Basic and/or Expert Follower",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.EZcgzTDbAbRWTtH9"
+        },
+        {
+          "name": "Mind of a Leader",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xQQUEYCFMIGueOvp"
+        },
+        {
+          "name": "Band of Followers",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gREfLSsBXmuebScB"
+        }
+      ]
     }
   }
 }

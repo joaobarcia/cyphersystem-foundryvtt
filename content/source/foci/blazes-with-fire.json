@@ -73,7 +73,144 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Ds3DfcrcAqMXYegD"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Warm Air",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.me10WfeKvfIERw1e"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.RpEDBHTkjuDmUO1R"
+        },
+        {
+          "name": "Shroud of Flame",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.RpEDBHTkjuDmUO1R",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.le7RWprWVxdUgdlp",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OnINKGjMovVo6jz3",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sPFFj9dYbTe3BqMc",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.H9V7faSZeAywCp2E"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.me10WfeKvfIERw1e"
+        },
+        {
+          "name": "Gentle Warmth",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.me10WfeKvfIERw1e"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.le7RWprWVxdUgdlp"
+        },
+        {
+          "name": "Hurl Flame",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YIGQXue8Ge1t9m7g",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SAUVXm7bnBAe9lGa"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OnINKGjMovVo6jz3"
+        },
+        {
+          "name": "Flameblade",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YIGQXue8Ge1t9m7g",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SAUVXm7bnBAe9lGa",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2OjfJxjpgK5DoZqK"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sPFFj9dYbTe3BqMc"
+        },
+        {
+          "name": "Spreading Fire",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SAUVXm7bnBAe9lGa",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2OjfJxjpgK5DoZqK"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.H9V7faSZeAywCp2E"
+        },
+        {
+          "name": "Wings of Fire",
+          "tier": 3,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SAUVXm7bnBAe9lGa",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KXFz47RFyxv1Q1Yv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YIGQXue8Ge1t9m7g"
+        },
+        {
+          "name": "Desperate Flame",
+          "tier": 3,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YIGQXue8Ge1t9m7g",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2OjfJxjpgK5DoZqK",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KXFz47RFyxv1Q1Yv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SAUVXm7bnBAe9lGa"
+        },
+        {
+          "name": "Fiery Hand of Doom",
+          "tier": 3,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SAUVXm7bnBAe9lGa",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KXFz47RFyxv1Q1Yv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2OjfJxjpgK5DoZqK"
+        },
+        {
+          "name": "Enhanced Flames",
+          "tier": 4,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.klbU7MuB1HkXP6cP",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.J0cVBGdHSEQUQJEx"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KXFz47RFyxv1Q1Yv"
+        },
+        {
+          "name": "Plasma Field",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Ds3DfcrcAqMXYegD"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.klbU7MuB1HkXP6cP"
+        },
+        {
+          "name": "Fire Tendrils",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.emkv4xm3XRh1pOsV"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.J0cVBGdHSEQUQJEx"
+        },
+        {
+          "name": "Inferno Trail",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Ds3DfcrcAqMXYegD"
+        },
+        {
+          "name": "Fire Servant",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.emkv4xm3XRh1pOsV"
+        }
+      ]
     }
   }
 }

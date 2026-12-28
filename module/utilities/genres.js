@@ -60,6 +60,18 @@ export function genreGroups() {
   return [...known, ...others].filter(group => group.genres.length);
 }
 
+// Short names of these genres. A group is named as a whole if all of its genres are in the list.
+export function genreNames(genres) {
+  const names = [];
+  const remaining = new Set(genres);
+  for (const {label, genres: group} of GENRE_GROUPS) {
+    const found = group.filter(genre => remaining.delete(genre));
+    if (label && found.length == group.length) names.push(game.i18n.localize(label));
+    else names.push(...found.map(genreName));
+  }
+  return [...names, ...[...remaining].map(genreName)];
+}
+
 // Short names of the chosen genres, for these compendiums. A group is named as a whole if all of its genres are chosen, or
 // if the choice within the group makes no difference, because each entry fits all of its genres or none.
 export function chosenGenreNames(packs) {

@@ -72,7 +72,141 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Kb2TFhiKXpFSIBvF"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Sense Metal",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6jCybBaDAAwxzWlI"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.iBg50kGrHfSceeT3"
+        },
+        {
+          "name": "Move Metal",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.iBg50kGrHfSceeT3",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YGuSO2HVqCvMsL37",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7Bn9GkN92PDYBcx3",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2785wOM9U9iDiOEh",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.tBXVIUOiozNBYzYU"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6jCybBaDAAwxzWlI"
+        },
+        {
+          "name": "Craft Metal",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6jCybBaDAAwxzWlI"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YGuSO2HVqCvMsL37"
+        },
+        {
+          "name": "Electromagnetic Eyes",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.N3z0RpJQn1SHYeS5"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7Bn9GkN92PDYBcx3"
+        },
+        {
+          "name": "Repel Metal",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.N3z0RpJQn1SHYeS5"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2785wOM9U9iDiOEh"
+        },
+        {
+          "name": "Electromagnetically Charge",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.1ZumI0AjuTZhn1md"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.tBXVIUOiozNBYzYU"
+        },
+        {
+          "name": "Rend Metal",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.1ZumI0AjuTZhn1md",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.UtCdWlRHGd8bsFeU",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.GYg7ugfU4jJyg7mO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N3z0RpJQn1SHYeS5"
+        },
+        {
+          "name": "Guide Bolt",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.N3z0RpJQn1SHYeS5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.UtCdWlRHGd8bsFeU",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.GYg7ugfU4jJyg7mO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.1ZumI0AjuTZhn1md"
+        },
+        {
+          "name": "Magnetize",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OtUJhHtw2jhXmuFg"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.UtCdWlRHGd8bsFeU"
+        },
+        {
+          "name": "Magnetic Field",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DB6VdTwOFxIvDtRh"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.GYg7ugfU4jJyg7mO"
+        },
+        {
+          "name": "Command Metal",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DB6VdTwOFxIvDtRh",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Kb2TFhiKXpFSIBvF"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OtUJhHtw2jhXmuFg"
+        },
+        {
+          "name": "Iron in the Blood",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OtUJhHtw2jhXmuFg",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YI6u3M3WU6vgTZeC"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DB6VdTwOFxIvDtRh"
+        },
+        {
+          "name": "Iron Punch",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Kb2TFhiKXpFSIBvF"
+        },
+        {
+          "name": "Diamagnetism",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YI6u3M3WU6vgTZeC"
+        }
+      ]
     }
   }
 }

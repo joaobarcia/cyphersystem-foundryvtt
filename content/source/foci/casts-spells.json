@@ -85,7 +85,182 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Blast",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.exJGrtiIsJqS5axz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8RG0j8U104hqU95b"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ynBYsQ4NJEJ0yxJa"
+        },
+        {
+          "name": "Prepare Spell",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ynBYsQ4NJEJ0yxJa",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ykFvUyX7YQWLvVMi",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8RG0j8U104hqU95b",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Mkp6Va9A2QTCkzhf",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.h52JP6aLMGCrOWxk"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.exJGrtiIsJqS5axz"
+        },
+        {
+          "name": "Hedge Magic",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.exJGrtiIsJqS5axz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Ws1qjZziigZip2BM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8RG0j8U104hqU95b",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Mkp6Va9A2QTCkzhf",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.h52JP6aLMGCrOWxk"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ykFvUyX7YQWLvVMi"
+        },
+        {
+          "name": "Sense Magic",
+          "tier": 1,
+          "column": 6,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ykFvUyX7YQWLvVMi",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.h52JP6aLMGCrOWxk"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Ws1qjZziigZip2BM"
+        },
+        {
+          "name": "Enchant Object",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Mkp6Va9A2QTCkzhf",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MLmlS33JyjEyNI9Y",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Cdg3rUqZfgJWFMrI"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8RG0j8U104hqU95b"
+        },
+        {
+          "name": "Confusion Ray",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8RG0j8U104hqU95b",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.h52JP6aLMGCrOWxk",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Cdg3rUqZfgJWFMrI",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.bm69djCB4KwUu96q",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.clbvsyWn3PQxDfG2"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Mkp6Va9A2QTCkzhf"
+        },
+        {
+          "name": "Hover",
+          "tier": 2,
+          "column": 5,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Mkp6Va9A2QTCkzhf",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.bm69djCB4KwUu96q",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.clbvsyWn3PQxDfG2"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.h52JP6aLMGCrOWxk"
+        },
+        {
+          "name": "Summon Giant Spider",
+          "tier": 3,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Cdg3rUqZfgJWFMrI"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MLmlS33JyjEyNI9Y"
+        },
+        {
+          "name": "Fireball",
+          "tier": 3,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.QH53p5DfAszUG56d",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.UExAy4rJ1WtSspG4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Cdg3rUqZfgJWFMrI"
+        },
+        {
+          "name": "Arcane Flight",
+          "tier": 3,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.QH53p5DfAszUG56d",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.UExAy4rJ1WtSspG4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.bm69djCB4KwUu96q"
+        },
+        {
+          "name": "Identify Magic",
+          "tier": 3,
+          "column": 6,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.bm69djCB4KwUu96q"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.clbvsyWn3PQxDfG2"
+        },
+        {
+          "name": "Soul Interrogation",
+          "tier": 4,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9FaV0YR94EsTPwTo"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QH53p5DfAszUG56d"
+        },
+        {
+          "name": "Arcane Teleportation",
+          "tier": 4,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kfFJDPmsxpYLlfMi"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.UExAy4rJ1WtSspG4"
+        },
+        {
+          "name": "Divination",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kfFJDPmsxpYLlfMi",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.97VxvsfteVP00azP"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9FaV0YR94EsTPwTo"
+        },
+        {
+          "name": "Granite Wall",
+          "tier": 5,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9FaV0YR94EsTPwTo",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.97VxvsfteVP00azP"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kfFJDPmsxpYLlfMi"
+        },
+        {
+          "name": "Word of Death",
+          "tier": 6,
+          "column": 2,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq"
+        },
+        {
+          "name": "Conjure Supernatural Creature",
+          "tier": 6,
+          "column": 4,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.97VxvsfteVP00azP"
+        }
+      ]
     }
   }
 }

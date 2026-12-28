@@ -65,7 +65,121 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.V0Hgwaz7dp6ZXJxS"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Sense Evil",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NApLpXpihc3TllEZ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BhkjoAG8zB8VwHeq",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7n8AtNg2xhUJtrub"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7ATTCDutqemlDlxm"
+        },
+        {
+          "name": "Inspiring Trust",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7ATTCDutqemlDlxm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.QqNCFJG0JzqB9DNv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NApLpXpihc3TllEZ"
+        },
+        {
+          "name": "Tribulation",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NApLpXpihc3TllEZ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BhkjoAG8zB8VwHeq",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7n8AtNg2xhUJtrub"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QqNCFJG0JzqB9DNv"
+        },
+        {
+          "name": "Shield Against Evil",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8Eu4qEZtDMDqBcwX"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BhkjoAG8zB8VwHeq"
+        },
+        {
+          "name": "Invisibility to Evil",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WLyvaFYt9RJ0PMGg"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7n8AtNg2xhUJtrub"
+        },
+        {
+          "name": "Unearth Evil",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WLyvaFYt9RJ0PMGg",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.oHqjRVu4o49zgVJF"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8Eu4qEZtDMDqBcwX"
+        },
+        {
+          "name": "Blast Evil",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8Eu4qEZtDMDqBcwX",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lHIWrox5XFGU530V"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WLyvaFYt9RJ0PMGg"
+        },
+        {
+          "name": "Righteous Cloak",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OpCIfym0EYjIA4uh"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oHqjRVu4o49zgVJF"
+        },
+        {
+          "name": "Rebuke Evil",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OpCIfym0EYjIA4uh"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lHIWrox5XFGU530V"
+        },
+        {
+          "name": "Shrug Off Evil",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZUV0u8E1lyIYAa2j",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.V0Hgwaz7dp6ZXJxS"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OpCIfym0EYjIA4uh"
+        },
+        {
+          "name": "Fence Out Evil",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZUV0u8E1lyIYAa2j"
+        },
+        {
+          "name": "Supreme Retribution",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.V0Hgwaz7dp6ZXJxS"
+        }
+      ]
     }
   }
 }

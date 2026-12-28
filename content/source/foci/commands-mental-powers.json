@@ -69,7 +69,135 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.PnK9d373cFdOshVQ"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Empathic Sense",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.b1jxoANu7hlmku8X",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3WafmtNPaBd1d36p"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.PPTILegFbg4K8GI4"
+        },
+        {
+          "name": "Telepathic",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.PPTILegFbg4K8GI4",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ucXy5WYgWY4L7YzU",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3WafmtNPaBd1d36p",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3Uz9rBDX2dnSj91M"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.b1jxoANu7hlmku8X"
+        },
+        {
+          "name": "Sense Psionics",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.b1jxoANu7hlmku8X",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3Uz9rBDX2dnSj91M"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ucXy5WYgWY4L7YzU"
+        },
+        {
+          "name": "Telepathic Bond",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.JCArbcXfBgPZpd27",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.H6IHZat80YFVdkmN"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3WafmtNPaBd1d36p"
+        },
+        {
+          "name": "Mind Reading",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.H6IHZat80YFVdkmN",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NUztAvsagpPTQ9g9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3Uz9rBDX2dnSj91M"
+        },
+        {
+          "name": "Psychic Suggestion",
+          "tier": 3,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.90Q9mPopMpqSdGt1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.tQRRWuOD5NHb3kZN"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.JCArbcXfBgPZpd27"
+        },
+        {
+          "name": "Psychic Burst",
+          "tier": 3,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.90Q9mPopMpqSdGt1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.tQRRWuOD5NHb3kZN"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.H6IHZat80YFVdkmN"
+        },
+        {
+          "name": "Identify Psionics",
+          "tier": 3,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.90Q9mPopMpqSdGt1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.tQRRWuOD5NHb3kZN"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NUztAvsagpPTQ9g9"
+        },
+        {
+          "name": "Use Senses of Others",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.tQRRWuOD5NHb3kZN",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2paACx701yPUn49X"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.90Q9mPopMpqSdGt1"
+        },
+        {
+          "name": "Extended Range",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.90Q9mPopMpqSdGt1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2paACx701yPUn49X"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.tQRRWuOD5NHb3kZN"
+        },
+        {
+          "name": "Precognition",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VIkSUZklTUymqqhi",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.PnK9d373cFdOshVQ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2paACx701yPUn49X"
+        },
+        {
+          "name": "Mind Control",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VIkSUZklTUymqqhi"
+        },
+        {
+          "name": "Telepathic Network",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.PnK9d373cFdOshVQ"
+        }
+      ]
     }
   }
 }

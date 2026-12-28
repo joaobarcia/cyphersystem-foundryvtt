@@ -77,7 +77,147 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sNR6LZKTxgaKe2UX"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Keen Eye",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Mt8BZrfpRwHRj55X",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cvI59uafAnsKQk0A",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.yXyFeIMq7LyD3WvQ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.1Cg9GnClAyuDhC4U"
+        },
+        {
+          "name": "Concealed Carry",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.1Cg9GnClAyuDhC4U",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0POhDGjN7tinHBFL",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cvI59uafAnsKQk0A",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.yXyFeIMq7LyD3WvQ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Mt8BZrfpRwHRj55X"
+        },
+        {
+          "name": "Excellent Gunner",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Mt8BZrfpRwHRj55X",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cvI59uafAnsKQk0A",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.yXyFeIMq7LyD3WvQ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0POhDGjN7tinHBFL"
+        },
+        {
+          "name": "Careful Shot",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5zFBUJJ8nzDtYgze"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cvI59uafAnsKQk0A"
+        },
+        {
+          "name": "Reload",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5zFBUJJ8nzDtYgze",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.f36vzHr3zYlZawo8"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.yXyFeIMq7LyD3WvQ"
+        },
+        {
+          "name": "Sneak Attack",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.f36vzHr3zYlZawo8"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w"
+        },
+        {
+          "name": "Damage Dealer",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qrE7cHRFTQhC62CZ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3C24Dh3atPXCzrq1"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5zFBUJJ8nzDtYgze"
+        },
+        {
+          "name": "Spray",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qrE7cHRFTQhC62CZ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3C24Dh3atPXCzrq1"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.f36vzHr3zYlZawo8"
+        },
+        {
+          "name": "Special Shot",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qrE7cHRFTQhC62CZ"
+        },
+        {
+          "name": "Snap Shot",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BcwMAa4N9mfbHrub"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3C24Dh3atPXCzrq1"
+        },
+        {
+          "name": "Arc Spray",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BcwMAa4N9mfbHrub",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.84xjL5QfPBmrBZkl",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sNR6LZKTxgaKe2UX"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF"
+        },
+        {
+          "name": "Sniper",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.84xjL5QfPBmrBZkl",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sNR6LZKTxgaKe2UX"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BcwMAa4N9mfbHrub"
+        },
+        {
+          "name": "Lethal Capability",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.84xjL5QfPBmrBZkl"
+        },
+        {
+          "name": "Shot Collision",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sNR6LZKTxgaKe2UX"
+        }
+      ]
     }
   }
 }

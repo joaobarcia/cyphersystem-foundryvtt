@@ -76,7 +76,142 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.img3UJTpky2oN5mS"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Identify Machine",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.QM194uSWkvlJa3Oj"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OeMv4YGclEPSbJUH"
+        },
+        {
+          "name": "Automaton Assistant",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OeMv4YGclEPSbJUH",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NzYLRXopdrcMNDkW",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.1K0ZaJ991Vq7NhqK",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sUaeFEJiiIJONP46",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.rlVpRuSQs4LwrgSl"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QM194uSWkvlJa3Oj"
+        },
+        {
+          "name": "Efficient Builder",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.QM194uSWkvlJa3Oj"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NzYLRXopdrcMNDkW"
+        },
+        {
+          "name": "Automaton Armor Upgrade",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.k9eLXi2X9Axl90ne"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.1K0ZaJ991Vq7NhqK"
+        },
+        {
+          "name": "Automaton Cypher Upgrade",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.k9eLXi2X9Axl90ne",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cbFaPl5qenkFBrgJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sUaeFEJiiIJONP46"
+        },
+        {
+          "name": "Charm Machine",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cbFaPl5qenkFBrgJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.rlVpRuSQs4LwrgSl"
+        },
+        {
+          "name": "Expert Automaton",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.77bZizF9K7ltlS6n",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2h2ljF28alMerXJB"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.k9eLXi2X9Axl90ne"
+        },
+        {
+          "name": "Quick Control",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.77bZizF9K7ltlS6n",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2h2ljF28alMerXJB"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cbFaPl5qenkFBrgJ"
+        },
+        {
+          "name": "Automaton Flight Upgrade",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.jRqSaW9PV6wzH1Pt",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qp8Wg2oNYMLtdquW"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.77bZizF9K7ltlS6n"
+        },
+        {
+          "name": "Automaton Turret Upgrade",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.jRqSaW9PV6wzH1Pt",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qp8Wg2oNYMLtdquW"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2h2ljF28alMerXJB"
+        },
+        {
+          "name": "Automaton Fleet",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SjTINETAk2s4rOkm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.img3UJTpky2oN5mS"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jRqSaW9PV6wzH1Pt"
+        },
+        {
+          "name": "Automaton Force Field Upgrade",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SjTINETAk2s4rOkm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.img3UJTpky2oN5mS"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qp8Wg2oNYMLtdquW"
+        },
+        {
+          "name": "Automaton Evolution",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SjTINETAk2s4rOkm"
+        },
+        {
+          "name": "Automaton Heavy Armor Upgrade",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.img3UJTpky2oN5mS"
+        }
+      ]
     }
   }
 }

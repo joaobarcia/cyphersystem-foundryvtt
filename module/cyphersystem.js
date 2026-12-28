@@ -20,6 +20,7 @@ import { applyXPFromIntrusion, regainPoolPoints } from "./utilities/actor-utilit
 import { blockedWoundDialog, removeTreatedWound } from "./utilities/new-cypher-actions.js";
 import { playerCharacters, toggleCharacterMenu } from "./utilities/character-menu.js";
 import { isNewUI } from "./utilities/ui-style.js";
+import { registerContentPages } from "./forms/content-page-sheet.js";
 import { isNewCypher } from "./utilities/rules-edition.js";
 import { sendWelcomeMessage } from "./utilities/welcome-message.js";
 import { createCyphersystemMacro } from "./utilities/create-macros.js";
@@ -238,6 +239,7 @@ Hooks.once("init", async function () {
 
   // Register system settings
   registerGameSettings();
+  registerContentPages();
 
   // Register HTML-Handlebars
   registerHandlebars();

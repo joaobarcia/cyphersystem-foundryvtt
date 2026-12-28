@@ -67,7 +67,137 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xt0DP2n2vqttTVjO"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Mighty Leap",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.pE5AqsyXvcRJN0fn"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xtuuJaKICwoQltVx"
+        },
+        {
+          "name": "Enlarge",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xtuuJaKICwoQltVx",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dX8n6zm0GEva3pwf",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.p5zYDGH7zQgiAbMG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.H08LFyQlmKAgNB3B"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.pE5AqsyXvcRJN0fn"
+        },
+        {
+          "name": "Longstrider",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.pE5AqsyXvcRJN0fn"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dX8n6zm0GEva3pwf"
+        },
+        {
+          "name": "Preternaturally Strong",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BxbsRXOGZxFCNTmO",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2uW4bh9hCIum6jhp"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.p5zYDGH7zQgiAbMG"
+        },
+        {
+          "name": "Scary Big",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BxbsRXOGZxFCNTmO",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2uW4bh9hCIum6jhp"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.H08LFyQlmKAgNB3B"
+        },
+        {
+          "name": "Bigger",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2uW4bh9hCIum6jhp",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.C4JlraAhZ2FvHbOi"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BxbsRXOGZxFCNTmO"
+        },
+        {
+          "name": "Towering Throw",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BxbsRXOGZxFCNTmO",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.N4QFrVgVGaF51LNH"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2uW4bh9hCIum6jhp"
+        },
+        {
+          "name": "Huge",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.N4QFrVgVGaF51LNH",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Zcb5IIxCm3Baj5Dw"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.C4JlraAhZ2FvHbOi"
+        },
+        {
+          "name": "Towering Strike",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.C4JlraAhZ2FvHbOi",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.H2S54uE8WVefvQky"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N4QFrVgVGaF51LNH"
+        },
+        {
+          "name": "Gargantuan",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.H2S54uE8WVefvQky",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0QBaL1A9simbNPfH"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Zcb5IIxCm3Baj5Dw"
+        },
+        {
+          "name": "Might for Mind",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Zcb5IIxCm3Baj5Dw",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xt0DP2n2vqttTVjO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.H2S54uE8WVefvQky"
+        },
+        {
+          "name": "Colossal",
+          "tier": 6,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xt0DP2n2vqttTVjO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0QBaL1A9simbNPfH"
+        },
+        {
+          "name": "Grab",
+          "tier": 6,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0QBaL1A9simbNPfH"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xt0DP2n2vqttTVjO"
+        }
+      ]
     }
   }
 }

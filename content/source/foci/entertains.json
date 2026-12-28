@@ -69,7 +69,122 @@
             "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ET6PrJtDGeP0Lrgl"
           }
         ]
-      }
+      },
+      "flowchart": [
+        {
+          "name": "Inspiring Suggestion",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.EtnEfAbbZeK97vVX",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hc1i4GtbGQOaDB5i"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MH1pJIhrLHbB9W2H"
+        },
+        {
+          "name": "Knowing the Audience",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MH1pJIhrLHbB9W2H",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3hNnqc6w93iEtDcH",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hc1i4GtbGQOaDB5i",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.rTvTspoO0HyFDPIy"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.EtnEfAbbZeK97vVX"
+        },
+        {
+          "name": "Anecdote",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.EtnEfAbbZeK97vVX",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.rTvTspoO0HyFDPIy"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3hNnqc6w93iEtDcH"
+        },
+        {
+          "name": "Inspiring Ease",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.C5B0szyYrbvqqYYb"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hc1i4GtbGQOaDB5i"
+        },
+        {
+          "name": "Rising Courage",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LrXiT8ZQZOa8fxWw"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.rTvTspoO0HyFDPIy"
+        },
+        {
+          "name": "Find Motivation",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.e3lUA4Dgihw2J9zq",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9D7JjvjPwntq7cC2"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.C5B0szyYrbvqqYYb"
+        },
+        {
+          "name": "Perfect Stranger",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.e3lUA4Dgihw2J9zq",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9D7JjvjPwntq7cC2"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LrXiT8ZQZOa8fxWw"
+        },
+        {
+          "name": "Calm",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.eGEoAHs15FCrG4F9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.e3lUA4Dgihw2J9zq"
+        },
+        {
+          "name": "Captivate or Inspire",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.eGEoAHs15FCrG4F9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9D7JjvjPwntq7cC2"
+        },
+        {
+          "name": "Willing Sacrifice",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.TRUNcdAPG4Af4iNd",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ET6PrJtDGeP0Lrgl"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.eGEoAHs15FCrG4F9"
+        },
+        {
+          "name": "Master Entertainer",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "note": "Requires Inspiring Ease",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.TRUNcdAPG4Af4iNd"
+        },
+        {
+          "name": "Vindictive Performance",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ET6PrJtDGeP0Lrgl"
+        }
+      ]
     }
   }
 }
