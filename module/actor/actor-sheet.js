@@ -3,6 +3,10 @@
 * @extends {ActorSheet}
 */
 
+import {byCypherKind} from "../utilities/cypher-types.js";
+import {openSections} from "../utilities/sheet-settings.js";
+import {actorHeader} from "../utilities/sheet-headers.js";
+import {actorSettings} from "../utilities/other-settings.js";
 import { chatCardItem, chatCardMarkItemIdentified, diceDetails, messageCard } from "../utilities/chat-cards.js";
 import { isNewUI } from "../utilities/ui-style.js";
 import {
@@ -39,7 +43,7 @@ import {
 } from "../utilities/tagging-engine/tagging-engine-computation.js";
 
 // "Compatible with Cypher", or "Compatible with the Cypher System" for the classic rules
-function compatibleLogo(color) {
+export function compatibleLogo(color) {
   const folder = "systems/cyphersystem/icons/background/";
   return isNewUI() ? `${folder}compatible-cypher-${color}.png` : `${folder}compatible-cypher-system-${color}.webp`;
 }
@@ -53,7 +57,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
 
   static DEFAULT_OPTIONS = {
     // The sheet backgrounds are light, so the text has to be dark even if Foundry's interface is dark
-    classes: ["cyphersystem", "actor", "themed", "theme-light"],
+    classes: ["cyphersystem", "cypher-sheet", "actor", "themed", "theme-light"],
     position: {
       width: 650,
       height: 700,
@@ -114,6 +118,11 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
       "minor": "CYPHERSYSTEM.WoundMinor",
       "moderate": "CYPHERSYSTEM.WoundModerate",
       "major": "CYPHERSYSTEM.WoundMajor",
+    }
+
+    if (isNewUI() && this.actor.type != "pc") {
+      context.header = actorHeader(this.actor, context);
+      context.settingsSections = actorSettings(this.actor);
     }
 
     // Enriched HTML
@@ -417,7 +426,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     // Sort by type
     if (this.actor.type == "pc") {
       if (actorData.system.settings.equipment.cyphers.sortByType) {
-        cyphers.sort(byCypherType);
+        cyphers.sort(isNewUI() ? byCypherKind : byCypherType);
       }
     }
 
@@ -826,13 +835,6 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     return [
       entry("itemEdit", "MenuEdit", "fa-pen-to-square"),
       entry("identifyItem", "MarkIdentified", "fa-eye"),
-      entry("toggleCypherType", "MenuCypherType", "fa-circle-half-stroke"),
-      {
-        label: "CYPHERSYSTEM.ToggleFantasticCypher",
-        icon: "fa-solid fa-fire-flame-curved",
-        visible: (element) => this.isEditable && getItem(element)?.type == "cypher",
-        onClick: (event, element) => this.#toggleFantastic(getItem(element))
-      },
       entry("castSpell", "CastSpell", "fa-sparkles"),
       entry("powerShiftTemporary", "ToggleTemporaryPowerShift", "fa-hourglass"),
       entry("toggleTag", "MenuActivate", "fa-toggle-on", item => !item.system.active),
@@ -844,11 +846,6 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
       entry("itemDelete", "MenuUnarchive", "fa-arrow-rotate-left", item => item.system.archived),
       entry("itemRemove", "Delete", "fa-trash")
     ];
-  }
-
-  async #toggleFantastic(item) {
-    const [type, fantastic] = item.system.basic.type;
-    await item.update({ "system.basic.type": [type, fantastic ? 0 : 1] });
   }
 
   async #deleteItem(item, skipDialog = false) {
@@ -897,7 +894,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     });
   }
 
-  // Toggle cypher type
+  // Toggle cypher type. In the New UI, only the sheet of the cypher can change it.
   static async #onToggleCypherType(event, target) {
     const item = this.actor.items.get(target.closest('.item').dataset.itemId);
 
@@ -994,6 +991,11 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     // Characters choose between the menu and buttons
     const list = (this.actor.type == "pc") ? ".buttons-in-menu " : "";
     this._createContextMenu(this.#itemMenu, list + ".item[data-item-id]", { fixed: true });
+  }
+
+  _syncPartState(partId, newElement, priorElement, state) {
+    openSections(newElement, state.details);
+    super._syncPartState(partId, newElement, priorElement, state);
   }
 
   async _onRender(context, options) {

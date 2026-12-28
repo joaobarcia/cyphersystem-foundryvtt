@@ -2,6 +2,8 @@
 * Extend the basic ActorSheet with some very simple modifications
 * @extends {ApplicationV2}
 */
+import {getDialogBackground, styleWindow} from "./sheet-customization.js";
+
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api
 
 export class RollDifficultySheet extends HandlebarsApplicationMixin(ApplicationV2) {
@@ -38,6 +40,10 @@ export class RollDifficultySheet extends HandlebarsApplicationMixin(ApplicationV
     }
   }
 
+  _initializeApplicationOptions(options) {
+    return styleWindow(super._initializeApplicationOptions(options), 420);
+  }
+
   async _prepareContext(options) {
     const context = await super._prepareContext(options)
     // Basic data
@@ -46,6 +52,8 @@ export class RollDifficultySheet extends HandlebarsApplicationMixin(ApplicationV
     context.persistentRollDifficulty = game.settings.get("cyphersystem", "persistentRollDifficulty");
     context.difficultyNPCInitiative = game.settings.get("cyphersystem", "difficultyNPCInitiative");
     context.isGM = game.user.isGM;
+
+    context.sheetSettings = getDialogBackground();
 
     // Return data
     return context;

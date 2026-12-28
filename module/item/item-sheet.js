@@ -3,6 +3,10 @@
 * @extends {ItemSheet}
 */
 
+import {setCypherKind} from "../utilities/cypher-types.js";
+import {openSections} from "../utilities/sheet-settings.js";
+import {itemHeader} from "../utilities/sheet-headers.js";
+import {itemSettings} from "../utilities/other-settings.js";
 import { getBackgroundIcon, getBackgroundIconOpacity, getBackgroundIconPath, getBackgroundImage, getBackgroundImageOverlayOpacity, getBackgroundImagePath } from "../forms/sheet-customization.js";
 import { byNameAscending } from "../utilities/sorting.js";
 import { isNewCypher } from "../utilities/rules-edition.js";
@@ -22,7 +26,7 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
 
   static DEFAULT_OPTIONS = {
     // The sheet backgrounds are light, so the text has to be dark even if Foundry's interface is dark
-    classes: ["cyphersystem", "item-sheet", "themed", "theme-light"],
+    classes: ["cyphersystem", "cypher-sheet", "item-sheet", "themed", "theme-light"],
     position: {
       width: 575,
       height: 675,
@@ -196,7 +200,6 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
         title = game.i18n.localize("CYPHERSYSTEM.ManifestFantasticCypher");
       }
 
-      if (isNewUI()) title += "\n" + game.i18n.localize("CYPHERSYSTEM.FantasticCypherHint");
 
       if (this.item.system.basic.type[0] == 0) {
         // No type
@@ -472,7 +475,23 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
       if (labelTagsCategory4) context.tagsCategoryChoices["TagFour"] = labelTagsCategory4;
     }
 
+    if (isNewUI()) {
+      context.header = itemHeader(this.item, context);
+      context.settingsSections = itemSettings(this.item, context);
+      if (context.settingsSections.length == 0) delete context.tabs.settings;
+    }
+
     return context;
+  }
+
+  _onChangeForm(formConfig, event) {
+    if (event.target.classList.contains("cypher-kind")) return setCypherKind(this.item, event.target.value);
+    return super._onChangeForm(formConfig, event);
+  }
+
+  _syncPartState(partId, newElement, priorElement, state) {
+    openSections(newElement, state.details);
+    super._syncPartState(partId, newElement, priorElement, state);
   }
 
   static async #onIdentifyItem(event, target) {
@@ -513,7 +532,7 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
       "system.description": item.system.description,
       "system.basic.rating": item.system.settings.rollButton.skill,
       "system.settings.rollButton.pool": item.system.basic.pool,
-      "system.settings.rollButton.additionalCost": item.system.basic.cost
+      "system.settings.rollButton.additionalCost": parseInt(item.system.basic.cost) || 0  // the cost can also be "3+"
     };
 
     await foundry.documents.Item.implementation.createDocuments([itemData], {parent: actor});
@@ -539,7 +558,7 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
       "system.basic.steps": item.system.settings.rollButton.additionalSteps,
       "system.basic.skillRating": item.system.settings.rollButton.skill,
       "system.settings.rollButton.pool": item.system.basic.pool,
-      "system.settings.rollButton.additionalCost": item.system.basic.cost
+      "system.settings.rollButton.additionalCost": parseInt(item.system.basic.cost) || 0  // the cost can also be "3+"
     };
 
     await foundry.documents.Item.implementation.createDocuments([itemData], {parent: actor});

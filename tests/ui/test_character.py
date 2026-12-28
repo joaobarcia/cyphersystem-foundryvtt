@@ -26,8 +26,8 @@ def test(t):
     def new_weapon():
         sheet.locator("[data-action=itemCreate][data-type=attack]").click()
         item = page.locator(".application.item-sheet").last
-        item.locator("input[name=name]").fill("Axe")
-        item.locator("input[name=name]").press("Tab")
+        item.locator("[name=name]").fill("Axe")
+        item.locator("[name=name]").press("Tab")
         t.wait(600)
         equal(basic(), [2, "eased", 1])
         assert "first action" in sheet.inner_text(), "no First action label"

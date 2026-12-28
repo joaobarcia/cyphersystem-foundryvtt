@@ -1,3 +1,5 @@
+import {PoolDamageSheet} from "../forms/pool-damage-sheet.js";
+import {isNewUI} from "./ui-style.js";
 import {BlockedAttackSheet} from "../forms/blocked-attack-sheet.js";
 import {RecoveryDialogSheet} from "../forms/recovery-dialog-sheet.js";
 import {TreatmentDialogSheet} from "../forms/treatment-dialog-sheet.js";
@@ -189,6 +191,7 @@ export async function takeWound(actor, severity) {
 
 // Ask for damage to a Pool. Damage in excess of the Pool turns into a wound.
 export async function poolDamageDialog(actor) {
+  if (isNewUI()) return new PoolDamageSheet({actor: actor}).render(true);
   const localize = (key) => game.i18n.localize(key);
   const options = ["Might", "Speed", "Intellect"]
     .map(pool => `<option value="${pool}">${localize("CYPHERSYSTEM." + pool)}</option>`)

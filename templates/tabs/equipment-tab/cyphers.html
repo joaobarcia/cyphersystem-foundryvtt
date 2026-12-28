@@ -19,11 +19,13 @@
         </div>
       {{/if}}
       {{!-- In the new Cypher, the level depends on the type and rarely matters --}}
-      {{#unless sheetSettings.isNewUI}}
+      {{#if sheetSettings.isNewUI}}
+        <div class="item-quantity cypher-type">{{localize 'CYPHERSYSTEM.Type'}}</div>
+      {{else}}
         <div class="item-quantity">
           {{localize 'CYPHERSYSTEM.Level'}}
         </div>
-      {{/unless}}
+      {{/if}}
       <div class="item-controls flexrow">
         <a class="item-control {{disabled ./sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.CreateItem'}}" data-type="cypher" data-action="itemCreate">
           <i class="fa-item fas fa-plus"></i>

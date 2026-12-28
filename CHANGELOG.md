@@ -22,6 +22,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ### Changed
 - New Cypher: redesigned interface with its own font. The classic rules keep the original interface.
   - The name, sentence, Pools, and wounds of the character sheet are always in view. Abilities and skills share a tab, and the defense rolls are in one row above the attacks. Healing and advancements have their own tabs, the latter with Effort, Resources, and the recovery bonus. Items show their picture. The lists of attacks and armor have a column for the type, the list of attacks also one for notes (those of armor are in its description), and the list of abilities one for the cost, instead of text in parentheses. A click on a row of the wounds adds one. In all lists, a click on the name shows the description, and a click anywhere else on the row rolls or uses the item. Using a cypher archives it, and using equipment, ammo, or materials subtracts one. Rows also have buttons to delete an item or send it to the chat. Archived items are faded and crossed out. A click on armor equips or unequips it, and equipped armor is at the top with a small shield next to its name.
+  - The sheets of items, NPCs, companions, communities, vehicles, and markers have the same design as the character sheet. The windows for damage to a Pool, the GM intrusion range, the difficulty, and the logo do as well.
+  - The window for damage to a Pool shows what will happen before the damage is applied.
+  - Cyphers are standard, nonstandard, manifest, or power boosts, which is shown in a column. Manifest cyphers also have a power level. Subtle cyphers and those without a type count as standard, and keep their type for the classic rules.
   - Cyphers don’t show their level, because it only depends on their type and rarely matters.
   - The notes and descriptions of characters have a title.
   - Showing the description of an item no longer scrolls to the top.
@@ -37,14 +40,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
   - The Alt key no longer changes what buttons on the actor sheets do. Right-click an item to edit, pin, archive, or delete it, and more. The settings of a character can show buttons instead, either always or when the mouse is over the item.
   - All chat messages have the fonts and backgrounds of the interface style.
   - Chat messages of rolls show what was rolled, the die, the difficulty beaten including everything that eases or hinders the task, and the damage. Attacks also show the type and notes of the weapon. The description of the skill, ability, or attack and everything else are under “Description” and “Details”. The other chat messages have the same style.
-  - The All-in-One Roll window is smaller and opens by default. It shows the options needed for most rolls, why a task is eased or hindered (such as armor or a light weapon), and what the roll costs. The window has the picture of the skill, ability, or attack. The other options are under “More options”, including several rolls for one action. Alt-click an item macro for a quick roll.
-  - When rolling a skill or an attack, the All-in-One Roll window shows its Pool, and you can choose another. Light weapons use Speed by default, and other weapons Might.
+  - The All-in-One Roll window is now called Roll. It is smaller and opens by default. It shows the options needed for most rolls, why a task is eased or hindered (such as armor or a light weapon), and what the roll costs. The window has the picture of the skill, ability, or attack. The other options are under “More options”, including several rolls for one action. Alt-click an item macro for a quick roll.
+  - When rolling a skill or an attack, the Roll window shows its Pool, and you can choose another. Light weapons use Speed by default, and other weapons Might.
   - The windows for recovery rolls and treatments have the same style, and show which wounds the recovery removes, or the difficulty and time of the treatment. The window for blocked attacks has it too, and shows what happens to you or your shield.
   - The “Compatible with Cypher” logo.
 - New Cypher: GM intrusions can’t be refused, and the damage track and the Speed cost of armor no longer apply.
 
 ### Fixed
 - Fixed changing values in the All-in-One Roll dialog, and cancelling it.
+- Fixed copying an ability as a skill or an attack if its cost isn’t a plain number, such as “3+”.
 - Fixed rolls for teen characters.
 - Fixed the missing button to equip armor for teen characters.
 - Fixed initiative rolls not adding characters to the combat tracker.

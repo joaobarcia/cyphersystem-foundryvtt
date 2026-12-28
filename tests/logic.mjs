@@ -391,7 +391,9 @@ await T("recoveries", async () => {
   assert.equal(x.recoveries.tenHours, false);
   assert.equal(N.availableRecoveries(actor).length, 4);
 });
+// The Classic UI has a simple dialog. The window of the New UI is in ui/test_windows.py.
 await T("pool damage dialog", async () => {
+  settings.damageRules = "classic";
   promptAnswer = {pool: "Speed", damage: 5};
   await N.poolDamageDialog(actor);
   assert.equal(actor.system.pools.speed.value, 7);
@@ -403,6 +405,7 @@ await T("pool damage dialog", async () => {
   assert.match(warns[0], /Moderate/);
   promptAnswer = null;
   await N.poolDamageDialog(actor);
+  settings.damageRules = "c2";
 });
 await T("take wound overflow chain", async () => {
   const x = actor.system.combat.wounds;

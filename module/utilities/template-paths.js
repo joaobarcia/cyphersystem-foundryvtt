@@ -3,7 +3,10 @@ import {isNewUI} from "./ui-style.js";
 // Templates that have a different version in templates/classic
 const CLASSIC_TEMPLATES = [
   "actor-sheets/pc-sheet.html",
+  "forms/gmi-range-sheet.html",
+  "forms/roll-difficulty-sheet.html",
   "forms/roll-engine-dialog-sheet.html",
+  "forms/sheet-customization.html",
   "headers/pc-base-info.html",
   "headers/pc-stats.html",
   "item-lists/abilities-list-01.html",
@@ -47,6 +50,13 @@ const CLASSIC_TEMPLATES = [
   "tabs/equipment-tab/equipment.html",
   "tabs/settings-tab/settings-pc.html",
   "tabs/skills-tab/skills.html"
+];
+
+// Sheets that have their own template in templates/classic. The New UI has one for all actors except characters, and one for all items.
+const SHARED_TEMPLATES = [
+  ...["community", "companion", "marker", "npc", "vehicle"].map((type) => `actor-sheets/${type}-sheet.html`),
+  ...["ability", "ammo", "armor", "artifact", "attack", "cypher", "equipment", "lasting-damage", "material", "oddity", "power-shift", "recursion", "skill", "tag"]
+    .map((type) => `item-sheets/${type}-sheet.html`)
 ];
 
 export async function preloadTemplates() {
@@ -117,6 +127,7 @@ export async function preloadTemplates() {
     "systems/cyphersystem/templates/tabs/settings-tab/settings-equipment.html",
     "systems/cyphersystem/templates/tabs/settings-tab/settings-item.html",
     "systems/cyphersystem/templates/tabs/settings-tab/settings-pc.html",
+    "systems/cyphersystem/templates/tabs/settings-tab/settings-sections.html",
     "systems/cyphersystem/templates/tabs/settings-tab/settings-tag.html",
     "systems/cyphersystem/templates/tabs/settings-tab/settings-wound-extra.html",
     "systems/cyphersystem/templates/tabs/skills-tab/power-shifts.html",
@@ -129,11 +140,12 @@ export async function preloadTemplates() {
   ];
 
   // In the Classic UI, the original templates are used in place of the redesigned ones
+  const root = "systems/cyphersystem/templates/";
   const templates = Object.fromEntries(templatePaths.map((path) => [path, path]));
   if (!isNewUI()) {
-    for (const path of CLASSIC_TEMPLATES) {
-      templates[`systems/cyphersystem/templates/${path}`] = `systems/cyphersystem/templates/classic/${path}`;
-    }
+    for (const path of [...CLASSIC_TEMPLATES, ...SHARED_TEMPLATES]) templates[root + path] = `${root}classic/${path}`;
+  } else {
+    for (const path of SHARED_TEMPLATES) templates[root + path] = `${root}${path.split("/")[0]}/shared-sheet.html`;
   }
   return foundry.applications.handlebars.loadTemplates(templates);
 }

@@ -16,7 +16,8 @@
   },
   "flags": {
     "cyphersystem": {
-      "genres": []
+      "genres": [],
+      "cypherKind": "nonstandard"
     }
   }
 }

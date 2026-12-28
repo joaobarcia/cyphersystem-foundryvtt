@@ -1,3 +1,4 @@
+import {CYPHER_KINDS, CYPHER_POWERS, cypherKind, cypherPower} from "./cypher-types.js";
 import {canUse} from "./item-use.js";
 import {standardName} from "./cypher-style.js";
 import {byNameAscending} from "./sorting.js";
@@ -128,6 +129,13 @@ export async function registerHandlebars() {
   Handlebars.registerHelper("armorType", function (item) {
     const key = ARMOR_TYPES[item.system.basic.type];
     return (key) ? game.i18n.localize(key) : "–";
+  });
+
+  // For example "standard" or "manifest (low)"
+  Handlebars.registerHelper("cypherKind", function (item) {
+    const kind = game.i18n.localize(CYPHER_KINDS[cypherKind(item)]);
+    const power = cypherPower(item);
+    return (power ? `${kind} (${game.i18n.localize(CYPHER_POWERS[power])})` : kind).toLowerCase();
   });
 
   // Standard name of a manifest cypher that is shown with its fantasy or science fiction name

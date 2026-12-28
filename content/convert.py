@@ -37,6 +37,12 @@ PRICES = {
 FANTASY = ["dungeon-fantasy", "swords-and-sorcery", "epic-fantasy"]
 SPACE = ["hard-science-fiction", "space-opera"]
 GENRES = ["real-world", *FANTASY, *SPACE, "postapocalypse", "superheroes"]
+# The document says that these are marked with a symbol, but the symbols are missing in the file
+NONSTANDARD_CYPHERS = {
+    "Calm Sniper", "Crying Jag", "Equipment Cache", "Extended Breath", "Hamper Foe", "Ignite", "Improved Initiative",
+    "Improvised Shelter", "Inhibit Foe", "Inspire Aggression", "Master Password", "Near-Death Experience", "Pacify Beast",
+    "Quick Disable", "Repel", "Restrain", "Reveal Unseen", "Sated", "Slippery", "Teach Trick", "Traumatic Amnesia",
+}
 MANIFEST_CYPHER_GENRES = [*FANTASY, *SPACE, "superheroes"]
 
 SKILL_LISTS = {
@@ -679,6 +685,10 @@ def convert_cyphers(document):
             if kind == 2:
                 icons = {style: f"icons/{icon}.webp" for style, icon in icons.items()}
                 flags = {"names": genre_names(p.text, text), "icons": icons}
+            if kind == 0:
+                flags["cypherKind"] = "powerBoost"
+            elif kind == 1 and p.text in NONSTANDARD_CYPHERS:
+                flags["cypherKind"] = "nonstandard"
             power = powers.get(p.text.lower())
             # The power of a teleporter depends on its kind, which is part of the text
             if kind == 2 and power:

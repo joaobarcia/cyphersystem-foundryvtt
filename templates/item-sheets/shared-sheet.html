@@ -1,0 +1,62 @@
+<div class="{{sheetSettings.backgroundImageBaseSetting}} {{sheetSettings.backgroundImage}} flexcol " autocomplete="off">
+  <div class="background-image-rectangle {{sheetSettings.backgroundImage}}"></div>
+
+  <header class="sheet-header">
+    <div class="item-top">
+      <img class="profile-img" src="{{item.img}}" data-action="editImage" data-edit="img" title="{{item.name}}" />
+      <div class="pc-name {{#if header.longName}}long{{/if}}">
+        <textarea name="name" rows="1" placeholder="{{localize 'CYPHERSYSTEM.Name'}}">{{item.name}}</textarea>
+      </div>
+      <div class="item-type">
+        <span>{{localize header.type}}</span>
+        {{#each header.buttons as |button|}}
+          <a class="pc-action {{disabled @root.sheetSettings.isObserver}}" data-action="{{button.action}}" title="{{localize button.hint}}"><i class="{{button.icon}}"></i> {{localize button.label}}</a>
+        {{/each}}
+      </div>
+    </div>
+
+    {{#if header.fields}}
+      <div class="item-fields">
+        {{#each header.fields as |field|}}
+          <div class="item-field {{#if field.wide}}wide{{/if}}">
+            <span class="pc-label">{{localize field.label}}</span>
+            <div class="item-field-inputs">
+              {{#each field.inputs as |input|}}
+                {{#if input.choices}}
+                  <select class="{{input.cssClass}}" name="{{input.name}}" {{#if input.hint}}title="{{localize input.hint}}"{{/if}}>{{selectOptions input.choices selected=input.value localize=true}}</select>
+                {{else}}
+                  <input type="{{input.type}}" name="{{input.name}}" value="{{input.value}}" placeholder="–" {{#if input.hint}}title="{{localize input.hint}}"{{/if}} {{#if input.min}}min="{{input.min}}"{{/if}} />
+                {{/if}}
+              {{/each}}
+            </div>
+          </div>
+        {{/each}}
+      </div>
+    {{/if}}
+  </header>
+
+  {{> "templates/generic/tab-navigation.hbs"}}
+
+  <section class="sheet-body">
+    <div class="tab description {{tabs.description.cssClass}} scrollable" data-group="{{tabs.description.group}}" data-tab="{{tabs.description.id}}">
+      <prose-mirror name="system.description" button="true" editable="{{editable}}" toggled="false" value="{{item.system.description}}">{{{enrichedHTML.description}}}</prose-mirror>
+    </div>
+
+    {{#if tabs.tags}}
+      <div class="tab tags {{tabs.tags.cssClass}} scrollable" data-group="{{tabs.tags.group}}" data-tab="{{tabs.tags.id}}">
+        {{#if (eq actor.system.settings.general.gameMode "Strange")}}
+          {{> systems/cyphersystem/templates/tabs/tags-tab/recursions-items.html}}
+        {{/if}}
+        {{#if actor.system.settings.general.tags.active}}
+          {{> systems/cyphersystem/templates/tabs/tags-tab/tags-items.html}}
+        {{/if}}
+      </div>
+    {{/if}}
+
+    {{#if tabs.settings}}
+      <div class="tab settings {{tabs.settings.cssClass}} scrollable" data-group="{{tabs.settings.group}}" data-tab="{{tabs.settings.id}}">
+        {{> systems/cyphersystem/templates/tabs/settings-tab/settings-sections.html}}
+      </div>
+    {{/if}}
+  </section>
+</div>

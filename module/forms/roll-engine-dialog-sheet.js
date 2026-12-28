@@ -27,7 +27,6 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
       width: 390,
     },
     window: {
-      title: "All-in-One Roll",
       resizable: false
     },
     form: {
@@ -54,6 +53,10 @@ export class RollEngineDialogSheet extends HandlebarsApplicationMixin(Applicatio
   constructor(options = {}) {
     if (!isNewUI()) options = foundry.utils.mergeObject({ position: { width: 745 } }, options);
     super(options);
+  }
+
+  get title() {
+    return game.i18n.localize("CYPHERSYSTEM.AllInOneRoll");
   }
 
   async _prepareContext(options) {

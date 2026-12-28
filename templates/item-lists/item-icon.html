@@ -1,4 +1,4 @@
 {{!-- Small picture of an item --}}
-{{#if (eq @root.actor.type "pc")}}
+{{#if (or (eq @root.actor.type "pc") @root.header)}}
   <span class="item-icon"><img src="{{item.img}}" /></span>
 {{/if}}

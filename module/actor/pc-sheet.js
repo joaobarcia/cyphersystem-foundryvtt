@@ -330,14 +330,6 @@ export class CypherActorSheetPC extends CypherActorSheet {
     return context;
   }
 
-  // Foundry restores the scroll position before it opens the sections of the settings, when the tab is still too short
-  _syncPartState(partId, newElement, priorElement, state) {
-    for (const section of newElement.querySelectorAll("details[data-sync]")) {
-      section.open = state.details[section.dataset.sync] ?? section.open;
-    }
-    super._syncPartState(partId, newElement, priorElement, state);
-  }
-
   // The Pools shown in the header
   #pools(context, teen) {
     const system = (teen) ? this.actor.system.teen : this.actor.system;

@@ -1,0 +1,127 @@
+<div class="{{sheetSettings.backgroundImageBaseSetting}} {{sheetSettings.backgroundImage}} flexcol {{#if sheetSettings.showOnHover}}buttons-on-hover{{/if}}" autocomplete="off">
+  <div class="background-image-rectangle {{sheetSettings.backgroundImage}}"></div>
+
+  <header class="sheet-header">
+    <div class="header-fields">
+      <div class="pc-top">
+        <div class="pc-name {{#if header.longName}}long{{/if}}">
+          <textarea name="name" rows="1" placeholder="{{localize 'CYPHERSYSTEM.Name'}}">{{actor.name}}</textarea>
+        </div>
+        <div class="profile-img-container">
+          <img class="profile-img" src="{{actor.img}}" data-action="editImage" data-edit="img" title="{{actor.name}}" />
+        </div>
+        <div class="pc-identity">
+          {{!-- For example "is a Loyal Hound owned by Tess" --}}
+          <div class="pc-sentence">
+            {{#each header.sentence as |part|}}
+              <label>{{localize part.label}}</label>
+              {{#each part.fields as |field|}}{{sentenceInput field.name field.value field.placeholder}}{{/each}}
+            {{/each}}
+          </div>
+        </div>
+        <div class="pc-corner">
+          {{#unless (or sheetSettings.isLimited (eq sheetSettings.logoImage "none"))}}
+            <img class="pc-logo" style="opacity: {{sheetSettings.logoImageOpacity}};" src="{{sheetSettings.logoPath}}" />
+          {{/unless}}
+        </div>
+      </div>
+
+      {{#unless sheetSettings.isLimited}}
+        <div class="pc-stats">
+          <div class="pc-pools actor-stats">
+            {{#each header.stats as |stat|}}
+              <div class="pc-pool stat-block">
+                <span class="pc-label" {{#if stat.hint}}title="{{localize stat.hint}}"{{/if}}>{{localize stat.label}}</span>
+                <div class="pc-pool-points {{#unless stat.max}}single{{/unless}}">
+                  {{#if stat.choices}}
+                    <select name="{{stat.name}}">{{selectOptions stat.choices selected=stat.value localize=true}}</select>
+                  {{else}}
+                    {{#if stat.max}}
+                      <a class="hover-button {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.SubtractQuantity'}}" data-action="decField" data-field="{{stat.name}}"><i class="fas fa-minus"></i></a>
+                    {{/if}}
+                    <input class="pc-pool-value" type="number" name="{{stat.name}}" value="{{stat.value}}" />
+                    {{#if stat.max}}
+                      <span>/</span>
+                      <input class="pc-pool-max" type="number" name="{{stat.max.name}}" value="{{stat.max.value}}" />
+                      <a class="hover-button {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.AddQuantity'}}" data-action="incField" data-field="{{stat.name}}"><i class="fas fa-plus"></i></a>
+                    {{/if}}
+                  {{/if}}
+                </div>
+                {{#if stat.note}}<span class="pc-edge">{{stat.note}}</span>{{/if}}
+                {{#if stat.max}}
+                  <a class="pc-pool-reset hover-button {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.Options.Reset'}}" data-action="resetField" data-field="{{stat.path}}"><i class="fas fa-sync-alt"></i></a>
+                {{/if}}
+              </div>
+            {{/each}}
+          </div>
+        </div>
+      {{/unless}}
+    </div>
+  </header>
+
+  {{> "templates/generic/tab-navigation.hbs"}}
+
+  <section class="sheet-body {{actor.type}}">
+    {{#if tabs.skills}}
+      <div class="tab skills {{tabs.skills.cssClass}} scrollable" data-group="{{tabs.skills.group}}" data-tab="{{tabs.skills.id}}">
+        <ol class="items-list abilities-list">
+          <li class="item flexrow item-header">
+            <div class="item-name">{{localize 'CYPHERSYSTEM.Abilities'}}</div>
+            <div class="ability-cost">{{localize 'CYPHERSYSTEM.Cost'}}</div>
+            <div class="item-controls flexrow">
+              <a class="item-control {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.CreateItem'}}" data-type="ability" data-action="itemCreate"><i class="fa-item fas fa-plus"></i></a>
+            </div>
+          </li>
+          {{> systems/cyphersystem/templates/item-lists/abilities-list-01.html}}
+        </ol>
+        <ol class="items-list skills-list">
+          <li class="item flexrow item-header">
+            <div class="item-name">{{localize 'CYPHERSYSTEM.Skills'}}</div>
+            <div class="item-quantity">{{localize 'CYPHERSYSTEM.Rating'}}</div>
+            <div class="item-controls flexrow">
+              <a class="item-control {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.CreateItem'}}" data-type="skill" data-action="itemCreate"><i class="fa-item fas fa-plus"></i></a>
+            </div>
+          </li>
+          {{> systems/cyphersystem/templates/item-lists/skills-list-01.html}}
+        </ol>
+      </div>
+    {{/if}}
+
+    {{#if tabs.notes}}
+      <div class="tab notes {{tabs.notes.cssClass}} scrollable" data-group="{{tabs.notes.group}}" data-tab="{{tabs.notes.id}}">
+        <h3 class="pc-text-title">{{localize 'CYPHERSYSTEM.Notes'}}</h3>
+        <prose-mirror name="system.notes" button="true" editable="{{@root.editable}}" toggled="false" value="{{actor.system.notes}}">{{{enrichedHTML.notes}}}</prose-mirror>
+      </div>
+    {{/if}}
+
+    {{#if tabs.description}}
+      <div class="tab description {{tabs.description.cssClass}} scrollable" data-group="{{tabs.description.group}}" data-tab="{{tabs.description.id}}">
+        <h3 class="pc-text-title">{{localize 'CYPHERSYSTEM.Description'}}</h3>
+        <prose-mirror name="system.description" button="true" editable="{{@root.editable}}" toggled="false" value="{{actor.system.description}}">{{{enrichedHTML.description}}}</prose-mirror>
+      </div>
+    {{/if}}
+
+    {{#if tabs.items}}
+      <div class="tab items {{tabs.items.cssClass}} scrollable" data-group="{{tabs.items.group}}" data-tab="{{tabs.items.id}}">
+        {{#with actor.system.settings.equipment as |lists|}}
+          {{#with @root}}
+            {{#if lists.attacks.active}}{{> systems/cyphersystem/templates/tabs/combat-tab/attacks.html}}{{/if}}
+            {{#if lists.ammo.active}}{{> systems/cyphersystem/templates/tabs/combat-tab/ammo.html}}{{/if}}
+            {{#if lists.armor.active}}{{> systems/cyphersystem/templates/tabs/combat-tab/armor.html}}{{/if}}
+            {{> systems/cyphersystem/templates/tabs/equipment-tab/equipment.html}}
+            {{#if lists.cyphers.active}}{{> systems/cyphersystem/templates/tabs/equipment-tab/cyphers.html}}{{/if}}
+            {{#if lists.artifacts.active}}{{> systems/cyphersystem/templates/tabs/equipment-tab/artifacts.html}}{{/if}}
+            {{#if lists.oddities.active}}{{> systems/cyphersystem/templates/tabs/equipment-tab/oddities.html}}{{/if}}
+            {{#if lists.materials.active}}{{> systems/cyphersystem/templates/tabs/equipment-tab/materials.html}}{{/if}}
+          {{/with}}
+        {{/with}}
+      </div>
+    {{/if}}
+
+    {{#if tabs.settings}}
+      <div class="tab settings {{tabs.settings.cssClass}} scrollable" data-group="{{tabs.settings.group}}" data-tab="{{tabs.settings.id}}">
+        {{> systems/cyphersystem/templates/tabs/settings-tab/settings-sections.html}}
+      </div>
+    {{/if}}
+  </section>
+</div>

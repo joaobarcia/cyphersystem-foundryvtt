@@ -167,3 +167,8 @@ function numbers(first, last) {
   for (let number = first; number <= last; number++) choices[number] = String(number);
   return choices;
 }
+
+// Foundry restores the scroll position before it opens the sections, when the tab is still too short. So open them first.
+export function openSections(element, states) {
+  for (const section of element.querySelectorAll("details[data-sync]")) section.open = states[section.dataset.sync] ?? section.open;
+}

@@ -43,4 +43,6 @@ New content can have new genres, such as `weird-west`. The setting “Genres” 
 | `equipmentBundle` | Items of the equipment bundle that are in the compendium. The text can mention more |
 | `other` | Text that has to be applied by hand |
 
-Manifest cyphers also have their `power`, and `names` with their `standard`, `fantasy`, and `scienceFiction` name, and `icons` with the matching icons.
+Nonstandard cyphers and power boosts have a `cypherKind`, which the sheets show as the type of the cypher.
+
+Manifest cyphers also have their `power`, which the sheets show, and `names` with their `standard`, `fantasy`, and `scienceFiction` name, and `icons` with the matching icons.

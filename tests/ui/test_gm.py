@@ -39,9 +39,11 @@ def test(t):
 
     def pool_damage():
         sheet.locator("[data-action=poolDamage]").click()
-        dialog = t.dialog()
+        dialog = page.locator("#cypher-pool-damage")
         dialog.locator("[name=damage]").fill("12")
-        dialog.locator("button[data-action=ok]").click()
+        dialog.locator("[name=damage]").press("Tab")
+        t.wait(300)
+        dialog.locator("button[type=submit]").click()
         t.wait(500)
         equal((t.wounds(), might()), ([1, 1, 0], 0))
     t.check("excess pool damage becomes a wound", pool_damage)

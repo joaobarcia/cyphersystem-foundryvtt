@@ -18,7 +18,8 @@
     "cyphersystem": {
       "genres": [
         "superheroes"
-      ]
+      ],
+      "cypherKind": "powerBoost"
     }
   }
 }

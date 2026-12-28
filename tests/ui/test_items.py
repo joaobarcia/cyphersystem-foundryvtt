@@ -18,6 +18,8 @@ def test(t):
     def menu():
         has = lambda name: t.js("name => !!game.actors.getName('Tess').items.getName(name)", name)
         def choose(name, entry):
+            # A menu that is still closing would take the click
+            page.wait_for_function("!document.querySelector('#context-menu')")
             sheet.locator("li.item", has_text=name).first.click(button="right")
             page.locator("#context-menu .context-item", has_text=entry).click()
         t.open_tab(sheet, "items")
@@ -119,9 +121,23 @@ def test(t):
         t.dialog().locator("button[data-action=yes]").click()
         t.wait()
         equal(has("Rope"), False)
-        choose("Adhesion Bomb", "Fantastic")
+        cypher_type = lambda name: sheet.locator("li.item", has_text=name).first.locator(".cypher-type").inner_text().strip()
+        t.js("""async () => {
+            const cyphers = await game.packs.get('cyphersystem.new-cypher-cyphers').getDocuments();
+            const items = ['Berserk', 'Calm Sniper', 'Area Boost'].map(name => cyphers.find(cypher => cypher.name == name).toObject());
+            await game.actors.getName('Tess').createEmbeddedDocuments('Item', items);
+        }""")
         t.wait()
-        equal(t.js("game.actors.getName('Tess').items.getName('Adhesion Bomb').system.basic.type[1]"), 1)
+        names = ("Berserk", "Calm Sniper", "Adhesion Bomb", "Area Boost")
+        equal([cypher_type(name) for name in names], ["standard", "nonstandard", "manifest (medium)", "power boost"])
+        t.js("game.actors.getName('Tess').items.getName('Instant Healing').update({'flags.cyphersystem.power': 'advanced'})")
+        t.wait()
+        equal(cypher_type("Instant Healing"), "manifest (advanced)")
+        too_wide = sheet.locator(".cypher-type").evaluate_all("list => list.filter(e => e.scrollWidth > e.clientWidth).map(e => e.innerText)")
+        equal(too_wide, [])
+        t.shot(sheet, "sheet-cypher-types")
+        # The type is only changed in the window of the cypher
+        equal(sheet.locator("[data-action=toggleCypherType]").count(), 0)
         t.new_message(lambda: choose("Backpack", "Send to Chat"))
 
         # The buttons of the row do the same

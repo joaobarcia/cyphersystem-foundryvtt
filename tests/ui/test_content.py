@@ -68,6 +68,14 @@ def test(t):
         }"""), [])
     t.check("equipment and cyphers have icons", icons)
 
+    def cypher_kinds():
+        equal(t.js("""async () => {
+            const cyphers = await game.packs.get('cyphersystem.new-cypher-cyphers').getDocuments();
+            const count = kind => cyphers.filter(cypher => cypher.flags.cyphersystem.cypherKind == kind).length;
+            return [count('nonstandard'), count('powerBoost'), cyphers.filter(cypher => cypher.system.basic.type[0] == 2).length];
+        }"""), [21, 9, 103])
+    t.check("types of cyphers", cypher_kinds)
+
     def data():
         flags = lambda pack, name: t.js("""async ([pack, name]) => {
             const documents = await game.packs.get('cyphersystem.new-cypher-' + pack).getDocuments();

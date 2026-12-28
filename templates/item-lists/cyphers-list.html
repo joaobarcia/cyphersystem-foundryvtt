@@ -14,6 +14,11 @@
       </a>
       {{#if item.system.basic.identified}}<small class="standard-name">{{standardName item}}</small>{{/if}}
     </h6>
+    <div class="item-quantity cypher-type">
+      {{~#if (or item.system.basic.identified @root.sheetSettings.isGM) ~}}
+        {{~cypherKind item ~}}
+      {{~else~}}–{{~/if ~}}
+    </div>
     <div class="item-controls flexrow {{{@root.sheetSettings.showOnHover}}}">
       {{#unless item.system.basic.identified}}
         <a class="item-control {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.MarkIdentified'}}" data-action="identifyItem">
@@ -21,9 +26,6 @@
         </a>
       {{/unless}}
       {{#if (or item.system.basic.identified @root.sheetSettings.isGM)}}
-        <a class="item-control {{disabled @root.sheetSettings.isObserver}}" data-action="toggleCypherType">
-          {{{cypherType ../this item._id}}}
-        </a>
         <a class=" item-control {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.EditItem'}}" data-action="itemEdit">
           <i class="fa-solid fa-pen-to-square"></i>
         </a>

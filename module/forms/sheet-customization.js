@@ -3,7 +3,7 @@
 * @extends {ApplicationV2}
 */
 
-import {CypherActorSheet} from "../actor/actor-sheet.js";
+import {CypherActorSheet, compatibleLogo} from "../actor/actor-sheet.js";
 import {CypherItemSheet} from "../item/item-sheet.js";
 import {isNewUI} from "../utilities/ui-style.js";
 
@@ -37,10 +37,13 @@ export class SheetCustomization extends HandlebarsApplicationMixin(ApplicationV2
     }
   }
 
+  _initializeApplicationOptions(options) {
+    return styleWindow(super._initializeApplicationOptions(options), 620);
+  }
+
   async _prepareContext(options) {
     const context = await super._prepareContext(options)
     // Basic data
-    context.onlyLogo = isNewUI();
     context.backgroundImage = getBackgroundImage();
     context.backgroundImagePath = getBackgroundImagePath();
     context.backgroundImageOverlayOpacity = getBackgroundImageOverlayOpacity();
@@ -94,6 +97,14 @@ export class SheetCustomization extends HandlebarsApplicationMixin(ApplicationV2
       }
     };
 
+    // The New UI only has the logo, with a picture for each choice
+    context.sheetSettings = getDialogBackground();
+    context.logos = Object.entries(context.sheetCustomizationChoices.logoImage).map(([value, label]) => ({
+      value, label, selected: value == context.logoImage,
+      path: ["none", "custom"].includes(value) ? "" : compatibleLogo(value),
+      icon: (value == "none") ? "fa-ban" : "fa-folder-open"
+    }));
+
     // Return data
     return context;
   }
@@ -118,8 +129,10 @@ export class SheetCustomization extends HandlebarsApplicationMixin(ApplicationV2
       await setBackgroundIconOpacity(data.backgroundIconOpacity);
     }
     await setLogoImage(data.logoImage);
-    await setLogoImagePath(data.logoImagePath);
-    await setLogoImageOpacity(data.logoImageOpacity);
+    if (data.logoImagePath !== undefined) {
+      await setLogoImagePath(data.logoImagePath);
+      await setLogoImageOpacity(data.logoImageOpacity);
+    }
     await rerenderAllActorWindows();
     await this.render(true);
   };
@@ -149,6 +162,14 @@ export function getBackgroundImageOverlayOpacity() {
 }
 
 // Background of the smaller windows, such as recoveries
+// Small windows are light and wider in the New UI
+export function styleWindow(options, width) {
+  if (!isNewUI()) return options;
+  options.classes = [...new Set([...options.classes, "sheet", "dialog", "themed", "theme-light"])];
+  options.position.width = width;
+  return options;
+}
+
 export function getDialogBackground() {
   const background = {
     backgroundImageBaseSetting: "background-image",
