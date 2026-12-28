@@ -5,7 +5,7 @@
   "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> You launch a self-guiding projectile at a foe within long range. Make a Speed attack against this foe. Success means it inflicts 8 damage. Failure means it misses but will try again one round later on your turn (requiring another attack roll, but not an action). The projectile is expended if it misses four times.</p><p>The type of damage depends on the cypher, with cold, electricity, fire, piercing, or poison being the most common.</p><p><strong>Genre Items:</strong> seeking arrow (fantasy); seeking drone (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
+    "description": "<p><strong>Effect:</strong> You launch a self-guiding projectile at a foe within long range. Make a Speed attack against this foe. Success means it inflicts 8 damage. Failure means it misses but will try again one round later on your turn (requiring another attack roll, but not an action). The projectile is expended if it misses four times.</p><p>The type of damage depends on the cypher, with cold, electricity, fire, piercing, or poison being the most common.</p><p><strong>Power:</strong> Advanced</p>",
     "basic": {
       "level": "6",
       "type": [

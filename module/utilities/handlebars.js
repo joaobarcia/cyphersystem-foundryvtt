@@ -2,7 +2,7 @@ import {CYPHER_KINDS, CYPHER_POWERS, cypherKind, cypherPower} from "./cypher-typ
 import {canUse} from "./item-use.js";
 import {standardName} from "./cypher-style.js";
 import {byNameAscending} from "./sorting.js";
-import {actionTiming, ARMOR_STEPS, isShieldBroken} from "./rules-edition.js";
+import {actionTiming, ARMOR_STEPS, isShieldBroken, WEAPONS} from "./rules-edition.js";
 
 const ARMOR_TYPES = {
   "light armor": "CYPHERSYSTEM.AttackTypeLight",
@@ -38,6 +38,12 @@ function attackNotes(item) {
     item.system.basic.notes
   ];
   return notes.filter(Boolean).join(", ");
+}
+
+function cypherKindText(item) {
+  const kind = game.i18n.localize(CYPHER_KINDS[cypherKind(item)]);
+  const power = cypherPower(item);
+  return (power ? `${kind} (${game.i18n.localize(CYPHER_POWERS[power])})` : kind).toLowerCase();
 }
 
 export async function registerHandlebars() {
@@ -132,10 +138,17 @@ export async function registerHandlebars() {
   });
 
   // For example "standard" or "manifest (low)"
-  Handlebars.registerHelper("cypherKind", function (item) {
-    const kind = game.i18n.localize(CYPHER_KINDS[cypherKind(item)]);
-    const power = cypherPower(item);
-    return (power ? `${kind} (${game.i18n.localize(CYPHER_POWERS[power])})` : kind).toLowerCase();
+  Handlebars.registerHelper("cypherKind", cypherKindText);
+
+  // What an item is, for example "Cypher, manifest (low)" or "Heavy weapon"
+  Handlebars.registerHelper("itemNote", function (item) {
+    const {type} = item.system.basic;
+    if (item.type == "cypher") {
+      return `${game.i18n.localize("TYPES.Item.cypher")}, ${cypherKindText(item)}`;
+    }
+    // Other weapons, such as grenades, have the type of special abilities
+    if (item.type == "attack" && !(type in WEAPONS)) return game.i18n.localize("CYPHERSYSTEM.Weapon");
+    return (type || game.i18n.localize("TYPES.Item." + item.type)).capitalize();
   });
 
   // Standard name of a manifest cypher that is shown with its fantasy or science fiction name

@@ -5,7 +5,7 @@
   "img": "icons/skills/movement/arrow-upward-yellow.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you can make incredible jumps. A standing vertical jump (up or down) of 10 feet (3.5 m) or a standing horizontal jump of 20 feet (6 m) is a routine task for you. Running at least a short distance before the jump doubles how far you can go as a routine task. If you attempt a longer jump, you get two assets on the roll and you don’t get a GM intrusion if you roll a 1.</p><p><strong>Genre Items:</strong> potion of jumping (fantasy); batrachian augmentation (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you can make incredible jumps. A standing vertical jump (up or down) of 10 feet (3.5 m) or a standing horizontal jump of 20 feet (6 m) is a routine task for you. Running at least a short distance before the jump doubles how far you can go as a routine task. If you attempt a longer jump, you get two assets on the roll and you don’t get a GM intrusion if you roll a 1.</p><p><strong>Power:</strong> Low</p>",
     "basic": {
       "level": "6",
       "type": [

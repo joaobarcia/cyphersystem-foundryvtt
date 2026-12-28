@@ -5,7 +5,7 @@
   "img": "icons/skills/social/diplomacy-peace-alliance.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Over a few minutes of interacting with a creature or device that uses a language you don’t understand, you learn the language and can communicate using it. This learning is permanent and does not count toward your cypher limit.</p><p><strong>Genre Items:</strong> scroll of translation (fantasy); translator implant (sci-fi)</p><blockquote><p>Some comprehension cyphers have a preset language rather than allowing you to choose an unfamiliar language. A comprehension cypher works even if you normally don’t use language—for example, if you’re naturally telepathic.</p></blockquote><p><strong>Power:</strong> Low</p>",
+    "description": "<p><strong>Effect:</strong> Over a few minutes of interacting with a creature or device that uses a language you don’t understand, you learn the language and can communicate using it. This learning is permanent and does not count toward your cypher limit.</p><blockquote><p>Some comprehension cyphers have a preset language rather than allowing you to choose an unfamiliar language. A comprehension cypher works even if you normally don’t use language—for example, if you’re naturally telepathic.</p></blockquote><p><strong>Power:</strong> Low</p>",
     "basic": {
       "level": "6",
       "type": [

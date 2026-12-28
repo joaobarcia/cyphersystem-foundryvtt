@@ -714,7 +714,7 @@ export async function proposeIntrusion(actor, notification) {
   }
 
   // Check for selected token
-  if (!actor && canvas.tokens.controlled[0]?.actor) {
+  if (!actor && canvas.tokens?.controlled[0]?.actor) {
     let token = canvas.tokens.controlled[0].actor;
     if (token?.type == "pc" && token?.hasPlayerOwner) {
       actor = token;

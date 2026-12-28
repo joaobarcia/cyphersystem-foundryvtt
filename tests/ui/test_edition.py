@@ -76,6 +76,8 @@ def test(t):
             await fine.createEmbeddedDocuments('Item', [
                 {name: 'Knife', type: 'attack', system: {basic: {type: 'light weapon', damage: 2, modifier: 'eased', steps: 1}}}
             ]);
+            // Tags have no basic data
+            await game.actors.getName('Knight').createEmbeddedDocuments('Item', [{name: 'Disguised', type: 'tag'}]);
             const wolf = game.actors.getName('Wolf');
             await Scene.create({name: 'Forest', tokens: [
                 {name: 'Alpha', actorId: wolf.id, x: 0, y: 0, delta: {system: {combat: {damage: 9}}}},

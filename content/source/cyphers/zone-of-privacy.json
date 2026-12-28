@@ -5,7 +5,7 @@
   "img": "icons/skills/social/wave-halt-stop.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, an area within immediate range of you becomes shielded against effects outside the area that attempt to see, hear, or otherwise sense what occurs inside. Any attempts to do so allow you to roll an Intellect defense task; success means the area appears as a blur to any sense applied.</p><p><strong>Genre Items:</strong> amulet of nondetection (fantasy); surveillance scrambler (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, an area within immediate range of you becomes shielded against effects outside the area that attempt to see, hear, or otherwise sense what occurs inside. Any attempts to do so allow you to roll an Intellect defense task; success means the area appears as a blur to any sense applied.</p><p><strong>Power:</strong> Low</p>",
     "basic": {
       "level": "6",
       "type": [

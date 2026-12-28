@@ -5,7 +5,7 @@
   "img": "icons/magic/defensive/shield-barrier-glowing-triangle-teal.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you are protected as if you were using a shield. The cypher immediately ends if you use this protection to negate a major wound.</p><p><strong>Genre Items:</strong> scroll of shield (fantasy); ablative armor (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you are protected as if you were using a shield. The cypher immediately ends if you use this protection to negate a major wound.</p><p><strong>Power:</strong> Low</p>",
     "basic": {
       "level": "6",
       "type": [

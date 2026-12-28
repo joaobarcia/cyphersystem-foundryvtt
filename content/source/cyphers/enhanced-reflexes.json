@@ -5,7 +5,7 @@
   "img": "icons/skills/movement/ball-spinning-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you have an asset on noncombat tasks requiring manual dexterity, such as pickpocketing, lockpicking, juggling, defusing a bomb, or performing surgery.</p><p><strong>Genre Items:</strong> potion of adept fingers (fantasy); hand stabilizer (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you have an asset on noncombat tasks requiring manual dexterity, such as pickpocketing, lockpicking, juggling, defusing a bomb, or performing surgery.</p><p><strong>Power:</strong> Low</p>",
     "basic": {
       "level": "6",
       "type": [

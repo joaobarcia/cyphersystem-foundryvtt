@@ -5,7 +5,7 @@
   "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> You can take one extra action on your turn (but no more than once per turn). For example, you can take all your normal actions on your turn, then take an extra action to move or attack. The cypher ends after you use this ability three times or if you use a one-hour or longer recovery.</p><p><strong>Genre Items:</strong> potion of haste (fantasy); accelerative harness (sci-fi)</p><p><strong>Power:</strong> Ultra</p>",
+    "description": "<p><strong>Effect:</strong> You can take one extra action on your turn (but no more than once per turn). For example, you can take all your normal actions on your turn, then take an extra action to move or attack. The cypher ends after you use this ability three times or if you use a one-hour or longer recovery.</p><p><strong>Power:</strong> Ultra</p>",
     "basic": {
       "level": "6",
       "type": [

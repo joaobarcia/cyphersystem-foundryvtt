@@ -5,7 +5,7 @@
   "img": "icons/magic/life/heart-cross-green.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> You heal a moderate or major wound, as well as all of your minor wounds.</p><p><strong>Genre Items:</strong> potion of healing (fantasy); stimpack (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "description": "<p><strong>Effect:</strong> You heal a moderate or major wound, as well as all of your minor wounds.</p><p><strong>Power:</strong> Medium</p>",
     "basic": {
       "level": "6",
       "type": [

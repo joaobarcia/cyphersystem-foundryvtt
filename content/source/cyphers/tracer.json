@@ -5,7 +5,7 @@
   "img": "icons/creatures/abilities/paw-print-orange.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Choose a target within short range. Until you take a ten-hour recovery, you know the direction and distance to that target, as long as it is within 100 miles (160 km) of you.</p><p><strong>Genre Items:</strong> crystal spider dart (fantasy); microtracker (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "description": "<p><strong>Effect:</strong> Choose a target within short range. Until you take a ten-hour recovery, you know the direction and distance to that target, as long as it is within 100 miles (160 km) of you.</p><p><strong>Power:</strong> Low</p>",
     "basic": {
       "level": "6",
       "type": [

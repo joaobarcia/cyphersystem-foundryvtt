@@ -5,7 +5,7 @@
   "img": "icons/magic/perception/eye-ringed-green.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you can see ten times as far as normal as if using powerful binoculars, without interfering with your ability to see things up close.</p><p><strong>Genre Items:</strong> potion of farsight (fantasy); nanobinocs (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you can see ten times as far as normal as if using powerful binoculars, without interfering with your ability to see things up close.</p><p><strong>Power:</strong> Low</p>",
     "basic": {
       "level": "6",
       "type": [

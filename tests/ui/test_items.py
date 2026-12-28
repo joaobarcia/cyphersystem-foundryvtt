@@ -84,7 +84,7 @@ def test(t):
         t.shot(sheet, "sheet-menu-mode")
         entries = lambda: [text.strip() for text in page.locator("#context-menu .context-item").all_inner_texts()]
         backpack.click(button="right")
-        equal(entries(), ["Edit", "Pin at the Top", "Send to Chat", "Archive", "Delete"])
+        equal(entries(), ["Edit", "Pin at the Top", "Send to Chat", "Give to…", "Archive", "Delete"])
         # The row stays highlighted while its menu is open
         page.locator("#context-menu .context-item").last.hover()
         t.wait(300)

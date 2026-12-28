@@ -1,5 +1,6 @@
 import {classicAskForIntrusion, classicIntrusionAccepted, classicIntrusionRefused, classicItem, classicMarkItemIdentified, classicRegainPoints} from "./classic-chat.js";
 import {isNewCypher, pointsName} from "./rules-edition.js";
+import {standardName} from "./cypher-style.js";
 import {isNewUI} from "./ui-style.js";
 
 export function chatCardMarkItemIdentified(actor, item) {
@@ -65,6 +66,13 @@ export function chatCardRegainPoints(actor, cost, pool, teen) {
   });
 }
 
+// The standard name of a cypher, if the item style shows another. It's at the end of the description.
+function standardNameNote(item) {
+  const name = (item.type == "cypher") && standardName(item);
+  if (!name) return "";
+  return `<p class="chat-standard-name">${foundry.utils.escapeHTML(game.i18n.format("CYPHERSYSTEM.StandardNameNote", {name}))}</p>`;
+}
+
 // Name, type, most important values, and description of an item
 // The additional facts are shown before those of the item
 export function chatCardItem(item, additionalFacts = []) {
@@ -94,7 +102,7 @@ export function chatCardItem(item, additionalFacts = []) {
     title: item.name,
     note: facts.filter(Boolean).join(", "),
     image: item.img,
-    description: item.system.description
+    description: item.system.description + standardNameNote(item)
   });
 }
 

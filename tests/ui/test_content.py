@@ -233,6 +233,15 @@ def test(t):
         row = sheet.locator("li.item", has_text="Scroll of Web")
         equal(row.locator(".standard-name").inner_text(), "Adhesion Bomb")
         t.shot(sheet, "content-cypher-style")
+        # The chat has both names, and the description doesn't list them again
+        row.click(button="right")
+        t.new_message(page.locator("#context-menu .context-item", has_text="Send to Chat").click)
+        message = page.locator(".chat-message").last
+        assert "Scroll of Web" in message.inner_text() and "Adhesion Bomb" in message.inner_text(), message.inner_text()
+        assert "Genre Items" not in message.inner_text()
+        message.scroll_into_view_if_needed()
+        t.wait(500)
+        t.shot(message, "content-cypher-chat")
 
         # Saving the sheet of the item keeps the standard name
         t.js("id => game.actors.getName('Tess').items.get(id).sheet.render(true)", bomb)
@@ -271,7 +280,7 @@ def test(t):
         groups = window.locator(".cypher-settings")
         equal(groups.locator("legend").all_inner_texts(), ["New Cypher (2026)", "Other Settings"])
         equal(groups.first.locator("[name], [data-key]").evaluate_all("list => list.map(e => (e.name || e.dataset.key).split('.')[1])"),
-              ["editionChecklistMenu", "interfaceStyle", "cypherStyle", "sheetCustomizationMenu", "genresMenu", "treatmentTime", "roundActions", "useSpecies"])
+              ["editionChecklistMenu", "genresMenu", "interfaceStyle", "cypherStyle", "sheetCustomizationMenu", "treatmentTime", "roundActions", "useSpecies", "showGMBar"])
         t.shot(window, "content-settings")
         window.locator("input[type=search]").fill("dice tray")
         t.wait(600)
@@ -299,8 +308,20 @@ def test(t):
         dialog = gm.locator("#cypher-genres")
         boxes = dialog.locator(".genre-list label")
         boxes.first.wait_for()
-        equal([name.strip() for name in boxes.all_inner_texts()], ["Dungeon Fantasy", "Epic Fantasy", "Hard Science Fiction",
-              "Postapocalypse", "Real World", "Space Opera", "Superheroes", "Swords & Sorcery", "Weird West"])
+        equal([name.strip() for name in boxes.all_inner_texts()], ["Real World", "Fantasy", "Dungeon Fantasy", "Swords & Sorcery", "Epic Fantasy",
+              "Science Fiction", "Hard Science Fiction", "Space Opera", "Postapocalypse", "Superheroes", "Weird West"])
+        # The box of a group is for all of its genres
+        fantasy = boxes.get_by_text("Fantasy", exact=True).locator("input")
+        checked = lambda: dialog.locator("[name=genre]:checked").evaluate_all("list => list.map(box => box.value)")
+        fantasy.check()
+        equal(checked(), ["dungeon-fantasy", "swords-and-sorcery", "epic-fantasy"])
+        boxes.filter(has_text="Epic Fantasy").locator("input").uncheck()
+        equal(fantasy.evaluate("box => [box.checked, box.indeterminate]"), [False, True])
+        t.shot(dialog, "content-genre-groups")
+        boxes.filter(has_text="Epic Fantasy").locator("input").check()
+        equal(fantasy.is_checked(), True)
+        fantasy.uncheck()
+        equal(checked(), [])
         boxes.filter(has_text="Weird West").locator("input").check()
         boxes.filter(has_text="Real World").locator("input").check()
         t.shot(dialog, "content-genres")

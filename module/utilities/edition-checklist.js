@@ -43,7 +43,8 @@ export function charactersToCheck() {
 function notFreelyUsed(actor, items) {
   const entries = [];
   for (const item of items) {
-    const {type} = item.system.basic;
+    // Tags and recursions have no basic data
+    const {type} = item.system.basic ?? {};
     const use = (item.type == "attack") ? WEAPONS[type]?.freelyUse : (item.type == "armor") ? FREELY_USE_ARMOR[type] : undefined;
     if (!use || actor.system.settings.combat.freelyUse[use]) continue;
     entries.push({name: item.name, note: game.i18n.localize("CYPHERSYSTEM." + use.capitalize()), tab: "settings"});
@@ -63,7 +64,7 @@ function notFreelyUsed(actor, items) {
 function weaponEasements(items) {
   const entries = [];
   for (const item of items) {
-    const {type, modifier, steps} = item.system.basic;
+    const {type, modifier, steps} = item.system.basic ?? {};
     if (item.type != "attack" || !WEAPONS[type]) continue;
     if (modifier == "hindered" && steps > 0) {
       entries.push({name: item.name, note: game.i18n.format("CYPHERSYSTEM.Checklist.HinderedBy", {amount: steps}), uuid: item.uuid});

@@ -5,7 +5,7 @@
   "img": "icons/magic/unholy/orb-swirling-pink.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Creates an immediate-radius explosion of increased gravity up to a short distance away. Make separate Speed attacks against each creature in the area. Success means they take 3 damage, are knocked to the ground, and can’t take physical actions for one round. Failure means they still take 1 damage but are not knocked down and can act normally.</p><p><strong>Genre Items:</strong> lodestone (fantasy); singularity grenade (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
+    "description": "<p><strong>Effect:</strong> Creates an immediate-radius explosion of increased gravity up to a short distance away. Make separate Speed attacks against each creature in the area. Success means they take 3 damage, are knocked to the ground, and can’t take physical actions for one round. Failure means they still take 1 damage but are not knocked down and can act normally.</p><p><strong>Power:</strong> Advanced</p>",
     "basic": {
       "level": "6",
       "type": [

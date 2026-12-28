@@ -5,7 +5,7 @@
   "img": "icons/magic/lightning/bolts-forked-large-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> You create a wall of arcing electricity up to a short distance away, lasting until you use a ten-minute or longer recovery. The wall is up to 30 feet by 30 feet by 1 foot (9 m by 9 m by 30 cm) and it conforms to the space available. Anything passing through it takes 3 damage.</p><p><strong>Genre Items:</strong> lightning topaz (fantasy); electroplane module (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "description": "<p><strong>Effect:</strong> You create a wall of arcing electricity up to a short distance away, lasting until you use a ten-minute or longer recovery. The wall is up to 30 feet by 30 feet by 1 foot (9 m by 9 m by 30 cm) and it conforms to the space available. Anything passing through it takes 3 damage.</p><p><strong>Power:</strong> Medium</p>",
     "basic": {
       "level": "6",
       "type": [

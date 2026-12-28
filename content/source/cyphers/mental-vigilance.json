@@ -5,7 +5,7 @@
   "img": "icons/magic/defensive/shield-hex-purple.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you gain two assets on Intellect defense tasks and reduce the severity of any mental wound you take by one step.</p><p><strong>Genre Items:</strong> crown of iron will (fantasy); cerebral stimulator (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you gain two assets on Intellect defense tasks and reduce the severity of any mental wound you take by one step.</p><p><strong>Power:</strong> Medium</p>",
     "basic": {
       "level": "6",
       "type": [

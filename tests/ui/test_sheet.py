@@ -479,6 +479,23 @@ def test(t):
         t.shot(sheet, "sheet-four-pools")
     t.check("additional pool", additional_pool)
 
+    def pools():
+        """Not less than 0 points with the new Cypher."""
+        sheet = t.open_sheet("Tess", "skills")
+        might = sheet.locator(".pc-pool-value").first
+        value = lambda: [might.input_value(), t.js("game.actors.getName('Tess').system.pools.might.value")]
+        before = value()[1]
+        for entered, expected in (("-3", 0), ("-1", 0), ("2", 2)):
+            might.fill(entered)
+            might.press("Tab")
+            t.wait(500)
+            equal(value(), [str(expected), expected])
+        t.js("game.actors.getName('Tess').update({'system.pools.might.value': -5, 'system.teen.pools.speed.value': -5})")
+        t.wait()
+        equal([value()[1], t.js("game.actors.getName('Tess').system.teen.pools.speed.value")], [0, 0])
+        t.js("value => game.actors.getName('Tess').update({'system.pools.might.value': value})", before)
+    t.check("pools never have less than 0 points", pools)
+
     def classic():
         t.set_edition(False)
         t.reload()

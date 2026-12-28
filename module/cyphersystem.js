@@ -18,6 +18,8 @@ import { CypherActorSheetVehicle } from "./actor/vehicle-sheet.js";
 import { preloadTemplates } from "./utilities/template-paths.js";
 import { applyXPFromIntrusion, regainPoolPoints } from "./utilities/actor-utilities.js";
 import { blockedWoundDialog, removeTreatedWound } from "./utilities/new-cypher-actions.js";
+import { playerCharacters, toggleCharacterMenu } from "./utilities/character-menu.js";
+import { isNewUI } from "./utilities/ui-style.js";
 import { isNewCypher } from "./utilities/rules-edition.js";
 import { sendWelcomeMessage } from "./utilities/welcome-message.js";
 import { createCyphersystemMacro } from "./utilities/create-macros.js";
@@ -721,6 +723,15 @@ Hooks.on("renderChatMessageHTML", function (message, html) {
           actor: actor.name
         })
       );
+
+    // New UI: the characters are in a menu next to the button
+    if (isNewUI()) {
+      const characters = playerCharacters().filter(character => character.id != actor.id);
+      if (!characters.length) return applyXPFromIntrusion(actor, "", message.id, 1);
+      return toggleCharacterMenu(clickEvent.currentTarget, character => applyXPFromIntrusion(actor, character.id, message.id, 1), {
+        characters, title: game.i18n.localize("CYPHERSYSTEM.GiveAdditionalXPTo")
+      });
+    }
 
     // Create list of PCs
     let list = "";

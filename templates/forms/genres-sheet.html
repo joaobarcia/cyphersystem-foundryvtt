@@ -2,8 +2,13 @@
   <div class="edition-content">
     <p>{{localize "CYPHERSYSTEM.SettingGenresHint"}}</p>
     <div class="genre-list">
-      {{#each genres as |genre|}}
-        <label><input type="checkbox" name="genre" value="{{genre.value}}" {{checked genre.chosen}} />{{genre.label}}</label>
+      {{#each groups as |group|}}
+        <div class="genre-group {{#if group.label}}has-label{{/if}}">
+          {{#if group.label}}<label><input type="checkbox" data-group />{{localize group.label}}</label>{{/if}}
+          {{#each group.genres as |genre|}}
+            <label><input type="checkbox" name="genre" value="{{genre.value}}" {{checked genre.chosen}} />{{genre.label}}</label>
+          {{/each}}
+        </div>
       {{/each}}
     </div>
   </div>

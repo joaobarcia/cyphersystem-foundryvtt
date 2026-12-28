@@ -5,7 +5,7 @@
   "img": "icons/magic/control/debuff-chains-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> The cypher physically locks itself in its current position forever (even if it is in midair). It can be dislodged with a successful level 6 Might action or by a creature of level 7 or higher, but this destroys the cypher and ends the effect.</p><p><strong>Genre Items:</strong> immovable rod (fantasy); locational mooring (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "description": "<p><strong>Effect:</strong> The cypher physically locks itself in its current position forever (even if it is in midair). It can be dislodged with a successful level 6 Might action or by a creature of level 7 or higher, but this destroys the cypher and ends the effect.</p><p><strong>Power:</strong> Medium</p>",
     "basic": {
       "level": "6",
       "type": [

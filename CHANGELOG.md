@@ -23,8 +23,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - New Cypher: redesigned interface with its own font. The classic rules keep the original interface.
   - The name, sentence, Pools, and wounds of the character sheet are always in view. Abilities and skills share a tab, and the defense rolls are in one row above the attacks. Healing and advancements have their own tabs, the latter with Effort, Resources, and the recovery bonus. Items show their picture. The lists of attacks and armor have a column for the type, the list of attacks also one for notes (those of armor are in its description), and the list of abilities one for the cost, instead of text in parentheses. A click on a row of the wounds adds one. In all lists, a click on the name shows the description, and a click anywhere else on the row rolls or uses the item. Using a cypher archives it, and using equipment, ammo, or materials subtracts one. Rows also have buttons to delete an item or send it to the chat. Archived items are faded and crossed out. A click on armor equips or unequips it, and equipped armor is at the top with a small shield next to its name.
   - The sheets of items, NPCs, companions, communities, vehicles, and markers have the same design as the character sheet. The windows for damage to a Pool, the GM intrusion range, the difficulty, and the logo do as well.
+  - The GM has a panel above the list of players, which can be closed. It has loot, proposing intrusions, a target difficulty for all rolls, and Horror Mode.
+  - Loot is a list of random cyphers, weapons, armor, and other equipment that fit the genres of the world. The GM can give it to a character, or offer it in the chat. Players then claim them for their characters, each item once. The sheet opens and shows the new item. There is also a button that offers a random cypher right away.
+  - The button for proposing intrusions opens a menu with the portraits of the characters.
+  - The genres in the settings are in groups, in the order of the rules.
+  - The checklist also opens if characters have tags or recursions.
+  - The same menu opens when a player accepts an intrusion, for the character who gets the additional XP.
+  - Players can give items to other characters with the menu of an item, or by dropping it on a sheet that they can see. A GM has to be online, and sees a private message about it.
+  - Players don’t see the settings for the logo and the GM tools, which are only for GMs.
+  - Pools can’t have less than 0 points.
+  - In Horror Mode, GM intrusions happen on a roll of 1–2. The range increases with each intrusion from a roll, or with each round in combat, and everyone sees it.
   - The window for damage to a Pool shows what will happen before the damage is applied.
   - Cyphers are standard, nonstandard, manifest, or power boosts, which is shown in a column. Manifest cyphers also have a power level. Subtle cyphers and those without a type count as standard, and keep their type for the classic rules.
+  - Tables in descriptions, such as the one of the Image Projector, have a button in the chat that rolls on them.
+  - If the item style gives a cypher another name, its chat message has the standard name at the end of the details.
   - Cyphers don’t show their level, because it only depends on their type and rarely matters.
   - The notes and descriptions of characters have a title.
   - Showing the description of an item no longer scrolls to the top.

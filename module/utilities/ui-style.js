@@ -4,6 +4,8 @@
  */
 
 import {isNewCypher} from "./rules-edition.js";
+import {activateChatTables} from "./chat-tables.js";
+import {activateOfferedItems} from "./offered-items.js";
 import {activateTextEditors} from "./text-editors.js";
 import {activateTooltips} from "./tooltips.js";
 
@@ -25,6 +27,8 @@ export function applyUIStyle() {
   Hooks.on("openDetachedWindow", (id, win) => win.document.body.classList.add(...classes));
 
   if (!isNewUI()) return;
+  activateChatTables();
+  activateOfferedItems();
   for (const activate of [activateTooltips, activateTextEditors]) {
     activate(document.body);
     Hooks.on("openDetachedWindow", (id, win) => activate(win.document.body));

@@ -5,7 +5,7 @@
   "img": "icons/magic/life/heart-cross-strong-green.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> You heal all your minor, moderate, and major wounds.</p><p><strong>Genre Items:</strong> potion of ultimate healing (fantasy); advanced stimpack (sci-fi)</p><p><strong>Power:</strong> Ultra</p>",
+    "description": "<p><strong>Effect:</strong> You heal all your minor, moderate, and major wounds.</p><p><strong>Power:</strong> Ultra</p>",
     "basic": {
       "level": "6",
       "type": [

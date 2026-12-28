@@ -679,7 +679,8 @@ def convert_cyphers(document):
             if p.style != "TypeHeaders":
                 continue
             text = section(paragraphs, i, ("TypeHeaders",))
-            description = to_html(text)
+            # The names for the genres are in the flags
+            description = to_html([part for part in text if not part.text.startswith("Genre Items: ")])
             icons = FOUNDRY_ICONS["cyphers"][p.text]
             flags = {}
             if kind == 2:

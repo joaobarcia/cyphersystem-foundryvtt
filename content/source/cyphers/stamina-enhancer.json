@@ -5,7 +5,7 @@
   "img": "icons/magic/defensive/armor-stone-skin.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, the number of moderate wounds you can take increases by one.</p><p><strong>Genre Items:</strong> amulet of constitution (fantasy); dermal enhancer (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, the number of moderate wounds you can take increases by one.</p><p><strong>Power:</strong> Medium</p>",
     "basic": {
       "level": "6",
       "type": [

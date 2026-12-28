@@ -5,7 +5,7 @@
   "img": "icons/magic/lightning/orb-ball-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> You attach the cypher to another device of up to level 6, providing power to it until you use a ten-hour recovery.</p><p><strong>Genre Items:</strong> power stone (fantasy); microgenerator (sci-fi)</p><blockquote><p>Typically a modern or sci-fi uninterruptible power source cypher is providing electrical power, but exotic technology might be able to activate a gasoline engine or a nuclear-powered machine.</p></blockquote><p><strong>Power:</strong> Medium</p>",
+    "description": "<p><strong>Effect:</strong> You attach the cypher to another device of up to level 6, providing power to it until you use a ten-hour recovery.</p><blockquote><p>Typically a modern or sci-fi uninterruptible power source cypher is providing electrical power, but exotic technology might be able to activate a gasoline engine or a nuclear-powered machine.</p></blockquote><p><strong>Power:</strong> Medium</p>",
     "basic": {
       "level": "6",
       "type": [

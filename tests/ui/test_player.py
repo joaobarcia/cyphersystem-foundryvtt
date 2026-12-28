@@ -89,7 +89,7 @@ def test(t):
         assert "intrusion" in t.notifications(), "player not notified"
         equal(player.locator(".refuse-intrusion").count(), 0)
         player.locator(".accept-intrusion:visible").last.click()
-        t.dialog().locator("button[data-action=apply]").click()
+        player.locator("#cypher-character-menu button", has_text="Friend").click()
         t.wait(900)
         equal((xp("Tess"), xp("Friend"), gm.locator(".accept-intrusion").count()), (2, 1, 0))
     t.check("accept a GM intrusion", accept)

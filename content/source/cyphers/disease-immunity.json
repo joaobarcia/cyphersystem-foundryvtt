@@ -5,7 +5,7 @@
   "img": "icons/magic/life/cross-area-circle-green-white.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Cures any disease of level 6 or lower that is currently in your system. Against diseases of level 7 and higher affecting you, make a new defense roll (with two assets) against the disease; success means you overcome it.</p><p>Until you use a one-hour or longer recovery, you are immune to diseases of level 6 and lower, and you get two assets against diseases of level 7 and higher.</p><p><strong>Genre Items:</strong> amulet of fortitude (fantasy); immune system stimulant (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "description": "<p><strong>Effect:</strong> Cures any disease of level 6 or lower that is currently in your system. Against diseases of level 7 and higher affecting you, make a new defense roll (with two assets) against the disease; success means you overcome it.</p><p>Until you use a one-hour or longer recovery, you are immune to diseases of level 6 and lower, and you get two assets against diseases of level 7 and higher.</p><p><strong>Power:</strong> Medium</p>",
     "basic": {
       "level": "6",
       "type": [

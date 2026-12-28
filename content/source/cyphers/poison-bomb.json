@@ -5,7 +5,7 @@
   "img": "icons/magic/air/fog-gas-smoke-dense-green.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Creates an immediate-radius explosion of toxic gas up to a short distance away. Make separate Speed attacks against each creature in the area. Success means they take 4 damage; failure means they still take 2 damage. About half of these cyphers inflict Might damage and half inflict Speed damage.</p><p><strong>Genre Items:</strong> venom emerald (fantasy); toxin grenade (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
+    "description": "<p><strong>Effect:</strong> Creates an immediate-radius explosion of toxic gas up to a short distance away. Make separate Speed attacks against each creature in the area. Success means they take 4 damage; failure means they still take 2 damage. About half of these cyphers inflict Might damage and half inflict Speed damage.</p><p><strong>Power:</strong> Advanced</p>",
     "basic": {
       "level": "6",
       "type": [

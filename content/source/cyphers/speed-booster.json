@@ -5,7 +5,7 @@
   "img": "icons/magic/movement/trail-streak-impact-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, your Speed Edge increases by 1.</p><p><strong>Genre Items:</strong> potion of agility (fantasy); nerve stimulator (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, your Speed Edge increases by 1.</p><p><strong>Power:</strong> Medium</p>",
     "basic": {
       "level": "6",
       "type": [

@@ -5,7 +5,7 @@
   "img": "icons/magic/nature/cornucopia-orange.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> For one day you can go without food and water without any ill effects, as if you’ve been eating and drinking healthily during this time.</p><p><strong>Genre Items:</strong> amulet of sustenance (fantasy); nutrition recycler (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "description": "<p><strong>Effect:</strong> For one day you can go without food and water without any ill effects, as if you’ve been eating and drinking healthily during this time.</p><p><strong>Power:</strong> Low</p>",
     "basic": {
       "level": "6",
       "type": [

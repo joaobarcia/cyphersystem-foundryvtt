@@ -1,3 +1,5 @@
+import {isNewCypher} from "../utilities/rules-edition.js";
+
 /**
  * Extend the base Actor entity by defining a custom roll data structure which is ideal for the Cypher system.
  * @extends {Actor}
@@ -10,6 +12,20 @@ export class CypherActor extends Actor {
     // prepareBaseData(), prepareEmbeddedDocuments() (including active effects),
     // prepareDerivedData().
     super.prepareBaseData();
+  }
+
+  // Pools of the new Cypher never have less than 0 points. The classic rules stay as they are.
+  async _preUpdate(changes, options, user) {
+    if ((await super._preUpdate(changes, options, user)) === false) return false;
+    if (this.type != "pc" || !isNewCypher()) return;
+    for (const pools of [changes.system?.pools, changes.system?.teen?.pools]) {
+      for (const pool of Object.values(pools ?? {})) {
+        if (!(pool?.value < 0)) continue;
+        pool.value = 0;
+        // If it was 0 before, nothing changes, but the sheet may show the number that was entered
+        if (this.sheet?.rendered) this.sheet.render();
+      }
+    }
   }
 
   prepareDerivedData() {

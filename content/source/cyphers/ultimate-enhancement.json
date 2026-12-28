@@ -5,7 +5,7 @@
   "img": "icons/magic/symbols/star-solid-gold.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Until you use a recovery, all your tasks are eased by two steps.</p><p><strong>Genre Items:</strong> potion of superheroism (fantasy); improbability adjuster (sci-fi)</p><p><strong>Power:</strong> Ultra</p>",
+    "description": "<p><strong>Effect:</strong> Until you use a recovery, all your tasks are eased by two steps.</p><p><strong>Power:</strong> Ultra</p>",
     "basic": {
       "level": "6",
       "type": [

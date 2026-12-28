@@ -5,7 +5,7 @@
   "img": "icons/magic/control/debuff-energy-hold-blue-yellow.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Make an Intellect attack against a foe within short range (if the foe is level 7 or higher, the attack is hindered by two steps). If you succeed, they are stunned and unable to take actions until you use a ten-minute or longer recovery.</p><p><strong>Genre Items:</strong> crystal paralysis dart (fantasy); neurosuppressor (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "description": "<p><strong>Effect:</strong> Make an Intellect attack against a foe within short range (if the foe is level 7 or higher, the attack is hindered by two steps). If you succeed, they are stunned and unable to take actions until you use a ten-minute or longer recovery.</p><p><strong>Power:</strong> Medium</p>",
     "basic": {
       "level": "6",
       "type": [

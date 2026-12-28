@@ -5,7 +5,7 @@
   "img": "icons/magic/control/control-influence-puppet.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Attach one part of this cypher to an unintelligent device or machine. Until you use a one-hour or longer recovery, if you are holding the other part of the cypher, you can mentally control that device at long range, making it do anything it could do normally. For example, you could activate or deactivate a computer, open or close a door, pilot a vehicle, and so on. You can only control one device with this cypher—removing the remote part and reattaching it to a different device has no effect.</p><p><strong>Genre Items:</strong> glove of manipulation (fantasy); ultrapotent remote (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "description": "<p><strong>Effect:</strong> Attach one part of this cypher to an unintelligent device or machine. Until you use a one-hour or longer recovery, if you are holding the other part of the cypher, you can mentally control that device at long range, making it do anything it could do normally. For example, you could activate or deactivate a computer, open or close a door, pilot a vehicle, and so on. You can only control one device with this cypher—removing the remote part and reattaching it to a different device has no effect.</p><p><strong>Power:</strong> Low</p>",
     "basic": {
       "level": "6",
       "type": [

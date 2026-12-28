@@ -23,6 +23,7 @@ import {
   byCypherType,
   byPriceCategory
 } from "../utilities/sorting.js";
+import { canGive, canReceiveItems, chooseRecipient, giveItem } from "../utilities/give-items.js";
 import { rollHint, useHint, useItem } from "../utilities/item-use.js";
 import { useRecoveries } from "../utilities/actor-utilities.js";
 import { taggingEngineMain } from "../utilities/tagging-engine/tagging-engine-main.js";
@@ -842,6 +843,12 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
       entry("itemFavorite", "MenuPin", "fa-star", item => !item.system.favorite),
       entry("itemFavorite", "MenuUnpin", "fa-star", item => item.system.favorite),
       entry("itemToChat", "SendToChat", "fa-comment"),
+      {
+        label: "CYPHERSYSTEM.MenuGive",
+        icon: "fa-solid fa-hand-holding",
+        visible: (element) => canGive(getItem(element)),
+        onClick: (event, element) => chooseRecipient(element, getItem(element))
+      },
       entry("itemDelete", "MenuArchive", "fa-archive", item => !item.system.archived),
       entry("itemDelete", "MenuUnarchive", "fa-arrow-rotate-left", item => item.system.archived),
       entry("itemRemove", "Delete", "fa-trash")
@@ -1166,16 +1173,22 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     document.update({ [`${field}`]: !foundry.utils.getProperty(document, field) });
   }
 
-  // New UI: open the tab of an item that was dropped on the sheet
-  async #showItem(itemId) {
+  // New UI: open the tab of an item that was dropped on the sheet or claimed in the chat
+  async showItem(itemId) {
     if (!isNewUI()) return;
-    await this.render();
+    await this.render({ force: true });
+    if (this.minimized) await this.maximize();
     const row = this.element?.querySelector(`.tab li.item[data-item-id="${itemId}"]`);
     if (!row) return;
     const tab = row.closest(".tab");
     this.changeTab(tab.dataset.tab, tab.dataset.group);
     row.scrollIntoView({ block: "center" });
     row.classList.add("dropped");
+  }
+
+  // New UI: players can drop their items on the sheets of other characters
+  _canDragDrop(selector) {
+    return super._canDragDrop(selector) || canReceiveItems(this.actor);
   }
 
   /**
@@ -1194,6 +1207,10 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
 
     // Define items & actors
     const originItem = await Item.fromDropData(data);
+    if (!this.actor.isOwner) {
+      if (canGive(originItem)) await giveItem(originItem, this.actor);
+      return;
+    }
     let originItemData = foundry.utils.deepClone(originItem.toObject());
     const originActor = originItem.actor;
     const targetActor = this.actor;
@@ -1378,7 +1395,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
           let newQuantity = parseInt(targetItem.system.basic.quantity) + quantity;
           await targetItem.update({ "system.basic.quantity": newQuantity });
           await enableItemLists();
-          sheet.#showItem(targetItem.id);
+          sheet.showItem(targetItem.id);
         }
       }
     }
@@ -1386,7 +1403,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     async function addItem() {
       const [item] = await targetActor.createEmbeddedDocuments("Item", [originItemData]);
       await enableItemLists();
-      if (item) sheet.#showItem(item.id);
+      if (item) sheet.showItem(item.id);
     }
 
     async function enableItemLists() {

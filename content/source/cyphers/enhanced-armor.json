@@ -5,7 +5,7 @@
   "img": "icons/magic/defensive/armor-shield-barrier-steel.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, your block tasks are eased and the severity of any wounds you take (blocked or not) is reduced by one step.</p><p><strong>Genre Items:</strong> oil of armor enhancement (fantasy); tensile nanoinjection (sci-fi)</p><p><strong>Power:</strong> Advanced</p>",
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, your block tasks are eased and the severity of any wounds you take (blocked or not) is reduced by one step.</p><p><strong>Power:</strong> Advanced</p>",
     "basic": {
       "level": "6",
       "type": [

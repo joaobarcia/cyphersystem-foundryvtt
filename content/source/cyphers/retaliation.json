@@ -5,7 +5,7 @@
   "img": "icons/magic/defensive/shield-barrier-flaming-pentagon-red.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, anyone within melee range striking you automatically takes 2 damage (no action or roll needed). The source of this damage depends on the cypher; some create a burst of electricity or fire, some inject a toxin or destructive nanites, and others temporarily cover your body with spikes or sharp scales.</p><p><strong>Genre Items:</strong> fire shield rune (fantasy); deterrence field (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, anyone within melee range striking you automatically takes 2 damage (no action or roll needed). The source of this damage depends on the cypher; some create a burst of electricity or fire, some inject a toxin or destructive nanites, and others temporarily cover your body with spikes or sharp scales.</p><p><strong>Power:</strong> Low</p>",
     "basic": {
       "level": "6",
       "type": [

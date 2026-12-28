@@ -5,7 +5,7 @@
   "img": "icons/magic/water/snowflake-ice-blue.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> For one day, you’re resistant to hot or cold temperatures, as if you were wearing appropriate clothing. For example, you could walk through the Sahara Desert without getting heatstroke or a sunburn, or go out in the snow without risking frostbite or hypothermia.</p><p><strong>Genre Items:</strong> ring of comfort (fantasy); environmental regulator (sci-fi)</p><p><strong>Power:</strong> Low</p>",
+    "description": "<p><strong>Effect:</strong> For one day, you’re resistant to hot or cold temperatures, as if you were wearing appropriate clothing. For example, you could walk through the Sahara Desert without getting heatstroke or a sunburn, or go out in the snow without risking frostbite or hypothermia.</p><p><strong>Power:</strong> Low</p>",
     "basic": {
       "level": "6",
       "type": [

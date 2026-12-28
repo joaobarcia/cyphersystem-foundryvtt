@@ -4,6 +4,7 @@ import {EditionChecklistSheet} from "../forms/edition-checklist-sheet.js";
 import {RulesEditionSheet} from "../forms/rules-edition-sheet.js";
 import {SheetCustomization} from "../forms/sheet-customization.js";
 import {isNewCypher} from "./rules-edition.js";
+import {registerGMBar} from "./gm-bar.js";
 import {applyUIStyle, isNewUI} from "./ui-style.js";
 
 export async function registerGameSettings() {
@@ -104,6 +105,7 @@ export async function registerGameSettings() {
 
   // The interface depends on the rules edition and the interface style
   applyUIStyle();
+  registerGMBar();
 
   game.settings.register("cyphersystem", "treatmentTime", {
     name: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTime"),
@@ -384,7 +386,7 @@ export async function registerGameSettings() {
     label: game.i18n.localize("CYPHERSYSTEM.SettingSheetCustomizationLabel"),
     icon: "fa-solid fa-paintbrush-pencil",
     type: SheetCustomization,
-    restricted: false
+    restricted: isNewCypher()  // players can't save it
   });
 
   game.settings.register("cyphersystem", "sheetCustomizationBackgroundImage", {

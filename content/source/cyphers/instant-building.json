@@ -5,7 +5,7 @@
   "img": "icons/skills/trades/construction-carpentry-hammer.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Creates a simple one-room building in a space adjacent to you. The building’s minimum size is 10 feet by 10 feet by 20 feet (3.5 m by 3.5 m by 6 m). It consists of one room, a door, and a transparent window, and it is made from a durable, nonflammable material similar to sandstone. The building is permanent and immobile once created. If there isn’t sufficient room for the building to reach its full size, it fills the available space, but its appearance and growth does not apply any force or pressure against the confining surfaces.</p><p><strong>Genre Items:</strong> scroll of secure shelter (fantasy); structural fabrication unit (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "description": "<p><strong>Effect:</strong> Creates a simple one-room building in a space adjacent to you. The building’s minimum size is 10 feet by 10 feet by 20 feet (3.5 m by 3.5 m by 6 m). It consists of one room, a door, and a transparent window, and it is made from a durable, nonflammable material similar to sandstone. The building is permanent and immobile once created. If there isn’t sufficient room for the building to reach its full size, it fills the available space, but its appearance and growth does not apply any force or pressure against the confining surfaces.</p><p><strong>Power:</strong> Medium</p>",
     "basic": {
       "level": "6",
       "type": [

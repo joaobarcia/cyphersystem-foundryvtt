@@ -5,7 +5,7 @@
   "img": "icons/magic/air/fog-gas-smoke-dense-pink.webp",
   "folder": "Manifest Cyphers",
   "system": {
-    "description": "<p><strong>Effect:</strong> Make an Intellect attack against one thinking creature within long range that you can see. If you succeed, they lose their next turn and have no memory of the previous hour.</p><p><strong>Genre Items:</strong> scroll of mind fog (fantasy); amnesia emitter (sci-fi)</p><p><strong>Power:</strong> Medium</p>",
+    "description": "<p><strong>Effect:</strong> Make an Intellect attack against one thinking creature within long range that you can see. If you succeed, they lose their next turn and have no memory of the previous hour.</p><p><strong>Power:</strong> Medium</p>",
     "basic": {
       "level": "6",
       "type": [

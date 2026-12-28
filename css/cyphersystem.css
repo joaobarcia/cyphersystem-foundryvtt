@@ -2233,7 +2233,22 @@ select.settings-input {
   cursor: pointer;
 }
 
+.genre-group + .genre-group {
+  margin-top: 10px;
+}
+
+.genre-group > label:first-child {
+  font-weight: bold;
+}
+
+.genre-group.has-label > label:not(:first-child) {
+  margin-left: 26px;
+}
+
+/* The box is a character of an icon font, which would be filled if it was bold */
+
 .genre-list input {
+  font-weight: normal;
   flex: 0 0 auto;
   margin: 0;
 }
@@ -2345,6 +2360,7 @@ select.settings-input {
     opacity: 0.6;
   }
 
+  .cyphersystem .loot-kinds input:checked + label,
   .cyphersystem .roll-engine-numbers input:checked + label {
     background: var(--cypher-accent);
     border-color: var(--cypher-accent);
@@ -3304,6 +3320,454 @@ section.cypher-note > p {
   /* Wide enough for "manifest (advanced)" */
   .cyphersystem.cypher-sheet .tab:not(.settings) .items-list .item .item-quantity.cypher-type {
     flex: 0 0 150px;
+  }
+
+  /* Buttons of the GM */
+
+  #cypher-bar {
+    display: flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+    gap: 6px;
+    width: 200px;
+    margin-bottom: 10px;
+    padding: 6px;
+    border-radius: 6px;
+    background: rgb(20, 18, 30, 0.9);
+    color: rgb(240, 240, 245);
+    font-size: 14px;
+    pointer-events: all;
+  }
+
+  #cypher-bar > div {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 32px;
+    padding: 0 8px;
+  }
+
+  #cypher-bar button {
+    height: 32px;
+    border: 1px solid rgb(255, 255, 255, 0.2);
+    background: rgb(255, 255, 255, 0.08);
+    color: inherit;
+    font-size: inherit;
+  }
+
+  #cypher-bar > button {
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 0 10px;
+  }
+
+  #cypher-bar > button i {
+    width: 18px;
+    text-align: center;
+  }
+
+  #cypher-bar > .gm-bar-header {
+    height: 40px;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    padding: 0 8px;
+    border-color: transparent;
+    background: none;
+    font-weight: bold;
+  }
+
+  #cypher-bar .gm-bar-header span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  /* The picture has empty space around the logo */
+  #cypher-bar .gm-bar-header img {
+    width: 44px;
+    height: 44px;
+    margin: -4px 0 -4px -6px;
+    border: none;
+  }
+
+  #cypher-bar > .gm-bar-header i {
+    font-size: 11px;
+  }
+
+  #cypher-bar button:hover {
+    background: rgb(255, 255, 255, 0.2);
+  }
+
+  #cypher-bar button[aria-pressed=true] {
+    border-color: rgb(160, 145, 215, 0.7);
+    background: rgb(92, 78, 145);
+  }
+
+  #cypher-bar .gm-bar-row {
+    gap: 4px;
+  }
+
+  #cypher-bar .gm-bar-row span {
+    flex: 1;
+    font-size: 13px;
+    line-height: 1.3;
+  }
+
+  #cypher-bar .gm-bar-row b {
+    min-width: 28px;
+    text-align: center;
+  }
+
+  #cypher-bar .gm-bar-row button {
+    flex: 0 0 24px;
+    height: 24px;
+    padding: 0;
+    font-size: 12px;
+  }
+
+  /* Tables of descriptions in the chat */
+
+  .chat-message .table-for-rolls :is(th, td):first-child {
+    white-space: nowrap;
+  }
+
+  .chat-message .roll-table {
+    width: 100%;
+    height: 34px;
+    margin-top: 10px;
+    gap: 8px;
+  }
+
+  /* Items that players can claim in the chat */
+
+  .offered-item {
+    text-align: left;
+  }
+
+  .offered-item + .offered-item {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--cypher-line);
+  }
+
+  .offered-item-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+
+  .offered-item-header img {
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 3px;
+  }
+
+  .offered-item-header div {
+    flex: 1;
+  }
+
+  .offered-item-header :is(b, small) {
+    display: block;
+  }
+
+  .offered-item-header small {
+    color: var(--cypher-text-muted);
+    font-size: 13px;
+  }
+
+  .offered-item-header .offered-item-claim {
+    flex: 0 0 auto;
+    max-width: 90px;
+    color: var(--cypher-text-muted);
+    font-size: 13px;
+    text-align: right;
+  }
+
+  .offered-item-claim button {
+    height: 30px;
+    padding: 0 12px;
+  }
+
+  .chat-standard-name {
+    margin: 10px 0 0;
+    color: var(--cypher-text-muted);
+    font-size: 13px;
+  }
+
+  /* Menu with one button for each character */
+
+  #cypher-character-menu {
+    position: fixed;
+    z-index: 9999;
+    padding: 6px;
+    border-radius: 6px;
+    background: rgb(20, 18, 30, 0.95);
+    color: rgb(240, 240, 245);
+    font-size: 14px;
+  }
+
+  #cypher-character-menu > b {
+    display: block;
+    padding: 4px 4px 8px;
+  }
+
+  #cypher-character-menu > div {
+    display: grid;
+    grid-auto-columns: 200px;
+    grid-auto-flow: column;
+    gap: 6px;
+  }
+
+  #cypher-character-menu button {
+    justify-content: flex-start;
+    gap: 10px;
+    height: 44px;
+    margin: 0;
+    padding: 0 10px 0 4px;
+    border: 1px solid rgb(255, 255, 255, 0.2);
+    background: rgb(255, 255, 255, 0.08);
+    color: inherit;
+    font-size: inherit;
+    line-height: 1.2;
+    text-align: left;
+    white-space: normal;
+  }
+
+  #cypher-character-menu button:hover {
+    background: rgb(255, 255, 255, 0.2);
+  }
+
+  #cypher-character-menu img {
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 3px;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  #cypher-character-menu small {
+    display: block;
+    font-size: 12px;
+    opacity: 0.75;
+  }
+
+  /* Loot */
+
+  .cyphersystem .loot-kinds {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .cyphersystem .loot-kinds fieldset {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    border: none;
+  }
+
+  .cyphersystem .loot-kinds legend {
+    margin-bottom: 8px;
+    padding: 0;
+    font-size: 15px;
+    font-weight: bold;
+  }
+
+  .cyphersystem .loot-kinds input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .cyphersystem .loot-kinds label {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 76px;
+    border: 1px solid var(--cypher-line-button);
+    border-radius: var(--cypher-corner);
+    font-size: 14px;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  .cyphersystem .loot-kinds label i {
+    font-size: 22px;
+  }
+
+  .cyphersystem .loot-kinds label:hover {
+    background: var(--cypher-row-hover);
+  }
+
+  .cyphersystem .loot-kinds input:focus-visible + label {
+    outline: 2px solid var(--cypher-text-muted);
+    outline-offset: 2px;
+  }
+
+  /* It has a light tint of the button for manifest cyphers, and an arrow points at it. That button is the second of six:
+     each half has a third of its width for a button, without two gaps of 8px. */
+
+  .cyphersystem .loot-powers {
+    --loot-button: calc(((100% - 20px) / 2 - 16px) / 3);
+    display: flex;
+    position: relative;
+    align-items: center;
+    gap: 16px;
+    margin-top: 12px;
+    padding: 12px 14px;
+    border-radius: var(--cypher-corner);
+    background: color-mix(in srgb, var(--cypher-accent) 18%, transparent);
+    box-shadow: inset 0 0 0 1px var(--cypher-accent);
+  }
+
+  .cyphersystem .loot-powers::before {
+    content: "";
+    position: absolute;
+    bottom: 100%;
+    left: calc(var(--loot-button) * 1.5 + 8px);
+    border: 13px solid transparent;
+    border-top: none;
+    border-bottom-color: var(--cypher-accent);
+    transform: translateX(-50%);
+  }
+
+  .cyphersystem .loot-powers > span {
+    font-size: 15px;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+
+  .cyphersystem .loot-draw {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 26px;
+  }
+
+  .cyphersystem .loot-genres {
+    font-size: 15px;
+  }
+
+  .cyphersystem .loot-genres small {
+    display: block;
+    color: var(--cypher-text-muted);
+    font-size: 14px;
+  }
+
+  .cyphersystem .loot h3 {
+    margin: 44px 0 18px;
+    padding-bottom: 6px;
+    border: none;
+    border-bottom: 1px solid var(--cypher-line);
+    font-size: 19px;
+    font-weight: bold;
+  }
+
+  .cyphersystem .loot h3 a {
+    float: right;
+    color: var(--cypher-text-muted);
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 24px;
+  }
+
+  .cyphersystem .loot h3:first-child {
+    margin-top: 0;
+  }
+
+  .cyphersystem .loot .window-steps .loot-roll {
+    flex: 0 0 auto;
+    width: auto;
+    padding: 0 16px;
+    font-size: 15px;
+  }
+
+  .cyphersystem .window-steps .button-tooltip {
+    margin-left: 14px;
+  }
+
+  /* The tooltip belongs to the element around the button, because disabled buttons can't have any */
+
+  .cyphersystem .button-tooltip button:disabled {
+    opacity: 0.45;
+    pointer-events: none;
+  }
+
+  .cyphersystem .button-tooltip:has(button:disabled) {
+    cursor: not-allowed;
+  }
+
+  .cyphersystem .loot-empty {
+    margin: 0;
+    color: var(--cypher-text-muted);
+  }
+
+  /* The height of the list leaves enough space for the rest of the window */
+
+  .cyphersystem .loot-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: clamp(120px, 100vh - 680px, 312px);
+    margin: 0;
+    overflow-y: auto;
+  }
+
+  .cyphersystem .loot-item {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    padding: 8px 12px 8px 8px;
+    border-radius: var(--cypher-corner);
+    background: var(--cypher-panel);
+  }
+
+  .cyphersystem .loot-item > a:first-child {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .cyphersystem .loot-item img {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 4px;
+  }
+
+  .cyphersystem .loot-item :is(b, small) {
+    display: block;
+    font-size: 16px;
+  }
+
+  .cyphersystem .loot-item small {
+    color: var(--cypher-text-muted);
+    font-size: 14px;
+  }
+
+  .cyphersystem .loot-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .cyphersystem .loot-actions .dialog-button {
+    width: 100%;
+    height: 48px;
+    margin: 0;
+    font-size: 17px;
   }
 
   /* Small windows */

@@ -4,9 +4,17 @@ import {isNewCypher} from "./rules-edition.js";
  * The GM can choose the genres of the world. Players then only see compendium entries that fit one of them, in the lists
  * and the search. Links to other entries still work, for example those in a type.
  *
- * The genres aren't listed here. They come from the entries in flags.cyphersystem.genres, so new content can have new
- * genres. This includes compendiums of worlds and modules that are made for this system.
+ * The genres come from the entries in flags.cyphersystem.genres, so new content can have new genres. This includes
+ * compendiums of worlds and modules that are made for this system. Only the order of the known genres is listed here.
  */
+
+// In the order of the rules. Genres that aren't listed come last.
+const GENRE_GROUPS = [
+  {genres: ["real-world"]},
+  {label: "CYPHERSYSTEM.GenreGroupFantasy", genres: ["dungeon-fantasy", "swords-and-sorcery", "epic-fantasy"]},
+  {label: "CYPHERSYSTEM.GenreGroupScienceFiction", genres: ["hard-science-fiction", "space-opera", "postapocalypse"]},
+  {genres: ["superheroes"]}
+];
 
 function genrePacks() {
   return game.packs.filter(pack => pack.metadata.system == "cyphersystem" && ["Item", "JournalEntry"].includes(pack.documentName));
@@ -36,12 +44,40 @@ export function genreOptions() {
   }
   return [...genres]
     .map(genre => ({value: genre, label: genreName(genre), chosen: chosen.has(genre)}))
-    .sort((a, b) => a.label.localeCompare(b.label, game.i18n.lang));
+    .sort((a, b) => position(a.value) - position(b.value) || a.label.localeCompare(b.label, game.i18n.lang));
+}
+
+function position(genre) {
+  const index = GENRE_GROUPS.flatMap(group => group.genres).indexOf(genre);
+  return (index < 0) ? Infinity : index;
+}
+
+// Genres with a label belong together. The others stand on their own.
+export function genreGroups() {
+  const options = genreOptions();
+  const known = GENRE_GROUPS.map(({label, genres}) => ({label, genres: options.filter(option => genres.includes(option.value))}));
+  const others = options.filter(option => position(option.value) == Infinity).map(option => ({genres: [option]}));
+  return [...known, ...others].filter(group => group.genres.length);
+}
+
+// Short names of the chosen genres, for these compendiums. A group is named as a whole if all of its genres are chosen, or
+// if the choice within the group makes no difference, because each entry fits all of its genres or none.
+export function chosenGenreNames(packs) {
+  const entries = packs.flatMap(pack => pack.index.contents).map(genresOf);
+  const names = [];
+  for (const {label, genres} of genreGroups()) {
+    const chosen = genres.filter(genre => genre.chosen);
+    if (!chosen.length) continue;
+    const isSame = entries.every(entry => new Set(genres.map(genre => entry.includes(genre.value))).size == 1);
+    if (label && (isSame || chosen.length == genres.length)) names.push(game.i18n.localize(label));
+    else names.push(...chosen.map(genre => genre.label));
+  }
+  return names;
 }
 
 // The entries of a compendium that players can see. Entries without genres fit all of them. If nothing fits, all entries
 // are shown, because there are no real-world types, for example.
-function fittingEntries(pack) {
+export function fittingEntries(pack) {
   const entries = pack.index.contents;
   const chosen = chosenGenres();
   if (!chosen.size) return entries;
