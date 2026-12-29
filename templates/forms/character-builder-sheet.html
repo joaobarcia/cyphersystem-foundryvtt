@@ -97,13 +97,14 @@
           <h3>{{choice.name}}</h3>
           <p>{{choice.text}}</p>
           <div class="builder-chips">
-            {{#each choice.options as |option|}}<button type="button" class="builder-option {{#if option.isChosen}}chosen{{/if}}" aria-pressed="{{option.isChosen}}" {{disabled (or choice.isFixed option.isTaken)}} data-action="chooseSkillOption" data-choice="{{choice.id}}" data-uuid="{{option.uuid}}">{{option.name}}</button>{{/each}}
+            {{#each choice.options as |option|}}<button type="button" class="builder-option {{#if option.isChosen}}chosen{{/if}}" aria-pressed="{{option.isChosen}}" {{disabled (or choice.isFixed option.isTaken)}} data-action="chooseSkillOption" data-choice="{{choice.id}}" data-uuid="{{option.uuid}}">{{option.name}}{{#if option.rating}}<small>{{option.rating}}</small>{{/if}}</button>{{/each}}
           </div>
         {{/each}}
         <h3>{{localize "CYPHERSYSTEM.Builder.OwnSkills"}} <small>{{localize "CYPHERSYSTEM.Builder.Left" number=skills.left}}</small></h3>
         <p>{{localize (ifThen skills.realWorld "CYPHERSYSTEM.Builder.OwnSkillsRealWorld" "CYPHERSYSTEM.Builder.OwnSkillsHint")}}</p>
+        <p>{{localize "CYPHERSYSTEM.Builder.SpecializeHint"}}</p>
         <div class="builder-chips">
-          {{#each skills.list as |skill|}}<button type="button" class="builder-option {{#if skill.isChosen}}chosen{{/if}}" aria-pressed="{{skill.isChosen}}" {{disabled skill.isTaken}} data-action="chooseSkill" data-uuid="{{skill.uuid}}">{{skill.name}}</button>{{/each}}
+          {{#each skills.list as |skill|}}<button type="button" class="builder-option {{#if skill.isChosen}}chosen{{/if}}" aria-pressed="{{skill.isChosen}}" {{disabled skill.isTaken}} data-action="chooseSkill" data-uuid="{{skill.uuid}}">{{skill.name}}{{#if skill.rating}}<small>{{skill.rating}}</small>{{/if}}</button>{{/each}}
         </div>
         <h3>{{localize "CYPHERSYSTEM.Builder.ExtraSkill"}}</h3>
         <p>{{localize "CYPHERSYSTEM.Builder.ExtraSkillHint"}}</p>
@@ -123,22 +124,27 @@
           <h3>{{localize "CYPHERSYSTEM.Builder.Bundle"}}</h3>
           <p>{{localize "CYPHERSYSTEM.Builder.BundleHint"}}</p>
           <div class="builder-chips">
-            <button type="button" class="builder-option {{#if equipment.takesBundle}}chosen{{/if}}" aria-pressed="{{equipment.takesBundle}}" data-action="toggleBundle">{{localize "CYPHERSYSTEM.Builder.TakeBundle"}}</button>
+            <button type="button" class="builder-option {{#unless equipment.takesBundle}}chosen{{/unless}}" data-action="toggleBundle">{{localize (ifThen equipment.takesBundle "CYPHERSYSTEM.Builder.RemoveBundle" "CYPHERSYSTEM.Builder.TakeBundle")}}</button>
           </div>
           <div class="builder-bundle {{#unless equipment.takesBundle}}unused{{/unless}}">
-            {{#each equipment.bundle as |item|}}<span><img src="{{item.img}}" alt="" />{{item.name}}</span>{{/each}}
-            <div class="content-page-text">{{{equipment.bundleText}}}</div>
+            {{#each equipment.bundle as |item|}}<span {{#if item.tooltip}}data-tooltip-html="{{item.tooltip}}"{{/if}}><img src="{{item.img}}" alt="" />{{item.name}}{{#if item.amount}} <b>{{item.amount}}</b>{{/if}}</span>{{/each}}
+            {{#if equipment.restOfBundle}}<p><b>{{localize "CYPHERSYSTEM.Builder.RestOfBundle"}}</b> {{equipment.restOfBundle}}</p>{{/if}}
           </div>
         {{/if}}
-        <h3>{{localize "CYPHERSYSTEM.Weapons"}} {{#if equipment.left}}<small>{{localize "CYPHERSYSTEM.Builder.Left" number=equipment.left}}</small>{{/if}}</h3>
+        {{#if equipment.weapons}}
+        <h3>{{localize "CYPHERSYSTEM.Weapons"}} <small>{{localize "CYPHERSYSTEM.Builder.Left" number=equipment.left}}</small></h3>
+          {{#if equipment.bundleWeapon}}<p>{{localize "CYPHERSYSTEM.Builder.BundleWeapon" weapon=equipment.bundleWeapon}}</p>{{/if}}
         {{#each equipment.weapons as |group|}}
           {{#if group.list}}
-            <h4>{{group.label}} {{#unless group.canUse}}<small>{{localize "CYPHERSYSTEM.Builder.Hindered"}}</small>{{/unless}}</h4>
+            <h4>{{group.label}}</h4>
             <div class="builder-cards">
-              {{#each group.list as |item|}}<button type="button" class="builder-option {{#if item.isChosen}}chosen{{/if}}" aria-pressed="{{item.isChosen}}" data-action="chooseWeapon" data-uuid="{{item.uuid}}"><img src="{{item.img}}" alt="" loading="lazy" /><span>{{item.name}}</span></button>{{/each}}
+              {{#each group.list as |item|}}<button type="button" class="builder-option {{#if item.isChosen}}chosen{{/if}}" aria-pressed="{{item.isChosen}}" data-action="chooseWeapon" data-uuid="{{item.uuid}}" data-tooltip-html="{{item.tooltip}}"><img src="{{item.img}}" alt="" loading="lazy" /><span>{{item.name}}</span></button>{{/each}}
             </div>
           {{/if}}
         {{/each}}
+        {{else unless equipment.hasBundle}}
+          <p>{{localize equipment.hint}}</p>
+        {{/if}}
       {{/if}}
 
       {{#if summary}}
@@ -152,7 +158,7 @@
           {{#each summary.pools as |pool|}}<div><small>{{pool.label}}</small><b>{{pool.total}}</b><small>{{#if pool.edge}}{{localize "CYPHERSYSTEM.Edge"}} {{pool.edge}}{{/if}}</small></div>{{/each}}
         </div>
         <dl class="builder-summary">
-          {{#each summary.rows as |row|}}<dt>{{localize row.label}}</dt><dd>{{row.text}}</dd>{{/each}}
+          {{#each summary.rows as |row|}}<dt>{{localize row.label}}</dt><dd>{{#each row.items as |item|}}<span {{#if item.tooltip}}data-tooltip-html="{{item.tooltip}}"{{/if}}>{{item.name}}{{#if item.amount}} <small>{{item.amount}}</small>{{/if}}</span>{{/each}}{{row.text}}</dd>{{/each}}
         </dl>
         {{#if summary.reminders}}
           <h3>{{localize "CYPHERSYSTEM.Builder.Reminders"}}</h3>

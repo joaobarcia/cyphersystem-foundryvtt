@@ -437,7 +437,8 @@ def read_benefits(entry, paragraphs):
         elif text == "Add +1 Edge in Pool of your choice":
             changes["edge"] = 1
         elif freely and re.fullmatch(r"(all|light|medium|heavy|and|,| )+", freely[1]):
-            kinds = ["light", "medium", "heavy"] if "all" in freely[1] else re.findall(r"light|medium|heavy", freely[1])
+            # "All weapons", but also "all light and medium weapons"
+            kinds = re.findall(r"light|medium|heavy", freely[1]) or ["light", "medium", "heavy"]
             part = "Weapon" if freely[2] == "weapons" else "Armor"
             # The same names as in system.settings.combat.freelyUse
             changes.setdefault("freelyUse", []).extend(k + part for k in kinds if k + part != "lightWeapon")

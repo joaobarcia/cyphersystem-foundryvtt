@@ -71,18 +71,44 @@ def test(t):
         choose("History", content.locator(".builder-chips").nth(0))
         choose("Hacking", content.locator(".builder-chips").nth(1))
         own = content.locator(".builder-chips").nth(2)
-        equal(own.locator("button", has_text="History").is_disabled(), True)
+        # The second time makes it specialized, the third time removes it. Then a skill of the descriptor, too.
+        athletics = own.locator("button", has_text="Athletics")
+        texts = []
+        for _ in range(3):
+            athletics.click()
+            t.wait()
+            texts.append(athletics.inner_text().split())
+        equal(texts, [["Athletics", "Trained"], ["Athletics", "Specialized"], ["Athletics"]])
+        choose("History", own)
+        equal(own.locator("button", has_text="History").inner_text().split(), ["History", "Specialized"])
         choose("Athletics", own)
-        choose("Charm", own)
         choose("Take another skill")
-        choose("Stealth", own)
+        choose("Charm", own)
         choose("Riding", content.locator(".builder-chips").last)
         t.shot(window, "builder-skills")
         step("Equipment")
+        choose("Remove the bundle")
+        equal(window.locator(".builder-footer").inner_text().split("\n")[0], "Choose a weapon")
+        # One weapon, so another one replaces it. With the bundle, its weapon is used instead.
+        choose("Dagger")
+        choose("Rapier")
+        equal(content.locator(".builder-cards .chosen").all_inner_texts(), ["Rapier"])
+        t.shot(window, "builder-no-bundle")
+        choose("Take the bundle")
+        equal(content.locator("button", has_text="Remove the bundle").count(), 1)
+        equal(content.locator(".builder-cards").count(), 0)
         t.shot(window, "builder-equipment")
+        content.locator(".builder-bundle span", has_text="Backpack").hover()
+        t.wait(900)
+        equal(page.locator("#tooltip").inner_text().strip(), "Price Category: Moderate")
+        page.mouse.move(5, 5)
         step("Summary")
         equal(content.locator(".builder-open").count(), 0)
         t.shot(window, "builder-summary")
+        content.locator(".builder-summary span", has_text="Chainmail").hover()
+        t.wait(900)
+        assert "Medium armor" in page.locator("#tooltip").inner_text(), "description in the summary"
+        page.mouse.move(5, 5)
         assert "CYPHERSYSTEM" not in window.inner_text(), "missing texts"
 
     def apply():
@@ -100,8 +126,8 @@ def test(t):
                 wounds: ['minor', 'moderate', 'major'].map(severity => combat.wounds[severity].max),
                 freelyUse: Object.entries(settings.combat.freelyUse).filter(([, use]) => use).map(([key]) => key).sort(),
                 abilities: names('ability'), trained: names('skill', item => item.system.basic.rating == 'Trained'),
-                inabilities: names('skill', item => item.system.basic.rating == 'Inability'), attacks: names('attack'),
-                bundle: notes.includes('wineskin'), background: description.length > 30, amount: actor.items.size
+                specialized: names('skill', item => item.system.basic.rating == 'Specialized'), inabilities: names('skill', item => item.system.basic.rating == 'Inability'), attacks: names('attack'),
+                bundle: notes.includes('wineskin') && !notes.toLowerCase().includes('greatsword'), background: description.length > 30, amount: actor.items.size
             };
         }""")
         equal(result, {
@@ -110,7 +136,7 @@ def test(t):
             "pools": [[19, 19, 0], [11, 11, 1], [8, 8, 0]], "wounds": [6, 4, 3],
             "freelyUse": ["heavyWeapon", "lightArmor", "mediumArmor", "mediumWeapon"],
             "abilities": ["Frenzy", "Knowledge of Nature", "Sneak Attack", "Wilderness Survival", "Wounded Fury"],
-            "trained": ["Athletics", "Charm", "Hacking", "History", "Stealth"], "inabilities": ["Riding"], "attacks": ["Greatsword"],
+            "trained": ["Athletics", "Charm", "Hacking"], "specialized": ["History"], "inabilities": ["Riding"], "attacks": ["Greatsword"],
             "bundle": True, "background": True, "amount": 18
         })
         # Nothing can be replaced by accident
@@ -158,6 +184,7 @@ def test(t):
         content.locator("[name=profession]").press("Tab")
         t.wait()
         equal(window.locator(".builder-steps a", has_text="Focus").count(), 0)
+        t.shot(window, "builder-profession")
         step("Skills")
         assert "3 left" in content.inner_text(), "skill for the profession"
         step("Summary")
@@ -174,6 +201,64 @@ def test(t):
         choose("Never Says Die")
         equal(content.locator(".content-page-chart button", has_text="Push on Through").locator("small").inner_text(), "Your type already has it")
         window.locator("[data-action=close]").click()
+
+    def bundles():
+        """Everything of the bundles that is in the compendium becomes an item, with its quantity."""
+        bundles = t.js("""async () => {
+            const {readBundle} = await import('/systems/cyphersystem/module/utilities/equipment-bundle.js');
+            const types = await game.packs.get('cyphersystem.new-cypher-types').getDocuments();
+            return Object.fromEntries(types.map(type => {
+                const {items, rest, weapon} = readBundle(type);
+                return [type.name, {items: items.map(({uuid, amount}) => fromUuidSync(uuid).name + ' ' + amount), rest, weapon}];
+            }));
+        }""")
+        for name, bundle in bundles.items():
+            assert not any("@" in text or "}" in text for text in bundle["rest"] + [bundle["weapon"]]), name
+        equal("Dagger 2" in bundles["Rogue"]["items"], True)
+        equal("Arrows (12) 2" in bundles["Archer"]["items"], True)
+        equal(bundles["Cleric"]["weapon"], "a mace or hammer")
+        equal([name for name in bundles["Cleric"]["items"] if name in ("Mace 1", "Hammer 1")], [])
+        equal(bundles["Fighter"]["weapon"], "a sword")
+
+        # Only weapons that can be used freely, one of them for the bundle
+        open_builder("Mender")
+        choose("Cleric")
+        step("Equipment")
+        assert "a mace or hammer" in content.inner_text(), "weapon of the bundle"
+        equal(content.locator("h4").all_inner_texts(), ["Light", "Medium"])
+        choose("Mace")
+        choose("Hammer")
+        equal(content.locator(".builder-cards .chosen").all_inner_texts(), ["Hammer"])
+        t.shot(window, "builder-cleric")
+        # A kind of weapon of any weight
+        step("Type")
+        choose("Choose another")
+        choose("Axe Fighter")
+        step("Equipment")
+        medium = content.locator(".builder-cards").nth(1)
+        equal(medium.locator("button").all_inner_texts(), ["Battleaxe"])
+        equal(content.locator("h4").all_inner_texts(), ["Light", "Medium"])
+        window.locator("[data-action=close]").click()
+        window.wait_for(state="detached")
+
+    def species():
+        """Without species in the world, a draft that already has one ignores it."""
+        open_builder("Plain")
+        step("Species")
+        choose("Human")
+        equal(window.locator(".builder-steps a", has_text="Second Descriptor").count(), 1)
+        t.js("game.settings.set('cyphersystem', 'useSpecies', false)")
+        t.reload()
+        t.js("game.actors.getName('Plain').sheet.render({force: true, position: {left: 0, top: 0}})")
+        page.locator(".pc-build").click()
+        t.wait(600)
+        equal(window.locator(".builder-steps a", has_text="Species").count(), 0)
+        equal(window.locator(".builder-steps a", has_text="Second Descriptor").count(), 0)
+        assert "Human" not in window.locator(".builder-sentence").inner_text(), "species in the sentence"
+        step("Summary")
+        choose("Create Character", window)
+        window.wait_for(state="detached")
+        equal(t.js("game.actors.getName('Plain').system.basic.species"), "")
 
     def genres():
         t.js("game.settings.set('cyphersystem', 'genres', ['space-opera'])")
@@ -220,6 +305,8 @@ def test(t):
     t.check("superhero with power shifts", superhero)
     t.check("character of the real world", real_world)
     t.check("ability of the type", with_the_type)
+    t.check("equipment bundles", bundles)
+    t.check("without species", species)
     t.check("genres of the world", genres)
     t.check("as a player", player)
     t.check("not with the classic rules", classic)

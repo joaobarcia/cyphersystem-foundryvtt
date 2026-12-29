@@ -280,7 +280,7 @@ def test(t):
         groups = window.locator(".cypher-settings")
         equal(groups.locator("legend").all_inner_texts(), ["New Cypher (2026)", "Other Settings"])
         equal(groups.first.locator("[name], [data-key]").evaluate_all("list => list.map(e => (e.name || e.dataset.key).split('.')[1])"),
-              ["editionChecklistMenu", "genresMenu", "interfaceStyle", "cypherStyle", "sheetCustomizationMenu", "treatmentTime", "roundActions", "useSpecies", "showGMBar"])
+              ["editionChecklistMenu", "genresMenu", "useSpecies", "interfaceStyle", "cypherStyle", "sheetCustomizationMenu", "treatmentTime", "roundActions", "showGMBar"])
         t.shot(window, "content-settings")
         window.locator("input[type=search]").fill("dice tray")
         t.wait(600)

@@ -4,9 +4,10 @@
  */
 
 import {
-  abilityName, applyBuild, buildSteps, calculatePools, canBuild, changesOf, chosenSkill, MAX_SHIFTS, missing, newBuild, openChoices, pointsLeft,
-  powerShifts, reminders, sentence, shiftsLeft, skillAmount, takenSkills, takesBundle, bundleText, weaponsLeft, wounds
+  abilityName, applyBuild, buildSteps, calculatePools, canBuild, canUseWeapon, changesOf, chosenSkill, chosenWeapons, clickSkill, MAX_SHIFTS, missing, newBuild, openChoices, pointsLeft,
+  powerShifts, reminders, sentence, shiftsLeft, skillAmount, skillLevels, skillRating, takesBundle, weaponAmount, weaponsLeft, wounds
 } from "../utilities/character-builder.js";
+import {readBundle} from "../utilities/equipment-bundle.js";
 import {fittingEntries} from "../utilities/genres.js";
 import {abilityTooltip, activateContentPage, prepareContentPage, showAbility} from "./content-page-sheet.js";
 import {getDialogBackground} from "./sheet-customization.js";
@@ -33,6 +34,21 @@ function byName(a, b) {
 function toggle(list, value, amount) {
   if (list.includes(value)) return list.filter(entry => entry != value);
   return [...list, value].slice(-amount);
+}
+
+// Some equipment has no description, but all of it has a price category
+function itemTooltip({system}) {
+  const category = system.price?.category;
+  const hasPrice = category && category != "none";
+  const price = hasPrice ? `<p>${game.i18n.localize("CYPHERSYSTEM.PriceCategory")}: ${game.i18n.localize("CYPHERSYSTEM.Price" + category.titleCase().replaceAll(" ", ""))}</p>` : "";
+  const text = (system.description ?? "") + price;
+  return text && abilityTooltip(text);
+}
+
+// Names from the compendium, with their description as a tooltip
+async function describeItems(uuids) {
+  const items = await Promise.all(uuids.filter(Boolean).map(uuid => fromUuid(uuid)));
+  return items.filter(Boolean).map(item => ({uuid: item.uuid, img: item.img, name: abilityName(item.name), tooltip: itemTooltip(item)}));
 }
 
 export class CharacterBuilderSheet extends HandlebarsApplicationMixin(ApplicationV2) {
@@ -222,8 +238,8 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
   #prepareSkills() {
     const build = this.#build;
     const choices = openChoices(this.#entries, this.#steps).skills;
-    const taken = takenSkills(build, this.#entries, this.#steps);
-    const given = new Set(choices.map(choice => chosenSkill(build, choice)));
+    const levels = skillLevels(build, this.#entries, this.#steps);
+    const rating = uuid => levels.has(uuid) ? game.i18n.localize("CYPHERSYSTEM." + skillRating(levels.get(uuid))) : "";
     const skills = fittingEntries(getPack("skills")).filter(({name}) => !LATER_SKILLS.includes(name)).sort(byName);
     return {
       amount: skillAmount(build),
@@ -234,50 +250,66 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
         ...choice,
         options: choice.from.map(uuid => {
           const isChosen = chosenSkill(build, choice) == uuid;
-          return {uuid, name: fromUuidSync(uuid)?.name, isChosen, isTaken: !isChosen && taken.has(uuid)};
+          return {uuid, name: fromUuidSync(uuid)?.name, rating: rating(uuid), isChosen, isTaken: !isChosen && (levels.get(uuid) >= 2 || build.inability == uuid)};
         }),
         isFixed: choice.from.length == 1
       })),
       list: skills.map(({uuid, name}) => ({
-        uuid, name, isChosen: build.skills.includes(uuid), isTaken: given.has(uuid) || build.inability == uuid
+        uuid, name, rating: rating(uuid), isChosen: build.skills.includes(uuid), isTaken: build.inability == uuid || (levels.get(uuid) >= 2 && !build.skills.includes(uuid))
       })),
-      inabilities: build.extraSkill && skills.map(({uuid, name}) => ({uuid, name, isChosen: build.inability == uuid, isTaken: taken.has(uuid)}))
+      inabilities: build.extraSkill && skills.map(({uuid, name}) => ({uuid, name, isChosen: build.inability == uuid, isTaken: levels.has(uuid)}))
     };
   }
 
   async #prepareEquipment() {
     const build = this.#build;
     const type = this.#entries.type;
-    const {equipmentBundle = [], freelyUse = []} = build.realWorld ? {} : changesOf(type);
+    const {equipmentBundle = []} = build.realWorld ? {} : changesOf(type);
     const weapons = fittingEntries(getPack("equipment")).filter(({type}) => type == "attack");
+    const amount = weaponAmount(build, type);
+    const chosen = chosenWeapons(build, type);
     const documents = await Promise.all(weapons.map(({uuid}) => fromUuid(uuid)));
-    const enrich = html => foundry.applications.ux.TextEditor.implementation.enrichHTML(html);
+    const hasBundle = equipmentBundle.length > 0;
+    const bundle = hasBundle && readBundle(type);
     return {
-      hasBundle: equipmentBundle.length > 0,
+      hasBundle,
       takesBundle: takesBundle(build, type),
-      bundleText: equipmentBundle.length && await enrich(bundleText(type)),
-      bundle: equipmentBundle.map(uuid => fromUuidSync(uuid)).filter(Boolean),
+      bundle: hasBundle && await this.#describeBundle(bundle),
+      restOfBundle: hasBundle && bundle.rest.join(", "),
+      bundleWeapon: takesBundle(build, type) && bundle.weapon,
       left: weaponsLeft(build, type),
-      weapons: Object.entries(WEIGHTS).map(([weight, weaponType]) => ({
+      hint: (type || build.realWorld) ? "CYPHERSYSTEM.Builder.OtherEquipment" : "CYPHERSYSTEM.Builder.MissingType",
+      // Only those that the character can use without being hindered
+      weapons: amount > 0 && Object.entries(WEIGHTS).map(([weight, weaponType]) => ({
         label: localize("Weapons." + weight),
-        canUse: weight == "light" || freelyUse.includes(weight + "Weapon"),
-        list: documents.filter(item => item.system.basic.type == weaponType).sort(byName)
-          .map(item => ({uuid: item.uuid, name: item.name, img: item.img, isChosen: build.weapons.includes(item.uuid)}))
+        list: documents.filter(item => item.system.basic.type == weaponType && canUseWeapon(item, type)).sort(byName)
+          .map(item => ({uuid: item.uuid, name: item.name, img: item.img, tooltip: itemTooltip(item), isChosen: chosen.includes(item.uuid)}))
       }))
     };
   }
 
+  async #describeBundle({items}) {
+    const list = await describeItems(items.map(({uuid}) => uuid));
+    return list.map((item, index) => ({...item, amount: items[index].amount > 1 ? items[index].amount : ""}));
+  }
+
   async #prepareSummary() {
     const [build, entries, steps] = [this.#build, this.#entries, this.#steps];
-    const names = uuids => uuids.map(uuid => fromUuidSync(uuid)?.name).filter(Boolean);
     const open = steps.map(step => ({id: step.id, label: localize("Step." + step.id), texts: missing(step, build, entries, steps).map(entry => this.#describe(entry))}))
       .filter(({texts}) => texts.length);
     const type = build.realWorld ? {} : changesOf(entries.type);
+    const hasPowers = steps.some(({id}) => id == "powers");
     const abilities = [
-      ...names((type.abilities ?? []).map(({uuid}) => uuid)),
-      ...steps.filter(({pack}) => pack == "foci").flatMap(({id}) => names(build.abilities[id] ?? [])),
-      ...(steps.some(({id}) => id == "powers") ? names([build.origin]) : [])
+      ...(type.abilities ?? []).map(({uuid}) => uuid),
+      ...steps.filter(({pack}) => pack == "foci").flatMap(({id}) => build.abilities[id] ?? []),
+      ...(hasPowers ? [build.origin] : [])
     ];
+    const levels = skillLevels(build, entries, steps);
+    const skills = (await describeItems([...levels.keys()])).sort(byName).map(skill => ({
+      ...skill, amount: levels.get(skill.uuid) > 1 ? game.i18n.localize("CYPHERSYSTEM." + skillRating(levels.get(skill.uuid))) : ""
+    }));
+    const shifts = hasPowers ? (await powerShifts()).filter(({name}) => build.shifts[name]) : [];
+    const bundle = takesBundle(build, entries.type) ? readBundle(entries.type) : {items: [], rest: []};
     const extra = wounds(entries, steps);
     const label = severity => game.i18n.localize("CYPHERSYSTEM.Wound" + severity.capitalize());
     const enrich = html => foundry.applications.ux.TextEditor.implementation.enrichHTML(html);
@@ -285,15 +317,15 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
       open,
       pools: this.#preparePools().list,
       rows: [
-        {label: "CYPHERSYSTEM.Abilities", text: abilities.map(abilityName).join(", ")},
-        {label: "CYPHERSYSTEM.Skills", text: names([...takenSkills(build, entries, steps)]).sort().join(", ")},
-        {label: "CYPHERSYSTEM.Inability", text: build.extraSkill ? names([build.inability]).join() : ""},
-        {label: "CYPHERSYSTEM.PowerShifts", text: steps.some(({id}) => id == "powers")
-          ? Object.entries(build.shifts).filter(([, shifts]) => shifts).map(([name, shifts]) => `${name} ${shifts}`).join(", ") : ""},
-        {label: "CYPHERSYSTEM.ContentPage.MoreWounds", text: Object.entries(extra).filter(([, number]) => number)
-          .map(([severity, number]) => `${label(severity)} +${number}`).join(", ")},
-        {label: "CYPHERSYSTEM.Equipment", text: names([...(takesBundle(build, entries.type) ? type.equipmentBundle : []), ...build.weapons]).join(", ")}
-      ].filter(({text}) => text),
+        {label: "CYPHERSYSTEM.Abilities", items: await describeItems(abilities)},
+        {label: "CYPHERSYSTEM.Skills", items: skills},
+        {label: "CYPHERSYSTEM.Inability", items: await describeItems(build.extraSkill ? [build.inability] : [])},
+        {label: "CYPHERSYSTEM.PowerShifts", items: shifts.map(({name, description}) => ({name, amount: build.shifts[name], tooltip: abilityTooltip(description)}))},
+        {label: "CYPHERSYSTEM.ContentPage.MoreWounds", items: Object.entries(extra).filter(([, number]) => number)
+          .map(([severity, number]) => ({name: label(severity), amount: `+${number}`}))},
+        {label: "CYPHERSYSTEM.Equipment", items: [...await this.#describeBundle(bundle), ...await describeItems(chosenWeapons(build, entries.type))]},
+        {label: "CYPHERSYSTEM.Builder.RestOfBundle", text: bundle.rest.join(", ")}
+      ].filter(({items, text}) => items?.length || text),
       reminders: await Promise.all(reminders(build, entries, steps).map(async ({name, html}) => ({name, html: await enrich(html)})))
     };
   }
@@ -433,7 +465,9 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
   }
 
   static #onChooseSkill(_event, target) {
-    this.#build.skills = toggle(this.#build.skills, target.dataset.uuid, skillAmount(this.#build));
+    const {uuid} = target.dataset;
+    const level = skillLevels(this.#build, this.#entries, this.#steps).get(uuid) ?? 0;
+    this.#build.skills = clickSkill(this.#build, uuid, level);
     this.#change();
   }
 
@@ -449,7 +483,6 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
     this.#change();
   }
 
-  // A skill can only be trained once, so it isn't one of the free skills anymore
   static #onChooseSkillOption(_event, target) {
     const {choice, uuid} = target.dataset;
     this.#build.skillChoices[choice] = uuid;
@@ -462,7 +495,7 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
   }
 
   static #onChooseWeapon(_event, target) {
-    this.#build.weapons = toggle(this.#build.weapons, target.dataset.uuid, Infinity);
+    this.#build.weapons = toggle(this.#build.weapons, target.dataset.uuid, weaponAmount(this.#build, this.#entries.type));
     this.#change();
   }
 

@@ -451,6 +451,12 @@ def test(t):
         extra = lambda amount: t.js("""amount => game.actors.getName('Tess').update({
             'system.combat.wounds.minor.extra': amount, 'system.combat.wounds.moderate.extra': amount, 'system.combat.wounds.major.extra': amount
         })""", amount)
+        points = "(value => game.actors.getName('Tess').update({'system.pools.might': value, 'system.pools.speed': value, 'system.pools.intellect': value}))"
+        before = t.js("(({might, speed, intellect}) => ({might, speed, intellect}))(game.actors.getName('Tess').toObject().system.pools)")
+        t.js(points, {"value": 28, "max": 28, "edge": 10})
+        # The largest font size of Foundry
+        font = lambda scale: t.js("async fontScale => { await game.settings.set('core', 'uiConfig', {...game.settings.get('core', 'uiConfig'), fontScale}); }", scale)
+        font(9)
         extra(3)
         t.wait()
         equal(sheet.locator(".pc-wounds .wound-box").count(), 18)
@@ -464,6 +470,8 @@ def test(t):
             return [pools, right(sheet.querySelector('.pc-wounds')) <= right(sheet.querySelector('.pc-stats')) + 1, lines];
         }""")
         equal(outside, [0, True, 1])
+        font(5)
+        t.js("pools => game.actors.getName('Tess').update({system: {pools}})", before)
         extra(0)
         t.wait()
     t.check("six wounds of each severity fit", many_wounds)

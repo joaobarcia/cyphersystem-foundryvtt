@@ -5,12 +5,14 @@
  * Nothing on the character changes until everything is applied. What can't be applied is added to the notes.
  */
 
+import {readBundle} from "./equipment-bundle.js";
 import {htmlEscape} from "./html-escape.js";
 
 export const POOLS = ["might", "speed", "intellect"];
 export const FREE_POINTS = 6;
 export const MAX_SHIFTS = 3;  // of the same kind
 const START_POOL = 8;
+const MAX_SKILL_LEVEL = 2;
 const WOUNDS = ["minor", "moderate", "major"];
 
 export function newBuild() {
@@ -124,12 +126,36 @@ export function takesBundle(build, type) {
   return build.bundle && !build.realWorld && !!changesOf(type).equipmentBundle?.length;
 }
 
-// The weapon of the type is either in the bundle or chosen
-export function weaponsLeft(build, type) {
+/** How many weapons can be chosen. The type gives them, unless the ones of the equipment bundle are taken instead. */
+export function weaponAmount(build, type) {
   if (build.realWorld) return 0;
-  const {chooseWeapon = 0, equipmentBundle = []} = changesOf(type);
-  const inBundle = takesBundle(build, type) ? equipmentBundle.filter(uuid => fromUuidSync(uuid)?.type == "attack").length : 0;
-  return Math.max(chooseWeapon - inBundle - build.weapons.length, 0);
+  // The weapon of some bundles isn't a specific one, such as "a sword"
+  if (takesBundle(build, type)) return readBundle(type).weapon ? 1 : 0;
+  return changesOf(type).chooseWeapon ?? 0;
+}
+
+// Some types freely use one kind of weapon of any weight, such as "Freely use all axes"
+const WEAPON_KINDS = {
+  "Freely use all axes": /axe/i,
+  "Freely use all knives": /knife|dagger/i,
+  "Freely use all swords": /sword|rapier|saber/i
+};
+
+/** Everybody can use light weapons without being hindered. */
+export function canUseWeapon(item, type) {
+  const {freelyUse = [], other = []} = changesOf(type);
+  const weight = item.system.basic.type.split(" ")[0];
+  return weight == "light" || freelyUse.includes(weight + "Weapon") || other.some(text => WEAPON_KINDS[text]?.test(item.name));
+}
+
+/** The chosen weapons that count. The others stay in the draft, in case the bundle is removed again. */
+export function chosenWeapons(build, type) {
+  const amount = weaponAmount(build, type);
+  return amount ? build.weapons.slice(-amount) : [];
+}
+
+export function weaponsLeft(build, type) {
+  return weaponAmount(build, type) - chosenWeapons(build, type).length;
 }
 
 export function wounds(entries, steps) {
@@ -168,22 +194,27 @@ export function missing(step, build, entries, steps) {
   return list;
 }
 
-// Skills from everywhere. The same skill can't be chosen twice at tier 1.
-export function takenSkills(build, entries, steps) {
-  return new Set([...openChoices(entries, steps).skills.map(choice => chosenSkill(build, choice)), ...build.skills].filter(Boolean));
+/** How often each skill was chosen, by the uuid of the skill. Twice means specialized, which is the limit. */
+export function skillLevels(build, entries, steps) {
+  const levels = new Map();
+  for (const uuid of [...openChoices(entries, steps).skills.map(choice => chosenSkill(build, choice)), ...build.skills]) {
+    if (uuid) levels.set(uuid, Math.min((levels.get(uuid) ?? 0) + 1, MAX_SKILL_LEVEL));
+  }
+  return levels;
 }
 
-// The paragraphs of the page that list the equipment, with links that work in notes
-export function bundleText(type) {
-  const content = type?.pages.contents[0]?.text.content;
-  if (!content) return "";
-  const body = new DOMParser().parseFromString(content, "text/html").body;
-  let node = [...body.querySelectorAll("h2")].find(heading => heading.textContent.endsWith("Equipment Bundle"))?.nextElementSibling;
-  const texts = [];
-  for (; node && node.tagName != "H2"; node = node.nextElementSibling) {
-    if (!node.textContent.startsWith("Choose the following equipment bundle")) texts.push(node.innerHTML);
-  }
-  return texts.join(" ");
+export function skillRating(level) {
+  return ["", "Trained", "Specialized"][level ?? 0];
+}
+
+/** The free skills after a click: a skill is trained, then specialized, then not chosen anymore. */
+export function clickSkill(build, uuid, level) {
+  const isFull = build.skills.length >= skillAmount(build);
+  const isOwn = build.skills.includes(uuid);
+  if (isOwn && (isFull || level >= MAX_SKILL_LEVEL)) return build.skills.filter(skill => skill != uuid);
+  if (level >= MAX_SKILL_LEVEL) return build.skills;
+  // The oldest skill is replaced if there are too many
+  return [...build.skills, uuid].slice(-skillAmount(build));
 }
 
 // These are done by the steps, so they aren't left to the player
@@ -191,12 +222,9 @@ const HANDLED = [/^Choose a second descriptor/, /^Cannot freely use/];
 
 /** Benefits that only exist as text, with the entry that they come from. */
 export function reminders(build, entries, steps) {
-  const list = activeEntries(entries, steps).flatMap(({entry, changes}) => (changes.other ?? [])
+  return activeEntries(entries, steps).flatMap(({entry, changes}) => (changes.other ?? [])
     .filter(text => !HANDLED.some(pattern => pattern.test(text)))
     .map(text => ({name: entry.name, html: htmlEscape(text)})));
-  const bundle = takesBundle(build, entries.type) && bundleText(entries.type);
-  if (bundle) list.push({name: game.i18n.localize("CYPHERSYSTEM.Builder.Bundle"), html: bundle});
-  return list;
 }
 
 /** The parts of "Gloomy Dwarf Barbarian who Hunts". */
@@ -231,6 +259,15 @@ async function createData(uuid, changes = {}) {
   return data;
 }
 
+// Attacks and armor don't have a quantity, so it's part of their name
+async function createEquipment(uuid, amount) {
+  const data = await createData(uuid);
+  if (!data || amount < 2) return data;
+  if (data.type == "equipment") foundry.utils.setProperty(data, "system.basic.quantity", amount);
+  else data.name = `${data.name} (${amount})`;
+  return data;
+}
+
 async function collectItems(build, entries, steps) {
   const active = activeEntries(entries, steps);
   const items = [];
@@ -248,21 +285,20 @@ async function collectItems(build, entries, steps) {
   }
 
   // The text of a species can have exceptions, such as "except against other dragonfolk"
-  const skills = new Map();
-  for (const choice of openChoices(entries, steps).skills) {
-    const uuid = chosenSkill(build, choice);
-    if (uuid) skills.set(uuid, /\(/.test(choice.text) ? choice.text : "");
-  }
-  for (const uuid of build.skills) if (!skills.has(uuid)) skills.set(uuid, "");
-  for (const [uuid, note] of skills) {
-    const data = await createData(uuid);
+  const notes = new Map(openChoices(entries, steps).skills
+    .filter(choice => choice.text.includes("("))
+    .map(choice => [chosenSkill(build, choice), choice.text]));
+  for (const [uuid, level] of skillLevels(build, entries, steps)) {
+    const data = await createData(uuid, {"system.basic.rating": skillRating(level)});
+    const note = notes.get(uuid);
     if (data && note) data.system.description = `<p>${htmlEscape(note)}</p>${data.system.description}`;
     items.push(data);
   }
   if (build.extraSkill && build.inability) items.push(await createData(build.inability, {"system.basic.rating": "Inability"}));
 
-  const equipment = takesBundle(build, entries.type) ? changesOf(entries.type).equipmentBundle : [];
-  for (const uuid of [...equipment, ...build.weapons]) items.push(await createData(uuid));
+  const equipment = takesBundle(build, entries.type) ? readBundle(entries.type).items : [];
+  for (const {uuid, amount} of equipment) items.push(await createEquipment(uuid, amount));
+  for (const uuid of chosenWeapons(build, entries.type)) items.push(await createData(uuid));
   return items.filter(Boolean);
 }
 
@@ -292,6 +328,8 @@ export async function applyBuild(actor, build, entries, steps) {
 
   if (build.background && entries.type && !build.realWorld) update["system.description"] = `${actor.system.description}<p>${build.background}</p>`;
   const notes = reminders(build, entries, steps);
+  const rest = takesBundle(build, entries.type) ? readBundle(entries.type).rest : [];
+  if (rest.length) notes.push({name: game.i18n.localize("CYPHERSYSTEM.Builder.RestOfBundle"), html: htmlEscape(rest.join(", "))});
   if (notes.length) {
     const list = notes.map(({name, html}) => `<li><strong>${htmlEscape(name)}:</strong> ${html}</li>`).join("");
     update["system.notes"] = `${actor.system.notes}<h3>${game.i18n.localize("CYPHERSYSTEM.Builder.Reminders")}</h3><ul>${list}</ul>`;

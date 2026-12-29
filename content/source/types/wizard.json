@@ -19,8 +19,7 @@
         },
         "edge": 1,
         "freelyUse": [
-          "mediumWeapon",
-          "heavyWeapon"
+          "mediumWeapon"
         ],
         "other": [
           "Cannot freely use armor"

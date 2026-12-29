@@ -2920,8 +2920,9 @@ section.cypher-note > p {
   .cyphersystem .pc-pools {
     display: grid;
     flex: 1 1 0;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     align-content: center;
+    min-width: 0;
     row-gap: 10px;
     padding: 8px 0;
     border-radius: var(--cypher-corner);
@@ -2956,10 +2957,13 @@ section.cypher-note > p {
     position: absolute;
   }
 
+  /* Not larger with the font size of Foundry, because there is only space for three Pools and six wounds */
+
   .cyphersystem .pc-pool-points {
     display: flex;
     align-items: baseline;
     color: var(--cypher-text-muted);
+    font-size: 14px;
   }
 
   .cyphersystem .pc-pool-points a {
@@ -3020,6 +3024,7 @@ section.cypher-note > p {
   .cyphersystem .pc-wounds-title,
   .cyphersystem .pc-wound {
     display: flex;
+    font-size: 14px;
     align-items: center;
     gap: 6px;
     margin: 0;
@@ -5383,16 +5388,25 @@ section.cypher-note > p {
   margin-top: 28px;
 }
 
-.builder-profession input {
+.builder .builder-profession input[type="text"] {
   width: 320px;
   height: 40px;
-  margin-left: 12px;
+  margin: 0 0 0 12px;
+  padding: 0 2px;
   border: none;
   border-bottom: 1px solid var(--cypher-line-button);
   border-radius: 0;
+  outline: none;
   background: none;
+  box-shadow: none;
+  color: inherit;
   font-family: var(--cypher-font);
   font-size: 17px;
+  text-align: left;
+}
+
+.builder .builder-profession input[type="text"]:focus {
+  border-bottom-color: var(--cypher-accent);
 }
 
 /* Rows with a number */
@@ -5485,10 +5499,26 @@ section.cypher-note > p {
   display: none;
 }
 
-.builder-bundle .content-page-text {
+.builder .builder-bundle p {
   flex: 1 0 100%;
+  margin: 4px 0 0;
   color: var(--cypher-text-muted);
   font-size: 15px;
+}
+
+.builder .builder-bundle p b {
+  margin-right: 8px;
+}
+
+/* A description appears on names from the compendium */
+
+.builder-summary span:not(:last-child)::after {
+  content: ", ";
+}
+
+.builder-bundle span[data-tooltip-html]:hover,
+.builder-summary span[data-tooltip-html]:hover {
+  color: var(--cypher-accent);
 }
 
 .builder-pools {
