@@ -14,6 +14,8 @@ import { isExclusiveTagActive } from "../utilities/actor-utilities.js";
 import { rollEngineMain } from "../utilities/roll-engine/roll-engine-main.js";
 import { disableMultiRoll } from "../forms/roll-engine-dialog-sheet.js";
 import { RALLY_COSTS, recoveryFormula, usualSteps } from "../utilities/rules-edition.js";
+import { canBuild } from "../utilities/character-builder.js";
+import { openCharacterBuilder } from "../forms/character-builder-sheet.js";
 import { clearWounds, getWounds, setWounds } from "../utilities/wound-utilities.js";
 import { defenseRoll, initiativeRoll, poolDamageDialog, rally, takeWound, treatmentDialog } from "../utilities/new-cypher-actions.js";
 
@@ -64,6 +66,7 @@ export class CypherActorSheetPC extends CypherActorSheet {
       height: 750,
     },
     actions: {
+      buildCharacter: this.#onBuildCharacter,
       incStress: this.#onIncStress,
       decStress: this.#onDecStress,
       incStressLevel: this.#onIncStressLevel,
@@ -299,6 +302,7 @@ export class CypherActorSheetPC extends CypherActorSheet {
     context.longName = (teen ? this.actor.system.teen.basic.name : this.actor.name).length > 30;
     context.longSentence = !teen && sentenceParts.join(" ").length > 60;
     context.pools = this.#pools(context, teen);
+    context.canBuild = isNewUI() && canBuild(this.actor);
     context.wounds = getWounds(this.actor, teen);
     const sentence = this.actor.system.settings.general.additionalSentence;
     const strange = (this.actor.system.settings.general.gameMode == "Strange");
@@ -431,6 +435,10 @@ export class CypherActorSheetPC extends CypherActorSheet {
   * Combat tab functions
   */
   // Add to stress points
+  static #onBuildCharacter() {
+    openCharacterBuilder(this.actor);
+  }
+
   static async #onIncStress(event, target) {
     if (!this.isEditable) return;
     let newValue = this.actor.system.combat.stress.quantity + (isClassicAlt() ? 3 : 1);

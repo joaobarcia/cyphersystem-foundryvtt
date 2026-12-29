@@ -1,0 +1,5 @@
+<div class="window-steps" role="group" aria-label="{{name}}">
+  <button type="button" data-action="{{action}}" data-name="{{name}}" data-pool="{{name}}" data-change="-1" aria-label="{{localize 'CYPHERSYSTEM.DecreaseAmount'}}" {{disabled (not canRemove)}}><i class="fas fa-minus"></i></button>
+  <b>{{number}}</b>
+  <button type="button" data-action="{{action}}" data-name="{{name}}" data-pool="{{name}}" data-change="1" aria-label="{{localize 'CYPHERSYSTEM.IncreaseAmount'}}" {{disabled (not canAdd)}}><i class="fas fa-plus"></i></button>
+</div>

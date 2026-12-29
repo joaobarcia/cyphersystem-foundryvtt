@@ -258,6 +258,67 @@ export function preparePage(html, changes) {
   };
 }
 
+// Everything that the template needs for the page of an entry. The text has to be enriched.
+export function prepareContentPage(entry, enriched) {
+  const {changes = {}, icon, genres = [], flowchart} = entry.flags.cyphersystem ?? {};
+  return {
+    icon,
+    name: entry.name,
+    genres: genreNames(genres).join(" · "),
+    ...preparePage(enriched, changes),
+    flowchart: prepareFlowchart(flowchart)
+  };
+}
+
+// The card with the description of an ability in the flowchart
+function findAbility(element, uuid) {
+  return element.querySelector(`.content-page-ability h3 a[data-uuid="${uuid}"]`)?.closest(".content-page-ability");
+}
+
+// Lines from and to the ability under the cursor stand out
+function highlightLines(element, uuid) {
+  for (const line of element.querySelectorAll(".content-page-chart path")) {
+    line.classList.toggle("active", !!uuid && [line.dataset.from, line.dataset.to].includes(uuid));
+  }
+}
+
+// Pictures in links to equipment, and tooltips in the flowchart
+export function activateContentPage(element) {
+  for (const link of element.querySelectorAll(".content-page a.content-link[data-uuid*='.new-cypher-equipment.']")) {
+    const img = fromUuidSync(link.dataset.uuid)?.img;
+    if (!img) continue;
+    const picture = document.createElement("img");
+    picture.src = img;
+    picture.alt = "";
+    link.querySelector("i")?.replaceWith(picture);
+  }
+  for (const node of element.querySelectorAll(".content-page-chart button")) {
+    for (const event of ["pointerenter", "focus"]) node.addEventListener(event, () => {
+      highlightLines(element, node.dataset.uuid);
+      // The description is next to the ability, on the side with enough space
+      const hasSpace = node.getBoundingClientRect().right + TOOLTIP_WIDTH < window.innerWidth;
+      node.dataset.tooltipDirection = hasSpace ? "RIGHT" : "LEFT";
+    });
+    for (const event of ["pointerleave", "blur"]) node.addEventListener(event, () => highlightLines(element, null));
+    const description = findAbility(element, node.dataset.uuid)?.querySelector(".content-page-text");
+    if (description) node.dataset.tooltipHtml = abilityTooltip(description.innerHTML);
+  }
+}
+
+// For elements within data-tooltip-class="content-page-tooltip-frame"
+export function abilityTooltip(html) {
+  return `<div class="content-page content-page-text content-page-tooltip themed theme-light">${html}</div>`;
+}
+
+// Go from the flowchart to the description
+export function showAbility(element, uuid) {
+  const ability = findAbility(element, uuid);
+  if (!ability) return;
+  game.tooltip.deactivate();
+  ability.scrollIntoView({behavior: "smooth", block: "center"});
+  ability.animate([{boxShadow: "0 0 0 2px var(--cypher-accent)"}, {boxShadow: "0 0 0 2px transparent"}], {duration: 1800, easing: "ease-in"});
+}
+
 export class ContentPageSheet extends JournalEntryPageProseMirrorSheet {
 
   static DEFAULT_OPTIONS = {
@@ -273,60 +334,17 @@ export class ContentPageSheet extends JournalEntryPageProseMirrorSheet {
 
   async _prepareContentContext(context, options) {
     await super._prepareContentContext(context, options);
-    const {changes = {}, icon, genres = [], flowchart} = this.page.parent.flags.cyphersystem ?? {};
-    if (!this.isView || !icon) return;
-    context.content = {
-      icon,
-      name: this.page.parent.name,
-      genres: genreNames(genres).join(" · "),
-      ...preparePage(context.text.enriched, changes),
-      flowchart: prepareFlowchart(flowchart)
-    };
+    const entry = this.page.parent;
+    if (this.isView && entry.flags.cyphersystem?.icon) context.content = prepareContentPage(entry, context.text.enriched);
   }
 
-  // Links to equipment have the picture of the item
   async _onRender(context, options) {
     await super._onRender(context, options);
-    for (const link of this.element.querySelectorAll(".content-page a.content-link[data-uuid*='.new-cypher-equipment.']")) {
-      const img = fromUuidSync(link.dataset.uuid)?.img;
-      if (!img) continue;
-      const picture = document.createElement("img");
-      picture.src = img;
-      picture.alt = "";
-      link.querySelector("i")?.replaceWith(picture);
-    }
-    for (const node of this.element.querySelectorAll(".content-page-chart button")) {
-      for (const event of ["pointerenter", "focus"]) node.addEventListener(event, () => {
-        this.#highlightLines(node.dataset.uuid);
-        // The description is next to the ability, on the side with enough space
-        const hasSpace = node.getBoundingClientRect().right + TOOLTIP_WIDTH < window.innerWidth;
-        node.dataset.tooltipDirection = hasSpace ? "RIGHT" : "LEFT";
-      });
-      for (const event of ["pointerleave", "blur"]) node.addEventListener(event, () => this.#highlightLines(null));
-      const description = this.#findAbility(node.dataset.uuid)?.querySelector(".content-page-text");
-      if (description) node.dataset.tooltipHtml = `<div class="content-page content-page-text content-page-tooltip themed theme-light">${description.innerHTML}</div>`;
-    }
+    activateContentPage(this.element);
   }
 
-  // The card with the description of an ability in the flowchart
-  #findAbility(uuid) {
-    return this.element.querySelector(`.content-page-ability h3 a[data-uuid="${uuid}"]`)?.closest(".content-page-ability");
-  }
-
-  // Lines from and to the ability under the cursor stand out
-  #highlightLines(uuid) {
-    for (const line of this.element.querySelectorAll(".content-page-chart path")) {
-      line.classList.toggle("active", !!uuid && [line.dataset.from, line.dataset.to].includes(uuid));
-    }
-  }
-
-  // Go from the flowchart to the description
   static #onShowAbility(_event, target) {
-    const ability = this.#findAbility(target.dataset.uuid);
-    if (!ability) return;
-    game.tooltip.deactivate();
-    ability.scrollIntoView({behavior: "smooth", block: "center"});
-    ability.animate([{boxShadow: "0 0 0 2px var(--cypher-accent)"}, {boxShadow: "0 0 0 2px transparent"}], {duration: 1800, easing: "ease-in"});
+    showAbility(this.element, target.dataset.uuid);
   }
 
   static #onChooseBackground() {

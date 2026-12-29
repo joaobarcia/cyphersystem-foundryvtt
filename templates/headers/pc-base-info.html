@@ -55,6 +55,9 @@
         {{/if}}
       {{/if}}
     </div>
+    {{#if canBuild}}
+      <button type="button" class="pc-build" data-action="buildCharacter"><i class="fas fa-list-check"></i> {{localize "CYPHERSYSTEM.Builder.Title"}}</button>
+    {{/if}}
   </div>
 
   {{!-- Logo, Tier, and XP --}}

@@ -1,0 +1,90 @@
+<article class="content-page themed theme-light">
+  <header class="content-page-header">
+    <img src="{{content.icon}}" alt="" />
+    <div>
+      <b class="content-page-title">{{content.name}}</b>
+      <small>{{content.genres}}</small>
+    </div>
+  </header>
+
+  <div class="content-page-text">{{{content.intro}}}</div>
+
+  {{#unless content.panel.isEmpty}}
+    <section class="content-page-panel">
+      {{#if content.panel.pools}}
+        <div class="content-page-pools">
+          {{#each content.panel.pools as |pool|}}
+            <div class="{{#unless pool.points}}none{{/unless}}"><small>{{pool.label}}</small><b>{{#if pool.points}}+{{pool.points}}{{else}}–{{/if}}</b></div>
+          {{/each}}
+          {{#if content.panel.edge}}<div><small>{{localize "CYPHERSYSTEM.Edge"}}</small><b>+{{content.panel.edge}}</b><small>{{localize "CYPHERSYSTEM.ContentPage.AnyPool"}}</small></div>{{/if}}
+        </div>
+      {{/if}}
+      {{#if content.panel.rows}}
+        <dl>
+          {{#each content.panel.rows as |row|}}
+            <dt>{{row.label}}</dt>
+            <dd>
+              {{~#each row.wounds as |wound|}}<span class="content-page-wounds">{{wound.label}} {{#each wound.boxes}}<i></i>{{/each}}</span>{{/each~}}
+              {{~#each row.weights as |weight|}}<span class="{{#unless weight.canUse}}none{{/unless}}"><i class="fas {{#if weight.canUse}}fa-check{{else}}fa-xmark{{/if}}"></i> {{weight.label}}</span>{{/each~}}
+              {{~#each row.list as |entry|}}<div>{{{entry}}}</div>{{/each~}}
+              {{~{row.html}~}}
+            </dd>
+          {{/each}}
+        </dl>
+      {{/if}}
+      {{#if content.panel.list}}<ul>{{#each content.panel.list as |entry|}}<li>{{{entry}}}</li>{{/each}}</ul>{{/if}}
+    </section>
+  {{/unless}}
+
+  <div class="content-page-text">{{{content.advice}}}</div>
+
+  {{#if content.flowchart}}
+    <h2>{{localize "CYPHERSYSTEM.ContentPage.Flowchart"}}</h2>
+    <div class="content-page-chart{{#if content.flowchart.isWide}} wide{{/if}}">
+      <div class="content-page-chart-tiers">
+        {{#each content.flowchart.tiers as |tier|}}<div class="content-page-tier-label"><small>{{localize "CYPHERSYSTEM.Tier"}}</small><b>{{tier.tier}}</b></div>{{/each}}
+      </div>
+      <div class="content-page-chart-abilities" data-tooltip-class="content-page-tooltip-frame" style="height: {{content.flowchart.height}}px">
+        <svg viewBox="0 0 100 {{content.flowchart.height}}" preserveAspectRatio="none" aria-hidden="true">
+          {{#each content.flowchart.lines as |line|}}<path d="{{line.path}}" data-from="{{line.from}}" data-to="{{line.to}}" />{{/each}}
+        </svg>
+        {{#each content.flowchart.tiers as |tier|}}
+          <div class="content-page-chart-row">
+            {{#each tier.nodes as |node|}}
+              <div class="content-page-chart-node{{#if node.isUnlocked}} unlocked{{/if}}" style="left: {{node.left}}%; width: {{node.width}}%">
+                <button type="button" data-action="showAbility" data-uuid="{{node.uuid}}">
+                  <img src="{{node.img}}" alt="" />
+                  <span>{{node.name}}{{#if node.note}}<small>{{node.note}}</small>{{/if}}</span>
+                </button>
+                {{#if node.arrow}}<i class="fas {{node.arrow}}"></i>{{/if}}
+              </div>
+            {{/each}}
+          </div>
+        {{/each}}
+      </div>
+    </div>
+  {{/if}}
+
+  {{#each content.abilities as |ability|}}{{> systems/cyphersystem/templates/journal/content-page-ability.html ability=ability}}{{/each}}
+
+  {{#each content.sections as |section|}}
+    <div class="content-page-heading">
+      <h2>{{section.title}}</h2>
+      {{#if section.choose}}<span class="content-page-tag">{{localize "CYPHERSYSTEM.ContentPage.Choose" number=section.choose}}</span>{{/if}}
+      {{#if section.backgrounds}}<button type="button" data-action="chooseBackground"><i class="cypher-die"></i> {{localize "CYPHERSYSTEM.ContentPage.Surprise"}}</button>{{/if}}
+    </div>
+    {{#if section.backgrounds}}
+      <ol class="content-page-backgrounds">{{#each section.backgrounds as |item|}}<li>{{{item}}}</li>{{/each}}</ol>
+    {{/if}}
+    {{#if section.lead}}<div class="content-page-text">{{{section.lead}}}</div>{{/if}}
+    {{#each section.groups as |group|}}
+      <div class="{{#if group.tier}}content-page-tier{{/if}}">
+        {{#if group.tier}}<div class="content-page-tier-label"><small>{{localize "CYPHERSYSTEM.Tier"}}</small><b>{{group.tier}}</b></div>{{/if}}
+        <div>
+          {{#each group.abilities as |ability|}}{{> systems/cyphersystem/templates/journal/content-page-ability.html ability=ability}}{{/each}}
+          {{#each group.choose as |entry|}}<p class="content-page-choose">{{{entry}}}</p>{{/each}}
+        </div>
+      </div>
+    {{/each}}
+  {{/each}}
+</article>
