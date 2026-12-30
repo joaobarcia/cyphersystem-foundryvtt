@@ -5,7 +5,7 @@ import {isNewCypher} from "./rules-edition.js";
  * followed by a group with the settings for the new Cypher. The group is only shown if the new Cypher is chosen.
  */
 
-const NEW_CYPHER_SETTINGS = ["editionChecklistMenu", "genresMenu", "interfaceStyle", "cypherStyle", "useSpecies", "drawCyphers", "sheetCustomizationMenu", "treatmentTime", "roundActions", "showGMBar"];
+const NEW_CYPHER_SETTINGS = ["editionChecklistMenu", "genresMenu", "interfaceStyle", "cypherStyle", "useSpecies", "drawCyphers", "sheetCustomizationMenu", "treatmentTime", "roundActions", "skipFollowUp", "showGMBar"];
 
 export function groupSettings(html) {
   const category = html.querySelector("section[data-category=system]");

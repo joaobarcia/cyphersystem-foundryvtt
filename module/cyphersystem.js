@@ -1,5 +1,6 @@
 // Import actors & items
 import {registerEditionText} from "./utilities/edition-text.js";
+import {addGenreButton} from "./utilities/genres.js";
 import {addCreatureLevels} from "./utilities/creature-list.js";
 import {addJournalPictures, hideNewCypherCompendiums, prepareNewCypherCompendiums} from "./utilities/compendiums.js";
 import {groupSettings} from "./utilities/settings-groups.js";
@@ -390,6 +391,7 @@ Hooks.on("renderSettingsConfig", function (settings, html) {
 Hooks.on("renderCompendium", function (compendium, html) {
   addJournalPictures(compendium, html);
   addCreatureLevels(compendium, html);
+  addGenreButton(compendium, html);
 });
 
 Hooks.on("preCreateActor", function (actor, data) {

@@ -19,6 +19,7 @@ import { openCharacterBuilder } from "../forms/character-builder-sheet.js";
 import { canAdvance } from "../utilities/character-advancement.js";
 import { openCharacterAdvancement } from "../forms/character-advancement-sheet.js";
 import { clearWounds, getWounds, setWounds } from "../utilities/wound-utilities.js";
+import { renderRoundBar } from "../utilities/round-bar.js";
 import { defenseRoll, initiativeRoll, poolDamageDialog, rally, takeWound, treatmentDialog } from "../utilities/new-cypher-actions.js";
 
 // For example "+2" or "−1"
@@ -423,6 +424,7 @@ export class CypherActorSheetPC extends CypherActorSheet {
   */
 
   async _onRender(context, options) {
+    renderRoundBar(this);
     await super._onRender(context, options);
     const name = this.element.querySelector(".pc-name textarea");
     if (!name) return;

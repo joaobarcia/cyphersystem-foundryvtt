@@ -1,8 +1,8 @@
 import {isNewCypher} from "./rules-edition.js";
 
 /**
- * The GM can choose the genres of the world. Players then only see compendium entries that fit one of them, in the lists
- * and the search. Links to other entries still work, for example those in a type.
+ * The GM can choose the genres of the world. Compendiums then only list entries that fit one of them. For players, this
+ * includes the search, and the GM can also show all entries. Links to other entries still work, for example those in a type.
  *
  * The genres come from the entries in flags.cyphersystem.genres, so new content can have new genres. This includes
  * compendiums of worlds and modules that are made for this system. Only the order of the known genres is listed here.
@@ -100,20 +100,25 @@ export function fittingEntries(pack) {
   return fitting.length ? fitting : entries;
 }
 
+// Compendiums where the GM wants to see all entries, until the page is loaded again
+const showingAll = new Set();
+
 export async function prepareGenres() {
   if (!isNewCypher()) return;
   const packs = genrePacks();
   await Promise.all(packs.map(pack => pack.getIndex({fields: ["flags.cyphersystem.genres"]})));
-  if (game.user.isGM) return;
 
   const visible = new Map();
   for (const pack of packs) {
     pack._getVisibleTreeContents = () => {
-      const entries = fittingEntries(pack);
+      const entries = showingAll.has(pack.collection) ? pack.index.contents : fittingEntries(pack);
       visible.set(pack.collection, new Set(entries.map(entry => entry.uuid)));
       return entries;
     };
   }
+  updateGenres();
+  // The GM can always find everything
+  if (game.user.isGM) return;
 
   // The search of all compendiums
   const lookup = game.documentIndex.lookup.bind(game.documentIndex);
@@ -124,16 +129,54 @@ export async function prepareGenres() {
       return (!uuids || uuids.has(entry.uuid)) && (options.filterEntries?.(entry) ?? true);
     }
   });
-  updateGenres();
+}
+
+function updatePack(pack) {
+  pack.initializeTree();
+  for (const app of pack.apps) {
+    if (app.rendered) app.render();
+  }
 }
 
 // Show the chosen genres in the lists, also in those that are open
 export function updateGenres() {
-  if (!isNewCypher() || game.user.isGM) return;
-  for (const pack of genrePacks()) {
-    pack.initializeTree();
-    for (const app of pack.apps) {
-      if (app.rendered) app.render();
-    }
+  if (!isNewCypher()) return;
+  genrePacks().forEach(updatePack);
+  for (const app of foundry.applications.instances.values()) {
+    if (app.constructor.LISTS_GENRES && app.rendered) app.render();
+  }
+}
+
+// GMs can switch between the entries that fit the genres, which players see, and all entries
+export function addGenreButton(compendium, html) {
+  const pack = compendium.collection;
+  html.querySelector(".cypher-genre-filter")?.remove();
+  if (!game.user.isGM || !isNewCypher() || !genrePacks().includes(pack)) return;
+  if (fittingEntries(pack).length == pack.index.size) return;
+
+  const showsAll = showingAll.has(pack.collection);
+  if (!showsAll) hideEmptyFolders(pack, html);
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "cypher-genre-filter";
+  const icon = document.createElement("i");
+  icon.className = `fa-solid ${showsAll ? "fa-filter" : "fa-list"}`;
+  const key = !showsAll ? "ShowAllGenres" : chosenGenres().size > 1 ? "FilterByGenres" : "FilterByGenre";
+  button.append(icon, game.i18n.localize("CYPHERSYSTEM." + key));
+  button.addEventListener("click", () => {
+    if (!showingAll.delete(pack.collection)) showingAll.add(pack.collection);
+    updatePack(pack);
+  });
+  html.querySelector(".header-actions")?.append(button);
+}
+
+// Foundry always shows GMs all folders. Those that are empty without the filter stay.
+function hideEmptyFolders(pack, html) {
+  const used = new Set();
+  for (const entry of pack.index) {
+    for (let folder = pack.folders.get(entry.folder?._id ?? entry.folder); folder; folder = folder.folder) used.add(folder.id);
+  }
+  for (const folder of html.querySelectorAll(".directory-item.folder")) {
+    if (used.has(folder.dataset.folderId) && !folder.querySelector("[data-entry-id]")) folder.hidden = true;
   }
 }

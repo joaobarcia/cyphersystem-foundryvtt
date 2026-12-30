@@ -394,6 +394,26 @@ def test(t):
         open_builder("Star")
         equal(content.locator("button", has_text="Barbarian").count(), 0)
         equal(content.locator("button", has_text="Android").count(), 1)
+        # An open window changes at once
+        t.js("game.settings.set('cyphersystem', 'genres', ['postapocalypse'])")
+        t.wait(800)
+        equal([content.locator("button", has_text=name).count() for name in ("Android", "Dealer")], [0, 1])
+        t.js("game.settings.set('cyphersystem', 'genres', ['space-opera'])")
+        t.wait(800)
+        equal([content.locator("button", has_text=name).count() for name in ("Android", "Dealer")], [1, 0])
+        # Very expensive and exorbitant weapons aren't for new characters, unless the bundle has one
+        choose("Soldier")
+        content.locator(".content-page-edge").scroll_into_view_if_needed()
+        equal(content.locator(".content-page-edge").evaluate("e => getComputedStyle(e).borderLeftWidth"), "1px")
+        t.shot(window, "builder-edge-separator")
+        step("Equipment")
+        very_expensive = ["Vacuum assault rifle", "Vacuum pistol", "Heavy blaster rifle", "Heavy blaster pistol", "Monomolecular blade", "Blast cannon"]
+        offered = lambda: [name for name in content.locator(".builder-weapons button").all_inner_texts() if name.strip() in very_expensive]
+        equal(offered(), ["Vacuum assault rifle"])
+        t.shot(window, "builder-bundle-weapon")
+        choose("Choose Your Own")
+        equal(offered(), [])
+        assert content.locator(".builder-weapons button").count() > 5, "other weapons"
 
     def player():
         """Players can build their own characters."""

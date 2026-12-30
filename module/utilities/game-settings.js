@@ -1,5 +1,6 @@
 import {GenresSheet} from "../forms/genres-sheet.js";
 import {updateGenres} from "./genres.js";
+import {updateRoundBars} from "./round-bar.js";
 import {EditionChecklistSheet} from "../forms/edition-checklist-sheet.js";
 import {RulesEditionSheet} from "../forms/rules-edition-sheet.js";
 import {SheetCustomization} from "../forms/sheet-customization.js";
@@ -130,6 +131,19 @@ export async function registerGameSettings() {
     default: true,
     config: true,
     requiresReload: true
+  });
+
+  game.settings.register("cyphersystem", "skipFollowUp", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingSkipFollowUp"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingSkipFollowUpHint"),
+    scope: "world",
+    type: Boolean,
+    default: false,
+    config: true,
+    onChange: () => {
+      ui.combat?.render();
+      updateRoundBars();
+    }
   });
 
   game.settings.register("cyphersystem", "useSpecies", {

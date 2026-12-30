@@ -32,12 +32,80 @@ export function compareRoundActions(a, b, choices = new Map()) {
 }
 
 /**
+ * After the regular actions, everyone who took a First action can do something minor. The tracker stops there once for
+ * all of them. A combatant stores this stop ("at" is the combatant with the current turn), because players can only
+ * change their own combatants. The stop is after the current turn, or before it if that is a Last action.
+ */
+export function followUpStop(combat) {
+  if (!combat.started || !useRoundActions() || skipsFollowUp()) return null;
+  const current = combat.turns[combat.turn];
+  const holder = current && combat.turns.find(({flags}) => {
+    const stop = flags?.cyphersystem?.followUp;
+    return stop && stop.round === combat.round && stop.at === current.id;
+  });
+  return holder ? {holder, isBefore: roundAction(current) == "last"} : null;
+}
+
+const skipsFollowUp = () => game.settings.get("cyphersystem", "skipFollowUp");
+
+export const hasFollowUp = combatant => roundAction(combatant) == "first" && !combatant.isDefeated && !skipsFollowUp();
+
+const canTakeTurn = (combat, combatant) => !(combat.settings.skipDefeated && combatant.isDefeated);
+const nextInRound = combat => combat.turns.slice(combat.turn + 1).find(other => canTakeTurn(combat, other));
+
+function isFollowUpNext(combat) {
+  const next = nextInRound(combat);
+  return roundAction(combat.turns[combat.turn]) != "last" && (!next || roundAction(next) == "last") && combat.turns.some(hasFollowUp);
+}
+
+// Who acts after the current turn, which can be several at the Follow-up actions
+export function upNext(combat) {
+  if (!combat.turns[combat.turn]) return [];
+  const stop = followUpStop(combat);
+  if (stop?.isBefore) return [combat.turns[combat.turn]];
+  if (!stop && isFollowUpNext(combat)) return combat.turns.filter(hasFollowUp);
+  // The next round starts in initiative order
+  const next = nextInRound(combat) ?? [...combat.turns].sort(combat._sortByInitiative).find(other => canTakeTurn(combat, other));
+  return next ? [next] : [];
+}
+
+// Returns true if the tracker stops at the Follow-up actions instead of going to the next turn
+export async function stopAtFollowUp(combat) {
+  if (!combat.started || !useRoundActions()) return false;
+  const current = combat.turns[combat.turn];
+  if (!current) return false;
+
+  const stop = followUpStop(combat);
+  if (stop) {
+    // Now it's the turn of the Last action
+    if (stop.isBefore) await stop.holder.update({"flags.cyphersystem.followUp": null}, {turnEvents: false});
+    return stop.isBefore;
+  }
+
+  if (!isFollowUpNext(combat)) return false;
+  await current.update({"flags.cyphersystem.followUp": {round: combat.round, at: current.id}}, {turnEvents: false});
+  return true;
+}
+
+// Returns true if going back from the Follow-up actions leads to the current turn
+export async function leaveFollowUp(combat) {
+  const stop = followUpStop(combat);
+  if (!stop) return false;
+  await stop.holder.update({"flags.cyphersystem.followUp": null}, {turnEvents: false});
+  return !stop.isBefore;
+}
+
+/**
  * Check what happens if a combatant chooses an action ("" for a normal action).
  * Returns the new turn and the data to store, or null if it's too late in this round.
  */
 export function planRoundAction(combat, combatant, action) {
   const {turns, turn} = combat;
   if (!combat.started || turn === null || turns.indexOf(combatant) < turn) return null;
+
+  // During the Follow-up actions, only the Last action that led to them can be undone
+  const stop = followUpStop(combat);
+  if (stop && !(stop.isBefore && stop.holder == combatant && action == "")) return null;
 
   // First actions are only possible until someone takes a normal turn
   const acted = turns.slice(0, turn);
@@ -54,21 +122,25 @@ export function planRoundAction(combat, combatant, action) {
   // Continue with the first combatant who hasn't acted yet
   const canAct = other => !acted.includes(other) && !(combat.settings.skipDefeated && other.isDefeated);
   const next = newTurns.findIndex(canAct);
-  return {choice, turn: (next >= 0) ? next : newTurns.indexOf(turns[turn]), combatant: newTurns[next] ?? turns[turn]};
+  const current = newTurns[next] ?? turns[turn];
+  // The Follow-up actions come before the first Last action
+  const followUp = action == "last" && combatant == turns[turn] && turns.some(hasFollowUp)
+    && (current == combatant || roundAction(current) == "last") ? {round: combat.round, at: current.id} : null;
+  return {choice, followUp, turn: newTurns.indexOf(current), combatant: current};
 }
 
 export async function setRoundAction(combat, combatant, action) {
   const plan = planRoundAction(combat, combatant, action);
   if (!plan) return;
   return combat.updateEmbeddedDocuments("Combatant", [
-    {_id: combatant.id, flags: {cyphersystem: {roundAction: plan.choice}}}
+    {_id: combatant.id, flags: {cyphersystem: {roundAction: plan.choice, followUp: plan.followUp}}}
   ], {combatTurn: plan.turn, turnEvents: plan.combatant != combat.combatant});
 }
 
 // Add the buttons and the sections for First and Last actions to the combat tracker
 export function renderRoundActions(tracker, element) {
   // Not every part of the tracker is always rendered again
-  element.querySelectorAll(".cypher-round-action, .cypher-round-section").forEach(added => added.remove());
+  element.querySelectorAll(".cypher-round-action, .cypher-round-section, .cypher-follow-up").forEach(added => added.remove());
 
   const combat = tracker.viewed;
   const list = element.querySelector(".combat-tracker");
@@ -76,11 +148,15 @@ export function renderRoundActions(tracker, element) {
 
   // Only the combatants that this user can see
   const rows = {"first": [], "": [], "last": []};
+  const followUps = [];
   for (const row of list.querySelectorAll(".combatant[data-combatant-id]")) {
     const combatant = combat.combatants.get(row.dataset.combatantId);
     if (!combatant) continue;
     rows[roundAction(combatant)].push(row);
+    if (hasFollowUp(combatant)) followUps.push({name: combatant.name, img: row.querySelector("img.token-image")?.src});
     if (combatant.actor?.type == "marker") continue;
+    // Players choose on the sheets of their characters. The sections show the choices of the others.
+    if (!game.user.isGM && (!combatant.isOwner || combatant.actor?.type == "pc")) continue;
     const buttons = ["first", "last"].map(action => actionButton(combat, combatant, action)).filter(button => button);
     row.querySelector(".combatant-controls")?.prepend(...buttons);
   }
@@ -89,7 +165,13 @@ export function renderRoundActions(tracker, element) {
   const localize = key => game.i18n.localize(`CYPHERSYSTEM.${key}`);
   const end = rows.last[0] ?? null;
   list.prepend(section("first", localize("FirstActions"), rows.first.length > 0));
-  if (rows.first.length > 0) list.insertBefore(section("normal", localize("Actions"), true), rows[""][0] ?? end);
+  list.insertBefore(section("normal", localize("Actions"), rows[""].length > 0), rows[""][0] ?? end);
+  const isStop = followUps.length > 0 && !!followUpStop(combat);
+  if (followUps.length > 0) {
+    list.insertBefore(section("follow-up", localize("FollowUpActions"), true), end);
+    list.insertBefore(followUpRow(followUps, isStop), end);
+  }
+  list.querySelector(`.combatant[data-combatant-id="${combat.combatant?.id}"]`)?.classList.toggle("active", !isStop);
   list.insertBefore(section("last", localize("LastActions"), rows.last.length > 0), end);
 }
 
@@ -101,7 +183,35 @@ function section(type, label, active) {
   return row;
 }
 
-// Only show choices that are still possible, and the current choice to everyone
+function followUpRow(followUps, active) {
+  const row = document.createElement("li");
+  row.className = "cypher-follow-up";
+  row.classList.toggle("active", active);
+  row.append(...followUps.map(({name, img}) => {
+    const person = document.createElement("span");
+    if (img) {
+      const portrait = document.createElement("img");
+      portrait.src = img;
+      portrait.alt = "";
+      person.append(portrait);
+    }
+    person.append(name);
+    return person;
+  }));
+  row.dataset.tooltipHtml = actionTooltip("followUp");
+  row.dataset.tooltipClass = "round-tooltip";
+  return row;
+}
+
+// When it happens, and the examples in the rules. The note says why it isn't possible.
+export function actionTooltip(action, note = "") {
+  const key = `CYPHERSYSTEM.${action.charAt(0).toUpperCase() + action.slice(1)}Action`;
+  const localize = suffix => game.i18n.localize(key + suffix);
+  const examples = !game.i18n.has(key + "Examples") ? "" : localize("Examples").split("\n").map(example => `<li>${example}</li>`).join("");
+  return `<b>${localize("").capitalize()}</b><div>${localize("When")}</div>${examples && `<ul>${examples}</ul>`}${note && `<p>${note}</p>`}`;
+}
+
+// Only show choices that are still possible, and the current choice
 function actionButton(combat, combatant, action) {
   const active = roundAction(combatant) == action;
   const possible = combatant.isOwner && planRoundAction(combat, combatant, (active) ? "" : action);
@@ -112,8 +222,9 @@ function actionButton(combat, combatant, action) {
   button.className = `inline-control combatant-control icon fa-solid ${(action == "first") ? "fa-angles-up" : "fa-angles-down"} cypher-round-action`;
   button.classList.toggle("active", active);
   button.dataset.roundAction = action;
-  button.dataset.tooltip = "";
   button.ariaLabel = game.i18n.localize(`CYPHERSYSTEM.${action.capitalize()}Action`).capitalize();
+  button.dataset.tooltipHtml = actionTooltip(action);
+  button.dataset.tooltipClass = "round-tooltip";
   button.disabled = !possible;
   button.addEventListener("dblclick", event => event.stopPropagation());
   button.addEventListener("click", event => {

@@ -16,7 +16,7 @@
           {{#each content.panel.pools as |pool|}}
             <div class="{{#unless pool.points}}none{{/unless}}"><small>{{pool.label}}</small><b>{{#if pool.points}}+{{pool.points}}{{else}}–{{/if}}</b></div>
           {{/each}}
-          {{#if content.panel.edge}}<div><small>{{localize "CYPHERSYSTEM.Edge"}}</small><b>+{{content.panel.edge}}</b><small>{{localize "CYPHERSYSTEM.ContentPage.AnyPool"}}</small></div>{{/if}}
+          {{#if content.panel.edge}}<div class="content-page-edge"><small>{{localize "CYPHERSYSTEM.Edge"}}</small><b>+{{content.panel.edge}}</b><small>{{localize "CYPHERSYSTEM.ContentPage.AnyPool"}}</small></div>{{/if}}
         </div>
       {{/if}}
       {{#if content.panel.rows}}

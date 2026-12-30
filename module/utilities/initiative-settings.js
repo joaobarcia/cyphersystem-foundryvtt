@@ -1,9 +1,11 @@
 import {initiativeRoll} from "./new-cypher-actions.js";
-import {compareRoundActions, renderRoundActions, useRoundActions} from "./round-actions.js";
+import {compareRoundActions, leaveFollowUp, renderRoundActions, stopAtFollowUp, useRoundActions} from "./round-actions.js";
+import {activateRoundBars} from "./round-bar.js";
 import {isNewCypher} from "./rules-edition.js";
 
 export async function initiativeSettings() {
   Hooks.on("renderCombatTracker", renderRoundActions);
+  activateRoundBars();
 
   // In the new Cypher, PCs make a Speed roll with their skill instead of a plain d20 roll
   CONFIG.Combat.documentClass = class CypherCombat extends CONFIG.Combat.documentClass {
@@ -35,6 +37,16 @@ export async function initiativeSettings() {
 
     _sortByInitiative(a, b) {
       return super._sortCombatants(a, b);
+    }
+
+    /** @override */
+    async nextTurn() {
+      return await stopAtFollowUp(this) ? this : super.nextTurn();
+    }
+
+    /** @override */
+    async previousTurn() {
+      return await leaveFollowUp(this) ? this : super.previousTurn();
     }
 
     /** @override */

@@ -280,7 +280,7 @@ def test(t):
         groups = window.locator(".cypher-settings")
         equal(groups.locator("legend").all_inner_texts(), ["New Cypher (2026)", "Other Settings"])
         equal(groups.first.locator("[name], [data-key]").evaluate_all("list => list.map(e => (e.name || e.dataset.key).split('.')[1])"),
-              ["editionChecklistMenu", "genresMenu", "interfaceStyle", "cypherStyle", "useSpecies", "drawCyphers", "sheetCustomizationMenu", "treatmentTime", "roundActions", "showGMBar"])
+              ["editionChecklistMenu", "genresMenu", "interfaceStyle", "cypherStyle", "useSpecies", "drawCyphers", "sheetCustomizationMenu", "treatmentTime", "roundActions", "skipFollowUp", "showGMBar"])
         t.shot(window, "content-settings")
         window.locator("input[type=search]").fill("dice tray")
         t.wait(600)
@@ -341,7 +341,22 @@ def test(t):
         }"""
         names = lambda page, pack: page.evaluate(listed, pack)
         equal(names(player, "Western"), ["Haunted saddle"])
-        equal(sorted(names(gm, "Western")), ["Haunted saddle", "Moon saddle"])
+        equal(names(gm, "Western"), ["Haunted saddle"])
+        # The GM can show everything
+        gm.evaluate("game.packs.get('cyphersystem.new-cypher-equipment').render(true, {left: 20, top: 20})")
+        listed_gm = gm.locator(".application.compendium-directory [data-entry-id]")
+        filter_button = gm.locator(".cypher-genre-filter")
+        filter_button.wait_for()
+        for text, amount in (("Show All Genres", 60), ("Filter by Selected Genres", 210)):
+            equal([filter_button.count(), filter_button.inner_text().strip(), listed_gm.count()], [1, text, amount])
+            t.shot(gm.locator(".application.compendium-directory"), "content-genres-gm-" + text.split()[0].lower())
+            filter_button.click()
+            t.wait(600)
+        equal(listed_gm.count(), 60)
+        gm.evaluate("game.packs.get('cyphersystem.new-cypher-types').render(true)")
+        t.wait(600)
+        equal(filter_button.count(), 1)  # nothing is hidden in the types
+        gm.evaluate("async () => { for (const pack of game.packs) for (const app of pack.apps) await app.close({animate: false}); }")
         equipment = names(player, "cyphersystem.new-cypher-equipment")
         equal(["Crowbar" in equipment, "Advanced scanner" in equipment, len(equipment)], [True, False, 60])
         equal(len(names(player, "cyphersystem.new-cypher-types")), 49)  # there are none for the real world

@@ -28,7 +28,7 @@ def test(t):
     # The rows of the tracker, with the current turn in brackets, "=" for sections, and "-" for empty sections
     ROWS = """() => [...document.querySelectorAll('#combat .combat-tracker > li')].map(li => {
         if (li.classList.contains('cypher-round-section')) return (li.classList.contains('empty') ? '- ' : '= ') + li.textContent;
-        const name = li.querySelector('.name').textContent;
+        const name = li.querySelector('.name')?.textContent ?? 'after: ' + li.textContent;
         return li.classList.contains('active') ? `[${name}]` : name;
     })"""
 
@@ -43,59 +43,170 @@ def test(t):
         return row.locator(f"[data-round-action={action}]")
 
     gm_tracker = tracker(gm)
-    next_turn = lambda: gm.evaluate("async () => { await game.combat.nextTurn(); }")
+    next_turn = lambda page=gm: page.evaluate("async () => { await game.combat.nextTurn(); }")
+    previous_turn = lambda: gm.evaluate("async () => { await game.combat.previousTurn(); }")
 
     def before_start():
         equal(gm_tracker.locator("[data-round-action]").count(), 0)
         gm.evaluate("async () => { await game.combat.startCombat(); }")
-        rows(["- First actions", "[Friend]", "Ogre", "Tess", "Ninja", "- Last actions"])
+        rows(["- First actions", "= Actions", "[Friend]", "Ogre", "Tess", "Ninja", "- Last actions"])
         equal(gm_tracker.locator("[data-round-action]").count(), 8)
         t.shot(gm_tracker, "rounds-start-gm")
+        for action, example in (("first", "light weapon"), ("last", "heavy weapon")):
+            button(gm, "Tess", action).hover()
+            gm.wait_for_function("text => document.querySelector('#tooltip.active')?.innerText.includes(text)", arg=example)
+            t.shot(gm, "rounds-tooltip-" + action)
+        gm.mouse.move(5, 5)
     t.check("buttons after the start of the encounter", before_start)
 
     player = t.login("Pat")
     player_tracker = tracker(player)
 
+    def open_sheet(page):
+        page.evaluate("async () => { await game.actors.getName('Tess').sheet.render({force: true, position: {left: 0, top: 0}}); }")
+        page.wait_for_timeout(500)
+        return page.locator(".cypher-sheet .cypher-round-bar")
+
+    def bar(page):
+        """The text, whether it's highlighted, the chosen action, and the possible ones."""
+        t.wait()
+        return page.locator(".cypher-sheet .cypher-round-bar").evaluate("""bar => [
+            [...bar.children].slice(0, -1).map(e => e.textContent).join(' | '), bar.classList.contains('active'),
+            bar.querySelector('[aria-pressed=true]').textContent, [...bar.querySelectorAll('[aria-pressed=false][aria-disabled=false]')].map(e => e.textContent).join(' ')
+        ]""")
+
+    choose = lambda action: player.locator(f".cypher-round-bar [data-round-action={action}]").click()
+
     def first():
-        equal(player_tracker.locator("[data-round-action]").count(), 2)
-        button(player, "Tess", "first").click()
-        rows(["= First actions", "[Tess]", "= Actions", "Friend", "Ogre", "Ninja", "- Last actions"], gm, player)
+        # Players choose on the sheet
+        equal(player_tracker.locator("[data-round-action]").count(), 0)
+        open_sheet(player)
+        equal(bar(player), ["Combat: Round 1 | Friend’s turn", False, "Action", "First Last"])
+        t.shot(player.locator(".cypher-sheet"), "rounds-bar")
+        player.locator(".cypher-round-bar [data-round-action=normal]").hover()
+        player.wait_for_function("document.querySelector('#tooltip.active')?.innerText.includes('In initiative order')")
+        choose("first")
+        rows(["= First actions", "[Tess]", "= Actions", "Friend", "Ogre", "Ninja", "= Follow-up actions", "after: Tess", "- Last actions"], gm, player)
         t.shot(gm_tracker, "rounds-first-gm")
         t.shot(player_tracker, "rounds-first-player")
+        equal(bar(player), ["Combat: Round 1 | Your turn", True, "First", "Action Last"])
+        t.shot(player.locator(".cypher-sheet"), "rounds-bar-turn")
+        # The other interface styles
+        for style in ("fantasy", "scienceFiction", "horror", "standard"):
+            player.evaluate("""style => { for (const e of document.querySelectorAll('[class*=cypher-style-]')) {
+                e.className = e.className.replace(/cypher-style-\\w+/, 'cypher-style-' + style); } }""", style)
+            player.wait_for_timeout(300)
+            t.shot(player.locator(".cypher-sheet"), "rounds-bar-" + style)
     t.check("player takes a First action", first)
 
     def last():
         next_turn()
         button(gm, "Friend", "last").click()
-        rows(["= First actions", "Tess", "= Actions", "[Ogre]", "Ninja", "= Last actions", "Friend"], gm, player)
+        rows(["= First actions", "Tess", "= Actions", "[Ogre]", "Ninja", "= Follow-up actions", "after: Tess", "= Last actions", "Friend"], gm, player)
         # Pat sees the choice, but can't change it
-        equal(player_tracker.locator("[data-round-action]:enabled").count(), 0)
+        equal(player_tracker.locator("[data-round-action]").count(), 0)
+        equal(bar(player), ["Combat: Round 1 | Ogre’s turn", False, "First", ""])
+        player.locator(".cypher-round-bar [data-round-action=last]").hover()
+        player.wait_for_function("document.querySelector('#tooltip.active')?.innerText.includes('Already acted')")
         t.shot(gm_tracker, "rounds-last-gm")
     t.check("GM takes a Last action on the current turn", last)
 
     def undo():
         button(gm, "Friend", "last").click()
-        rows(["= First actions", "Tess", "= Actions", "[Friend]", "Ogre", "Ninja", "- Last actions"], gm, player)
+        rows(["= First actions", "Tess", "= Actions", "[Friend]", "Ogre", "Ninja", "= Follow-up actions", "after: Tess", "- Last actions"], gm, player)
         button(gm, "Friend", "last").click()
-        rows(["= First actions", "Tess", "= Actions", "[Ogre]", "Ninja", "= Last actions", "Friend"], gm, player)
+        rows(["= First actions", "Tess", "= Actions", "[Ogre]", "Ninja", "= Follow-up actions", "after: Tess", "= Last actions", "Friend"], gm, player)
     t.check("undo a Last action", undo)
 
     def saved():
         t.page = player
         t.reload()
         tracker(player)
-        rows(["= First actions", "Tess", "= Actions", "[Ogre]", "Ninja", "= Last actions", "Friend"], gm, player)
+        open_sheet(player)
+        rows(["= First actions", "Tess", "= Actions", "[Ogre]", "Ninja", "= Follow-up actions", "after: Tess", "= Last actions", "Friend"], gm, player)
     t.check("order and turn are saved", saved)
 
     def new_round():
         next_turn()
-        rows(["= First actions", "Tess", "= Actions", "Ogre", "[Ninja]", "= Last actions", "Friend"], gm, player)
+        rows(["= First actions", "Tess", "= Actions", "Ogre", "[Ninja]", "= Follow-up actions", "after: Tess", "= Last actions", "Friend"], gm, player)
         equal(gm_tracker.locator("[data-round-action=first]:enabled").count(), 0)
+        equal(bar(player)[0], "Combat: Round 1 | Ninja’s turn | You’re up next!")  # her Follow-up action
+        # The tracker stops at the Follow-up actions before the Last actions
         next_turn()
+        stop = ["= First actions", "Tess", "= Actions", "Ogre", "Ninja", "= Follow-up actions", "[after: Tess]", "= Last actions", "Friend"]
+        rows(stop, gm, player)
+        equal(bar(player), ["Combat: Round 1 | Your Follow-up action", True, "First", ""])
+        t.shot(player.locator(".cypher-sheet"), "rounds-bar-follow-up")
+        equal(gm_tracker.locator(".cypher-follow-up img").evaluate_all("list => list.map(e => e.naturalWidth > 0)"), [True])
+        t.shot(gm_tracker, "rounds-follow-up")
+        equal(gm_tracker.locator("[data-round-action]:enabled").count(), 0)
+        gm_tracker.locator(".cypher-follow-up").hover()
+        gm.wait_for_function("document.querySelector('#tooltip.active')?.innerText.includes('not an attack')")
+        t.shot(gm, "rounds-tooltip-follow-up")
+        gm.mouse.move(5, 5)
+        previous_turn()
+        rows(["= First actions", "Tess", "= Actions", "Ogre", "[Ninja]", "= Follow-up actions", "after: Tess", "= Last actions", "Friend"], gm, player)
         next_turn()
-        rows(["- First actions", "[Friend]", "Ogre", "Tess", "Ninja", "- Last actions"], gm, player)
+        rows(stop, gm, player)
+        next_turn()
+        rows(["= First actions", "Tess", "= Actions", "Ogre", "Ninja", "= Follow-up actions", "after: Tess", "= Last actions", "[Friend]"], gm, player)
+        next_turn()
+        rows(["- First actions", "= Actions", "[Friend]", "Ogre", "Tess", "Ninja", "- Last actions"], gm, player)
         equal(gm.evaluate("game.combat.round"), 2)
     t.check("a new round goes back to the initiative order", new_round)
+
+    def follow_up_as_player():
+        """Tess belongs to the player and has the last regular turn, first without and then with a Last action."""
+        set_tess = lambda value: gm.evaluate("async value => { await game.combat.combatants.getName('Tess').update({initiative: value}); }", value)
+        set_tess(1)
+        t.wait(600)
+        button(gm, "Ogre", "first").click()
+        for _ in range(3):
+            t.wait()
+            next_turn()
+        rows(["= First actions", "Ogre", "= Actions", "Friend", "Ninja", "[Tess]", "= Follow-up actions", "after: Ogre", "- Last actions"], gm, player)
+        previous_turn()
+        equal(bar(player)[:2], ["Combat: Round 2 | Ninja’s turn | You’re up next!", False])
+        t.shot(player.locator(".cypher-sheet"), "rounds-bar-next")
+        open_sheet(gm)
+        equal(bar(gm)[0], "Combat: Round 2 | Ninja’s turn | You’re up next!")
+        gm.evaluate("async () => { await game.actors.getName('Tess').sheet.close({animate: false}); }")
+        next_turn()
+        t.wait()
+        next_turn(player)
+        rows(["= First actions", "Ogre", "= Actions", "Friend", "Ninja", "Tess", "= Follow-up actions", "[after: Ogre]", "- Last actions"], gm, player)
+        previous_turn()
+        t.wait()
+        choose("last")
+        rows(["= First actions", "Ogre", "= Actions", "Friend", "Ninja", "= Follow-up actions", "[after: Ogre]", "= Last actions", "Tess"], gm, player)
+        equal(bar(player), ["Combat: Round 2 | Follow-up actions | You’re up next!", False, "Last", "Action"])
+        # The player can change their mind
+        choose("normal")
+        rows(["= First actions", "Ogre", "= Actions", "Friend", "Ninja", "[Tess]", "= Follow-up actions", "after: Ogre", "- Last actions"], gm, player)
+        choose("last")
+        t.wait(600)
+        next_turn(player)
+        rows(["= First actions", "Ogre", "= Actions", "Friend", "Ninja", "= Follow-up actions", "after: Ogre", "= Last actions", "[Tess]"], gm, player)
+        next_turn(player)
+        rows(["- First actions", "= Actions", "[Friend]", "Ogre", "Ninja", "Tess", "- Last actions"], gm, player)
+        equal(gm.evaluate("game.combat.round"), 3)
+        set_tess(10)
+        t.wait(600)
+    t.check("follow-up actions when a player has the last turn", follow_up_as_player)
+
+    def skip_follow_up():
+        """With the setting, the round goes on without a stop."""
+        button(gm, "Ogre", "first").click()
+        for _ in range(3):
+            t.wait()
+            next_turn()
+        rows(["= First actions", "Ogre", "= Actions", "Friend", "Tess", "[Ninja]", "= Follow-up actions", "after: Ogre", "- Last actions"], gm, player)
+        gm.evaluate("async () => { await game.settings.set('cyphersystem', 'skipFollowUp', true); }")
+        rows(["= First actions", "Ogre", "= Actions", "Friend", "Tess", "[Ninja]", "- Last actions"], gm, player)
+        next_turn()
+        rows(["- First actions", "= Actions", "[Friend]", "Ogre", "Tess", "Ninja", "- Last actions"], gm, player)
+        gm.evaluate("async () => { await game.settings.set('cyphersystem', 'skipFollowUp', false); }")
+    t.check("setting to skip follow-up actions", skip_follow_up)
 
     def skip_defeated():
         gm.evaluate("""async () => {
@@ -104,22 +215,38 @@ def test(t):
         }""")
         button(gm, "Friend", "last")
         gm.evaluate("async () => { await game.combat.nextRound(); }")
-        rows(["- First actions", "Friend", "[Ogre]", "Tess", "Ninja", "- Last actions"], gm, player)
+        rows(["- First actions", "= Actions", "Friend", "[Ogre]", "Tess", "Ninja", "- Last actions"], gm, player)
         button(gm, "Ninja", "first").click()
-        rows(["= First actions", "[Ninja]", "= Actions", "Friend", "Ogre", "Tess", "- Last actions"], gm, player)
+        rows(["= First actions", "[Ninja]", "= Actions", "Friend", "Ogre", "Tess", "= Follow-up actions", "after: Ninja", "- Last actions"], gm, player)
         next_turn()
-        rows(["= First actions", "Ninja", "= Actions", "Friend", "[Ogre]", "Tess", "- Last actions"], gm, player)
+        rows(["= First actions", "Ninja", "= Actions", "Friend", "[Ogre]", "Tess", "= Follow-up actions", "after: Ninja", "- Last actions"], gm, player)
     t.check("defeated combatants", skip_defeated)
 
     def hidden():
         gm.evaluate("async () => { await game.combat.combatants.getName('Ninja').update({hidden: true}); }")
-        rows(["- First actions", "Friend", "[Ogre]", "Tess", "- Last actions"], player)
+        rows(["- First actions", "= Actions", "Friend", "[Ogre]", "Tess", "- Last actions"], player)
+        # Nobody but the GM knows whose turn it is
+        gm.evaluate("async () => { await game.combat.update({turn: 0}); }")
+        equal(bar(player)[0], "Combat: Round 5 | ")
+        open_sheet(gm)
+        equal(bar(gm)[0], "Combat: Round 5 | Ninja’s turn")
+        gm.evaluate("async () => { await game.actors.getName('Tess').sheet.close({animate: false}); }")
     t.check("sections ignore hidden combatants", hidden)
+
+    def outside():
+        gm.evaluate("async () => { await game.combat.combatants.getName('Tess').delete(); }")
+        t.wait()
+        equal(player.locator(".cypher-round-bar").count(), 0)
+        gm.evaluate("async () => { const tess = game.actors.getName('Tess'); await game.combat.createEmbeddedDocuments('Combatant', [{actorId: tess.id, name: 'Tess', initiative: 10}]); }")
+        t.wait()
+        equal(player.locator(".cypher-round-bar").count(), 1)
+    t.check("the bar is only there during encounters", outside)
 
     def off():
         gm.evaluate("async () => { await game.settings.set('cyphersystem', 'roundActions', false); await game.combat.nextRound(); await ui.combat.render(); }")
         t.wait()
         equal(gm_tracker.locator("[data-round-action]").count(), 0)
+        equal(player.locator(".cypher-round-bar").count(), 0)
         gm.evaluate("async () => { await game.settings.set('cyphersystem', 'roundActions', true); }")
         t.page = gm
         t.set_edition(False)

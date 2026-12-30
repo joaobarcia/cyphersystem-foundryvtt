@@ -36,6 +36,8 @@ function byName(a, b) {
 
 export class CharacterAdvancementSheet extends HandlebarsApplicationMixin(ApplicationV2) {
 
+  static LISTS_GENRES = true;  // changes with the genres of the world
+
   static DEFAULT_OPTIONS = {
     tag: "form",
     classes: ["cyphersystem", "sheet", "dialog", "builder-window", "themed", "theme-light"],

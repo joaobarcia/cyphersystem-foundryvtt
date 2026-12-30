@@ -64,7 +64,18 @@ async function describeItems(uuids) {
   return items.filter(Boolean).map(item => ({uuid: item.uuid, img: item.img, name: abilityName(item.name), tooltip: itemTooltip(item)}));
 }
 
+const isTooExpensive = item => ["very expensive", "exorbitant"].includes(item.system.price?.category);
+
+// Some bundles have a very expensive weapon: "a heavy blaster" can be a heavy blaster rifle, but "a sword" isn't a greatsword
+function isNamed(item, text) {
+  if (!text) return false;
+  const words = item.name.toLowerCase().split(" ");
+  return text.toLowerCase().replace(/^an? /, "").split(" ").every(word => words.includes(word));
+}
+
 export class CharacterBuilderSheet extends HandlebarsApplicationMixin(ApplicationV2) {
+
+  static LISTS_GENRES = true;  // changes with the genres of the world
 
   static DEFAULT_OPTIONS = {
     tag: "form",
@@ -415,10 +426,10 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
       bundleWeapon: usesBundle && bundle.weapon,
       left: weaponsLeft(build, type),
       hint: type ? "CYPHERSYSTEM.Builder.OtherEquipment" : "",
-      // Only those that the character can use without being hindered
+      // Only those that the character can use without being hindered, and that a new character could own
       weapons: amount > 0 && Object.entries(WEIGHTS).map(([weight, weaponType]) => ({
         label: localize("Weapons." + weight),
-        list: documents.filter(item => item.system.basic.type == weaponType && canUseWeapon(item, type))
+        list: documents.filter(item => item.system.basic.type == weaponType && canUseWeapon(item, type) && (!isTooExpensive(item) || isNamed(item, usesBundle && bundle.weapon) || chosen.includes(item.uuid)))
           .map(item => ({...describe(item), isChosen: chosen.includes(item.uuid)}))
       })),
       categories: choosesItems(build, type) && Object.keys(ITEM_AMOUNTS).map(category => {

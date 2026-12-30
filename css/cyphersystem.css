@@ -3010,8 +3010,132 @@ section.cypher-note > p {
     opacity: 0.4;
 }
 
+.combat-tracker .cypher-follow-up {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 8px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+}
+
+.combat-tracker .cypher-follow-up span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.combat-tracker .cypher-follow-up img {
+  width: 28px;
+  height: 28px;
+  border: none;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* The same as the current combatant */
+.combat-tracker .cypher-follow-up.active {
+  background: var(--entry-active-bg, rgb(255 255 255 / 15%));
+  border-color: var(--color-warm-2);
+}
+
+/* The bar on character sheets during encounters. It always has the same height. */
+.cyphersystem .cypher-round-bar {
+  position: relative;
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 14px;
+  height: 52px;
+  margin: 24px 16px 0;
+  padding: 0 10px 0 16px;
+  border: 1px solid var(--cypher-line);
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.cyphersystem .cypher-round-bar > b {
+  flex: 0 0 auto;
+}
+
+.cyphersystem .cypher-round-bar-turn {
+  flex: 0 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cyphersystem .cypher-round-bar-actions {
+  display: flex;
+  margin-left: auto;
+  flex: 0 0 auto;
+  gap: 4px;
+}
+
+.cyphersystem .cypher-round-bar-actions button {
+  width: auto;
+  height: 32px;
+  margin: 0;
+  padding: 0 14px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: none;
+  box-shadow: none;
+  color: inherit;
+  font-size: 15px;
+  line-height: 1;
+}
+
+.cyphersystem .cypher-round-bar-actions button:hover {
+  border-color: currentcolor;
+}
+
+.cyphersystem .cypher-round-bar-actions button[aria-pressed="true"] {
+  border-color: transparent;
+  background: var(--cypher-accent);
+  color: white;
+  cursor: default;
+}
+
+.cyphersystem .cypher-round-bar-actions button[aria-disabled="true"] {
+  border-color: transparent;
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* The turn of this character is next */
+.cyphersystem .cypher-round-bar.next {
+  border-color: var(--cypher-accent-text);
+  box-shadow: 0 0 0 1px var(--cypher-accent-text);
+}
+
+.cyphersystem .cypher-round-bar.next .cypher-round-bar-turn + b {
+  margin-left: 14px;
+  color: var(--cypher-accent-text);
+}
+
+/* The turn of this character */
+.cyphersystem .cypher-round-bar.active {
+  border-color: var(--cypher-accent);
+  background: var(--cypher-accent);
+  color: white;
+}
+
+.cyphersystem .cypher-round-bar.active .cypher-round-bar-turn {
+  font-weight: bold;
+}
+
+.cyphersystem .cypher-round-bar.active button[aria-pressed="true"] {
+  background: white;
+  color: var(--cypher-accent);
+}
+
 :where(.cypher-new-ui) {
   /* Character sheet */
+
+  .cyphersystem.cypher-sheet .cypher-round-bar + nav.sheet-tabs {
+    margin-top: 20px;
+  }
 
   .cyphersystem.cypher-sheet .sheet-header {
     flex: 0 0 auto;
@@ -5023,6 +5147,10 @@ section.cypher-note > p {
   line-height: 1.2;
 }
 
+.content-page-pools .content-page-edge {
+  border-left: 1px solid var(--cypher-line);
+}
+
 .content-page .none {
   opacity: 0.4;
 }
@@ -5273,6 +5401,15 @@ section.cypher-note > p {
   border: none;
 }
 
+/* Compendiums that are filtered by genre */
+.compendium-directory .header-actions .cypher-genre-filter {
+  flex: 1 0 100%;
+}
+
+.compendium-directory .folder[hidden] {
+  display: none;
+}
+
 /* Creatures in compendiums */
 .compendium-directory .entry-level {
   flex: 0 0 auto;
@@ -5284,6 +5421,28 @@ section.cypher-note > p {
 .compendium-directory .sort-by-level:not([aria-pressed=true]),
 .compendium-directory .toggle-sort.unused {
   opacity: 0.5;
+}
+
+#tooltip.round-tooltip {
+  max-width: 280px;
+  padding: 12px 16px;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+#tooltip.round-tooltip b {
+  font-size: 16px;
+}
+
+#tooltip.round-tooltip p {
+  margin: 10px 0 0;
+  font-style: italic;
+}
+
+#tooltip.round-tooltip ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
 }
 
 #tooltip.creature-tooltip {
