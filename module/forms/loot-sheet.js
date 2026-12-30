@@ -7,6 +7,7 @@ import {CYPHER_POWERS} from "../utilities/cypher-types.js";
 import {chosenGenreNames} from "../utilities/genres.js";
 import {offerItems} from "../utilities/offered-items.js";
 import {giveLoot, LOOT_KINDS, POWER_CHANCES, randomLoot} from "../utilities/loot.js";
+import {itemTooltip} from "./content-page-sheet.js";
 import {getDialogBackground} from "./sheet-customization.js";
 
 const {ApplicationV2, HandlebarsApplicationMixin} = foundry.applications.api;
@@ -36,25 +37,26 @@ export class LootSheet extends HandlebarsApplicationMixin(ApplicationV2) {
     form: {template: "systems/cyphersystem/templates/forms/loot-sheet.html"}
   };
 
-  // Chosen in the window, but not saved
-  #kinds = ["manifest", "attack", "armor", "equipment"];
-  #powers = [];  // all if it's empty
-  #amount = 1;
+  // Stay the same when the window is opened again, until Foundry is reloaded
+  static #kinds = ["manifest", "attack", "armor", "equipment"];
+  static #powers = [];  // all if it's empty
+  static #amount = 1;
+
   #items = [];
 
   async _prepareContext(options) {
     const context = await super._prepareContext(options);
     const kinds = Object.entries(LOOT_KINDS)
-      .map(([value, {label, icon, pack}]) => ({value, label, icon, pack, chosen: this.#kinds.includes(value)}));
+      .map(([value, {label, icon, pack}]) => ({value, label, icon, pack, chosen: LootSheet.#kinds.includes(value)}));
     const packs = [...new Set(kinds.map(kind => kind.pack))];
     context.kindGroups = packs.map(pack => ({label: game.packs.get(pack).metadata.label, kinds: kinds.filter(kind => kind.pack == pack)}));
-    context.powers = this.#kinds.includes("manifest") && Object.keys(POWER_CHANCES)
-      .map(value => ({value, label: CYPHER_POWERS[value], chosen: this.#powers.includes(value)}));
-    context.allPowers = !this.#powers.length;
-    context.cannotRoll = !this.#kinds.length;
-    context.amount = this.#amount;
+    context.powers = LootSheet.#kinds.includes("manifest") && Object.keys(POWER_CHANCES)
+      .map(value => ({value, label: CYPHER_POWERS[value], chosen: LootSheet.#powers.includes(value)}));
+    context.allPowers = !LootSheet.#powers.length;
+    context.cannotRoll = !LootSheet.#kinds.length;
+    context.amount = LootSheet.#amount;
     context.genres = chosenGenreNames(packs.map(pack => game.packs.get(pack))).join(", ") || game.i18n.localize("CYPHERSYSTEM.AllGenres");
-    context.items = this.#items;
+    context.items = this.#items.map(item => ({item, tooltip: itemTooltip(item)}));
     context.isEmpty = !this.#items.length;
     context.sheetSettings = getDialogBackground();
     return context;
@@ -73,19 +75,19 @@ export class LootSheet extends HandlebarsApplicationMixin(ApplicationV2) {
 
   _onChangeForm(formConfig, event) {
     super._onChangeForm(formConfig, event);
-    this.#kinds = [...this.form.querySelectorAll("[name=kinds]:checked")].map(input => input.value);
-    this.#powers = [...this.form.querySelectorAll("[name=powers]:checked")].map(input => input.value);
-    if (event.target.name == "allPowers" || this.#powers.length == Object.keys(POWER_CHANCES).length) this.#powers = [];
+    LootSheet.#kinds = [...this.form.querySelectorAll("[name=kinds]:checked")].map(input => input.value);
+    LootSheet.#powers = [...this.form.querySelectorAll("[name=powers]:checked")].map(input => input.value);
+    if (event.target.name == "allPowers" || LootSheet.#powers.length == Object.keys(POWER_CHANCES).length) LootSheet.#powers = [];
     this.render();
   }
 
   static #onChangeAmount(event, target) {
-    this.#amount = Math.clamp(this.#amount + Number(target.dataset.change), 1, MAX_AMOUNT);
+    LootSheet.#amount = Math.clamp(LootSheet.#amount + Number(target.dataset.change), 1, MAX_AMOUNT);
     this.render();
   }
 
   static async #onRoll() {
-    const items = await randomLoot(this.#kinds, this.#amount, this.#powers.length ? this.#powers : undefined, this.#items);
+    const items = await randomLoot(LootSheet.#kinds, LootSheet.#amount, LootSheet.#powers.length ? LootSheet.#powers : undefined, this.#items);
     if (!items.length) return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.NoMoreLoot"));
     this.#items.push(...items);
     await this.render();
@@ -116,7 +118,7 @@ export class LootSheet extends HandlebarsApplicationMixin(ApplicationV2) {
     this.#items = [];
     await giveLoot(actor, items);
     ui.notifications.info(game.i18n.format("CYPHERSYSTEM.ItemGiven", {item: items.map(item => item.name).join(", "), name: actor.name}));
-    this.render();
+    this.close();
   }
 
   // They are gone from the window, so that nobody gets them twice
@@ -124,7 +126,7 @@ export class LootSheet extends HandlebarsApplicationMixin(ApplicationV2) {
     const items = this.#items;
     this.#items = [];
     await offerItems(items);
-    this.render();
+    this.close();
   }
 }
 

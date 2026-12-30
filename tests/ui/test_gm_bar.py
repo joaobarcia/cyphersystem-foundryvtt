@@ -149,9 +149,12 @@ def test(t):
         t.shot(page.locator("body"), "loot-give")
         menu.locator("button", has_text="Tess").click()
         t.wait(800)
-        equal(window.locator(".loot-actions button:disabled").count(), 2)
         equal(sorted(tess()), sorted([*before, name]))
-        equal(names(), [])
+        # The window closes, and opens again without items, but with the same choices
+        equal(window.count(), 0)
+        bar.locator("button", has_text="Generate Loot").click()
+        window.wait_for()
+        equal([names(), chosen(), window.locator(".loot-actions button:disabled").count()], [[], ["High"], 2])
 
         # New items are added to the list
         for _ in range(3):
@@ -175,6 +178,11 @@ def test(t):
         t.wait()
         assert "Loot (16)" in window.inner_text()
         t.shot(window, "loot")
+        window.locator(".loot-item a").first.hover()
+        page.wait_for_function("document.querySelector('#tooltip.active')?.innerText.length > 40")
+        t.wait()
+        t.shot(page, "loot-tooltip")
+        page.mouse.move(5, 5)
         window.locator("[data-action=removeItem]").first.click()
         t.wait()
         equal(len(names()), 15)
@@ -193,7 +201,7 @@ def test(t):
     def claims():
         names = window.locator(".loot-item b").all_inner_texts()
         t.new_message(window.locator("[data-action=sendItems]").click)
-        equal(window.locator(".loot-item").count(), 0)
+        window.wait_for(state="detached")
         friend = t.login("Friend")
         message = friend.locator("#chat .chat-message").last
         friend.evaluate("() => { ui.sidebar.changeTab('chat', 'primary'); ui.sidebar.expand(); }")
@@ -261,12 +269,14 @@ def test(t):
     t.check("give a random cypher", random_cypher)
 
     def genres():
+        bar.locator("button", has_text="Generate Loot").click()
+        window.wait_for()
         assert window.locator(".loot-genres").inner_text().startswith("Genres: All"), "genres"
         assert "as defined in Game Settings" in window.locator(".loot-genres").inner_text()
         t.js("async () => { await game.settings.set('cyphersystem', 'genres', ['dungeon-fantasy']); }")
         t.js("foundry.applications.instances.get('loot').render()")
         t.wait()
-        assert window.locator(".loot-genres").inner_text().startswith("Genres: Fantasy\n"), "genres"
+        assert window.locator(".loot-genres").inner_text().startswith("Genres: Fantasy ("), "genres"
         wrong = t.js("""async () => {
             const {LOOT_KINDS, randomLoot} = await import('/systems/cyphersystem/module/utilities/loot.js');
             const wrong = [];

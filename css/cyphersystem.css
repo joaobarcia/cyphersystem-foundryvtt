@@ -45,6 +45,21 @@ body {
 }
 
 @font-face {
+  font-family: "Chakra Petch";
+  src: url(../assets/fonts/ChakraPetch-Regular.woff2) format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Chakra Petch";
+  src: url(../assets/fonts/ChakraPetch-Bold.woff2) format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Only for dice, see add-ons.js */
+@font-face {
   font-family: "Tomorrow";
   src: url(../assets/fonts/Tomorrow-Regular.woff2) format("woff2");
   font-weight: 400;
@@ -207,6 +222,13 @@ body {
   --color-shadow-primary: var(--cypher-die-glow);
 }
 
+/* Scrollbars, also in the windows of Foundry, where they are red */
+
+.cypher-new-ui,
+.cypher-new-ui .themed {
+  --color-scrollbar: var(--cypher-line-button);
+}
+
 /* Styles of the setting "Interface Style". They only change fonts, colors, and corners, but not the layout. */
 
 /* Black and red on warm white, like the website of Cypher. Red is only for lines, small labels, and damage, so nothing looks like an error. */
@@ -269,34 +291,90 @@ body {
   --cypher-chat: var(--cypher-sheet);
 }
 
+/* Dark with neon blue, like its dice. The grid is made of repeated lines. */
+
 .cypher-new-ui.cypher-style-scienceFiction {
   --cypher-font: "Saira", "Signika", sans-serif;
-  --cypher-title-font: "Tomorrow", "Saira", sans-serif;
-  --cypher-text-muted: #34444d;
-  --cypher-line: #8fa5b1;
-  --cypher-line-strong: #648090;
-  --cypher-line-button: #587381;
-  --cypher-panel: rgb(0, 50, 80, 0.09);
-  --cypher-panel-hover: rgb(0, 50, 80, 0.17);
-  --cypher-row-hover: rgb(0, 60, 90, 0.12);
-  --cypher-accent: #0e6680;
-  --cypher-accent-hover: #0a4f64;
-  --cypher-damage: #a3212f;
-  --cypher-damage-hover: #821723;
-  --cypher-eased: #10695a;
-  --cypher-eased-more: #2a55a0;
-  --cypher-hindered: #a8324a;
-  --cypher-glow: 0, 130, 190;
-  --cypher-die-glow: rgb(0, 150, 210);
-  --cypher-open-light: white;
-  --cypher-sheet: linear-gradient(rgb(224, 234, 240, 0.86), rgb(250, 252, 254, 0.9)), url(../icons/background/background-metal.webp);
-  --cypher-chat: var(--cypher-sheet);
+  --cypher-title-font: "Chakra Petch", "Saira", sans-serif;
+  --cypher-text: #d8eaf0;
+  --cypher-text-muted: #8fb0bc;
+  --cypher-line: #1d4250;
+  --cypher-line-strong: #2f6b80;
+  --cypher-line-button: #357890;
+  --cypher-panel: rgb(90, 215, 255, 0.07);
+  --cypher-panel-hover: rgb(90, 215, 255, 0.16);
+  --cypher-row-hover: rgb(90, 215, 255, 0.11);
+  --cypher-accent: #007a9e;
+  --cypher-accent-hover: #0090b9;
+  --cypher-accent-text: #63e6ff;
+  --cypher-accent-line: #25d3ff;
+  --cypher-damage: #a8203f;
+  --cypher-damage-hover: #c4284c;
+  --cypher-damage-text: #ff8a9c;
+  --cypher-wound: #c23a55;
+  --cypher-intrusion: #ff8a9c;
+  --cypher-minor-effect: #9cc0ff;
+  --cypher-major-effect: #f0cf70;
+  --cypher-eased: #6fe3b4;
+  --cypher-eased-more: #9cc0ff;
+  --cypher-hindered: #ff8a9c;
+  --cypher-glow: 40, 215, 255;
+  --cypher-row-glow: 0 0 12px rgb(var(--cypher-glow), 0.32), inset 0 0 12px rgb(var(--cypher-glow), 0.17);
+  --cypher-die-glow: rgb(40, 215, 255);
+  --cypher-open-light: #07141b;
+  --cypher-open: #0b4a60;
+  --cypher-open-text: #e8fbff;
+  --cypher-badge: #07141b;
+  --cypher-sheet:
+    repeating-linear-gradient(rgb(70, 215, 255, 0.025) 0 1px, transparent 1px 26px),
+    repeating-linear-gradient(90deg, rgb(70, 215, 255, 0.025) 0 1px, transparent 1px 26px),
+    radial-gradient(120% 90% at 50% 0%, #10303d, #0a1c25 60%, #061117);
+  --cypher-chat: linear-gradient(#0d2530, #08161d);
+  --cypher-dark-1: #143340;
+  --cypher-dark-2: 8, 22, 29;
   --cypher-corner: 1px;
   --cypher-corner-large: 1px;
 }
 
+/* Titles, what is chosen, and the damage button glow like neon */
+
+.cypher-style-scienceFiction .cyphersystem :is(.pc-name textarea, .roll-engine-title) {
+  color: #b9f5ff;
+}
+
+.cypher-style-scienceFiction :is(
+  .pc-name textarea, .pc-actions-title b, .pc-actions > b, .pc-wounds b, .pc-settings-title, .pc-settings summary, .pc-text-title,
+  .items-list .item-header .item-name, .roll-engine-title, .roll-card-title, .content-page-title, .builder-summary-name
+),
+.cypher-style-scienceFiction .content-page :is(h2, h3),
+.cypher-style-scienceFiction :is(.builder-content, .advance-step) > h3 {
+  text-shadow: 0 0 9px rgb(var(--cypher-glow), 0.55);
+}
+
+.cypher-style-scienceFiction .cyphersystem nav.sheet-tabs .item.active {
+  box-shadow: 0 7px 9px -6px rgb(var(--cypher-glow), 0.8);
+}
+
+.cypher-style-scienceFiction .cyphersystem .roll-engine-numbers input:checked + label,
+.cypher-style-scienceFiction .builder .builder-option.builder-option.chosen {
+  box-shadow: 0 0 10px rgb(var(--cypher-glow), 0.45);
+}
+
+.cypher-style-scienceFiction .cyphersystem .roll-engine-roll.damage:not(:disabled) {
+  box-shadow: 0 0 14px rgb(255, 60, 100, 0.45);
+}
+
+.cypher-style-scienceFiction #cypher-bar button:not(.gm-bar-header, [aria-pressed=true]) {
+  border-color: var(--cypher-line-button);
+  background: var(--cypher-panel);
+}
+
+.cypher-style-scienceFiction #cypher-bar button:not(.gm-bar-header, [aria-pressed=true]):hover {
+  background: var(--cypher-panel-hover);
+}
+
 /*
- * Dark, for horror. Windows, chat messages, and pages have Foundry's dark theme, see ui-style.js.
+ * Dark, for horror.
  * The green is only for what glows, what is chosen, and what is still open.
  */
 
@@ -334,23 +412,27 @@ body {
   --cypher-badge: #10130f;
   --cypher-sheet: radial-gradient(120% 90% at 50% 0%, #22261f, #161815 60%, #0f100e);
   --cypher-chat: linear-gradient(#22261f, #171916);
+  --cypher-dark-1: #30342c;
+  --cypher-dark-2: 15, 16, 14;
 }
+
+/* Dark styles. Windows, chat messages, and pages have Foundry's dark theme, see ui-style.js. */
 
 /* The dark theme of Foundry is purple and tan, so its palette is replaced too */
 
-.cypher-style-horror :is(.cyphersystem, .cypher-dialog, .chat-message, .content-page, .journal-entry:has(.content-page), [id="context-menu"], [id="tooltip"]) {
-  --color-light-1: #f0ede2;
+.cypher-dark-ui :is(.cyphersystem, .cypher-dialog, .chat-message, .content-page, .journal-entry:has(.content-page), [id="context-menu"], [id="tooltip"]) {
+  --color-light-1: var(--cypher-open-text);
   --color-light-2: var(--cypher-text);
   --color-light-3: var(--cypher-text);
-  --color-light-4: #c4c2b5;
-  --color-light-5: #8f8e81;
-  --color-light-6: #63675b;
-  --color-cool-3: #63675b;
-  --color-cool-4: #30342c;
-  --color-cool-5: #171916;
-  --color-cool-5-50: rgb(15, 16, 14, 0.5);
-  --color-cool-5-75: rgb(15, 16, 14, 0.75);
-  --color-cool-5-90: rgb(15, 16, 14, 0.9);
+  --color-light-4: color-mix(in srgb, var(--cypher-text) 60%, var(--cypher-text-muted));
+  --color-light-5: var(--cypher-text-muted);
+  --color-light-6: var(--cypher-line-button);
+  --color-cool-3: var(--cypher-line-button);
+  --color-cool-4: var(--cypher-dark-1);
+  --color-cool-5: rgb(var(--cypher-dark-2));
+  --color-cool-5-50: rgb(var(--cypher-dark-2), 0.5);
+  --color-cool-5-75: rgb(var(--cypher-dark-2), 0.75);
+  --color-cool-5-90: rgb(var(--cypher-dark-2), 0.9);
   --color-warm-1: var(--cypher-accent-text);
   --color-warm-2: var(--cypher-accent-hover);
   --color-warm-3: var(--cypher-accent-hover);
@@ -362,51 +444,51 @@ body {
 
 /* Not chosen or clickable, so not green */
 
-.cypher-style-horror .content-page-tier-label {
+.cypher-dark-ui .content-page-tier-label {
   background: var(--cypher-line);
 }
 
 /* Whispers, blind rolls, and emotes keep a color of their own */
 
-.cypher-style-horror .chat-message {
+.cypher-dark-ui .chat-message {
   --color-whisper-background: #1b202b;
   --color-whisper-border: #4d566c;
   --color-blind-background: #271c28;
   --color-blind-border: #6b476b;
   --color-emote-background: #28231a;
   --color-emote-border: #6b6048;
-  --chat-message-border-color: #4a4e43;
+  --chat-message-border-color: var(--cypher-line-strong);
   color: var(--cypher-text);
 }
 
-:where(.cypher-style-horror) .chat-message a[href] {
+:where(.cypher-dark-ui) .chat-message a[href] {
   color: var(--cypher-accent-text);
 }
 
-:where(.cypher-style-horror) .chat-message button {
+:where(.cypher-dark-ui) .chat-message button {
   --button-text-color: var(--cypher-text);
   color: var(--cypher-text);
 }
 
-.cypher-style-horror .chat-message .message-header {
+.cypher-dark-ui .chat-message .message-header {
   color: var(--cypher-text-muted);
 }
 
-.cypher-style-horror .cyphersystem :is(.pc-top, .pc-pools, .item-top, .tab.advancement, .pc-currencies, .items-list) :is(input, textarea):not(:disabled):is(:hover, :focus) {
+.cypher-dark-ui .cyphersystem :is(.pc-top, .pc-pools, .item-top, .tab.advancement, .pc-currencies, .items-list) :is(input, textarea):not(:disabled):is(:hover, :focus) {
   background: var(--cypher-panel-hover);
 }
 
 /* The die is a black picture, so a light one is drawn with its shape */
 
-.cypher-style-horror .cyphersystem .items-list .row-action > i {
+.cypher-dark-ui .cyphersystem .items-list .row-action > i {
   color: var(--cypher-text);
 }
 
-.cypher-style-horror .cyphersystem .items-list .row-action > .row-die {
+.cypher-dark-ui .cyphersystem .items-list .row-action > .row-die {
   background: none;
 }
 
-.cypher-style-horror .cyphersystem .items-list .row-action > .row-die::before {
+.cypher-dark-ui .cyphersystem .items-list .row-action > .row-die::before {
   display: block;
   width: 100%;
   height: 100%;
@@ -415,42 +497,46 @@ body {
   content: "";
 }
 
-.cypher-style-horror .cyphersystem input[type="checkbox"] {
-  --checkbox-background-color: #565b4e;
+.cypher-dark-ui .cyphersystem input[type="checkbox"] {
+  --checkbox-background-color: var(--cypher-line-button);
 }
 
-.cypher-style-horror .cyphersystem .roll-engine-roll:disabled {
+.cypher-dark-ui .cyphersystem .roll-engine-roll:disabled {
   color: rgb(255, 255, 255, 0.35);
 }
 
-.cypher-style-horror .cyphersystem .roll-engine-not-enough {
+.cypher-dark-ui .cyphersystem .roll-engine-not-enough {
   color: var(--cypher-damage-text);
 }
 
-.cypher-style-horror .cyphersystem .ProseMirror {
+.cypher-dark-ui .cyphersystem .ProseMirror {
   --color-control-bg: rgb(255, 255, 255, 0.1);
   --color-hover-bg: rgb(255, 255, 255, 0.15);
 }
 
-.cypher-style-horror .cyphersystem .ProseMirror menu .pm-dropdown ul {
+.cypher-dark-ui .cyphersystem .ProseMirror menu .pm-dropdown ul {
   background: #22261f;
 }
 
-.cypher-style-horror .cyphersystem prose-mirror[toggled].inactive:not([disabled]):hover {
+.cypher-dark-ui .cyphersystem prose-mirror[toggled].inactive:not([disabled]):hover {
   background: var(--cypher-panel);
 }
 
-.cypher-style-horror .cyphersystem .pc-wound[data-action]:hover:not(:has(.wound-box:hover)) {
+.cypher-dark-ui .cyphersystem .pc-wound[data-action]:hover:not(:has(.wound-box:hover)) {
   background: var(--cypher-row-hover);
 }
 
-.cypher-style-horror .cyphersystem .stat-pool,
-.cypher-style-horror .cyphersystem .items-list button.file-picker {
+.cypher-dark-ui .cyphersystem .stat-pool,
+.cypher-dark-ui .cyphersystem .items-list button.file-picker {
   background: var(--cypher-panel);
 }
 
-.cypher-style-horror .cyphersystem .black {
+.cypher-dark-ui .cyphersystem .black {
   color: var(--cypher-text);
+}
+
+.cypher-dark-ui .cyphersystem .loot-actions .dialog-button {
+  background: var(--cypher-panel-hover);
 }
 
 /* Typewriter numbers, like in the character builder */
@@ -459,7 +545,7 @@ body {
   font-family: var(--cypher-title-font);
 }
 
-.cypher-style-horror .builder-tasks a {
+.cypher-dark-ui .builder-tasks a {
   text-decoration-color: rgb(255, 255, 255, 0.4);
 }
 
@@ -474,11 +560,11 @@ body {
   background: var(--cypher-accent-line);
 }
 
-.cypher-style-horror #cypher-bar {
-  background: rgb(18, 20, 16, 0.94);
+.cypher-dark-ui #cypher-bar {
+  background: rgb(var(--cypher-dark-2), 0.94);
 }
 
-.cypher-style-horror #cypher-bar button[aria-pressed=true] {
+.cypher-dark-ui #cypher-bar button[aria-pressed=true] {
   border-color: rgb(var(--cypher-glow), 0.5);
   background: var(--cypher-accent);
 }
@@ -4161,17 +4247,17 @@ section.cypher-note > p {
   .cyphersystem .loot-draw {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 20px;
+    justify-content: flex-end;
     margin-top: 26px;
   }
 
   .cyphersystem .loot-genres {
+    margin-bottom: 24px;
     font-size: 15px;
   }
 
   .cyphersystem .loot-genres small {
-    display: block;
+    margin-left: 2px;
     color: var(--cypher-text-muted);
     font-size: 14px;
   }

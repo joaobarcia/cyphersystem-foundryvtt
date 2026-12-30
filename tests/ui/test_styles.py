@@ -5,7 +5,7 @@ from harness import equal, run
 STYLES = {
     "standard": ("Alegreya Sans", "rgb(200, 16, 46)"),
     "fantasy": ("Alegreya", "rgb(110, 74, 42)"),
-    "scienceFiction": ("Saira", "rgb(14, 102, 128)"),
+    "scienceFiction": ("Saira", "rgb(37, 211, 255)"),
     "horror": ("Spectral", "rgb(63, 107, 47)"),
 }
 
@@ -73,6 +73,10 @@ def test(t):
         t.open_chat()
         sheet = t.open_sheet("Tess", "skills")
         equal(sheet.evaluate(NUMBERS), [])
+        # Not the red of Foundry, which looks like an error
+        scrollbars = t.js("""() => [...new Set([...document.querySelectorAll('body, #sidebar, #chat, .window-content')]
+            .map(e => getComputedStyle(e).getPropertyValue('--color-scrollbar').trim()))]""")
+        equal(scrollbars, [t.js("getComputedStyle(document.body).getPropertyValue('--cypher-line-button').trim()")])
         used = sheet.locator(".window-content").evaluate("e => getComputedStyle(e).fontFamily.split(',')[0].replaceAll('\\\"', '')")
         equal(used, font)
         equal(t.js("font => [...document.fonts].some(f => f.family.includes(font) && f.status == 'loaded')", font), True)

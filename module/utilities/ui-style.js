@@ -19,9 +19,11 @@ export function rollIcon() {
   return isNewUI() ? "cypher-die" : "fa-item fas fa-dice-d20";
 }
 
+const DARK_STYLES = ["scienceFiction", "horror"];
+
 /** The theme of Foundry for windows, messages, and pages of the interface style. */
 export function uiTheme() {
-  return isNewUI() && game.settings.get("cyphersystem", "interfaceStyle") == "horror" ? "theme-dark" : "theme-light";
+  return isNewUI() && DARK_STYLES.includes(game.settings.get("cyphersystem", "interfaceStyle")) ? "theme-dark" : "theme-light";
 }
 
 // The windows have the light theme in their options, because these are read before the setting is known
@@ -42,6 +44,7 @@ export function applyUIStyle() {
   const classes = isNewUI()
     ? ["cypher-new-ui", "cypher-style-" + game.settings.get("cyphersystem", "interfaceStyle")]
     : ["cypher-classic-ui"];
+  if (uiTheme() == "theme-dark") classes.push("cypher-dark-ui");
   document.body.classList.add(...classes);
   Hooks.on("openDetachedWindow", (id, win) => win.document.body.classList.add(...classes));
 

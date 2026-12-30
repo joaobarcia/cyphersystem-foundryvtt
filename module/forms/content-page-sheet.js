@@ -337,6 +337,15 @@ export function abilityTooltip(html) {
   return `<div class="content-page content-page-text content-page-tooltip themed ${uiTheme()}">${html}</div>`;
 }
 
+// Some equipment has no description, but all of it has a price category
+export function itemTooltip({system}) {
+  const category = system.price?.category;
+  const hasPrice = category && category != "none";
+  const price = hasPrice ? `<p>${game.i18n.localize("CYPHERSYSTEM.PriceCategory")}: ${game.i18n.localize("CYPHERSYSTEM.Price" + category.titleCase().replaceAll(" ", ""))}</p>` : "";
+  const text = (system.description ?? "") + price;
+  return text && abilityTooltip(text);
+}
+
 // Go from the flowchart to the description
 export function showAbility(element, uuid) {
   const ability = findAbility(element, uuid);

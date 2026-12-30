@@ -13,7 +13,7 @@ import {CYPHER_KINDS, CYPHER_POWERS, cypherKind, cypherPower} from "../utilities
 import {drawCyphers, isRequested, redrawCypher, requestCypher, savedCyphers} from "../utilities/cypher-requests.js";
 import {readBundle} from "../utilities/equipment-bundle.js";
 import {fittingEntries} from "../utilities/genres.js";
-import {abilityTooltip, activateContentPage, prepareContentPage, showArrows, showLocked} from "./content-page-sheet.js";
+import {abilityTooltip, activateContentPage, itemTooltip, prepareContentPage, showArrows, showLocked} from "./content-page-sheet.js";
 import {getDialogBackground} from "./sheet-customization.js";
 
 const {ApplicationV2, HandlebarsApplicationMixin} = foundry.applications.api;
@@ -47,15 +47,6 @@ function byName(a, b) {
 function toggle(list, value, amount) {
   if (list.includes(value)) return list.filter(entry => entry != value);
   return [...list, value].slice(-amount);
-}
-
-// Some equipment has no description, but all of it has a price category
-function itemTooltip({system}) {
-  const category = system.price?.category;
-  const hasPrice = category && category != "none";
-  const price = hasPrice ? `<p>${game.i18n.localize("CYPHERSYSTEM.PriceCategory")}: ${game.i18n.localize("CYPHERSYSTEM.Price" + category.titleCase().replaceAll(" ", ""))}</p>` : "";
-  const text = (system.description ?? "") + price;
-  return text && abilityTooltip(text);
 }
 
 // Names from the compendium, with their description as a tooltip
