@@ -72,7 +72,7 @@ def test(t):
         t.wait()
         return page.locator(".cypher-sheet .cypher-round-bar").evaluate("""bar => [
             [...bar.children].slice(0, -1).map(e => e.textContent).join(' | '), bar.classList.contains('active'),
-            bar.querySelector('[aria-pressed=true]').textContent, [...bar.querySelectorAll('[aria-pressed=false][aria-disabled=false]')].map(e => e.textContent).join(' ')
+            bar.querySelector('[data-round-action][aria-pressed=true]').textContent, [...bar.querySelectorAll('[data-round-action][aria-pressed=false][aria-disabled=false]')].map(e => e.textContent).join(' ')
         ]""")
 
     choose = lambda action: player.locator(f".cypher-round-bar [data-round-action={action}]").click()
@@ -168,6 +168,14 @@ def test(t):
         previous_turn()
         equal(bar(player)[:2], ["Combat: Round 2 | Ninja’s turn | You’re up next!", False])
         t.shot(player.locator(".cypher-sheet"), "rounds-bar-next")
+        # There is enough space for long names
+        rename = lambda name: gm.evaluate("async name => { await game.combat.combatant.update({name}); }", name)
+        rename("Skeletal Warrior")
+        t.wait()
+        turn = player.locator(".cypher-round-bar-turn")
+        equal(turn.evaluate("e => [e.textContent, e.scrollWidth <= e.clientWidth]"), ["Skeletal Warrior’s turn", True])
+        t.shot(player.locator(".cypher-sheet"), "rounds-bar-long")
+        rename("Ninja")
         open_sheet(gm)
         equal(bar(gm)[0], "Combat: Round 2 | Ninja’s turn | You’re up next!")
         gm.evaluate("async () => { await game.actors.getName('Tess').sheet.close({animate: false}); }")
@@ -207,6 +215,52 @@ def test(t):
         rows(["- First actions", "= Actions", "[Friend]", "Ogre", "Tess", "Ninja", "- Last actions"], gm, player)
         gm.evaluate("async () => { await game.settings.set('cyphersystem', 'skipFollowUp', false); }")
     t.check("setting to skip follow-up actions", skip_follow_up)
+
+    def lock():
+        """Tess keeps the Last action, and later the First action, for several rounds."""
+        lock_button = player.locator(".cypher-round-bar-lock")
+        state = lambda: [lock_button.get_attribute("aria-pressed"), lock_button.get_attribute("aria-disabled")]
+        rows(["- First actions", "= Actions", "[Friend]", "Ogre", "Tess", "Ninja", "- Last actions"], gm, player)
+        equal(state(), ["false", "true"])
+        assert "Awesome" in lock_button.locator("i").evaluate("e => getComputedStyle(e).fontFamily"), "icon"
+        choose("last")
+        t.wait()
+        equal(state(), ["false", "false"])
+        lock_button.click()
+        t.wait()
+        equal(state(), ["true", "false"])
+        t.shot(player.locator(".cypher-sheet"), "rounds-bar-locked")
+        lock_button.hover()
+        player.wait_for_function("document.querySelector('#tooltip.active')?.innerText.includes('every round')")
+        gm.evaluate("async () => { await game.combat.nextRound(); }")
+        last = ["- First actions", "= Actions", "[Friend]", "Ogre", "Ninja", "= Last actions", "Tess"]
+        rows(last, gm, player)
+        # Another choice is only for one round
+        choose("normal")
+        rows(["- First actions", "= Actions", "[Friend]", "Ogre", "Tess", "Ninja", "- Last actions"], gm, player)
+        equal(state(), ["true", "false"])
+        gm.evaluate("async () => { await game.combat.nextRound(); }")
+        rows(last, gm, player)
+        # Unlocking doesn't change the current round
+        lock_button.click()
+        rows(last, gm, player)
+        gm.evaluate("async () => { await game.combat.nextRound(); }")
+        rows(["- First actions", "= Actions", "[Friend]", "Ogre", "Tess", "Ninja", "- Last actions"], gm, player)
+        # With a First action, the next round starts with Tess, who is told so
+        choose("first")
+        t.wait()
+        lock_button.click()
+        t.wait()
+        for _ in range(4):
+            next_turn()
+        rows(["= First actions", "Tess", "= Actions", "Friend", "Ogre", "Ninja", "= Follow-up actions", "[after: Tess]", "- Last actions"], gm, player)
+        next_turn()
+        rows(["= First actions", "[Tess]", "= Actions", "Friend", "Ogre", "Ninja", "= Follow-up actions", "after: Tess", "- Last actions"], gm, player)
+        t.shot(player.locator(".cypher-sheet"), "rounds-bar-locked-turn")
+        lock_button.click()
+        t.wait()
+        gm.evaluate("async () => { await game.combat.update({round: 4, turn: 0}); }")
+    t.check("lock a First or Last action", lock)
 
     def skip_defeated():
         gm.evaluate("""async () => {

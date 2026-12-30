@@ -1,5 +1,5 @@
 import {initiativeRoll} from "./new-cypher-actions.js";
-import {compareRoundActions, leaveFollowUp, renderRoundActions, stopAtFollowUp, useRoundActions} from "./round-actions.js";
+import {compareNextRound, compareRoundActions, leaveFollowUp, renderRoundActions, stopAtFollowUp, useRoundActions} from "./round-actions.js";
 import {activateRoundBars} from "./round-bar.js";
 import {isNewCypher} from "./rules-edition.js";
 
@@ -52,9 +52,9 @@ export async function initiativeSettings() {
     /** @override */
     async nextRound() {
       if (!useRoundActions()) return super.nextRound();
-      // The first turn of the new round depends on the regular order
+      // The first turn of the new round doesn't depend on the choices of this round
       const turns = this.turns;
-      this.turns = [...turns].sort(this._sortByInitiative);
+      this.turns = [...turns].sort((a, b) => compareNextRound(this, a, b));
       try {
         return await super.nextRound();
       } catch (error) {

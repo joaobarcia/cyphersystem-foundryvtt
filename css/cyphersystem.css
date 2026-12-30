@@ -3047,7 +3047,7 @@ section.cypher-note > p {
   align-items: center;
   gap: 14px;
   height: 52px;
-  margin: 24px 16px 0;
+  margin: 30px 16px 0;
   padding: 0 10px 0 16px;
   border: 1px solid var(--cypher-line);
   border-radius: 6px;
@@ -3056,6 +3056,25 @@ section.cypher-note > p {
 
 .cyphersystem .cypher-round-bar > b {
   flex: 0 0 auto;
+}
+
+/* On the upper edge, which leaves more space for the names */
+.cyphersystem .cypher-round-bar .cypher-round-bar-badge {
+  position: absolute;
+  top: -11px;
+  left: 14px;
+  padding: 0 9px;
+  border: 1px solid var(--cypher-accent);
+  border-radius: 10px;
+  background: var(--cypher-accent);
+  color: white;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.cyphersystem .cypher-round-bar.active .cypher-round-bar-badge {
+  background: white;
+  color: var(--cypher-accent);
 }
 
 .cyphersystem .cypher-round-bar-turn {
@@ -3076,7 +3095,7 @@ section.cypher-note > p {
   width: auto;
   height: 32px;
   margin: 0;
-  padding: 0 14px;
+  padding: 0 11px;
   border: 1px solid transparent;
   border-radius: 4px;
   background: none;
@@ -3103,6 +3122,22 @@ section.cypher-note > p {
   cursor: default;
 }
 
+.cyphersystem .cypher-round-bar-actions button.cypher-round-bar-lock {
+  width: 32px;
+  padding: 0;
+  font-size: 14px;
+}
+
+.cyphersystem .cypher-round-bar-actions button.cypher-round-bar-lock[aria-pressed="true"] {
+  background: none;
+  color: var(--cypher-accent-text);
+  cursor: pointer;
+}
+
+.cyphersystem .cypher-round-bar.active button.cypher-round-bar-lock[aria-pressed="true"] {
+  color: white;
+}
+
 /* The turn of this character is next */
 .cyphersystem .cypher-round-bar.next {
   border-color: var(--cypher-accent-text);
@@ -3125,7 +3160,7 @@ section.cypher-note > p {
   font-weight: bold;
 }
 
-.cyphersystem .cypher-round-bar.active button[aria-pressed="true"] {
+.cyphersystem .cypher-round-bar.active button[aria-pressed="true"]:not(.cypher-round-bar-lock) {
   background: white;
   color: var(--cypher-accent);
 }

@@ -12,7 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - New Cypher: weapons with standard damage and easement, settings for the weapons and armor a character can freely use, First and Last action labels, starting Pools of 8, resource points, and species.
 - New Cypher: button in the list of actors to import a character from the Cypher Character Builder (the export “MCG Character”). Afterwards, a window shows what to check.
 - New Cypher: initiative button on the Combat tab. Rolling a PC’s initiative in the combat tracker makes the same Speed roll, including their initiative skill.
-- New Cypher: during encounters, a bar on the character sheet shows the round and whose turn it is, and players choose First and Last actions there.
+- New Cypher: during encounters, a bar on the character sheet shows the round and whose turn it is, and players choose First and Last actions there. A lock keeps the choice for the next rounds.
 - New Cypher: buttons for GMs and sections for First and Last actions in the combat tracker, with tooltips that say what fits. The tracker also stops at the Follow-up actions of everyone who took a First action. They change the order for the current round only.
 - New Cypher: compendiums with the types, foci, descriptors, species, abilities, skills, cyphers, and equipment from the Cypher Reference Document. They aren’t listed with the classic rules. Every entry has a picture.
 - New Cypher: “Build Character” on the sheet of a new character opens a window with a step for the type, descriptor, species, focus, Pools, skills, and equipment. It shows what is still open, and only changes the character at the end. What the sheet can’t do by itself is added to the notes.

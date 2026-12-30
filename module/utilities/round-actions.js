@@ -2,7 +2,8 @@ import {isNewCypher} from "./rules-edition.js";
 
 /**
  * First and Last actions in the combat tracker (new Cypher).
- * The choice is stored on the combatant together with its round, so everyone is back in initiative order in the next round.
+ * The choice is stored on the combatant together with its round, so everyone is back in initiative order in the next round,
+ * unless they locked their action.
  */
 
 const ORDER = {"first": 0, "": 1, "last": 2};
@@ -13,7 +14,19 @@ export function useRoundActions() {
 
 function getChoice(combatant) {
   const choice = combatant.flags?.cyphersystem?.roundAction;
-  return (choice && choice.round === combatant.parent?.round && useRoundActions()) ? choice : {action: "", acted: 0};
+  if (!combatant.parent?.round || !useRoundActions()) return {action: "", acted: 0};
+  return (choice?.round === combatant.parent.round) ? choice : {action: lockedAction(combatant), acted: 0};
+}
+
+// The action of every round without another choice, until the encounter ends
+export function lockedAction(combatant) {
+  return combatant.flags?.cyphersystem?.lockedAction || "";
+}
+
+export async function setLockedAction(combatant, action) {
+  // The current round stays as it is
+  const choice = {...getChoice(combatant), round: combatant.parent.round};
+  return combatant.update({flags: {cyphersystem: {lockedAction: action, roundAction: choice}}}, {turnEvents: false});
 }
 
 // "first", "last", or "" in the current round
@@ -29,6 +42,11 @@ export function compareRoundActions(a, b, choices = new Map()) {
   if (difference || choiceA.action != "first") return difference;
   // Someone who joins after the first First action was taken comes after it
   return choiceA.acted - choiceB.acted;
+}
+
+// The order at the start of the next round, when only the locked actions count
+export function compareNextRound(combat, a, b) {
+  return ORDER[lockedAction(a)] - ORDER[lockedAction(b)] || combat._sortByInitiative(a, b);
 }
 
 /**
@@ -64,8 +82,7 @@ export function upNext(combat) {
   const stop = followUpStop(combat);
   if (stop?.isBefore) return [combat.turns[combat.turn]];
   if (!stop && isFollowUpNext(combat)) return combat.turns.filter(hasFollowUp);
-  // The next round starts in initiative order
-  const next = nextInRound(combat) ?? [...combat.turns].sort(combat._sortByInitiative).find(other => canTakeTurn(combat, other));
+  const next = nextInRound(combat) ?? [...combat.turns].sort((a, b) => compareNextRound(combat, a, b)).find(other => canTakeTurn(combat, other));
   return next ? [next] : [];
 }
 
