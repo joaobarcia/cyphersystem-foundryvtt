@@ -1,0 +1,44 @@
+{
+  "_id": "126339b9727bf7ec",
+  "name": "Killing White Light",
+  "type": "npc",
+  "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
+  "folder": "Horror",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>A killing white light isn’t a subtle hunter. At a distance, the creature is an eye-watering point of brilliance. When it closes in, it is nothing less than blinding, though its emanation isn’t warm. Despite the blazing intensity, a killing white light is as cold as starlight on a December night, sapping heat and life from living things caught in its radiance.</p><p>By day, a killing white light is usually inactive. During this period, the creature hibernates in darkened areas, as if unwilling or unable to compete against the sun.</p><p><strong>Motive:</strong> Eliminate organic life</p><p><strong>Environment:</strong> Almost anywhere dark</p><p><strong>Movement:</strong> Short when flying</p><p><strong>Combat:</strong> An active (glowing) killing white light can attack one target within immediate range each round with a pulse of its brilliant nimbus. A character who fails a Speed defense roll against the attack takes damage and experiences a cooling numbness. A victim killed by the creature is rendered into so much blowing ash, though their clothing and equipment are unharmed.</p><p>As it attacks, a killing white light emits a blinding nimbus of illumination that affects all creatures within short range. Targets in the area must succeed on a Might defense roll each round or be blinded for one round. A character in the area can avert their eyes when fighting a killing white light to avoid being blinded, but attacks and defenses are hindered for those who do so.</p><p>A killing white light is vulnerable to strong sources of light other than its own. If exposed to daylight or caught in a high-intensity beam of light (such as a spotlight), the killing white light falters and takes no action for one round, after which it can act normally. However, if the competing light persists for more than three or four rounds, the creature usually retreats to a darkened place of safety.</p><p><strong>Interaction:</strong> A killing white light is too alien for interaction and may not be intelligent in a way humans can understand.</p><p><strong>Use:</strong> An inactive killing white light (which looks something like an albino lump of volcanic glass) is sometimes mistaken for a cypher whose properties can’t quite be identified—until the creature becomes active, at which point its true nature is revealed.</p><p><strong>GM Intrusion:</strong> Normally resistant to interaction, a killing white light uses its blazing nimbus to burn an alien glyph of uncertain meaning in the character’s flesh before the creature fades like a light bulb switched off.</p><p><strong>Genres:</strong> Horror, Post-Apocalyptic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 340</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Killing White Light",
+    "texture": {
+      "src": "icons/magic/light/explosion-star-glow-silhouette.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Horror",
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 340
+      }
+    }
+  }
+}

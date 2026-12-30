@@ -1,0 +1,43 @@
+{
+  "_id": "8590441c2d92aacb",
+  "name": "Minotaur",
+  "type": "npc",
+  "img": "icons/creatures/abilities/bull-head-horns-glowing.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 19,
+        "max": 19
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>Minotaurs are aggressive bull-humanoids who enjoy human flesh. Some legends say the first minotaur was the result of a curse from a god, and others suggest it was created by a demon, but the truth is lost to antiquity. Minotaurs care little about history or their origin, preferring to hunt for meat and spar with each other for dominance and trophies. Minotaurs live in small tribes of up to a dozen adults. Solitary minotaurs are exiles, last survivors of their tribe, or younger individuals claiming their own territory.</p><p><strong>Motive:</strong> Hungers for flesh</p><p><strong>Environment:</strong> Caves, plains, and labyrinths</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Hunting and tracking as level 5</p><p><strong>Combat:</strong> Minotaurs attack with their horns or use large weapons. A minotaur can charge up to a short distance and then make an attack, which @NewCypher[inflicts a major wound]{inflicts an additional 3 points of damage}.</p><p>Minotaurs are interested in mazes and mazelike spaces and like to wander within them, memorizing the paths and finding good places to stage ambushes. They leave out piles of equipment and useless treasures from previous victims to lure people into the maze and give the minotaur time to corner their prey. Sometimes one minotaur in a tribe develops simple magic powers and is able to create illusions of smoke or mist in an area a short distance across, turn invisible for a few moments, or enchant weapons to inflict bleeding wounds.</p><p><strong>Interaction:</strong> Minotaurs can speak, usually in their own language or another crude humanoid language. However, they typically choose not to speak to weaker creatures (such as humans).</p><p><strong>Use:</strong> A wandering gang of minotaurs has been stealing livestock from a local village and is ready to start hunting humans. A minotaur gladiator escaped from a secret underground arena and is stalking prey in the city. Something lurks in a corn maze, leaving nothing but bones and bloodstains.</p><p><strong>Loot:</strong> Minotaurs don’t have much use for coins but keep a few small trophies, such as ivory dice, gems, or simple jewelry. The most powerful minotaur in the tribe may have a cypher or even a mastercraft weapon.</p><p><strong>GM Intrusions:</strong> A minotaur smashes a nearby wall, causing part of the ceiling to collapse on one or more characters, @NewCypher[inflicting a moderate wound]{inflicting 6 points of damage} and trapping them until they can escape from the rubble. A minotaur grabs a character, who can resist with a Might or Speed defense roll; if they fail, the minotaur takes them up to a short distance away and disappears (behind an obstacle, into a maze, or in some other hiding spot).</p><p><strong>Genres:</strong> Fantasy</p><p><strong>Older edition:</strong> Godforsaken, page 120@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Minotaur",
+    "texture": {
+      "src": "icons/creatures/abilities/bull-head-horns-glowing.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fantasy"
+      ],
+      "source": {
+        "book": "Godforsaken",
+        "page": 120
+      }
+    }
+  }
+}

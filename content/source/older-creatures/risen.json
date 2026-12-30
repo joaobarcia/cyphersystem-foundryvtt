@@ -1,0 +1,43 @@
+{
+  "_id": "f2031890ff3ae241",
+  "name": "Risen",
+  "type": "npc",
+  "img": "icons/magic/death/hand-undead-skeleton-fire-green.webp",
+  "folder": "Weird West",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>Clawed back into “life” thanks to a promise, an alchemical experiment, or a demonic curse straight out of Hell, risen look normal enough—from a distance. Up close, something ain’t right. That’s all the more obvious if the risen is someone folks knew before they died.</p><p>Risen—also known as the Damned—spook horses and set dogs to growling. They have unblinking eyes like coins and skin the color of a snake’s belly, and are naturally as motionless as a corpse when not engaged in an activity. A risen may just want to be left alone, or they could seek to right a wrong, serve as a deathbinder’s herald, or ride in an undead posse looking to take as much as they can from a world they know would just as soon put them back in their grave.</p><p><strong>Motive:</strong> Varies</p><p><strong>Environment:</strong> Out-of-the-way places</p><p><strong>Movement:</strong> Short</p><p><strong>Combat:</strong> A risen makes a long range pistol attack.</p><p>Risen also have one or more of the following additional traits.</p><ul><li><em>Damned Rounds.</em> Every other attack against PCs is Hell tainted, blazing with hellfire. If one of these bullets strikes true, the target combusts @NewCypher[for an additional minor wound (armor doesn’t help)]{for an additional 3 points of damage (ignores Armor)} each round until an action is taken to smother the flames.</li><li><p><em>Necrovore Resilience.</em> The first time in an encounter that a risen would normally succumb to their wounds (having lost all their health), they instead remain active and regain 1 health.</p><p>In addition, risen don’t breathe—drowning, suffocation, and similar threats don’t faze them.</p></li><li><em>Sometimes They Come Back.</em> A destroyed risen might reanimate within a few days, unless its head is removed from its body and separated by a couple of miles, or the body is burned to ash.</li></ul><p><strong>Interaction:</strong> Risen are rarely excitable; even those bent on mayhem are chillingly quiet as they murder and burn. Some risen are open to negotiation and alliances, while others would as soon shoot as talk.</p><p><strong>Use:</strong> Folks are concerned because someone who looks a lot like Luke Reynolds has taken up farming at the old Reynolds place, even though outlaws killed the whole family.</p><p><strong>GM Intrusion:</strong> The character recognizes the risen as someone they personally killed and is dazed with surprise until the end of their next turn, hindering all tasks.</p><p><strong>Genres:</strong> Weird West</p><p><strong>Older edition:</strong> High Noon at Midnight, page 92@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Risen",
+    "texture": {
+      "src": "icons/magic/death/hand-undead-skeleton-fire-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Weird West"
+      ],
+      "source": {
+        "book": "High Noon at Midnight",
+        "page": 92
+      }
+    }
+  }
+}

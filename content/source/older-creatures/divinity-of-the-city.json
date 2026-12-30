@@ -1,0 +1,43 @@
+{
+  "_id": "226456f257b77223",
+  "name": "Divinity of the City",
+  "type": "npc",
+  "img": "icons/environment/settlement/city-night.webp",
+  "folder": "Modern Magic",
+  "system": {
+    "basic": {
+      "level": 8
+    },
+    "pools": {
+      "health": {
+        "value": 75,
+        "max": 75
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "damageSeverity": "major",
+      "armor": 4
+    },
+    "description": "<p>Divinities of the city are a pantheon of modern-era demigods who have a strong connection to some aspect of urban life. They get their powers from their connection to a modern element that’s being worshipped. For example, the Divinity of Defacement gains power when someone creates graffiti or stares in wonder at a mural, while the Divinity of Urban Creatures grows stronger each time someone saves a turtle from a highway or shivers at coyotes’ calls. Divinities look mostly humanoid, but their appearance has some tie to their connection. The Divinity of Defacement might wear graffiti-themed clothing, the Divinity of Urban Creatures might have a bear’s head, and the Divinity of Architecture might have gargoyle wings.</p><p><strong>Motive:</strong> Defense; protection; power</p><p><strong>Environment:</strong> Urban landscapes</p><p><strong>Movement:</strong> Short; long when flying</p><p><strong>Combat:</strong> Divinities attack a foe up to a long distance away with a spell related to their connection (sending a pack of rabid raccoons after a foe, lifting a highway, or having a mural attack). These attacks @NewCypher[inflict a major wound]{inflict 8 points of damage} on a single target or, if the divinity chooses, the attack hits all targets within short range of the destination @NewCypher[for a moderate wound]{for 6 points of damage}.</p><p>Most divinities have a close-range attack as well, such as turning into a coyote and attacking their target with tooth and claw or grabbing a painted weapon out of a wall mural.</p><p>Divinities also have a number of additional spells, including:</p><ul><li><em>Animate.</em> Turns any material into an animate level 4 creature. The creature has a mind and will of its own, and acts just as that type of creature would act if it were born instead of created.</li><li><em>Forever Space.</em> Creates an endless length of alleys, roads, or bridges between itself and all characters it chooses within long range. Characters must succeed on a level 5 Intellect defense task to find an exit. While moving through the forever space, characters take 2 points of Intellect damage (ignores Armor) each round.</li><li><em>Heal.</em> The divinity heals themself, a creature, or an object for 5 points of damage.</li><li><em>Illusion.</em> Divinities can cast elaborate and convincing illusions over their domain, making the area seem more appealing, beautiful, or dangerous. Illusions cover up to a ten-block area and last for up to an hour. Seeing through one is a level 8 task.</li></ul><p><strong>Interaction:</strong> Divinities rarely care about humans unless they’re connected to their particular part of the urban landscape. Sometimes they can be persuaded or negotiated with, but not if the character has previously damaged or endangered the divinity’s connection—for example, a poacher of urban wildlife probably has no chance of interacting positively with a Divinity of Urban Creatures.</p><p><strong>Use:</strong> A divinity is a powerful aggressive or defensive force, putting the PCs in a position where they must fight or negotiate to prevent death and destruction. In addition to situations where a divinity clashes with those who would exploit them, they may have information or unique magic (such as an unlocking spell) that the characters need to reach a goal.</p><p><strong>Loot:</strong> Divinities rarely carry anything of interest to humans, but they might bequeath to allies a powerful artifact related to some aspect of their domain.</p><p><strong>Genres:</strong> Modern Magic</p><p><strong>Older edition:</strong> It’s Only Magic, page 99@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Divinity of the City",
+    "texture": {
+      "src": "icons/environment/settlement/city-night.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "It's Only Magic",
+        "page": 99
+      }
+    }
+  }
+}

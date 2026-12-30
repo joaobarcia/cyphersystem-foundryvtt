@@ -1,0 +1,43 @@
+{
+  "_id": "788f5da0a27284d1",
+  "name": "Sword",
+  "type": "npc",
+  "img": "icons/skills/melee/sword-damaged-broken-glow-red.webp",
+  "folder": "Post-Apocalyptic",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 3
+    },
+    "description": "<p>The Four Horsemen of the Apocalypse are Beast, Sword, Famine, and Plague.</p><p>Sword (also called “War”) is never far from large-scale conflicts. She glories in battle and warfare, and before the world ended, she was a provocateur, a mercenary, a soldier, and sometimes a general. However, once a war is good and started, she prefers fighting over watching. Then and now, she dresses in red, preferring red military attire and a massive sword—or assault rifle—the color of blood.</p><p><strong>Motive:</strong> Hunger for combat; incite war</p><p><strong>Environment:</strong> Almost anywhere war is waged and/or with one or more of the Four</p><p><strong>Movement:</strong> Short; usually has a red mount or vehicle nearby</p><p><strong>Modifications:</strong> Attacks as level 8</p><p><strong>Combat:</strong> Sword’s blood colored weapon is either a greatsword or an assault rifle, whatever she needs it to be in the moment. She attacks three times with the sword as her action. With the rifle, she can make one very long range attack (with no hindrance despite the range) or two long range attacks.</p><p>As part of her attack, she can imbue one bullet each round with an explosive charge. If the attack hits, in addition to normal damage, the target and everyone within immediate range of the target must succeed on a Speed defense roll or @NewCypher[take a moderate wound from]{take 6 points of damage from} shrapnel, @NewCypher[or a minor wound even]{or 2 points even} with a successful roll.</p><p>As one of the Four, Sword can see in the dark, regains 1 health each round, and, if killed, reappears within 1d10 days at the next nearest location that previously experienced war.</p><p><strong>Interaction:</strong> Sword is full of swagger, often causing fights with biting insults. However, if she can’t incite a fight, she’s just as happy to start one herself, especially as part of a false flag operation.</p><p><strong>Use:</strong> A band of raiders, dozens strong, appears on the horizon. Leading them is a woman on a red horse.</p><p><strong>Genres:</strong> Post-Apocalyptic</p><p><strong>Older edition:</strong> Rust and Redemption, page 100@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Sword",
+    "texture": {
+      "src": "icons/skills/melee/sword-damaged-broken-glow-red.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Rust and Redemption",
+        "page": 100
+      }
+    }
+  }
+}

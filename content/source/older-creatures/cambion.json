@@ -1,0 +1,43 @@
+{
+  "_id": "69c3dd8abdb8a17e",
+  "name": "Cambion",
+  "type": "npc",
+  "img": "icons/creatures/unholy/demon-winged-horned-orange.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 25,
+        "max": 25
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>Fine ebony scales cover a cambion’s perfectly athletic figure. Two reddish horns grow from its brow, and the tips of fangs emerge from between its dusky lips. Its eyes, absent iris and pupil, are the color of driven snow. Cambions are cursed creatures, born of mortal and demonic parentage, and are also sometimes called helborn. Most cambions give in to what everyone expects of them, and embrace evil.</p><p><strong>Motive:</strong> Defense, conquest, revenge on a world that’s rejected them</p><p><strong>Environment:</strong> Anywhere, often hiding in plain sight</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Disguise as level 7</p><p><strong>Combat:</strong> Cambions sometimes wield heavy weapons in combat, especially if they come across an artifact that can enhance their attacks. Some cambions develop their natural and magical abilities to become powerful sorcerers, but most can call up hellish energy merely by willing it at least once per day, as follows.</p><ul><li><em>Finger of Torture.</em> A ruby ray lances out from the cambion’s finger to strike an enemy prone with torturous pain on a failed Might defense task. The target automatically @NewCypher[takes a moderate wound]{takes 6 points of damage} each round until they can escape the effect with an Intellect task.</li><li><em>Soulfire Blast.</em> An explosion of soul-rending black and crimson fire explodes around up to three targets standing next to each other within short range, @NewCypher[inflicting a moderate wound]{inflicting 4 points of damage} and stunning the targets so that they lose their next action on a failed Speed defense task.</li></ul><p><strong>Interaction:</strong> Cambions are bleak, depressed, and misunderstood. Most have turned to evil, but a few can be redeemed.</p><p><strong>Use:</strong> A great fire is seen burning on the horizon. The next day, travelers come across a burned region with a crater that has destroyed a farmhouse. At the center of the crater is an unconscious human with hornlike growths on its head.</p><p><strong>Loot:</strong> Powerful cambions sometimes wield artifacts as weapons.</p><p><strong>GM Intrusion:</strong> The character’s cypher explodes when touched by cambion demon fire on a failed Speed defense task.</p><p><strong>Genres:</strong> Fantasy</p><p><strong>Older edition:</strong> Godforsaken, page 101@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Cambion",
+    "texture": {
+      "src": "icons/creatures/unholy/demon-winged-horned-orange.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fantasy"
+      ],
+      "source": {
+        "book": "Godforsaken",
+        "page": 101
+      }
+    }
+  }
+}

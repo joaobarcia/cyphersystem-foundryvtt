@@ -1,0 +1,43 @@
+{
+  "_id": "2495a6090a8256c3",
+  "name": "Vulture Spirit",
+  "type": "npc",
+  "img": "icons/creatures/birds/corvid-flying-wings-purple.webp",
+  "folder": "Modern Magic",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Vulture spirits look like tall humans with bald heads and horrible, hunched posture. They blend in, and they like it that way. Vulture spirits subsist on other people’s pain and misery, which has led to a bad reputation that’s hard to shake.</p><p>Despite prevalent misconceptions, vulture spirits generally prefer not to cause pain and misery—they just feed on what’s already present, providing relief in the process. They’re gentle and reserved, with soft, scratchy voices. The most well-known and well-respected vulture spirits work in medical professions and form symbiotic relationships with their patients.</p><p><strong>Motive:</strong> Consume anguish</p><p><strong>Environment:</strong> Anywhere pain and misery can be found</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Intellect defense, perception, and stealth as level 5</p><p><strong>Combat:</strong> Vulture spirits are rarely violent; they attack when threatened, to defend chosen allies, or out of desperation. A dying vulture spirit may use their last strength to pounce on a creature they judge to be an easy target, subsequently using the pain they inflict to restore their own health.</p><p>Vulture spirits gain 1 point of health for every minute spent in physical contact with someone (other than a vulture spirit) experiencing pain or suffering, such as a creature below half its normal health or Pool points, a debilitated PC, or someone with a chronic illness. Recovery rolls made while in contact with a vulture spirit are increased by 3 points.</p><p>A vulture spirit can use the following magical abilities.</p><ul><li><em>Recalling the Worst.</em> Open their mouth and emit a short-distance blast of energy. If the foe fails an Intellect defense roll, they @NewCypher[take a moderate wound]{take 4 points of damage} and lose their next action as they relive their worst memory.</li><li><em>Remote Draining.</em> If a creature within short range is experiencing pain or suffering, the vulture spirit can use their action to drain it from that creature. The spirit gains 1 point of health and the creature’s affliction is alleviated for one round.</li></ul><p><strong>Interaction:</strong> Vulture spirits are clever and shy. They can speak human languages but revert to bird sounds such as screeching, clicking, and trilling when stressed. Though they forage for pain to consume alone, they prefer to live in large groups.</p><p><strong>Use:</strong> Vulture spirits are good for creating eerie encounters about sickness and pain, especially if the player characters mistake the spirit as the cause of the trouble rather than incidental to it.</p><p><strong>Loot:</strong> A vulture spirit’s pockets are full of feathers, altogether which function as a curative cypher.</p><p><strong>Genres:</strong> Modern Magic</p><p><strong>Older edition:</strong> It’s Only Magic, page 108@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Vulture Spirit",
+    "texture": {
+      "src": "icons/creatures/birds/corvid-flying-wings-purple.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "It's Only Magic",
+        "page": 108
+      }
+    }
+  }
+}

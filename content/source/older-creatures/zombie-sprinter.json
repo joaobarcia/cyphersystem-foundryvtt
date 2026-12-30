@@ -1,0 +1,43 @@
+{
+  "_id": "d9e746c77eedf41c",
+  "name": "Zombie Sprinter",
+  "type": "npc",
+  "img": "icons/skills/movement/figure-running-gray.webp",
+  "folder": "Post-Apocalyptic",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "damageSeverity": "minor",
+      "armor": 0
+    },
+    "description": "<p>Instead of being much larger than normal, a zombie’s regenerative system can imbue it with incredible quickness, making it much faster than the shamblers often encountered. The resulting zombie sprinter’s speed and ferocity make it hard to escape.</p><p><strong>Zombie sprinter:</strong> level 3, initiative as level 5; moves a long distance each round; three bites per round @NewCypher[inflict a minor wound]{inflict 3 damage} each; retains 1 health if attack roll result that would have downed it was an even number</p><p><strong>Genres:</strong> Post-Apocalyptic</p><p><strong>Older edition:</strong> Rust and Redemption, page 110@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Zombie Sprinter",
+    "texture": {
+      "src": "icons/skills/movement/figure-running-gray.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Rust and Redemption",
+        "page": 110
+      }
+    }
+  }
+}

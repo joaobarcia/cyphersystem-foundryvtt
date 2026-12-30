@@ -22,6 +22,20 @@ CUT_OFF = """root => [...root.querySelectorAll("label, span, b, small, button, h
     .map(e => `${e.tagName}.${e.className}: ${(e.value ?? e.innerText).trim()}`)"""
 
 
+# Numbers of Pools that don't fit in their field, with the width of the text in its font
+NUMBERS = """sheet => {
+    const context = document.createElement('canvas').getContext('2d');
+    return [...sheet.querySelectorAll('.pc-pool-points input')].filter(input => {
+        const style = getComputedStyle(input);
+        context.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+        const space = input.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+        const column = input.closest('.pc-pool').getBoundingClientRect();
+        const points = input.closest('.pc-pool-points').getBoundingClientRect();
+        return context.measureText(input.value).width > space || points.width > column.width;
+    }).map(input => `${input.name}: ${input.value}`);
+}"""
+
+
 def test(t):
     page = t.login("Gamemaster")
     t.set_edition(True)
@@ -39,13 +53,26 @@ def test(t):
             {name: 'Backpack', type: 'equipment'}
         ]);
     }""")
+    t.js("Actor.create({name: 'Dragon', type: 'npc', system: {basic: {level: 10}, pools: {health: {value: 45, max: 45}}}})")
+
+    def numbers(name):
+        # Numbers at the top of the sheet aren't cut off, and don't touch the next column
+        dragon = t.open_sheet("Dragon")
+        for health in (45, 88, 140):
+            t.js("health => game.actors.getName('Dragon').update({'system.pools.health': {value: health, max: health}})", health)
+            t.wait()
+            equal(dragon.evaluate(NUMBERS), [])
+            t.shot(dragon.locator(".pc-stats"), f"style-{name}-health-{health}")
+        t.js("game.actors.getName('Dragon').sheet.close()")
 
     def style(name):
         font, accent = STYLES[name]
         t.js("style => game.settings.set('cyphersystem', 'interfaceStyle', style)", name)
         t.reload()
+        numbers(name)
         t.open_chat()
         sheet = t.open_sheet("Tess", "skills")
+        equal(sheet.evaluate(NUMBERS), [])
         used = sheet.locator(".window-content").evaluate("e => getComputedStyle(e).fontFamily.split(',')[0].replaceAll('\\\"', '')")
         equal(used, font)
         equal(t.js("font => [...document.fonts].some(f => f.family.includes(font) && f.status == 'loaded')", font), True)

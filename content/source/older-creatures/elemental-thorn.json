@@ -1,0 +1,43 @@
+{
+  "_id": "cbdddecf07cb7e5d",
+  "name": "Thorn Elemental",
+  "type": "npc",
+  "img": "icons/magic/nature/root-vine-spiral-thorns-teal.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 36,
+        "max": 36
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>The grisly sign of an active thorn elemental in areas of heavy woods or jungle is the presence of shriveled bodies dangling from vines, dead of strangulation and poison. Thorn elementals take form in areas dense with woody growth under threat by hatchet, axe, saw, and, sometimes, human-caused climate disruptions.</p><p><strong>Motive:</strong> Defense of forests</p><p><strong>Environment:</strong> Anywhere trees grow</p><p><strong>Movement:</strong> Immediate</p><p><strong>Combat:</strong> Thorn elementals batter foes with thorny, vine-wrapped fists. Targets who suffer damage must make a successful Might defense roll or take 2 points of Speed damage from a paralytic poison transmitted by a thorn’s prick. Worse, the poison continues to inflict 2 points of Speed damage each round until the victim succeeds at a Might defense roll.</p><p>As its action, a thorn elemental can disentangle its form and reassemble a new body anywhere within long range where trees and plants grow. A thorn elemental regains 2 points of health each time it travels in this fashion.</p><p><strong>Interaction:</strong> Thorn elementals communicate through speech, though they generally disdain talking to creatures of the animal kingdom. Thorn elementals exist within a hierarchy; those that have a greater capacity for communication are also usually more powerful. Summoned thorn elementals have about a 5 percent chance of breaking the geas and turning on their summoner.</p><p><strong>Use:</strong> Adventuring characters journey through a forest that is under threat of destruction by an encroachment of other humanoids. Thinking the PCs are part of the encroachers, a thorn elemental attacks them. If communication is opened, it might break off hostilities and instead ask the characters to help.</p><p><strong>Loot:</strong> The bodies of those previously defeated by thorn elementals dangle from the forest or jungle canopy with all their former possessions. One or two might have a cypher and other tools and treasure.</p><p><strong>Woody vine</strong></p><p>level 4; Armor 1</p><p><strong>GM Intrusion:</strong> A character within short range of a thorn elemental must make a successful Speed defense roll or be hauled into the air by a vine noose around their neck. They can try to cut the woody vine or attempt a Might task to break free before they strangle. Each round after the first in which they fail to break the noose, @NewCypher[they take a major wound]{they move down one step on the damage track}.</p><p><strong>Genres:</strong> Fantasy</p><p><strong>Older edition:</strong> Godforsaken, page 106@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Thorn Elemental",
+    "texture": {
+      "src": "icons/magic/nature/root-vine-spiral-thorns-teal.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fantasy"
+      ],
+      "source": {
+        "book": "Godforsaken",
+        "page": 106
+      }
+    }
+  }
+}

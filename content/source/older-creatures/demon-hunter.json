@@ -1,0 +1,43 @@
+{
+  "_id": "306af8815c30c2e6",
+  "name": "Demon Hunter",
+  "type": "npc",
+  "img": "icons/skills/melee/strike-stake-gray.webp",
+  "folder": "Modern Magic",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>In a world where demons, witches, and other evil magical creatures are free to prey upon humanity, hunters are one of the few things that keep them in check. They usually have to keep their work secret and are slow to trust anyone, but once befriended they have a habit of showing up just when help is needed.</p><p><strong>Motive:</strong> Hunt down and defeat their chosen foes</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Attacks and Intellect defense as level 4; perception, tracking, and creature lore as level 5</p><p><strong>Combat:</strong> A typical hunter is weaker than the average demon or witch, and prefers to outwit their foes rather than engage in a straight-up fight. Knowing this, they pick their battles carefully and use ambush tactics and strength of numbers—either another hunter or several support characters such as priests and soldiers—to help defeat their foes. A hunter usually has a good idea of their opponent’s strengths and weaknesses, and they plan and react accordingly.</p><p>Depending on the setting, a demon hunter might hunt demons, vampires, witches, or all supernatural creatures.</p><p><strong>Exceptional hunter</strong></p><p>level 5; attacks and Intellect defense as level 6; perception, tracking, and creature lore as level 7; health 20; attacks @NewCypher[inflict a moderate wound]{deal 6 damage}</p><p><strong>Priest</strong></p><p>level 2, religious lore and all interaction tasks as level 6</p><p><strong>Soldier</strong></p><p>level 3, perception as level 4; health 12; Armor 1; attacks @NewCypher[inflict a moderate wound]{inflict 5 damage}</p><p><strong>Interaction:</strong> Many novice hunters are overconfident and condescending. Others (especially the more experienced ones) are paranoid and hardened by battle and the deaths of too many friends. They react positively if given respect.</p><p><strong>Use:</strong> A couple of rough-looking drifters arrive in a classic car, looking for trouble. Someone who seems to be a meek professor turns out to secretly be a hunter.</p><p><strong>Loot:</strong> Hunters carry equipment needed for their job, cash, and perhaps an old book (cypher) with an ability relevant to their current prey.</p><p><strong>Genres:</strong> Modern Magic</p><p><strong>Older edition:</strong> It’s Only Magic, page 113@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Demon Hunter",
+    "texture": {
+      "src": "icons/skills/melee/strike-stake-gray.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "It's Only Magic",
+        "page": 113
+      }
+    }
+  }
+}

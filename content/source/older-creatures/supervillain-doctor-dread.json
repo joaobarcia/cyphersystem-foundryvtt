@@ -1,0 +1,41 @@
+{
+  "_id": "d4a04e5df9514eb2",
+  "name": "Doctor Dread",
+  "type": "npc",
+  "img": "icons/equipment/head/helm-evil-immortan.webp",
+  "folder": "Superheroes",
+  "system": {
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "damageSeverity": "moderate",
+      "armor": 4
+    },
+    "description": "<p>People with amazing abilities who use them for evil earn the label of supervillain.</p><p>Doctor Dread is larger than life thanks to her brilliant mind, her media savvy, and the robotic armor she uses to enhance her otherwise normal abilities. Indeed, Doctor Dread has become the most feared terrorist on the planet. She uses her abilities to extort money, influence, and technology from the rich and powerful, whether her victims are individuals, governments, corporations, or superheroes.</p><p>Alicia Coleridge is Doctor Dread’s secret identity. Born into relative obscurity, she received a full scholarship to the Russell Institute of Technology, where she studied the effects of radioactive substances on living tissue. In a freak lab accident, Alicia’s fiancé was slain, and Alicia was disfigured and driven slightly insane, so much so that she built the Doctor Dread armor. She plows the vast wealth she accumulates through terrorism into research into the rejuvenation of dead flesh. She hopes to one day bring back her dead love, whose body she keeps in suspended animation.</p><p>Doctor Dread is usually accompanied by a handful of robot minions.</p><p><strong>Dread’s robot minion</strong></p><p>level 3; Armor 1; long-range laser attack @NewCypher[inflicts a moderate wound]{inflicts 4 points of damage}</p><p>Assume that Doctor Dread has three power shifts in intelligence and two in resilience. These shifts are already figured into her modifications and other stats.</p><p><strong>Motive:</strong> Accumulate wealth; reanimate dead flesh</p><p><strong>Environment:</strong> Wherever money can be extorted</p><p><strong>Movement:</strong> Short; long when flying</p><p><strong>Modifications:</strong> Resists mental attacks and deception as level 8; understands, repairs, and crafts advanced technology as level 10</p><p><strong>Combat:</strong> Doctor Dread’s armor allows her to exist without outside air (or air pressure), food, or water for up to ten days at a time. She can call on her robotic armor to accomplish a variety of tasks, including the following:</p><ul><li><em>Barricade.</em> Establish an immobile, two-dimensional field of transparent force 10 feet by 10 feet (3 m by 3 m) for ten minutes</li><li><em>Energy Cloak.</em> Create an energy field that gives her +5 to Armor against heat, cold, or magnetism (one at a time, chosen when she uses the power) for ten minutes</li><li><em>Fade.</em> Become invisible for one minute, or until she makes an attack</li><li><em>Plasma Blast.</em> Long-range heat and electricity blast that @NewCypher[inflicts a moderate wound]{inflicts 7 points of damage}</li></ul><p><strong>Interaction:</strong> Doctor Dread is slightly mad, but that’s normally disguised by her amazing brilliance. She is an egomaniac but will negotiate in return for a promise of wealth or biomedical lore she doesn’t already know.</p><p><strong>Use:</strong> The PCs are called to handle a hostage situation at a party in which many of the city’s wealthy elite are being held captive by Doctor Dread. She promises to let them go once sufficient wealth is paid into her offshore accounts.</p><p><strong>Loot:</strong> Most of Doctor Dread’s considerable wealth is tied up in online accounts, two or three secret fortresses, and cutting-edge biological research equipment.</p><p><strong>GM Intrusion:</strong> Doctor Dread uses a function built into her robotic armor that is the perfect solution for her current predicament: healing herself, teleporting away, disintegrating a barrier, or whatever is needed.</p><p><strong>Genres:</strong> Superheroes</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 357@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Doctor Dread",
+    "texture": {
+      "src": "icons/equipment/head/helm-evil-immortan.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 357
+      }
+    }
+  }
+}

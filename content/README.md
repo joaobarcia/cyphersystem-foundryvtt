@@ -13,6 +13,35 @@ FOUNDRY_APP=path/to/foundry node content/build.mjs
 
 The rest of the system doesn't depend on this content. The compendiums aren't listed in worlds that use the classic rules. See `LICENSE.md` for the license.
 
+## Creatures of the older edition
+
+The Cypher Reference Document has no creatures, so these come from the older Cypher System Reference Document. They have their own compendium, `packs/older-creatures`, which is also there with the classic rules.
+
+- `convert-older.py` creates `source/older-creatures/` from the web page https://callmepartario.github.io/og-csrd/
+- `older-creatures.json` lists the creatures to convert, with what the document doesn't have:
+
+| Key | Meaning |
+|---|---|
+| `icon` | Same as in `icons.json` |
+| `folder` | Only for creatures from the general rulebook. The others are in the folder for the genre of their book |
+| `wounds` | Texts about damage, and what the new Cypher has instead. Damage to a Pool or to the creature itself stays as it is |
+| `damageText` | The same for the line “Damage Inflicted”, if it has more than a number |
+| `parent` | A general entry, whose text is added to this one. It isn't a creature itself |
+| `abilitiesOf` | Creature with descriptions of the abilities, for a link |
+| `standard` | The document has no health or damage. Uses its general rule: three times the level, and the level |
+| `level`, `damage`, `page` | Numbers that are missing in the document, or only in its text |
+| `genresOf` | Creature with the same genres |
+
+In the descriptions, such a text is `@NewCypher[inflicts a major wound]{deals 8 points of damage}`. The system shows the part that fits the rules of the world. It also works in other descriptions and journal entries.
+
+```
+python3 -I content/convert-older.py path/to/og-csrd.html
+```
+
+The severity of wounds comes from the damage: up to 3 is minor, up to 7 is moderate, and more is major. In these notes, a step down the damage track becomes a major wound, because three of either kill a character.
+
+In `flags.cyphersystem`, `olderEdition` marks them, so that they can be found or removed later. `sourceGenres` has the genres from the older document. They aren't the `genres` of the setting, so it never hides creatures. `source` is the book and page.
+
 ## Abilities with the same name
 
 The document sometimes has different versions of an ability. They are separate items, named after their source, such as "Wounded Fury" and "Wounded Fury (Howls at the Moon)". Versions with the same text are one item.

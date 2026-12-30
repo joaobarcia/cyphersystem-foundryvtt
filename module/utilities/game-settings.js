@@ -353,6 +353,14 @@ export async function registerGameSettings() {
     config: false
   });
 
+  // Whether compendiums sort creatures by level: "ascending", "descending", or empty for Foundry's order
+  game.settings.register("cyphersystem", "creaturesByLevel", {
+    scope: "client",
+    config: false,
+    type: String,
+    default: ""
+  });
+
   // Whether the All-in-One Roll shows all options
   game.settings.register("cyphersystem", "rollMoreOptions", {
     scope: "client",

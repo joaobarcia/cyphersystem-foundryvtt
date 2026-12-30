@@ -1,0 +1,43 @@
+{
+  "_id": "99363f1c9ca84e2d",
+  "name": "Dame Gothel",
+  "type": "npc",
+  "img": "icons/environment/settlement/tower-stone-blue.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Sometimes taking the form of a young woman and sometimes an old one, Dame Gothel cares for one thing above all: her beautiful walled garden, the flowers and vegetables that grow inside it being the envy of all others. Unlike many other witches, she does not harm children and in fact has been known to protect them, at least as long as they are innocent of wrongdoing.</p><p><strong>Modifications:</strong> Gardening and potions as level 6</p><p><strong>Combat:</strong> She can use the following abilities: <em>heal</em>, <em>imprison</em>, <em>protect</em>, and <em>shrivel</em>.</p><p><strong>Interaction:</strong> Dame Gothel is an introvert who mostly desires to be left alone, and woe be to those who invade her space in any way, for she has a deep sense of right and wrong and a penchant for revenge upon those who cross her. However, she has been known to help those seeking aid, and is particularly skilled in using what she grows in her garden to aid her magic.</p><p><strong>Use:</strong> The characters need a concoction to heal someone, remove a curse, or help them get pregnant. The characters accidentally trespass on Dame Gothel’s space.</p><p><strong>Loot:</strong> Various plants, potions, and cyphers</p><p><strong>Descriptions of the abilities:</strong> @UUID[Compendium.cyphersystem.older-creatures.Actor.29446e72e8e5aa90]{Witch}</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 133</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Dame Gothel",
+    "texture": {
+      "src": "icons/environment/settlement/tower-stone-blue.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 133
+      }
+    }
+  }
+}

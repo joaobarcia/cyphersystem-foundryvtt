@@ -3251,7 +3251,10 @@ section.cypher-note > p {
   }
 
   .cyphersystem .pc-pool-points input.pc-pool-value {
-    width: 48px;
+    field-sizing: content;
+    width: auto;
+    min-width: 48px;
+    max-width: 76px;
     color: var(--color-text-dark-primary);
     font-size: 36px;
     font-weight: bold;
@@ -3260,7 +3263,10 @@ section.cypher-note > p {
   }
 
   .cyphersystem .pc-pool-points input.pc-pool-max {
-    width: 28px;
+    field-sizing: content;
+    width: auto;
+    min-width: 28px;
+    max-width: 44px;
     font-size: 16px;
     text-align: left;
   }
@@ -3349,12 +3355,12 @@ section.cypher-note > p {
   }
 
   .cyphersystem .pc-stats:has(.wound-box:nth-child(5)) .pc-pool-points input.pc-pool-value {
-    width: 42px;
+    min-width: 42px;
     font-size: 30px;
   }
 
   .cyphersystem .pc-stats:has(.wound-box:nth-child(5)) .pc-pool-points input.pc-pool-max {
-    width: 24px;
+    min-width: 24px;
     font-size: 14px;
   }
 
@@ -3461,7 +3467,7 @@ section.cypher-note > p {
   }
 
   .cyphersystem .pc-pool-points.single input.pc-pool-value {
-    width: 70px;
+    min-width: 70px;
     text-align: center;
   }
 
@@ -3473,7 +3479,7 @@ section.cypher-note > p {
   }
 
   .cyphersystem .actor-stats:has(> :nth-child(5)) .pc-pool-points input.pc-pool-value:not(.single *) {
-    width: 42px;
+    min-width: 42px;
     font-size: 28px;
   }
 
@@ -5265,6 +5271,26 @@ section.cypher-note > p {
   height: 34px;
   margin: 0;
   border: none;
+}
+
+/* Creatures in compendiums */
+.compendium-directory .entry-level {
+  flex: 0 0 auto;
+  margin: 0 12px;
+  font-size: 13px;
+  opacity: 0.65;
+}
+
+.compendium-directory .sort-by-level:not([aria-pressed=true]),
+.compendium-directory .toggle-sort.unused {
+  opacity: 0.5;
+}
+
+#tooltip.creature-tooltip {
+  padding: 10px 14px;
+  line-height: 1.6;
+  text-align: left;
+  white-space: pre-line;
 }
 
 #tooltip.pc-large-tooltip {

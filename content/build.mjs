@@ -30,18 +30,24 @@ function readSource(pack) {
   return files.map(file => JSON.parse(readFileSync(join(folder, file), "utf8")));
 }
 
-// Items refer to their folder by name
+// Items and actors refer to their folder by name
 function addFolders(pack, documents, batch) {
+  const type = (documents[0].type == "npc") ? "Actor" : "Item";
   const names = [...new Set(documents.map(document => document.folder).filter(name => name))].sort();
   for (const name of names) {
     const id = makeId(`${pack}/folder/${name}`);
-    batch.put(`!folders!${id}`, {_id: id, name: name, type: "Item", folder: null, sorting: "a", sort: 0, color: null, flags: {}, _stats: stats});
+    batch.put(`!folders!${id}`, {_id: id, name: name, type: type, folder: null, sorting: "a", sort: 0, color: null, flags: {}, _stats: stats});
   }
 }
 
 function addItem(pack, item, batch) {
   const folder = (item.folder) ? makeId(`${pack}/folder/${item.folder}`) : null;
   batch.put(`!items!${item._id}`, {...item, folder: folder, effects: [], sort: 0, ownership: {default: 0}, _stats: stats});
+}
+
+function addActor(pack, actor, batch) {
+  const folder = makeId(`${pack}/folder/${actor.folder}`);
+  batch.put(`!actors!${actor._id}`, {...actor, folder: folder, items: [], effects: [], sort: 0, ownership: {default: 0}, _stats: stats});
 }
 
 // Each journal entry has a single page. Its title is hidden, because it is the same as the title of the entry.
@@ -72,7 +78,8 @@ function addJournal(entry, batch) {
 }
 
 for (const pack of readdirSync(join(content, "source")).sort()) {
-  const path = join(root, "packs", `new-cypher-${pack}`);
+  // Creatures of the older edition also fit the classic rules
+  const path = join(root, "packs", (pack.startsWith("older-")) ? pack : `new-cypher-${pack}`);
   const documents = readSource(pack);
   rmSync(path, {recursive: true, force: true});
   const database = new ClassicLevel(path, {keyEncoding: "utf8", valueEncoding: "json"});
@@ -81,6 +88,7 @@ for (const pack of readdirSync(join(content, "source")).sort()) {
   addFolders(pack, documents, batch);
   for (const document of documents) {
     if (document.content) addJournal(document, batch);
+    else if (document.type == "npc") addActor(pack, document, batch);
     else addItem(pack, document, batch);
   }
   await batch.write();

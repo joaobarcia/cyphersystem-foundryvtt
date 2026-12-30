@@ -1,0 +1,43 @@
+{
+  "_id": "cf4c5ab29055ce4c",
+  "name": "Corrupt Mage",
+  "type": "npc",
+  "img": "icons/creatures/magical/spirit-undead-horned-blue.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 35,
+        "max": 35
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>Some wizards and sorcerers are tempted by dark magic, inevitably damning their souls and corrupting their flesh as they cut corners and delve into forbidden lore. Their research and experimentation create new kinds of rampaging monsters and turn people into misshapen horrors. They sometimes modify their own bodies in order to gain demonic or draconic powers, or make pacts with such creatures for knowledge and magical ingredients.</p><p><strong>Motive:</strong> Magical knowledge at all costs</p><p><strong>Environment:</strong> Almost anywhere, usually with fleshbeast minions</p><p><strong>Fleshbeast</strong></p><p>level 4; attacks as level 5; health 15; Armor 1</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> All tasks related to knowledge of arcane lore, demons, and altering bodies as level 8</p><p><strong>Combat:</strong> Corrupt mages blast opponents with beams of energy that blister, slash, and rot flesh, attacking up to three creatures as an action. Many of them have given themselves long claws and teeth that they can use to make up to three melee attacks per action.</p><p>A corrupt mage knows many spells, such as the following:</p><ul><li><em>Armor.</em> Covers a creature with ugly scales, granting them +3 to Armor for an hour.</li><li><em>Madness.</em> Wracks the brain of one creature within short range for one hour, reducing them to a babbling catatonic state in which they can’t recognize friend or foe. If disturbed or harmed, the creature is likely to lash out with lethal force at what it perceives as its tormentors.</li><li><em>Organ Request.</em> Extracts a handful of internal organs from an opponent within short range, @NewCypher[inflicting a major wound]{moving the creature one step down the damage track} if it fails a Might defense roll.</li><li><em>Polymorph.</em> Transforms one foe within short range into a tiny, helpless creature such as a cockroach, fish, or snail for one hour.</li><li><em>Summon Demon.</em> Summons a demon to serve the mage for one hour.</li><li><em>Teleport.</em> Moves the mage up to 100 miles (160 km) away, or less far if they bring additional creatures with them.</li><li><em>Twist Flesh.</em> Reshapes the flesh of a creature within close range, turning it into a hideous monstrosity for one hour. The transformed creature’s actions are hindered, but its physical attacks @NewCypher[inflict a wound one step more severe]{inflict +3 points of damage}. The mage’s control over the creature is limited to indicating which target it should attack.</li></ul><p>A corrupt mage usually has several cyphers useful in combat and perhaps an artifact as well.</p><p><strong>Interaction:</strong> Corrupt mages generally can’t be trusted and see other creatures as things to experiment on and vivisect. They might negotiate with someone who brings them a rare specimen or spell. Many are mentally disturbed by their research and self-alterations and may fluctuate between calm clarity, obsession, paranoia, and rage.</p><p><strong>Use:</strong> The strange hybrid monsters emerging from the forest are said to be the creations of a corrupt mage. A corrupt mage in a calm state presents themselves as a neutral or benevolent wizard seeking assistance on a task.</p><p><strong>Loot:</strong> A corrupt mage has 1d6 cyphers and perhaps a wizardly artifact.</p><p><strong>GM Intrusions:</strong> A desperate or dying corrupt mage transforms their own body into several new fleshbeasts, which retain fragments of the mage’s intelligence and immediately attack. The mage’s attack spell is incredibly painful, stunning the character for one round if they fail a Might defense roll.</p><p><strong>Genres:</strong> Fantasy</p><p><strong>Older edition:</strong> Godforsaken, page 102@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Corrupt Mage",
+    "texture": {
+      "src": "icons/creatures/magical/spirit-undead-horned-blue.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fantasy"
+      ],
+      "source": {
+        "book": "Godforsaken",
+        "page": 102
+      }
+    }
+  }
+}

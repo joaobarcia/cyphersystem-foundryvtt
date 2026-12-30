@@ -1,0 +1,44 @@
+{
+  "_id": "64943197595c8fd9",
+  "name": "Thug",
+  "type": "npc",
+  "img": "icons/skills/melee/strike-club-red.webp",
+  "folder": "General",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>Thugs are usually rough, crude, and harsh individuals who prey on those who follow the rules. A thug might be a streetwise drug dealer, a bandit who hunts lone travelers in the wilds, a savage warrior adroit with ranged weapons, or a cyberbully among pacifists. Most thugs work for themselves, but they may employ gangs of guards to help them conduct their business.</p><p><strong>Motive:</strong> Take what they want</p><p><strong>Movement:</strong> Short</p><p><strong>Combat:</strong> Thugs prefer ambushes, making ranged attacks from hiding if possible. Sometimes they spoil the ambush to issue an ultimatum before attacking: give us your valuables or you’ll be sorry.</p><p><strong>Interaction:</strong> Thugs are interested in money and power, which means they almost always accept bribes. If faced with a real threat, thugs usually retreat.</p><p><strong>Use:</strong> Thugs are everywhere, sometimes accompanied by guards who are equally malicious but not quite as powerful.</p><p><strong>Loot:</strong> A thug has currency equivalent to an inexpensive item in addition to weapons, shields, and light armor. One thug in a group might have a cypher.</p><p><strong>GM Intrusion:</strong> Another thug, hidden until just the right moment, appears and takes a shot with a ranged weapon before joining the fray.</p><p><strong>Genres:</strong> Modern Magic, Post-Apocalyptic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 376</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Thug",
+    "texture": {
+      "src": "icons/skills/melee/strike-club-red.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Modern Magic",
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 376
+      }
+    }
+  }
+}

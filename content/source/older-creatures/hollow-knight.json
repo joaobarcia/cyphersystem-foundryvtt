@@ -1,0 +1,43 @@
+{
+  "_id": "c68830bae2e97af7",
+  "name": "Hollow Knight",
+  "type": "npc",
+  "img": "icons/equipment/head/helm-barbute-evil-green.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 3
+    },
+    "description": "<p>In haunted castles and among the armies mustered by those with power over life and death, sometimes walk hollow knights. These animated suits of armor move just like living people, and many who encounter these dread revenants mistake them for living foes only to realize in horror that there’s nothing inside except for the memory of the warrior that once donned the suit. Brought into being by binding the spirit of a dead warrior to its panoply, hollow knights behave in much the same way they did in life—disciplined, loyal, and battle ready. Clad head to toe in full plate armor, with battered shields strapped to their arms and rusty swords gripped in lobster gauntlets, the knights stand ready to face any foe, heedless of the danger, driven to serve the necromancer that made them. Hollow knights might ride on the backs of skeletal steeds and wield lances.</p><p><strong>Skeletal steed</strong></p><p>level 4</p><p><strong>Motive:</strong> Obedience to its master</p><p><strong>Environment:</strong> Anywhere</p><p><strong>Movement:</strong> Short; long while mounted on a skeletal steed</p><p><strong>Modifications:</strong> Resists fear and intimidation as level 10</p><p><strong>Combat:</strong> A hollow knight usually fights with a sword or mace.</p><p>When mounted on a steed, a hollow knight charges its enemies whenever possible. As an action, its steed moves a short distance, and the hollow knight can make a single attack at any point during this movement. When attacking in this way, the knight @NewCypher[inflicts a moderate wound]{inflicts 7 points of damage}.</p><p>A hollow knight is fearless and fights until destroyed or ordered to pull back. The magic animating its armor is slow to fade, so armor components may continue to twitch and jerk even after the knight has fallen. Usually, when defeated, the suit of armor falls apart, and wisps of grey smoke curl up from the remains.</p><p><strong>Interaction:</strong> Hollow knights cannot speak. They obey any orders given to them by their creators.</p><p><strong>Use:</strong> The necromancer or other magician that binds the spirit to the armor also imbues the armor with specific commands—tasks the knight must carry out until destroyed. Some knights may stand guard at citadels or mansions, keeping a vigil until their armor finally falls apart. Others are more active and may function as the core of a dark wizard’s army.</p><p><strong>GM Intrusion:</strong> When a hollow knight is destroyed, a gauntlet flies up, grabs a character, and won’t let go. A difficulty 7 Might task is required to pry it loose</p><p><strong>Genres:</strong> Fantasy</p><p><strong>Older edition:</strong> Godforsaken, page 113@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Hollow Knight",
+    "texture": {
+      "src": "icons/equipment/head/helm-barbute-evil-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fantasy"
+      ],
+      "source": {
+        "book": "Godforsaken",
+        "page": 113
+      }
+    }
+  }
+}

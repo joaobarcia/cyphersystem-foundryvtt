@@ -1,0 +1,43 @@
+{
+  "_id": "352678c62e566462",
+  "name": "Wyvern",
+  "type": "npc",
+  "img": "icons/creatures/reptiles/dragon-winged-blue.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 35,
+        "max": 35
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>Wyverns are aggressive lesser cousins of dragons. Their bodies are about the size of a heavy horse but their wingspan makes them seem much larger. Lacking a dragon’s fiery breath or other magical abilities, wyverns rely on their strong flight and deadly stinger to catch and kill their prey, typically humanoids or large animals. Wyverns have four limbs—two legs used for clumsy walking and two arm-wings used for flight and balance.</p><p><strong>Motive:</strong> Hungers for flesh</p><p><strong>Environment:</strong> Mountains, hills, and plains where large prey is plentiful</p><p><strong>Movement:</strong> Short; long when flying</p><p><strong>Modifications:</strong> Perception as level 7; Speed defense as level 5 due to size</p><p><strong>Combat:</strong> Wyverns prefer to attack from the air, moving up to a short distance and making three attacks (bite, venomous stinger, claws) as their action. If a wyvern has to fight on the ground, it can attack only with its bite and stinger on its turn.</p><p>The stinger injects poison, dealing an additional 5 points of Speed damage (ignores Armor) if the opponent fails a Might defense roll. Because the wyvern hunts primarily out of hunger, it usually focuses its attacks on one creature, weakening the prey so the wyvern can carry it away and eat in peace.</p><p><strong>Interaction:</strong> Wyverns lack the intelligence of true dragons. They are relatively smart animals (on par with large reptiles such as crocodiles) but can be distracted by easy prey. Allowing one to catch a pig, pony, or riding horse can give characters enough time to get safely away.</p><p><strong>Use:</strong> Hungry wyverns are known to swoop in and carry off livestock and travelers near a particular road or field. A gang of crafty bandits has managed to train a couple of wyverns as mounts and use them as flying cavalry for their troops on the ground.</p><p><strong>Loot:</strong> Wyverns do not collect treasure, but their nest might have a few cyphers from previous victims. If carefully extracted, an intact venom gland from a dead wyvern can be used to poison one weapon (if sold, it is the equivalent of an expensive item).</p><p><strong>GM Intrusions:</strong> As part of its attack, the wyvern grabs hold of the character and flies a short distance away. The character can escape with a Might or Speed defense roll (which probably means they fall to the ground and land prone). The wyvern uses a wing or its tail to slam a character so they are thrown a short distance away and land prone.</p><p><strong>Genres:</strong> Fantasy</p><p><strong>Older edition:</strong> Godforsaken, page 132</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Wyvern",
+    "texture": {
+      "src": "icons/creatures/reptiles/dragon-winged-blue.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fantasy"
+      ],
+      "source": {
+        "book": "Godforsaken",
+        "page": 132
+      }
+    }
+  }
+}

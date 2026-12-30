@@ -1,0 +1,43 @@
+{
+  "_id": "109f8a3f6493a372",
+  "name": "Tombdrift",
+  "type": "npc",
+  "img": "icons/magic/death/skull-sand-white-yellow.webp",
+  "folder": "Weird West",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 23,
+        "max": 23
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Necrovore sand dunes 30 feet (9 m) in diameter are sometimes seeded from those who die in the desert and are buried only by shifting sands. When inactive, it’s nearly impossible to distinguish tombdrifts from regular desert dunes. But when one senses life, the necrovore rolls forward like a slow ocean wave, or alternatively, condenses into the shape of the spirit that seeded the undead thing. When assuming the echo of the person who seeded them, tombdrifts might speak. However, keeping such a shape requires energy—the assumed shape is constantly crumbling away and reforming, until it collapses once again into an unquiet, hungry dune.</p><p><strong>Motive:</strong> Bury the living; feed on life</p><p><strong>Environment:</strong> Desert and badlands</p><p><strong>Movement:</strong> Immediate (but see Dust Devil Speed)</p><p><strong>Modifications:</strong> Speed defense as level 2 due to size</p><p><strong>Combat:</strong> The tombdrift abrades every creature in immediate range with scouring sand. The tombdrift is immune to poison, disease, and life-draining effects.</p><p>They also have one or more of the following attacks and traits.</p><ul><li><em>Drain Life.</em> One target damaged by the tombdrift is subject to life drain, taking 3 points of Speed damage (ignores Armor) on a failed Might defense roll. In addition, the target is sickened until the end of their next turn, hindering all tasks. On a successful defense roll, the target still takes 1 point of Speed damage, but isn’t sickened.</li><li><em>Dust Devil Speed.</em> The tombdrift spins up into a dust devil of sand that speeds forward a long distance (no more than once every minute), attacking all creatures along the line of travel. On a failed Might defense roll, damaged targets are also blinded on their next turn.</li><li><em>Sand Regeneration.</em> Tombdrifts regain 1 health each round they are in a desert or badlands region, unless they’ve taken damage from banishing rounds or similar anti undead attacks (in which case they don’t begin regaining health again for a couple of minutes).</li></ul><p><strong>Interaction:</strong> When they take the echo of their former shape, tombdrifts can communicate in rasping voices, and may choose to negotiate with other creatures instead of draining their life. Tombdrifts may want their remains properly buried, or something else. Some tombdrifts don’t care or don’t remember their lives and simply wish to feed.</p><p><strong>Use:</strong> A sandstorm blew through the town’s cemetery with enough force to rip graves out of the ground. Now, some drifts of sand left in the storm’s wake have started moving.</p><p><strong>Loot:</strong> A tombdrift, which contains the remains of the individual who seeded it (maybe just a few eroded bones), might also have some of their belongings, such as a box with a few remaining alchemical rounds.</p><p><strong>GM Intrusion:</strong> The character is pulled into the dune and is crushed and suffocated @NewCypher[for a moderate wound (armor doesn’t help)]{for 5 points of ambient damage} each round until they can escape with a Might-based roll as their action.</p><p><strong>Genres:</strong> Weird West</p><p><strong>Older edition:</strong> High Noon at Midnight, page 93@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Tombdrift",
+    "texture": {
+      "src": "icons/magic/death/skull-sand-white-yellow.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Weird West"
+      ],
+      "source": {
+        "book": "High Noon at Midnight",
+        "page": 93
+      }
+    }
+  }
+}

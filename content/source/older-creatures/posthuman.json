@@ -1,0 +1,43 @@
+{
+  "_id": "c6ada9ed6452901e",
+  "name": "Posthuman",
+  "type": "npc",
+  "img": "icons/magic/control/silhouette-aura-energy.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 50,
+        "max": 50
+      }
+    },
+    "combat": {
+      "damage": 9,
+      "damageSeverity": "major",
+      "armor": 4
+    },
+    "description": "<p>Rather than evolving naturally, posthumans advance via a directed jump, designed with smart tools and AI surgeons. With all the advances fantastic technology brings to their genetic upgrade, posthumans are beings whose basic capacities radically exceed regular people. They can’t really be considered human any longer; they’ve transcended humanity, which is why they’re also sometimes called transhumans. They’re often involved in large-scale projects, such as creating bigger-than-world habitats or spacecraft, or possibly even researching how they might ascend to some still-higher realm of consciousness or being.</p><p><strong>Motive:</strong> Variable</p><p><strong>Environment:</strong> Alone or in small groups or communities in orbital colonies or other designed locations</p><p><strong>Movement:</strong> Short; flies a long distance</p><p><strong>Modifications:</strong> Knowledge tasks as level 9</p><p><strong>Combat:</strong> Posthumans can selectively attack foes up to a very long distance away with bolts of directed plasma that @NewCypher[inflict a major wound]{deal 9 points of damage}. A posthuman can dial up the level of destruction if they wish, so instead of affecting only one target, a bolt @NewCypher[inflicts a moderate wound on]{deals 7 points of damage to} all targets within short range of the primary target, @NewCypher[and a minor wound even]{and 1 point even} if the targets caught in the conflagration succeed on a Speed defense roll.</p><p>Posthumans can also call on a variety of other abilities, either by small manipulations of the quantum field or by deploying nanotechnology. Essentially, a posthuman can mimic the ability of any subtle cypher of level 5 or less as an action.</p><p>Posthumans automatically regain 2 points of health per round while its health is above 0.</p><p><strong>Interaction:</strong> Posthumans are so physically and mentally powerful that they are almost godlike to unmodified people, and either ignore, care for, or pity them. Knowing what a posthuman actually wants is hard to pin down because their motivations are complex and many-layered.</p><p><strong>Use:</strong> A rogue posthuman is researching a method whereby they might portal into the “quantum” realm of dark energy underlying the known universe of normal matter. Despite the revealed risk of antagonistic post-singularity AIs roaming that realm escaping, the posthuman continues their work.</p><p><strong>Loot:</strong> The body of a posthuman is riddled with unrecognizable technologies fused seamlessly with residual organic material—or at least material that grows like organic material used to. Amid this, it might be possible to salvage a few manifest cyphers and an artifact.</p><p><strong>GM Intrusion:</strong> The posthuman allows acts out of turn, or takes control of a device that the character is about to use against the posthuman.</p><p><strong>Genres:</strong> Science Fiction</p><p><strong>Older edition:</strong> The Stars are Fire, page 129@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Posthuman",
+    "texture": {
+      "src": "icons/magic/control/silhouette-aura-energy.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Science Fiction"
+      ],
+      "source": {
+        "book": "The Stars are Fire",
+        "page": 129
+      }
+    }
+  }
+}

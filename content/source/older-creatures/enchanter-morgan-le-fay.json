@@ -1,0 +1,43 @@
+{
+  "_id": "2002956c18ef409b",
+  "name": "Morgan Le Fay",
+  "type": "npc",
+  "img": "icons/magic/symbols/runes-star-magenta.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 9
+    },
+    "pools": {
+      "health": {
+        "value": 27,
+        "max": 27
+      }
+    },
+    "combat": {
+      "damage": 9,
+      "damageSeverity": "major",
+      "armor": 0
+    },
+    "description": "<p>Morgan le Fay (also known as Morgen, Margain, Morgant, and various other names) is a powerful sorceress from the legends of King Arthur. She has an unpredictable duality to her nature, with the potential for great good and great evil.</p><p><strong>Combat:</strong> Attacks with a variety of weapons, including a sword and staff. She also can use any of the following abilities: <em>charm</em>, <em>enchant</em>, <em>glamour</em>, <em>heal</em>, <em>invisible</em>, <em>persuasion</em>, <em>protect</em>, <em>revive</em>, <em>seduce</em>, and <em>shrivel</em>.</p><p><strong>Interaction:</strong> Morgan le Fay is fickle and enigmatic, and rarely reveals her purposes. If she agrees to help the characters in some way, it’s absolutely because she has a higher goal in mind.</p><p><strong>Use:</strong> The characters are stopped by a beautiful woman in the woods, who asks them to help her accomplish a great task. A powerful foe has brought Morgan le Fay into his confidence, and she is helping him against the PCs.</p><p><strong>Descriptions of the abilities:</strong> @UUID[Compendium.cyphersystem.older-creatures.Actor.9c93ac59da5aaf47]{Enchanter}</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 120</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Morgan Le Fay",
+    "texture": {
+      "src": "icons/magic/symbols/runes-star-magenta.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 120
+      }
+    }
+  }
+}

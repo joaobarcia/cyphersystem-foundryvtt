@@ -221,6 +221,18 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "older-creatures",
+      "label": "Creatures (C1)",
+      "system": "cyphersystem",
+      "path": "packs/older-creatures",
+      "type": "Actor",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -233,7 +245,8 @@
         "scenes",
         "utility-macros",
         "scripting-macros",
-        "secret-settings"
+        "secret-settings",
+        "older-creatures"
       ],
       "folders": [],
       "color": null

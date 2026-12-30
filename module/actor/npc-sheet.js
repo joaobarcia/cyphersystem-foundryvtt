@@ -17,12 +17,12 @@ export class CypherActorSheetNPC extends CypherActorSheet {
   static TABS = {
     primary: {
       tabs: [
-        { id: 'notes', cssClass: "item", label: "CYPHERSYSTEM.Notes" },
         { id: 'description', cssClass: "item", label: "CYPHERSYSTEM.Description" },
+        { id: 'notes', cssClass: "item", label: "CYPHERSYSTEM.Notes" },
         { id: 'items', cssClass: "item", label: "CYPHERSYSTEM.Inventory" }, // not limited
         { id: 'settings', cssClass: "item narrow", icon: "fa-item fa-solid fa-gear" } // not limited
       ],
-      initial: 'notes'
+      initial: 'description'
     },
     limited: {
       tabs: [
@@ -32,6 +32,12 @@ export class CypherActorSheetNPC extends CypherActorSheet {
     }
   }
 
+  // Older NPCs have their text in the notes, so the sheet opens there if there is no description
+  constructor(...args) {
+    super(...args);
+    const {description, notes} = this.actor.system;
+    if (!description && notes) this.tabGroups.primary = "notes";
+  }
 
   async _prepareContext(options) {
     const context = await super._prepareContext(options);

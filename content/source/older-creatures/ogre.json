@@ -1,0 +1,45 @@
+{
+  "_id": "7ce43643d028e82f",
+  "name": "Ogre",
+  "type": "npc",
+  "img": "icons/weapons/clubs/club-spiked-glowing.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 20,
+        "max": 20
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "damageSeverity": "major",
+      "armor": 1
+    },
+    "description": "<p>A bestial brute, the ogre is a sadistic, 8-foot (2 m) tall, cannibalistic fiend that preys upon other creatures in the woods, mountains, or other wilderness areas. This often pits them against sylvan beings like elves and fey. Ogres dwelling in more civilized lands are also the enemy of humans, but these ogres usually come no closer to civilization than its very fringes.</p><p>Ogres typically dress in ragged, piecemeal clothing or nothing at all.</p><p><strong>Motive:</strong> Hungers for flesh, sadistic</p><p><strong>Environment:</strong> Anywhere, usually alone or (rarely) in a band of three or four</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Feats of raw strength as level 6; Intellect defense and seeing through deception as level 3; Speed defense as level 3 due to size</p><p><strong>Combat:</strong> Ogres usually use clubs or large, two-handed weapons with great power. Since they are accustomed to fighting smaller creatures, they are adept at using their size and strength to their advantage. If an ogre strikes a foe smaller than itself, either the victim is knocked back up to 5 feet (1.5 m), or it is dazed, which hinders its next action.</p><p>Ogres can also swing their huge weapons in wide arcs, attacking all foes within close range. Defending against this attack is hindered and the attack @NewCypher[inflicts a moderate wound]{inflicts 5 points of damage}.</p><p>Ogres rarely flee from a fight, and only a foe of overwhelming power can force them to surrender.</p><p><strong>Interaction:</strong> Ogres are stupid and cruel. They speak whatever language is most common in the area in which they live, but their vocabulary is extremely limited. They don’t like conversation, even with their own kind. Reasoning with them is difficult at best, but sometimes they can be fooled.</p><p><strong>Use:</strong> A solitary ogre is an excellent encounter for a group of first-tier characters. A number of ogres, particularly well-equipped and well-trained warriors, make excellent troops or guards in the service of a powerful master. Evil wizards and warlords like to enslave ogres and place them at the forefront of their armies. In these cases, the ogres are typically bribed, ensorcelled, or intimidated by great force.</p><p><strong>Loot:</strong> Some ogres hoard gold or other valuables in their lairs, but they rarely have use for magic or cyphers.</p><p><strong>GM Intrusion:</strong> The ogre’s mighty blow (whether it strikes a foe or not) hits the ground or the wall, causing major structural damage and a possible collapse, cave-in, or landslide. It might also expose a hidden underground cave or chamber.</p><p><strong>Genres:</strong> Cyberpunk, Fairy Tale, Fantasy, Modern Magic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 346@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Ogre",
+    "texture": {
+      "src": "icons/weapons/clubs/club-spiked-glowing.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Cyberpunk",
+        "Fairy Tale",
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 346
+      }
+    }
+  }
+}

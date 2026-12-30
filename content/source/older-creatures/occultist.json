@@ -1,0 +1,43 @@
+{
+  "_id": "b90989e438fed18a",
+  "name": "Occultist",
+  "type": "npc",
+  "img": "icons/magic/symbols/rune-sigil-red-orange.webp",
+  "folder": "Modern Magic",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Paranormal researchers, cultists, secret practitioners of white magic, and coven members might be occultists. Thanks to their study of the metaphysical, occultists learn several magical tricks, including the ability to summon or banish the dead.</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Knowledge of occult topics and rituals as level 8; ability to detect lies and tricks as level 2</p><p><strong>Combat:</strong> An occultist has a charm or device for summoning a level 5 spirit or demon that will do their bidding for ten minutes. Some also have (or instead have) a spell, item, or device that @NewCypher[inflicts a moderate wound]{inflicts 5 points of damage} on normal creatures within long range, and 10 points of damage on a demon or spirit (or, instead of dealing extra damage, the effect confines the demon or spirit in some way).</p><p><strong>Interaction:</strong> Occultists are deeply concerned with spiritual or demonic matters and see those influences in all things, whether those influences exist or not. That makes them amenable to persuasion and deception, if couched in the language of spiritual influence.</p><p><strong>Use:</strong> To find a needed answer, the spirit of a dead person must be questioned. Alternatively, a haunting presence must be banished. Either way, the task requires an occultist.</p><p><strong>Loot:</strong> In addition to their clothing and mundane weapons, occultists have currency equivalent to an inexpensive item, a cypher, and possibly an artifact related to their power over spirits or demons.</p><p><strong>GM Intrusion:</strong> A bony hand erupts from the ground at the character’s feet. On a failed Speed defense roll, they are held in place until they succeed on a Might-based task to escape. Each round the character fails to escape, the hand squeezes @NewCypher[for a minor wound]{for 3 points of damage}.</p><p><strong>Genres:</strong> Modern Magic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 375@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Occultist",
+    "texture": {
+      "src": "icons/magic/symbols/rune-sigil-red-orange.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 375
+      }
+    }
+  }
+}

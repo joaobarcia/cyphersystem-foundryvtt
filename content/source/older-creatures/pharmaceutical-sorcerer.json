@@ -1,0 +1,43 @@
+{
+  "_id": "b19937418ad60bfe",
+  "name": "Pharmaceutical Sorcerer",
+  "type": "npc",
+  "img": "icons/consumables/potions/vial-cork-empty.webp",
+  "folder": "Modern Magic",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "damageSeverity": "minor",
+      "armor": 0
+    },
+    "description": "<p>A pharmaceutical sorcerer is an apothecary, doctor, dentist, magical healer, counselor, surgeon, and nutritionist all in one. They have devoted themselves to the art and science of healing, using a combination of methods to achieve remarkable success. Some work in drugstores, some have their own specialized businesses, and some administer aid from their homes or a public clinic. They might wear medical scrubs or a white coat over normal clothing.</p><p><strong>Assistant</strong></p><p>level 2, healing as level 3</p><p><strong>Motive:</strong> Healing and promoting good health</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Medicine, herbs, and healing as level 5</p><p><strong>Combat:</strong> Pharmaceutical sorcerers prefer to avoid combat, but they can attack with short-range nonlethal spells or drugs that inflict 4 points of Might or Intellect damage (ignores Armor).</p><p>A pharmaceutical sorcerer knows several spells, such as healing a touched creature for 4 health or Pool points, identifying diseases and afflictions, removing or ameliorating afflictions and chronic conditions for a day, or making a patient feel relaxed and safe for a few hours. They’re usually licensed and trained to perform minor medical procedures such as administering vaccines, applying topical medicines, and splinting broken bones.</p><p>A pharmaceutical sorcerer often has one or more assistants, protégés, or students who help with clients or other aspects of running their health practice. They are generally on good terms with doctors, licensed therapists, nurses, magic-using priests, and other professionals in the health field.</p><p><strong>Interaction:</strong> Pharmaceutical sorcerers are compassionate, intelligent, and well-informed. They want to help people, but sometimes are stymied by paperwork, laws, and lack of money.</p><p><strong>Use:</strong> Pharmaceutical sorcerers are usually support characters using their magic to heal others and prevent harm. Their extensive knowledge of helpful magic, medicinal herbs, and health science makes them useful for diagnosing strange symptoms and ruling out minor afflictions to find the real cause of a problem.</p><p><strong>Loot:</strong> In addition to standard medicines, handheld medical tools, and herbs and drugs, the sorcerer might have a healing cypher or some interesting payment from a patient.</p><p><strong>Genres:</strong> Modern Magic</p><p><strong>Older edition:</strong> It’s Only Magic, page 114</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Pharmaceutical Sorcerer",
+    "texture": {
+      "src": "icons/consumables/potions/vial-cork-empty.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "It's Only Magic",
+        "page": 114
+      }
+    }
+  }
+}

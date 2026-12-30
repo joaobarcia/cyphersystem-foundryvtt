@@ -1,0 +1,43 @@
+{
+  "_id": "f88e3aa765120b99",
+  "name": "Giant Spider",
+  "type": "npc",
+  "img": "icons/creatures/invertebrates/spider-mandibles-brown.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "damageSeverity": "minor",
+      "armor": 0
+    },
+    "description": "<p>Giant spiders result most commonly from radioactive accidents, magic, or genetic manipulation. Whatever their origin, they’re terrifying hunters large enough to predate people. The creatures range from the size of a large dog to the size of a large horse.</p><p><strong>Motive:</strong> Hungers for blood</p><p><strong>Environment:</strong> Anywhere webs can be spun in the dark</p><p><strong>Movement:</strong> Short; long when traveling on their webs</p><p><strong>Modifications:</strong> Perception as level 5; Speed defense as level 4 due to quickness—loses both modifications in bright light</p><p><strong>Combat:</strong></p><ul><li><em>Envenomed Fangs.</em> @NewCypher[a minor wound]{3 damage}, and if the target fails a Might defense roll, add 1 Speed damage (ignores Armor)</li></ul><p><strong>Interaction:</strong> Most giant spiders are simple predators and react accordingly.</p><p><strong>Use:</strong> Giant spider webs can infest unlit alleys, dungeon corridors, dark forests, and darkened hallways of decommissioned genetic labs.</p><p><strong>Loot:</strong> Cocooned corpses of previous victims hanging in a giant spider’s web sometimes contain all manner of valuables, including cyphers.</p><p><strong>GM Intrusion:</strong> Giant spider eggs hatch, and a level 3 swarm of tiny spiders attacks the character.</p><p><strong>Genres:</strong> Fantasy, Modern Magic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 335@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Giant Spider",
+    "texture": {
+      "src": "icons/creatures/invertebrates/spider-mandibles-brown.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 335
+      }
+    }
+  }
+}

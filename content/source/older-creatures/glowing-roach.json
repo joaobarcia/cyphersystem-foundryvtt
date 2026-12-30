@@ -1,0 +1,43 @@
+{
+  "_id": "f94dcc0e136c7517",
+  "name": "Glowing Roach",
+  "type": "npc",
+  "img": "icons/creatures/invertebrates/bug-cross-green.webp",
+  "folder": "Post-Apocalyptic",
+  "system": {
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 6,
+        "max": 6
+      }
+    },
+    "combat": {
+      "damage": 2,
+      "damageSeverity": "minor",
+      "armor": 2
+    },
+    "description": "<p>Radiation born mutant roaches are terrible individually, but absolutely horrible in swarms. Many times the size of roaches in the before times, these firefly like creatures prefer dark areas, such as ruined subways and abandoned basements.</p><p>Some swarms are rumored to have an insidious group intelligence, one that is utterly inimical to humankind.</p><p><strong>Motive:</strong> Hunger for flesh</p><p><strong>Environment:</strong> Anywhere dark, usually in nests of four to ten (or more)</p><p><strong>Movement:</strong> Short; short when flying</p><p><strong>Modifications:</strong> Speed defense as level 3 due to small size; perception as level 5</p><p><strong>Combat:</strong> A glowing roach attacks with radioactive mandibles. When four glowing roaches act together, they can make a single attack as a level 4 creature @NewCypher[inflicting a moderate wound]{inflicting 4 points of damage}. Targets damaged by a group of glowing roaches must also succeed on a difficulty 4 Might defense task or face additional consequences from the effects of radiation and slashing mandibles, as determined on the Glowing Roach Effects table. The effects are cumulative and last until a target makes a recovery roll.</p><p>Sometimes a single glowing roach mutates further, allowing it to grow into a 20 foot (6 m) long monstrosity. Thankfully, these monstrous glowing roaches are rare and seldom come out into the light.</p><p>Roaches dislike bright illumination: in sunlight or other bright light, glowing roach attacks are hindered.</p><p><strong>Monstrous glowing roach</strong></p><p>level 5; Speed defense as level 4; Armor 2; mandible attack @NewCypher[inflicts a moderate wound]{inflicts 7 damage} and results in a check on the Glowing Roach Effects table</p><table><caption>Glowing Roach Effects</caption><thead><tr><th>d6</th><th>Effect</th></tr></thead><tbody><tr><th>1</th><td><strong>Head wound:</strong> Intellect defense tasks hindered</td></tr><tr><th>2</th><td><strong>Wounded leg:</strong> Speed defense tasks hindered</td></tr><tr><th>3</th><td><strong>Gut wound:</strong> Might defense tasks hindered</td></tr><tr><th>4</th><td><strong>Spit in eye:</strong> Perception tasks hindered</td></tr><tr><th>5</th><td><strong>Limb numb:</strong> Physical tasks hindered</td></tr><tr><th>6</th><td><strong>Lingering radioactive effect:</strong> Refer to Radiation in the Real World and possibly Incredible Mutations if your game has such fantastic elements.</td></tr></tbody></table><p><strong>Interaction:</strong> Glowing roaches almost always react like voracious insects, despite their size. That is, except for swarms of ten or more, which act like sapient creatures. Sapient swarms may try to lure survivors, possibly even spelling out human readable letters in the sand that anonymously ask for help or promise it. But it’s a ruse; they despise humans for all the ways people used to exterminate roaches in the before times.</p><p><strong>Use:</strong> A visit to a ruined hospital or airport scares up a few glowing roaches when light is introduced to a dark place.</p><p><strong>Genres:</strong> Post-Apocalyptic</p><p><strong>Older edition:</strong> Rust and Redemption, page 103@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Glowing Roach",
+    "texture": {
+      "src": "icons/creatures/invertebrates/bug-cross-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Rust and Redemption",
+        "page": 103
+      }
+    }
+  }
+}

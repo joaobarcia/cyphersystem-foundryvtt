@@ -377,6 +377,7 @@
   "CYPHERSYSTEM.None": "None",
   "CYPHERSYSTEM.level": "level",
   "CYPHERSYSTEM.Level": "Level",
+  "CYPHERSYSTEM.SortByLevel": "Sort by Level",
   "CYPHERSYSTEM.levels": "levels",
   "CYPHERSYSTEM.Levels": "Levels",
   "CYPHERSYSTEM.CreateItem": "Create Item",

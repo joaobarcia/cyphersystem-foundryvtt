@@ -1,0 +1,43 @@
+{
+  "_id": "690adc35ede05f60",
+  "name": "Robber",
+  "type": "npc",
+  "img": "icons/equipment/head/hood-leather-orange-mask.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 2,
+      "damageSeverity": "minor",
+      "armor": 1
+    },
+    "description": "<p>Robbers, thieves, highwaymen, robin hoods—whatever name you call them, they want what you have, and they’re willing to get it any way they can. Some robbers are honorable, stealing only from the rich or the evil. Others will take anything that isn’t nailed down or magically protected.</p><p>Robbers often travel in pairs or small groups of dedicated friends and fellow robbers.</p><p><strong>Motive:</strong> What’s yours is mine</p><p><strong>Environment:</strong> Anywhere there’s something to be stolen</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Stealth, including sneaking, stealing, hiding, and deception, as level 5; attacking from hiding as level 5</p><p><strong>Combat:</strong> Robbers typically prefer light and medium weapons, particularly bows and small blades.</p><p><strong>Interaction:</strong> Most robbers have a moral code of some sort—it just may not be the code that others abide by. Still, they are willing to listen to reason (and particularly the sound of sliding coins). Robbers are often willing to be hired for jobs that are too difficult for others.</p><p><strong>Use:</strong> Robbers happen upon the place where the characters have made camp, and ask to join them. A group of robbers arrives to steal a thing that the characters are just about to steal themselves.</p><p><strong>Loot:</strong> Depending on whether they’ve just robbed someone or not, robbers may have anywhere from nothing (other than their weapons and clothing) up to the currency equivalent of a very expensive item.</p><p><strong>GM Intrusion:</strong> The robber’s arrow manages to hit two foes in a single attack, or the robber shoots two arrows at multiple foes.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 139</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Robber",
+    "texture": {
+      "src": "icons/equipment/head/hood-leather-orange-mask.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 139
+      }
+    }
+  }
+}

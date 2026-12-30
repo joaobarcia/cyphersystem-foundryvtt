@@ -1,0 +1,43 @@
+{
+  "_id": "e9e78b5b393a21fd",
+  "name": "Warlord",
+  "type": "npc",
+  "img": "icons/equipment/head/mask-horned-skull.webp",
+  "folder": "Post-Apocalyptic",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 25,
+        "max": 25
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 3
+    },
+    "description": "<p>Stripped of humanity by brutal living conditions and their determination to survive no matter the cost, raiders still look human. But beneath that veneer, they’re feral.</p><p>A warlord enjoys supreme authority over other raiders. Brutal rulers, warlords are a living symbol of power and strength where survival is valued above all else.</p><p>Warlords caparison themselves in trophies of vanquished enemies—such as gilded skulls or flayed skins. Some wear garish helms designed to intimidate. An impressive weapon, especially something from the before times, is always close at hand. A warlord is rarely encountered without raiders and other lackeys that fight for and serve them.</p><p><strong>Motive:</strong> Control through fear and brutality</p><p><strong>Environment:</strong> Usually in the company of five to twenty raiders</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Defends as level 6 due to nearby raiders willing to take no actions other than defend the warlord</p><p><strong>Combat:</strong> Warlords attack twice each round with bladed or spiked melee weapons or ranged firearms. When possible, they fight from an open canopy vehicle (driven by another raider).</p><p>A warlord directly leads the raiders they command, fighting at the forefront but also issuing orders. Underlings @NewCypher[inflict at least a moderate wound]{deal 1 additional point of damage} when the warlord can see them and issue commands.</p><p>Most warlords have a specific additional advantage they can pull out to win a fight. See the table below.</p><table><caption>Unique Warlord Advantage</caption><thead><tr><th>d6</th><th>Advantage</th></tr></thead><tbody><tr><th>1</th><td><strong>Rocket launcher (level 7):</strong> long-range weapon @NewCypher[inflicts a moderate wound]{inflicts 7 points of damage} on targets in an immediate area (depletion: 1–2 in 1d6)</td></tr><tr><th>2</th><td><strong>Fire thrower (level 7):</strong> immediate-range weapon @NewCypher[inflicts a moderate wound]{inflicts 7 points of damage} on all targets within immediate range (depletion: 1 in 1d10)</td></tr><tr><th>3</th><td><strong>Release the beast:</strong> Gives the command to “release the beast”; a melted loyal to warlord charges into the fight</td></tr><tr><th>4</th><td><strong>Force shield (level 5):</strong> Static field blocks all incoming attacks against the warlord for one round (depletion: 1–2 in 1d10)</td></tr><tr><th>5</th><td><strong>Power gauntlet:</strong> Warlord’s power gauntlet grabs foe and automatically deals damage from crushing until foe escapes</td></tr><tr><th>6</th><td><strong>Skystrike:</strong> Calls in a “skystrike” from a battered wristband; a round later, a missile launched from a before-times satellite strikes nearby, @NewCypher[inflicting a major wound]{inflicting 10 points of damage} on all creatures within a short area who fail a Speed defense roll, @NewCypher[and a minor wound on those]{and 2 points on those} who succeed (depletion: automatic)</td></tr></tbody></table><p><strong>Interaction:</strong> Warlords have lackeys and lieutenants that interact with outsiders. They prefer to make pronouncements and threats from on high.</p><p><strong>Use:</strong> The museum, lab, or other important structure the characters wanted to visit to carry out their mission has fallen under the control of a warlord and a dozen or more raiders.</p><p><strong>Loot:</strong> A warlord may carry an artifact.</p><p><strong>Genres:</strong> Post-Apocalyptic</p><p><strong>Older edition:</strong> Rust and Redemption, page 108@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Warlord",
+    "texture": {
+      "src": "icons/equipment/head/mask-horned-skull.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Rust and Redemption",
+        "page": 108
+      }
+    }
+  }
+}

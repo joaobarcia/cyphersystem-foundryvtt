@@ -1,0 +1,43 @@
+{
+  "_id": "95c9fce22d7d5f65",
+  "name": "Oz, the Great and Terrible",
+  "type": "npc",
+  "img": "icons/skills/social/symbol-pyramid-eye.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>It is perhaps the greatest feat the Wizard of Oz ever pulled off to make everyone believe that he was not a sorcerer at all, but merely a ventriloquist and balloonist from some faraway land. He is, in fact, far more powerful than that, but prefers that no one were ever to know. For if they did, they would expect things of him, and that makes him anxious.</p><p><strong>Combat:</strong> Oz does not fight, but instead sends his army of green-whiskered soldiers forth.</p><p>He may also use an artifact or spell to protect himself, hide himself, or flee. He can use the following abilities: <em>enchant</em>, <em>invisible</em>, <em>persuasion</em>.</p><p><strong>Interaction:</strong> Curmudgeonly and a bit of a humbug, but rarely with evil intent, Oz is likely to help those who ask, although he often fumbles things just to make a point.</p><p><strong>Use:</strong> The characters set off to meet the powerful ruler of a strange land. Or they encounter someone they believe is just a humble, simple man, but who instead turns out to be incredibly powerful.</p><p><strong>Loot:</strong> Oz has at least one artifact, as well as 1d6 cyphers.</p><p><strong>Green-whiskered soldiers</strong></p><p>level 4; Armor 2; unloaded rifles @NewCypher[inflict a moderate wound]{deal 4 points of damage}</p><p><strong>Descriptions of the abilities:</strong> @UUID[Compendium.cyphersystem.older-creatures.Actor.9c93ac59da5aaf47]{Enchanter}</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 120@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Oz, the Great and Terrible",
+    "texture": {
+      "src": "icons/skills/social/symbol-pyramid-eye.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 120
+      }
+    }
+  }
+}

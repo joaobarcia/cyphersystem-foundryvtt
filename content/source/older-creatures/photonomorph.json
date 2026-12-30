@@ -1,0 +1,43 @@
+{
+  "_id": "f0d746739d6e1acb",
+  "name": "Photonomorphs",
+  "type": "npc",
+  "img": "icons/magic/light/explosion-beam-impact-silhouette.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 22,
+        "max": 22
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "damageSeverity": "major",
+      "armor": 3
+    },
+    "description": "<p>Hard-light technology, which creates pseudo-matter from modified photons, has made possible all kinds of structures and devices that wouldn’t otherwise exist. One of those, unfortunately, are self-sustaining photonic matter creatures. Sometimes, photonomorphs are enforcers created by much more powerful beings; other times they are the result of some person or AI attempting to ascend into a new state of being. But whatever their origin, photonomorphs are dangerous beings that can create matter from light, granting them an arbitrarily wide swathe of abilities. That includes their own glowing bodies, which they can change with only a little effort. This variability of form, coupled with their vast power, may be why many seem slightly mad.</p><p><strong>Motive:</strong> Varies</p><p><strong>Environment:</strong> Anywhere, alone or attended by three to five servitors appearing as hovering red spheres</p><p><strong>Servitor:</strong> level 4; flies a long distance each round</p><p><strong>Movement:</strong> Reconstitutes itself anywhere light can reach within long range as part of another action</p><p><strong>Modifications:</strong> Knowledge tasks as level 8</p><p><strong>Combat:</strong> Photonomorphs draw upon their own light to manifest effects equal to their level. Effects include the ability to attack creatures at long range with laser-like blasts, create glowing walls (or spheres) of force within an area up to 6 m (20 feet) on a side, become invisible, change its appearance, and create simple objects and devices out of hard light that last for about a minute (unless the photonomorph bleeds a few points of its health into the object to make it last until destroyed).</p><p>A photonomorph regains 2 points of health each round in areas of bright light. It is hindered in all actions if the only source of light is itself or objects it has created.</p><p><strong>Interaction:</strong> Photonomorphs are intelligent and paranoid, but not automatically hostile. They have their own self-serving agendas, which often involve elaborate schemes.</p><p><strong>Use:</strong> A photonomorph appears, claiming to be a herald of some vastly more powerful cosmic entity or approaching alien vessel.</p><p><strong>GM Intrusion:</strong> The photonomorph uses its ability to create a hard-light object or effect that is perfect for aiding it for the situation at hand.</p><p><strong>Genres:</strong> Science Fiction</p><p><strong>Older edition:</strong> The Stars are Fire, page 128</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Photonomorphs",
+    "texture": {
+      "src": "icons/magic/light/explosion-beam-impact-silhouette.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Science Fiction"
+      ],
+      "source": {
+        "book": "The Stars are Fire",
+        "page": 128
+      }
+    }
+  }
+}

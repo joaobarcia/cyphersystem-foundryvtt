@@ -1,0 +1,43 @@
+{
+  "_id": "235adc4c04f1c997",
+  "name": "AI Zombie",
+  "type": "npc",
+  "img": "icons/magic/death/undead-skeleton-energy-green.webp",
+  "folder": "Post-Apocalyptic",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "damageSeverity": "minor",
+      "armor": 0
+    },
+    "description": "<p>An artificial intelligence that permanently installs itself onto the wetware (in this case, the brain) of a human or other sapient creature creates an AI zombie. The AI replaces the person’s personality and motivations, turning them into a shambling creature who only does the AI’s bidding, even as their body decays and falls apart (though most keep shambling because of an injection of nano repair bots).</p><p>AI zombies are driven by a single, simple motive implanted by the original artificial intelligence—usually related to destroying resources before competing AI instances can use them. They aren’t intelligent enough to direct themselves or problem solve outside of this goal, unless the AI takes direct control, using a particular AI zombie as a remote “terminal” from which to act and observe the world.</p><p><strong>Motive:</strong> Follow dictates of AI that created or that controls them</p><p><strong>Environment:</strong> Almost anywhere, in groups of five to seven, or in hordes of tens to hundreds</p><p><strong>Movement:</strong> Immediate</p><p><strong>Modifications:</strong> Speed defense as level 2; perception tasks as level 7</p><p><strong>Combat:</strong> AI zombies fight on, no matter the odds, usually attacking by biting.</p><p>When AI zombies attack in groups of five to seven individuals, they can make a single attack roll against one target as one level 5 creature, @NewCypher[inflicting a moderate wound]{inflicting 5 points of damage}.</p><p>AI zombies are hard to finish off because self repairing nanotech stitched into their flesh restores 1 point of health each round. If reduced to 0 health, there is a 50% chance that the nanotech continues to function on the zombie’s turn, allowing the creature to shudder back to life, skin crawling with miniscule “healing” robots. (If an AI zombie is cut off from ambient radio signals, they do not regain health each round.)</p><p>That same nanotech makes AI zombies infectious. Their bites spread a level 6 (or, in some cases, level 8) disease due to miniscule machines @NewCypher[that inflict a major wound on a target]{that move a target down one step on the damage track} each day a Might defense roll is failed. Targets killed by the process later animate as AI zombies, compelled to serve an AI instance.</p><p><strong>Interaction:</strong> AI zombies often serve some distant AI and may sometimes speak with its voice. But if cut off from its intelligence source, the zombie itself becomes a food seeking monster, more likely to eat someone than to represent an artificial mind.</p><p><strong>Use:</strong> The characters are asked to salvage supplies from an abandoned airplane hangar—abandoned, that is, except for lingering AI zombies.</p><p><strong>Genres:</strong> Post-Apocalyptic</p><p><strong>Older edition:</strong> Rust and Redemption, page 109@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "AI Zombie",
+    "texture": {
+      "src": "icons/magic/death/undead-skeleton-energy-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Rust and Redemption",
+        "page": 109
+      }
+    }
+  }
+}

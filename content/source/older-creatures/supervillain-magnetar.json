@@ -1,0 +1,41 @@
+{
+  "_id": "eb7c22a0f337e3e6",
+  "name": "Magnetar",
+  "type": "npc",
+  "img": "icons/magic/lightning/orb-ball-purple.webp",
+  "folder": "Superheroes",
+  "system": {
+    "basic": {
+      "level": 8
+    },
+    "pools": {
+      "health": {
+        "value": 50,
+        "max": 50
+      }
+    },
+    "combat": {
+      "damage": 12,
+      "damageSeverity": "major",
+      "armor": 8
+    },
+    "description": "<p>People with amazing abilities who use them for evil earn the label of supervillain.</p><p>Not much is known about Magnetar other than its powerful ability to generate and control magnetic fields. Various research groups theorize that Magnetar is an alien, a sentient and self-improving robot, or even some kind of manifestation of a fundamental force. Given Magnetar’s vaguely humanoid shape, a few people even suggest that the villain is actually a man with a mutant ability so powerful that it burned out all memories of his former self.</p><p>In truth, Magnetar is the animate, sentient, and self-regulating nucleus of a neutron star that is able to rein in its immense electromagnetic signature. One of two such beings an advanced alien species created from a single magnetar (a type of neutron star with an extremely powerful magnetic field), Magnetar was sent on a mission of exploration. After millennia, it crashed on Earth and was damaged. Having lost most of its memory data, Magnetar knows that something was taken from it (its twin), but it can’t remember what. It has decided to blame the humans.</p><p>Assume that Magnetar has three power shifts in its magnetic power and two in resilience. These shifts are already figured into its modifications and other stats.</p><p><strong>Motive:</strong> Revenge; regain memory</p><p><strong>Environment:</strong> Almost anywhere, searching for what it has lost</p><p><strong>Movement:</strong> Short; long when magnetically levitating</p><p><strong>Modifications:</strong> Speed defense as level 5 due to mass; tasks related to controlling and shaping metal through electromagnetic manipulation as level 11</p><p><strong>Combat:</strong> Magnetar’s fist packs a wallop, since it can selectively add mass to the punch. However, its most potent ability is its level 11 control over all metal within very long range, which it uses to create anything it can imagine, including walls, attacks, pincers, and more. Magnetar can lift bridges, vehicles, and structures infused with rebar that it can see within its area of influence. When it throws such a large object as part of an attack, the target and everything within short range of the target @NewCypher[takes a major wound]{takes 10 points of damage}.</p><p>Magnetar’s only weakness is psychic attacks, which is fortunate since reducing it to 0 health through an old-fashioned beating could release an uncontrolled neutron star chunk on the Earth’s surface.</p><p><strong>Interaction:</strong> Morose and gruff, Magnetar would rather be alone, but every so often, it goes on a rampage, hoping that a display will draw out whoever or whatever made it the way it is. Magnetar constantly feels the drag of emotional loss, but it doesn’t know why (it doesn’t realize that the feeling comes from the loss of its twin).</p><p><strong>Use:</strong> Doctor Dread has put a bounty on Magnetar’s head because she wants to study the advanced technology woven through its body. The bounty amount is outrageous, but then again, so is Magnetar.</p><p><strong>GM Intrusion:</strong> On a failed Might defense roll, all of the character’s loose metallic items (including weapons) are stripped from them and become stuck to a nearby metallic buttress.</p><p><strong>Genres:</strong> Superheroes</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 358@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Magnetar",
+    "texture": {
+      "src": "icons/magic/lightning/orb-ball-purple.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 358
+      }
+    }
+  }
+}

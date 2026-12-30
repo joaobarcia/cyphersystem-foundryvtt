@@ -1,0 +1,43 @@
+{
+  "_id": "948d3e4e5151139f",
+  "name": "Radioactive Bear",
+  "type": "npc",
+  "img": "icons/creatures/abilities/bear-roar-bite-brown-green.webp",
+  "folder": "Post-Apocalyptic",
+  "system": {
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 35,
+        "max": 35
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>Exposure to radiation and other mutagens—or possibly the malign design of some before times military lab or inscrutable AI instance—transformed an already large and aggressive bear into something truly horrific. Standing well over 20 feet (6 m) tall, radioactive bears are drawn to radioactive areas, which empower and sustain them, though not completely. Which is why sometimes they head into uncontaminated areas to hunt large game. They especially prefer people.</p><p><strong>Motive:</strong> Hunger for flesh and radiation</p><p><strong>Environment:</strong> Anywhere radioactive</p><p><strong>Armor:</strong> 1 (immune to radiation)</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Speed defense as level 4 due to size; perception as level 8</p><p><strong>Combat:</strong> Creatures within immediate range of a radioactive bear are irradiated on a failed Might defense task, hindering their tasks on their next turn.</p><p>The bear attacks twice each round with its claws, or bites once. If its bite attack succeeds against a target suffering from radiation sickness, the bear regains 5 points of health.</p><p>On a target’s failed Might defense roll, the bear holds the target in its jaws, hindering their tasks until they can escape. If the bear begins its turn with a target held in its jaws, the bear automatically deals bite damage as its action.</p><p>As an action, the bear can cough forth a radioactive cloud once every few hours (and again if the bear is killed), targeting everything within immediate range. Targets that fail a Might defense roll take damage from the radiation.</p><p>If the radioactive bear is the result of military or AI design rather than a natural mutation, it may also have a mechanism capable of firing a long range laser at distant targets, deployed from a harness fused to the creature’s flesh.</p><p>In areas of dangerous radiation, the radioactive bear regains 2 points of health each round.</p><p><strong>Interaction:</strong> Radioactive bears are clever predators, sly if they need to be. If not too hungry, a radioactive bear might let potential prey pass it by, assuming they don’t antagonize the bear.</p><p><strong>Use:</strong> The characters glance behind them as they drive their vehicle across the landscape and see a huge bear, apparently giving chase.</p><p><strong>Genres:</strong> Post-Apocalyptic</p><p><strong>Older edition:</strong> Rust and Redemption, page 106</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Radioactive Bear",
+    "texture": {
+      "src": "icons/creatures/abilities/bear-roar-bite-brown-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Rust and Redemption",
+        "page": 106
+      }
+    }
+  }
+}

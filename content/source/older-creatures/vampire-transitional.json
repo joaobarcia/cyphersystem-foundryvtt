@@ -1,0 +1,44 @@
+{
+  "_id": "e6ba32f87b3e9413",
+  "name": "Vampire, Transitional",
+  "type": "npc",
+  "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
+  "folder": "Horror",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>When humans are “visited upon” (bitten) by a vampire, they might be killed, or they might be left alive to begin a slow transformation into a creature of the night. If victims are bitten three times, they become a vampire forever under the control of the one that bit them. From the time of the first bite until their complete transformation after the third bite, they are transitional vampires. Ways to return transitional vampires to normal include using special ancient rituals or destroying the vampire that bit them in the first place.</p><p>Transitional vampires usually serve as guardians, consorts, or spies for their masters.</p><p><strong>Motive:</strong> Thirsts for blood</p><p><strong>Environment:</strong> Anywhere, usually solitary but sometimes in groups of two or three</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Climb and stealth as level 4</p><p><strong>Combat:</strong> Transitional vampires can maintain a human existence during the day without any of a vampire’s powers or weaknesses. However, they have a disdain for garlic and the sun. At night they take on all the characteristics of a vampire, and if confronted by any of the traditional vampiric weaknesses (a wooden stake, a cross, and so on), they flee unless their master is present.</p><p><strong>Interaction:</strong> Transitional vampires are utterly devoted to their master.</p><p><strong>Use:</strong> Transitional vampires lie in the intersection of foe and victim. A loved one or trusted companion who has been turned into a transitional vampire will try to betray, defeat, and kill the PCs, but the characters are motivated to save them rather than destroy them.</p><p><strong>Genres:</strong> Horror, Modern Magic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 363</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Vampire, Transitional",
+    "texture": {
+      "src": "icons/creatures/abilities/fangs-teeth-bite.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Horror",
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 363
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "dbc094103eabedb6",
+  "name": "Tin Woodman",
+  "type": "npc",
+  "img": "icons/skills/wounds/anatomy-organ-heart-red.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 21,
+        "max": 21
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 4
+    },
+    "description": "<p>Once an ordinary woodman of flesh and blood named Nick Chopper, the Tin Woodman’s story is a sad one. His beloved axe was enchanted by a wicked witch in order to keep him from his other true love (it’s a long story, but suffice it to say that witches who are wicked do wicked things). His beloved axe turned on Nick Chopper, taking off one limb after another. A tinsmith kindly replaced Nick’s missing body parts (except his heart) with tin prosthetics, but eventually nothing was left of the original human and he became the Tin Woodman.</p><p>Note that the Tin Woodman will never tell you this story himself, for he has no heart and seeks only revenge: revenge upon the witch who cursed him, upon the tinsmith who did not replace his heart, upon the rain that rusts him. Someday, he will find all the original parts of himself, no matter who they belong to currently, so that he can return to his original form.</p><p><strong>Motive:</strong> Revenge, find his original body parts</p><p><strong>Environment:</strong> Anywhere</p><p><strong>Movement:</strong> Short; immediate if rusted</p><p><strong>Modifications:</strong> Speed defense as level 5 due to rust</p><p><strong>Combat:</strong> Inflicts @NewCypher[a moderate wound]{7 points of damage} with his enchanted axe.</p><p><strong>Enchanted axe (artifact)</strong></p><p>level 7; @NewCypher[inflicts a moderate wound]{inflicts 7 points of damage}; can be activated to move a long distance away from the wielder and attack a foe as an action. Depletion: 1 in 1d20 (check each activation)</p><p><strong>Interaction:</strong> The Tin Woodman is singularly focused, and cares only about clues that lead to revenge or his original body parts. He does not eat, drink, or sleep, and often comes across as frantic and frenzied.</p><p><strong>Use:</strong> The PCs are hunting the same foe that the Tin Woodman is, and either they join together, or the Tin Woodman tries to prevent them from reaching the foe before he does.</p><p><strong>Loot:</strong> Enchanted axe</p><p><strong>GM Intrusion:</strong> A character’s weapon gets caught in the Tin Woodman’s metal body, pulling the weapon out of their hands.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 113@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Tin Woodman",
+    "texture": {
+      "src": "icons/skills/wounds/anatomy-organ-heart-red.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 113
+      }
+    }
+  }
+}

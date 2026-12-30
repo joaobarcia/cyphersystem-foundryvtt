@@ -1,0 +1,43 @@
+{
+  "_id": "f26bcba6d45d92d4",
+  "name": "Harpy",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-talons-yellow-red.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>A harpy is a hideous, filthy creature with the body of a large vulture and the neck and head of an ugly human. Their breath reeks of decay, their wings and talons drip with an unpleasant oil, and their eyes shed acrid tears. They love to torment people and lure them to their deaths.</p><p><strong>Motive:</strong> Hungers for flesh, causing anguish</p><p><strong>Environment:</strong> Coastline, forest, and mountains</p><p><strong>Movement:</strong> Short; long when flying</p><p><strong>Modifications:</strong> Perception and Speed defense as level 4</p><p><strong>Combat:</strong> Harpies are fast and strong, capable of carrying off a light adult human. They attack with their long talons.</p><p>Anything a harpy touches becomes fouled with their smelly fluids, and one harpy energetically flapping their wings is enough to contaminate an immediate area. Their fluids are repulsive but not directly harmful, and the smell persists even after a casual washing. Any food touched by harpy filth is inedible to anyone but a harpy. Creatures with a sensitive sense of smell (such as dogs and wolves) are hindered when within a short distance of a harpy. It is common for a group of harpies to attack a campsite or festival, spread their stink over everything, and fly away with whatever food they can carry.</p><p>A harpy can sing a weird, entrancing song that hypnotizes whoever hears it. Anyone within long range who hears the song must make an Intellect defense roll or stop whatever they are doing and attempt to approach the harpy. If the creature comes within an immediate distance of a singing harpy, they stand there dumbly even as the harpy attacks them. The creature can make another attempt to break free each round on its turn, and taking damage from anything other than a singing harpy allows them another attempt to break free. Five or more harpies can work together on the same song (treat as a level 5 effect). Harpies are cruel and have been known to lead an entranced creature into a pit, off a cliff, or over the railing of a ship.</p><p><strong>Interaction:</strong> Other than their singing, harpies do not usually speak with other creatures. They are more likely to jeer and screech at people like an angry bird than try to communicate.</p><p><strong>Use:</strong> A flock of harpies torments a village during its harvest festival, ruining the celebration and some of the food set aside for the winter. Sailors speak of a lonely island where an old, blind king starves because harpies steal or foul any food set out for him.</p><p><strong>Loot:</strong> A harpy nest may have one or two cyphers or other valuables, but the items will smell disgusting unless carefully washed.</p><p><strong>GM Intrusion:</strong> A harpy snatches something a character is wearing or carrying on a failed Speed defense roll. The harpy throws away or flees with the stolen item</p><p><strong>Genres:</strong> Fantasy</p><p><strong>Older edition:</strong> Godforsaken, page 112</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Harpy",
+    "texture": {
+      "src": "icons/creatures/claws/claw-talons-yellow-red.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fantasy"
+      ],
+      "source": {
+        "book": "Godforsaken",
+        "page": 112
+      }
+    }
+  }
+}

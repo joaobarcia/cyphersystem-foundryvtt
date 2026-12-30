@@ -1,0 +1,43 @@
+{
+  "_id": "afbca29102a8332b",
+  "name": "Gráinne, the Wayward Daughter",
+  "type": "npc",
+  "img": "icons/weapons/staves/staff-ornate-green.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 9
+    },
+    "pools": {
+      "health": {
+        "value": 99,
+        "max": 99
+      }
+    },
+    "combat": {
+      "damage": 12,
+      "damageSeverity": "major",
+      "armor": 5
+    },
+    "description": "<p>Gráinne is the Fairy Queen of Hope and Despair, sometimes also called the Wayward Daughter, the Winter Queen, and Dark One. Gráinne is to the dark what Áine is to the light. This doesn’t mean that Gráinne is evil, just that she represents what is good and bad in the world that is hidden in shadows, buried beneath the ground, and revealed at night. She has her own moral code, one that can work in the favor of those who are cunning and willing to look at the darkness of their own hearts.</p><p><strong>Motive:</strong> To honor the darkness, to protect her realm</p><p><strong>Environment:</strong> She shares a fairy realm with her sister, where she rules in winter. In the summer, she sleeps in the Sorrows, a belowground realm out of time and space.</p><p><strong>Movement:</strong> Short; long when flying</p><p><strong>Combat:</strong> Gráinne is a talented combatant, and seems to revel in having a foe who is a challenge to her. She carries a dark green crystal staff that emits a dark coil of reddish energy, which @NewCypher[inflicts a major wound]{inflicts 12 points of damage}. Alternatively, she can send out a cloud of black smoke that @NewCypher[inflicts a major wound on]{deals 9 points of damage to} all creatures in a short area. She also wears the Tiara of Pailis, a griffin-shaped tiara that allows her to fly. Gráinne has a variety of magical abilities at her disposal, including the following:</p><ul><li><em>Animal Communication.</em> Gráinne has a special affinity with badgers and can ask them for help. When she calls them (as an action), a cete of eight large badgers appears. They act as two level 4 creatures; attacked beings must also succeed on an Intellect defense roll or be shapeshifted into a badger for one round.</li><li><em>Oneirokinesis.</em> Gráinne can infiltrate people’s dreams to converse with them. As such, she might implant an idea in their heads (such as “I’m going to die tonight” or “I should go back home”). When the character wakes, they must succeed on a level 6 Intellect defense roll to shake the idea. Otherwise, they feel a strong need to act on it, and are hindered in any tasks that go against the idea (this lasts until they make their next recovery roll).</li><li><em>Shadowmelding.</em> Gráinne merges with shadows, making her nearly intangible. In this form, she cannot be injured by physical attacks, and her attacks inflict 8 points of Intellect damage on anyone whose body is darkened by her shadow.</li></ul><p><strong>Interaction:</strong> For those who don’t mind a little darkness and moral ambiguity, Gráinne makes a powerful ally.</p><p><strong>Use:</strong> The characters stumble into a fairy realm, only to be met by its just-woken guardian. Grieving characters may find the solutions and solace they seek in Gráinne’s magic and power.</p><p><strong>Loot:</strong> Tiara of Pailis</p><p><strong>Tiara of Pailis (artifact)</strong></p><p>level 7; allows the wearer to fly a long distance each round (as an action). The wearer can control their speed, direction, and height. Depletion: 1 in 1d20</p><p><strong>GM Intrusion:</strong> A character’s companion animal or mount is affected by Gráinne’s animal affinity and falls under her power.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 125@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Gráinne, the Wayward Daughter",
+    "texture": {
+      "src": "icons/weapons/staves/staff-ornate-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 125
+      }
+    }
+  }
+}

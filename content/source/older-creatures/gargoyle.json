@@ -1,0 +1,43 @@
+{
+  "_id": "b8d48e43759490c9",
+  "name": "Gargoyle",
+  "type": "npc",
+  "img": "icons/creatures/magical/construct-gargoyle-stone-gray.webp",
+  "folder": "Modern Magic",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 3
+    },
+    "description": "<p>Gargoyles are stone beings of many shapes and sizes that often start their lives as inanimate decor. However, few stay that way forever. Most alternate between dormancy and animated life during the course of their long existence.</p><p>Although their original purpose was to guard places, they are excellent at guarding almost anything, including other living beings. They can become deeply attached to these places and people, and their loyalty also makes them solid friends, companions, and even familiars.</p><p>Gargoyles may look like frogs, bunnies, demons, dragons, or any other creature real or imagined. They often (but not always) have wings.</p><p><strong>Motive:</strong> Guarding</p><p><strong>Environment:</strong> Cities, especially on older buildings</p><p><strong>Movement:</strong> Short; long while flying</p><p><strong>Modifications:</strong> Seeing through deception, stealth, hiding, and sneaking as level 6</p><p><strong>Combat:</strong> Most gargoyles don’t wish to fight and will do so only reluctantly or if something or someone they’re guarding is threatened. Their most basic attack is to throw or fly themselves fully at their foe, hitting the target with their entire body @NewCypher[for a moderate wound (armor doesn’t help)]{for 4 points of ambient damage (ignores Armor)}, but they may claw twice, @NewCypher[inflicting a moderate wound]{inflicting 4 points of damage} with each attack.</p><p>Gargoyles can see in darkness as if it were daylight.</p><p>Gargoyles have a number of additional combat options and other abilities at their disposal, including the following:</p><ul><li><em>Awaken Friend.</em> Awaken another gargoyle out of its inanimate state and ask it to help. This other gargoyle must be within short range, it acts on the same initiative as the asking gargoyle, and it can take actions starting the turn after it is awakened.</li><li><em>Bulwark.</em> Grow to twice their size to prevent others from getting through a doorway or other opening. They are able to stretch out their wings, limbs, and even other body parts to fill the entirety of the space.While in this form they cannot move or attack, but they can return to their normal size as part of another action.</li><li><em>Take the Attack.</em> Move up to a short distance on someone else’s turn to take an attack directed at the person, place, or object they’re guarding. Other than the distance traveled, this works like the taking the attack cooperative action. (Typically, the gargoyle relies on its Armor to absorb most of this damage.)</li><li><em>Water Spout.</em> Open their mouth and emit a powerful short-distance stream of water that @NewCypher[inflicts a moderate wound on]{inflicts 4 points of damage to} everyone in its path.</li></ul><p><strong>Interaction:</strong> While gargoyles can be conscripted and tricked into guarding, they’re much more likely to throw themselves into the job if someone takes the time to earn their loyalty. They are not always the smartest, but they are very “grumpy sunshine” and often quite funny.</p><p><strong>Use:</strong> Gargoyles work best when used to defend something. PCs can end up at odds with a gargoyle who thinks (incorrectly or correctly) that their beloved building is in danger, or have to find a gargoyle that for some reason has gone missing from their customary perch.</p><p><strong>Gargoyle Names:</strong> All gargoyles have a name, even those that may not have left their dormancy for the first time. However, few will tell someone their real name, as they have a healthy fear of that knowledge being used for ill. Instead, they offer up a nickname, usually something similar, at least until they learn to trust someone fully.</p><p><strong>Genres:</strong> Modern Magic</p><p><strong>Older edition:</strong> It’s Only Magic, page 101@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Gargoyle",
+    "texture": {
+      "src": "icons/creatures/magical/construct-gargoyle-stone-gray.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "It's Only Magic",
+        "page": 101
+      }
+    }
+  }
+}

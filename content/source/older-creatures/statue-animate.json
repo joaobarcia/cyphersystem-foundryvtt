@@ -1,0 +1,45 @@
+{
+  "_id": "f1b3e20475bcd2c3",
+  "name": "Statue, Animate",
+  "type": "npc",
+  "img": "icons/magic/earth/construct-stone.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 33,
+        "max": 33
+      }
+    },
+    "combat": {
+      "damage": 9,
+      "damageSeverity": "major",
+      "armor": 4
+    },
+    "description": "<p>Towering statues carved from stone or cast in metal are sometimes more than humans rendered in moments of triumph, celebration, or suffering. Sometimes a statue moves, usually in service to some ancient geas or command that animated it in the first place.</p><p>Most animate statues are vessels imprisoning the mind of a sentient creature. Such entrapment usually tumbles the spirits into the abyss of insanity, though most rest in a dormant state, their minds lost in whatever memories they retain. Disturbing animate statues can cause them to awaken, usually with disastrous results.</p><p><strong>Motive:</strong> Release from imprisonment; guard an area</p><p><strong>Environment:</strong> In out-of-the-way places, especially ancient ruins</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> All tasks involving balance as level 2; Might defense as level 8; Speed defense as level 5 due to size</p><p><strong>Combat:</strong> An animate statue towers over most foes, and it can smash or stomp a target within short range as a melee attack. The statue’s massive size and the material of its body means it can walk through nearly any obstacle, smashing through walls of solid rock, buildings, and trees. When walking, it pays no attention to what it steps on. Anything in its path is likely flattened. A character who is stepped on must make a Speed defense roll to dodge or be knocked down and @NewCypher[take a major wound]{take 9 points of damage}.</p><p>Animate statues are strong and hard to hurt, but they are often top-heavy. If one falls or is knocked over, it takes a few rounds to rise and resume whatever it was doing.</p><p><strong>Interaction:</strong> Statues spend years immobilized and insensate, their minds lost in half-remembered experiences and hallucinations. Rousing a statue has unpredictable results. Some might rampage. Others laugh, cry, or scream streams of nonsense. Regardless, if one has been commanded to guard an area or entrance, it also likely lashes out.</p><p><strong>Use:</strong> An animate statue holds a treasure trove of knowledge. If the characters can keep it focused or knocked down long enough, they might coax from it the information they seek.</p><p><strong>GM Intrusion:</strong> The animate statue strikes a character so hard that the victim flies a long distance and lands in a heap, possibly dropping gear and weapons along the way.</p><p><strong>Genres:</strong> Cyberpunk, Fairy Tale, Fantasy, Modern Magic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 355@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Statue, Animate",
+    "texture": {
+      "src": "icons/magic/earth/construct-stone.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Cyberpunk",
+        "Fairy Tale",
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 355
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "c9a6baa7f3dfbe36",
+  "name": "Demon",
+  "type": "npc",
+  "img": "icons/creatures/unholy/demon-fire-horned-mask.webp",
+  "folder": "Horror",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 25,
+        "max": 25
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Demons are formless spirits of the dead tortured in nether realms until all that was good or caring in them was burned away, forging a being of spite and hate.</p><p>A demon remembers only fragments of its former life—every good memory is cauterized, and every slight, misfortune, snub, and pain is amplified, motivating the creature to tempt others into the same state.</p><p>Having no flesh to call its own, a demon is a shadowed, ephemeral horror able to possess others. A demon can cause great harm in a short time by forcing its host to lie, steal, and harm loved ones.</p><p><strong>Motive:</strong> Hungers for others’ pain and fear</p><p><strong>Environment:</strong> Anywhere</p><p><strong>Movement:</strong> Short; immediate while flying in immaterial form</p><p><strong>Modifications:</strong> All stealth tasks as level 7 in immaterial form; deception tasks as level 6</p><p><strong>Combat:</strong> The immaterial touch of a demon either @NewCypher[inflicts a moderate wound from]{inflicts 5 points of damage from} rot, or allows the demon to attempt to possess the target. The target of an attempted possession must make an Intellect defense roll or become possessed, whereupon the demon’s immaterial form disappears into the target.</p><p>The first round in which a character is possessed, they can act normally. In the second and all subsequent rounds, the possessing demon can control the actions of the host, but the character can attempt an Intellect defense roll to resist each suggested action. Successful resistance means that the character does nothing for one round. In other rounds, the character can act as they choose. A possessing demon’s actions are limited to attempts to control its host and leaving the host.</p><p>A possessed target is allowed an Intellect defense roll to eject the demon once per day, barring any exorcism attempts. The defense roll is hindered by one additional step each day of possession after the first seven days. An ejected or cast-out demon is powerless for one or more days.</p><p>A demon not possessing another creature is immaterial and can pass through solid objects whose level is lower than its own. While the demon is immaterial, it takes only 1 point of damage from mundane attacks, but it takes full damage from magical, energy, and psychic attacks. While it possesses another creature, the demon is immune to most attacks (though not so the host; killing the host will eject the demon).</p><p><strong>Interaction:</strong> A demon allows a possessed host to act normally, as long as it doesn’t reveal the demon’s presence. If its presence is known, the demon might negotiate, but only after a tirade of lies and obscenity, and the demon likely betrays any deal reached.</p><p><strong>Use:</strong> An ally of the PCs has begun acting differently, and not for the good.</p><p><strong>GM Intrusion:</strong> The character who attempts an exorcism of a possessed target is successful, but the demon moves directly from the former victim into the exorcist. The new host can make an Intellect-based roll to eject the demon, but only after the first round of possession.</p><p><strong>Genres:</strong> Fairy Tale, Horror, Modern Magic, Post-Apocalyptic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 322@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Demon",
+    "texture": {
+      "src": "icons/creatures/unholy/demon-fire-horned-mask.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale",
+        "Horror",
+        "Modern Magic",
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 322
+      }
+    }
+  }
+}

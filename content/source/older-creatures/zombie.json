@@ -1,0 +1,44 @@
+{
+  "_id": "16c37cf672b33f76",
+  "name": "Zombie",
+  "type": "npc",
+  "img": "icons/magic/death/undead-zombie-grave-green.webp",
+  "folder": "Horror",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "damageSeverity": "minor",
+      "armor": 0
+    },
+    "description": "<p>Humans transformed into aggressive, hard-to-kill serial killers with no memory of their former existence are called zombies. Depending on a zombie’s origin, the reason for its transformation varies. A zombie might arise from an undead curse, a psychic possession, an AI meatware overwrite, a viral infection, a drug overdose, or something else. Regardless of how the transformation happened, the result is much the same: a creature whose humanity has been burned out and replaced with unquenchable hunger.</p><p>Zombies aren’t intelligent, but enough of them together sometimes exhibit emergent behavior, just as ants can coordinate activities across a colony. Thus, zombies alone or in small groups aren’t an overwhelming threat for someone who has a baseball bat or can get away. But it’s never wise to laugh off a zombie horde.</p><p><strong>Motive:</strong> Hunger (for flesh, cerebrospinal fluid, certain human hormones, and so on)</p><p><strong>Environment:</strong> Almost anywhere, in groups of five to seven, or in hordes of tens to hundreds</p><p><strong>Movement:</strong> Immediate</p><p><strong>Modifications:</strong> Speed defense as level 2</p><p><strong>Combat:</strong> Zombies never turn away from a conflict.</p><p>They fight on, no matter the odds, usually attacking by biting, but sometimes by tearing with hands made into claws by the erosion of skin over their finger bones.</p><p>When zombies attack in groups of five to seven individuals, they can make a single attack roll against one target as one level 5 creature, @NewCypher[inflicting a moderate wound]{inflicting 5 points of damage}.</p><p>Zombies are hard to finish off. If an attack would reduce a zombie’s health to 0, it does so only if the number rolled in the attack was an even number; otherwise, the zombie is reduced to 1 point of health instead. This might result in a dismembered, gruesomely damaged zombie that is still moving. Zombies can see in the dark at short range.</p><p>“Fresh” zombies are vulnerable to electricity. The first time a zombie takes 5 or more points of damage from an electrical attack, it falls limp and unmoving. Assuming nothing interferes with the process, the zombie arises minutes or hours later without the vulnerability.</p><p>Some zombies are infectious. Their bites spread a level 8 disease @NewCypher[that inflicts a major wound on a victim]{that moves a victim down one step on the damage track} each day a Might defense roll is failed. Victims killed by the disease later animate as zombies.</p><p><strong>Interaction:</strong> Zombies groan when they see something that looks tasty. They do not reason, cannot speak, and never stop pursuing something they’ve identified as a potential meal, unless something else edible comes closer.</p><p><strong>Use:</strong> The characters are asked to clear out a space that once served as an old military depot. The appearance of zombies sealed in the area comes as an unpleasant surprise.</p><p><strong>GM Intrusion:</strong> When the character fails to kill a zombie by rolling an odd number on an attack that otherwise would have been successful, in addition to the normal effect, the zombie’s arm comes free and animates as a separate level 2 zombie.</p><p><strong>Genres:</strong> Horror, Modern Magic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 371@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Zombie",
+    "texture": {
+      "src": "icons/magic/death/undead-zombie-grave-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Horror",
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 371
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "50ab8c178431e5bb",
+  "name": "Exoslime",
+  "type": "npc",
+  "img": "icons/creatures/slimes/slime-movement-dripping-pseudopods-green.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 33,
+        "max": 33
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Amoeboid life predominates in some environments. Sometimes, it slimes asteroid crevices or its greasy residue is found on abandoned spacecraft. In a few cases, large portions of entire worlds are covered in living seas of translucent protoplasm. Individual volumes of exoslime are 5 m (15 foot) diameter moldlike blobs. Exoslimes possess independent minds, but in some settings may be manufactured entities designed to explore new locations, interact with aliens, or subjugate aliens. Exoslimes can learn to respect the autonomy of other creatures, though their natural instinct is to absorb novel objects and creatures they discover in order to learn about them. Exoslimes can also replicate anything they absorb, even a previously eaten living intelligent being.</p><p><strong>Motive:</strong> Hungers for information</p><p><strong>Environment:</strong> Moist and warm areas</p><p><strong>Movement:</strong> Immediate; immediate when climbing or burrowing</p><p><strong>Modifications:</strong> Speed defense as level 5 due to size</p><p><strong>Combat:</strong> Though slow, an exoslime is dangerous. When roused, all characters within immediate range of an exoslime must succeed on a Might defense roll each round or be touched by the heaving mass. A victim adheres to the slime’s surface and @NewCypher[takes a moderate wound]{takes 6 points of acid damage} each round. The victim must succeed on a Might defense roll to pull free. A victim who dies from this damage is consumed by the exoslime. The exoslime may later create a duplicate of any previously devoured fleshy creature, a process requiring about three rounds to complete. Duplicates have full autonomy, and can communicate with the slime.</p><p><strong>Interaction:</strong> An exoslime prefers to eat a newly-encountered creature, then create a duplicate of it to act as a translator. Of course, a stranger might not understand why the exoslime is trying to eat it.</p><p><strong>Use:</strong> The sample brought in from the exterior has a weird, mucus-like growth that seems able to slowly eat through most materials.</p><p><strong>GM Intrusion:</strong> The character escapes an exoslime attack, but a piece of quivering protoplasm remains stuck to their flesh, eating away at 1 point of Speed damage (ignores Armor) each round until the character succeeds on a Might roll as an action.</p><p><strong>Genres:</strong> Science Fiction</p><p><strong>Older edition:</strong> The Stars are Fire, page 119@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Exoslime",
+    "texture": {
+      "src": "icons/creatures/slimes/slime-movement-dripping-pseudopods-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Science Fiction"
+      ],
+      "source": {
+        "book": "The Stars are Fire",
+        "page": 119
+      }
+    }
+  }
+}

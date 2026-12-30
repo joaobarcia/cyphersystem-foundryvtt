@@ -1,0 +1,43 @@
+{
+  "_id": "a6d97d897769327b",
+  "name": "The Sea Witch",
+  "type": "npc",
+  "img": "icons/creatures/fish/octopus-pink.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Living in the darkest depths of the sea, the Sea Witch is dangerous, wily, persuasive, and scheming. She is best known for brewing up life options—for a price. If you want what she’s got (and she’s got everything), you bring her what she wants. It might be your voice, your hair, or your firstborn. Or all three. Surely you won’t miss them …</p><p><strong>Modifications:</strong> Persuasion, intimidation, coercion, and swimming as level 8</p><p><strong>Combat:</strong> She can use the following abilities: <em>charm</em>, <em>familiar</em> (water snakes), <em>glamour</em>, <em>imprison</em>, <em>protect</em>, <em>seduce</em>, and <em>shrivel</em>.</p><p><strong>Interaction:</strong> The Sea Witch will always make a bargain, take a bet, gamble all she’s got on the downtrodden and woe-be-gotten. Not because her heart is big, but because she makes sure that the house—that’s her—always wins.</p><p><strong>Use:</strong> The characters need a potion, a spell, a curse, or any other bit of magic, large or small, and the Sea Witch will find a way to put it in their hands and let them walk away thinking they’ve come out ahead. At least until she comes to collect.</p><p><strong>Loot:</strong> A chest full of gifts and winnings from lovers, fawners, and those who should have known better, including 1d6 cyphers and two artifacts.</p><p><strong>Descriptions of the abilities:</strong> @UUID[Compendium.cyphersystem.older-creatures.Actor.29446e72e8e5aa90]{Witch}</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 135</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "The Sea Witch",
+    "texture": {
+      "src": "icons/creatures/fish/octopus-pink.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 135
+      }
+    }
+  }
+}

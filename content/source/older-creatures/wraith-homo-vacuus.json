@@ -1,0 +1,43 @@
+{
+  "_id": "ca97757f5ab03bb8",
+  "name": "Wraith (Homo vacuus)",
+  "type": "npc",
+  "img": "icons/magic/air/fog-gas-smoke-purple.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Wraiths (Homo vacuus) are genetically engineered to live in the vacuum of space by directly metabolizing high-energy charged particles abundant in the void. Though derived from human stock, wraiths are alien in body, sometimes concealing themselves in layers of shroud-like tissue, other times revealing themselves as wispy, elongated things of glowing red plasma. In some settings, wraiths are partners with humans, working in locations where humans would find difficult. In other settings, wraiths went their own way generations earlier, and rediscovering them would be a first contact scenario. Alternatively, wraiths might be a threat to humans, hating humans for having created a species forced to spend its existence in the dark void of space.</p><p><strong>Motive:</strong> Varies with individual or setting</p><p><strong>Environment:</strong> Anywhere in vacuum, though usually with access to some kind of enriched radiation source. Environments with 1 G or higher eventually kill wraiths.</p><p><strong>Movement:</strong> Short when flying in zero and low G</p><p><strong>Modifications:</strong> Perception and stealth tasks as level 7</p><p><strong>Combat:</strong> Wraiths can unfold from their concealing shrouds and attack with radioactive limbs for 6 points of Speed damage from ionizing radiation (ignores most Armor), or if available, technological weapons. Some can direct ionizing radiation as long-distance attacks, though doing so costs the wraith 1 point of health. Wraiths are immune to radiation, and attacks using radiation heal a wraith’s lost health by the amount of damage the attack would have otherwise afflicted. Gravity of 1 G or greater hinders all wraith actions.</p><p><strong>Interaction:</strong> Wraiths communicate by radio. They react to outsiders as dictated by their place in the setting.</p><p><strong>Use:</strong> A distant space station stops all communication. Investigators are dispatched to find out what happened. Once aboard, they unravel clues that suggest wraiths may have been responsible.</p><p><strong>Loot:</strong> Some wraiths carry valuable items and equipment.</p><p><strong>GM Intrusion:</strong> The attacked character must also succeed on a Might defense, or they @NewCypher[take an additional minor wound (armor doesn’t help)]{take an additional 3 points of ambient damage} and contract radiation sickness.</p><p><strong>Genres:</strong> Science Fiction</p><p><strong>Older edition:</strong> The Stars are Fire, page 141@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Wraith (Homo vacuus)",
+    "texture": {
+      "src": "icons/magic/air/fog-gas-smoke-purple.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Science Fiction"
+      ],
+      "source": {
+        "book": "The Stars are Fire",
+        "page": 141
+      }
+    }
+  }
+}

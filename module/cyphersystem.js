@@ -1,4 +1,6 @@
 // Import actors & items
+import {registerEditionText} from "./utilities/edition-text.js";
+import {addCreatureLevels} from "./utilities/creature-list.js";
 import {addJournalPictures, hideNewCypherCompendiums, prepareNewCypherCompendiums} from "./utilities/compendiums.js";
 import {groupSettings} from "./utilities/settings-groups.js";
 import { CypherActor } from "./actor/actor.js";
@@ -239,6 +241,7 @@ Hooks.once("init", async function () {
 
   // Register system settings
   registerGameSettings();
+  registerEditionText();
   registerContentPages();
 
   // Register HTML-Handlebars
@@ -386,6 +389,7 @@ Hooks.on("renderSettingsConfig", function (settings, html) {
 
 Hooks.on("renderCompendium", function (compendium, html) {
   addJournalPictures(compendium, html);
+  addCreatureLevels(compendium, html);
 });
 
 Hooks.on("preCreateActor", function (actor, data) {

@@ -1,0 +1,43 @@
+{
+  "_id": "bff9455fec237bc1",
+  "name": "Melted",
+  "type": "npc",
+  "img": "icons/creatures/slimes/slime-face-melting-green.webp",
+  "folder": "Post-Apocalyptic",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Survivors assume the melted are another strain of mutants. Maybe so, but they’re not originally from Earth. Or rather, not this Earth. The melted leaked in from a parallel world’s apocalypse caused by a snafu with a high energy supercollider. Dozens of different but parallel timelines smashed into each other. The few survivors were fused beings composed of many different alternate versions of the same person, each still “radioactive” with latent transdimensional energy.</p><p><strong>Motive:</strong> Surcease from constant pain; absorb more sapient beings</p><p><strong>Environment:</strong> Groups of three to five roaming the ruins</p><p><strong>Damage Inflicted:</strong> @NewCypher[Moderate; see Combat]{4 points; see Combat}</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Initiative and Speed defense as level 5 due to seeing a second into the future</p><p><strong>Combat:</strong> The melted attack with two claws.</p><p>If a melted defeats a foe, they “consume” it by drawing it fully into their body cavity as their action, healing the melted for 10 health and giving the creature a few hours free of pain, allowing their mind to clear.</p><p>A given melted may also have a trait associated with the transdimensional energy they burn with.</p><table><caption>Transdimensional Energy Enhancement</caption><thead><tr><th>d6</th><th>Effect</th></tr></thead><tbody><tr><th>1</th><td><strong>Enhanced strength:</strong> Attacks @NewCypher[inflict a moderate wound]{inflict 6 points of damage (instead of 4)}</td></tr><tr><th>2</th><td><strong>Healing factor:</strong> Regains 2 health each round</td></tr><tr><th>3</th><td><strong>Bite:</strong> In addition to their claw attacks, makes a bit attack each round that @NewCypher[inflicts a moderate wound]{inflicts 6 points of damage}</td></tr><tr><th>4</th><td><strong>Gravitic repulsion:</strong> Flies a long distance each round</td></tr><tr><th>5</th><td><strong>Dimensional instability:</strong> Teleports up to a long distance before or after each attack</td></tr><tr><th>6</th><td><strong>Transdimensional blast:</strong> About once each hour, emits transdimensional energy filling an adjacent short area; all creatures in the area @NewCypher[take a moderate wound (armor doesn’t help)]{take 6 points of ambient damage} on a failed Might defense roll, as parts of them temporarily fuse with other affect creatures, or creatures in alternate dimensions</td></tr></tbody></table><p><strong>Interaction:</strong> A few of the melted gain moments of clarity, but all are burdened with anguish stemming from their fused state. They unleash their full fury on whoever and whatever they catch among the ruins, but they seem particularly bent on finding and absorbing scientists.</p><p><strong>Use:</strong> A group of the melted seek out a surviving scientific installation and attempt to consume everyone nearby.</p><p><strong>Loot:</strong> One out of three melted may carry a manifest cypher (in the form of before times military tech), such as an armor reinforcer or a sonic detonation.</p><p><strong>Genres:</strong> Post-Apocalyptic</p><p><strong>Older edition:</strong> Rust and Redemption, page 105@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Melted",
+    "texture": {
+      "src": "icons/creatures/slimes/slime-face-melting-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Rust and Redemption",
+        "page": 105
+      }
+    }
+  }
+}

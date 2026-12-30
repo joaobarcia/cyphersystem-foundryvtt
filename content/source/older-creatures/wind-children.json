@@ -1,0 +1,43 @@
+{
+  "_id": "6aa955097d803936",
+  "name": "Wind Children",
+  "type": "npc",
+  "img": "icons/magic/air/wind-swirl-pink-purple.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>The children of the wind cannot be measured in known numbers, for they are here and there and everywhere. They are not born, so much as borne, by weather patterns, wishes, and wants. Dust devils, gales, and zephyrs are all wind children.</p><p><strong>Motive:</strong> See everything, know everything</p><p><strong>Environment:</strong> Everywhere there is weather, real or magic-made</p><p><strong>Movement:</strong> Long</p><p><strong>Combat:</strong> Inflicts @NewCypher[a moderate wound]{4 points of damage} with an exhale. Alternatively, can knock a character prone for one round.</p><p><strong>Interaction:</strong> Interacting with wind children is a bit like interacting with a group of mischievous, precocious, and spoiled kids. However, they know many things, having been all over the world, and will often share what they know in exchange for new secrets or knowledge.</p><p><strong>Use:</strong> One of the PCs seeks information about a person, place, or thing. The characters need a surreptitious spy to gather information for them.</p><p><strong>Loot:</strong> Information, secrets, and possibly a cypher or two picked up during their travels.</p><p><strong>GM Intrusion:</strong> The wind children grab something precious from one of the characters and start to play a game of “keep away” with it.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 131@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Wind Children",
+    "texture": {
+      "src": "icons/magic/air/wind-swirl-pink-purple.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 131
+      }
+    }
+  }
+}

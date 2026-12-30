@@ -1,0 +1,43 @@
+{
+  "_id": "d4bb5d310ed32cab",
+  "name": "Áine, Fairy Queen of Light and Love",
+  "type": "npc",
+  "img": "icons/magic/nature/symbol-sun-yellow.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 9
+    },
+    "pools": {
+      "health": {
+        "value": 99,
+        "max": 99
+      }
+    },
+    "combat": {
+      "damage": 12,
+      "damageSeverity": "major",
+      "armor": 5
+    },
+    "description": "<p>Áine is the fairy queen of summer and the sun, and is known by many names: the Fairy Queen of Light and Love, Bright One, Sun Goddess, and Sweetheart of the Fairies. She is a kind, true, and benevolent ruler, and is loved by nearly everyone. Known for making just and fair bargains with humans, she is often sought after for blessings and boons.</p><p><strong>Motive:</strong> To be just and true, to protect her realm</p><p><strong>Environment:</strong> She shares a fairy realm with her sister, Gráinne, where she rules in the summer months.</p><p><strong>Movement:</strong> Short; very long when shapeshifted</p><p><strong>Combat:</strong> Áine rarely engages in combat herself, as she prefers to leave that role to her son Geroid and his army. However, if she’s attacked or feels the need to defend her realm or someone in it, she will not hesitate to step in. She attacks using the power of the sun, focusing light into a narrow beam that @NewCypher[inflicts a major wound]{inflicts 12 points of damage} on the target.</p><p>In addition, Áine has the power of chlorokineses—she can manipulate plants and flowers within very long range, causing them to grow to enormous proportions. She can use them as weapons that grab and hold multiple victims (level 7 Might task to break free) or that do damage via strangulation or thorns (@NewCypher[a moderate wound]{7 points of damage}). Any bees in the area act to help the queen.</p><p>She can also shapeshift into a red mare as she chooses. As a mare, she @NewCypher[inflicts a moderate wound]{inflicts 6 points of damage} with her hooves or bite, can become immaterial as an action (makes it impossible to successfully attack her, but she cannot attack in this form), and can move to a spot within long range instantaneously (does not require an action).</p><p><strong>Queen’s bees:</strong> level 3; sting victims @NewCypher[for a minor wound]{for 3 points of damage} and paralyze them for one round</p><p><strong>Interaction:</strong> Just, true, and kind, Áine makes a powerful ally, provided that she does not feel that she or her realm are threatened. Those who wish harm on others or who she sees as malevolent in action or thought are more likely to find themselves on the wrong end of the Bright One’s anger.</p><p><strong>Use:</strong> Characters who wish for something important in their lives to change may ask Áine to grant them a boon. She sometimes helps those in need without them asking for it (but, of course, only for a price). If the characters attend a fairy ball or feast, they may encounter Áine as an honored guest.</p><p><strong>Loot:</strong> Áine wears a crown of glass, but it is not visible unless she chooses it to be (she rarely does) or she dies. She carries little else, for she is a person of deeds, not items.</p><p><strong>GM Intrusion:</strong> One of Áine’s ardent followers believes a character is threatening their beloved queen.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 124@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Áine, Fairy Queen of Light and Love",
+    "texture": {
+      "src": "icons/magic/nature/symbol-sun-yellow.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 124
+      }
+    }
+  }
+}

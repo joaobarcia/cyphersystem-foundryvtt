@@ -1,0 +1,44 @@
+{
+  "_id": "44927709da6b070a",
+  "name": "Wardroid",
+  "type": "npc",
+  "img": "icons/equipment/head/tech-heavy.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "damageSeverity": "major",
+      "armor": 3
+    },
+    "description": "<p>When star troopers need heavy support, they sometimes bring in wardroids. These fearsome robots, standing about 8 feet (2 m) tall, are ruthless even by trooper standards and are known to kill innocent bystanders as often as they kill foes. It is said that when wardroids are unleashed, wise troopers fall back and take cover.</p><p><strong>Motive:</strong> Maintain control, crush, kill, destroy</p><p><strong>Environment:</strong> Anywhere</p><p><strong>Movement:</strong> Short; some models can fly a short distance each round</p><p><strong>Modifications:</strong> Attacks as level 7</p><p><strong>Combat:</strong> A wardroid’s main weapon is a bank of laser blasters that it can use to attack up to three foes standing next to each other as one action. When damaged, a wardroid regains 1 point of health each round. Furthermore, each wardroid has one additional capability:</p><table><caption>Wardroid Abilities</caption><thead><tr><th>d6</th><th>NPC Dialogue</th></tr></thead><tbody><tr><th>1</th><td>Emit poison gas that @NewCypher[inflicts a moderate wound]{inflicts 5 points of damage} on organic beings in immediate range</td></tr><tr><th>2</th><td>Project grenades up to long distance that detonate in an immediate radius, @NewCypher[inflicting a moderate wound]{inflicting 5 points of damage}</td></tr><tr><th>3</th><td>Fire a beam that stuns an organic being for one round, during which it cannot take actions</td></tr><tr><th>4</th><td>Emit a field that disrupts machines; technological devices and machine creatures in immediate range cannot function for one round</td></tr><tr><th>5</th><td>Fire a piercing projectile up to long range that @NewCypher[inflicts a moderate wound]{inflicts 6 points of damage} that ignores physical armor (but not necessarily other Armor)</td></tr><tr><th>6</th><td>Spray a corrosive that @NewCypher[inflicts a moderate wound]{inflicts 5 points of damage} on everything in immediate range</td></tr></tbody></table><p><strong>Interaction:</strong> Interaction is difficult for those not authorized to communicate with a wardroid.</p><p><strong>Use:</strong> Wardroids are often deployed in groups of two or three to guard a vault or the entrance to a spacecraft, or to track down intruders aboard a space station.</p><p><strong>Loot:</strong> The remains of a wardroid can yield one or two cyphers to someone adept at salvage.</p><p><strong>GM Intrusion:</strong> When defeated, the wardroid detonates, @NewCypher[inflicting a major wound]{inflicting 8 points of damage} on all creatures within immediate range.</p><p><strong>Genres:</strong> Cyberpunk, Post-Apocalyptic, Science Fiction</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 365@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Wardroid",
+    "texture": {
+      "src": "icons/equipment/head/tech-heavy.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Cyberpunk",
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 365
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "58dc485bc2eade02",
+  "name": "Cannibal, Post-Apocalyptic",
+  "type": "npc",
+  "img": "icons/equipment/head/mask-carved-scream-tan.webp",
+  "folder": "Post-Apocalyptic",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "damageSeverity": "minor",
+      "armor": 0
+    },
+    "description": "<p>Cannibals come in a variety of different forms, depending on their situation. Some seem like normal and perhaps even charming survivors, except to their targets. These “nice” cannibals may eat human flesh when desperate or to take advantage of meat that would otherwise go to waste. Or maybe they’ve developed a taste for human flesh.</p><p>Others look the part, having descended into the kind of bestial, erratic behavior that cannibalism can inflict on long term practitioners.</p><p>Some are part of a crazed settlement of raiders always looking for more sweet meats, and others hide in plain sight, pretending friendship and offering aid to strangers until their prey lowers their guard. Some cannibals like their prey raw; others delight in elaborate preparations.</p><p>Whether becoming an eater of human flesh was forced by circumstance or out of some secret, maladaptive urge, cannibals are dangerous.</p><p><strong>Motive:</strong> Hunger for human flesh</p><p><strong>Environment:</strong> In areas where food is scarce; alone, or in groups of four to ten</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Deception, persuasion, intimidation, and friendly interaction as level 6</p><p><strong>Combat:</strong> Cannibals use improvised weapons, like ropes, chair legs, and jagged pieces of broken glass. A few cannibals with more resources rely on long range firearms and rifles until they run out of ammunition.</p><p>In any group of four or more cannibals, there’s probably one (revealed as a GM intrusion) who has filed their teeth and can make a horrific bite attack once every minute or two. This attack inflicts damage and requires the target to succeed on a Might defense roll. On a failure, the cannibal bites off a bit of the target, who is stunned and loses their next turn. See the Cannibal Severing Bite Effects table.</p><table><caption>Cannibal Severing Bite Effects</caption><thead><tr><th>d6</th><th>Effects</th></tr></thead><tbody><tr><th>1</th><td>End of nose</td></tr><tr><th>2</th><td>Little finger</td></tr><tr><th>3</th><td>Chunk from forearm</td></tr><tr><th>4</th><td>Chunk from leg</td></tr><tr><th>5</th><td>Ear; target’s perception task that rely on hearing are hindered until target adapts</td></tr><tr><th>6</th><td>Throat; target @NewCypher[takes a major wound]{descends on step on damage track} each round until ally succeeds on a difficulty 5 healing task</td></tr></tbody></table><p><strong>Interaction:</strong> A friendly and charming cannibal may remain so indefinitely, unless they decide a PC is perfect for dinner.</p><p><strong>Use:</strong> Characters looking for a place to sleep, hide, or stay for the night are invited in by one or more cannibals. A group of raiders the PCs must negotiate with are also revealed to be cannibals.</p><p><strong>Loot:</strong> A cannibal has currency equivalent to an expensive item.</p><p><strong>Genres:</strong> Post-Apocalyptic</p><p><strong>Older edition:</strong> Rust and Redemption, page 98@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Cannibal, Post-Apocalyptic",
+    "texture": {
+      "src": "icons/equipment/head/mask-carved-scream-tan.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Rust and Redemption",
+        "page": 98
+      }
+    }
+  }
+}

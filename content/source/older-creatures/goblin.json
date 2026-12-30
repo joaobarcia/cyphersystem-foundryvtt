@@ -1,0 +1,44 @@
+{
+  "_id": "9762a82f096210a1",
+  "name": "Goblin",
+  "type": "npc",
+  "img": "icons/creatures/magical/humanoid-silhouette-dashing-blue.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 1
+    },
+    "pools": {
+      "health": {
+        "value": 3,
+        "max": 3
+      }
+    },
+    "combat": {
+      "damage": 2,
+      "damageSeverity": "minor",
+      "armor": 0
+    },
+    "description": "<p>Goblins are wicked, grasping, and perversely resourceful. Usually no larger than children, they can seem like pesky rabble, but that illusion hides something altogether more cunning. Tribe members work together to accomplish their goals of murder, kidnapping, and theft.</p><p><strong>Motive:</strong> Greed and theft</p><p><strong>Environment:</strong> Tunnels and caves, usually in groups of ten or more</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Tasks related to perception, stealth, and setting traps as level 5</p><p><strong>Combat:</strong> Goblins attack from the shadows with ambushes and hit-and-run tactics. When they have surprise, they attack as level 4 creatures and @NewCypher[inflict a moderate wound]{deal 2 additional points of damage}, and they attempt to draw larger prey into level 5 traps they’ve previously set. They often flee in the face of real danger.</p><p><strong>Interaction:</strong> Goblins are lying tricksters but can be cowed into cooperating for short periods.</p><p><strong>Use:</strong> Thieves and murderers, goblins are foes to all, even rival goblin tribes.</p><p><strong>Loot:</strong> Aside from weapons, each goblin carries a personal stash, including bones, shiny rocks, sticks, and other bits of worthless trash, plus currency equivalent to an inexpensive item.</p><p><strong>GM Intrusion:</strong> The goblin poisoned its knife. If struck, the character must make a Might defense roll or immediately @NewCypher[take a major wound]{move one step down the damage track}.</p><p><strong>Genres:</strong> Fairy Tale, Fantasy, Modern Magic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 335@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Goblin",
+    "texture": {
+      "src": "icons/creatures/magical/humanoid-silhouette-dashing-blue.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale",
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 335
+      }
+    }
+  }
+}

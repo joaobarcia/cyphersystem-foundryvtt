@@ -1,0 +1,43 @@
+{
+  "_id": "c61853a1eb42beee",
+  "name": "Hag",
+  "type": "npc",
+  "img": "icons/equipment/head/hat-pointed-leather-black-glowing.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 25,
+        "max": 25
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>Hags are evil magical creatures distantly related to the fey. They resemble withered ancient humans with obvious inhuman features—dead eyes, green or purple skin, metal teeth, webbed fingers, and seaweed-like hair are common traits. They love corrupting pure and innocent things, and feast on the dreams and flesh of their victims.</p><p><strong>Motive:</strong> Power, treachery</p><p><strong>Environment:</strong> Forests, swamps, mountains, and unpleasant natural locations</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Lying, haggling, magical lore, mimicking voices, and Intellect defense as level 7</p><p><strong>Combat:</strong> Hags can attack with their iron-hard claws and teeth, but often rely on their magic abilities in combat. Hags can breathe water, and usually have three or more of the following abilities:</p><ul><li><em>Arcane blast.</em> Use magical energy to blast one foe within short range and @NewCypher[inflict a moderate wound]{inflict 6 points of damage}, @NewCypher[or divide this energy among several foes, who take a minor wound each]{or divide this energy (and damage) among several foes as the hag sees fit} (each foe makes their own Speed defense roll against this attack).</li><li><em>Change shape.</em> Transform into a humanoid or common animal, or return to their own form.</li><li><em>Curse.</em> Curse a creature within long range, hindering all physical actions by two steps.</li><li><em>Fear.</em> Terrify all creatures within short range who look upon them, causing the creatures to flee for one minute if they fail an Intellect defense roll.</li><li><em>Illusion.</em> Create an illusion affecting a small area that includes light, sound, and smell. They can use this to disguise themselves as any humanoid creature (such as a human, dwarf, or elf). Changing or maintaining the illusion is not an action.</li><li><em>Invisibility.</em> Turn invisible for ten minutes. When invisible, they are specialized in stealth and Speed defense tasks.</li><li><em>Murderous glare.</em> Glare at one opponent, causing bloody wounds that @NewCypher[inflict a moderate wound]{inflict 6 points of damage} if the creature is within short range @NewCypher[(a minor wound if]{(3 points if} within long range).</li><li><em>Question.</em> Get an answer to a very simple, general question about a creature or place within 1 mile (1.5 km).</li><li><em>Scrying eye.</em> View any familiar location within 1 mile as if they were observing it directly.</li><li><em>Sleep.</em> Make a creature fall asleep for one minute. Damage or loud noises will wake the creature.</li></ul><p>Three or more allied hags form a coven, which allows them to use each other’s magical abilities, and usually grants the coven (when working together) one or two additional abilities.</p><p><strong>Interaction:</strong> Hags are evil, greedy, hateful, and cruel. They rarely do things for others unless they benefit in some way, and they like to trick fools into dangerous tasks that end up profiting the hag instead of anyone else. If shown proper respect and bribed or paid, a hag can be a valuable source of lore.</p><p><strong>Use:</strong> The smell of cakes lures children to a mysterious woodland shack. The hag of the swamp is said to kill anyone who enters their territory without carrying a specific gift.</p><p><strong>Loot:</strong> In addition to coins and jewels, a hag usually has several scrolls or potions and may have an artifact.</p><p><strong>GM Intrusion:</strong> A creature becomes afraid and reluctant to oppose the hag, hindering all actions against the hag by two steps for one day.</p><p><strong>Genres:</strong> Fantasy</p><p><strong>Older edition:</strong> Godforsaken, page 111@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Hag",
+    "texture": {
+      "src": "icons/equipment/head/hat-pointed-leather-black-glowing.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fantasy"
+      ],
+      "source": {
+        "book": "Godforsaken",
+        "page": 111
+      }
+    }
+  }
+}

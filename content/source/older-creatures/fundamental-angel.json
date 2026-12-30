@@ -1,0 +1,43 @@
+{
+  "_id": "42f3b0e55dcf1ecd",
+  "name": "Fundamental Angel",
+  "type": "npc",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-large-teal.webp",
+  "folder": "Horror",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 35,
+        "max": 35
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "damageSeverity": "major",
+      "armor": 2
+    },
+    "description": "<p>Fundamental angels are mysterious holy beings that maintain and guard fundamental concepts of the universe, such as time, gravity, and energy. They have powers and agendas deriving from higher states of reality. They are strange, terrifying, and inconstant in form, unlike the relatively benign and comprehensible winged humanoids from religion and myth.</p><p>In the rare times when mortals interfere with these concepts, fundamental angels manifest in the world to set things right. They have intervened to destroy cataclysmic atomic weapons, power sources that skirt the rules of matter and energy, and life forms that betray the principles of creation.</p><p>For the purpose of vampire aversions, the angel’s direct and area attacks count as religious power or sunlight, whichever is worse for the vampire.</p><p><strong>Motive:</strong> Preserving the natural order</p><p><strong>Environment:</strong> Anywhere, usually in response to mortal activity</p><p><strong>Armor:</strong> 2 (+3 against energy)</p><p><strong>Movement:</strong> Short; short when flying</p><p><strong>Modifications:</strong> All knowledge as level 9; attacks against mad science and supernatural targets as level 8</p><p><strong>Combat:</strong> A fundamental angel attacks other creatures by creating a long-range blast of bright divine energy that @NewCypher[inflicts a major wound]{inflicts 8 points of damage}. In addition, it automatically @NewCypher[inflicts a moderate wound]{inflicts 4 points of damage} each round against all creatures within short range, although it can shield itself with wings or other protrusions to negate this effect against individuals.</p><p>Any creature within long range that sees it and fails an Intellect defense roll becomes frightened unless the angel tells it (specifically or in general) not to be afraid.</p><p>As an action, it can teleport up to a hundred miles away or transport itself fully to its native dimension where it exists as pure thought and spirit.</p><p><strong>Interaction:</strong> A fundamental angel operates on a mental and metaphysical level far above humans and doesn’t bother to explain itself to anyone other than its targets. It goes out of its way to not harm innocent creatures. It can communicate with any creature that uses language.</p><p><strong>Use:</strong> “FEAR NOT!” says the radiant being that appears out of nowhere. It ignores bystanders and uses a beam of energy to destroy a scientist and his experimental reactor.</p><p><strong>Loot:</strong> Fundamental angels sometimes create or refresh subtle cyphers by their mere presence.</p><p><strong>GM Intrusion:</strong> A fundamental angel’s successful attack also blinds its opponent, lasting until they make an Intellect defense roll (try once each round).</p><p>A fundamental angel makes a second attack this round against a target that is adjacent to its primary target.</p><p><strong>Genres:</strong> Horror</p><p><strong>Older edition:</strong> Stay Alive!, page 110@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Fundamental Angel",
+    "texture": {
+      "src": "icons/magic/perception/eye-ringed-glow-angry-large-teal.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Horror"
+      ],
+      "source": {
+        "book": "Stay Alive!",
+        "page": 110
+      }
+    }
+  }
+}

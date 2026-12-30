@@ -1,0 +1,44 @@
+{
+  "_id": "9b01f4e0340930d9",
+  "name": "Werewolf",
+  "type": "npc",
+  "img": "icons/creatures/abilities/wolf-howl-moon-white.webp",
+  "folder": "Horror",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>The curse of lycanthropy begins as nightmares about being chased or, somehow more terrifying, chasing someone else. As the dreams grow more fierce and each night’s sleep provides less rest, victims begin to wonder about the bloodstains on their clothing, the strange claw marks in their homes, and eventually, the mutilated bodies they find buried in their backyards.</p><p>When not transformed, many who suffer the curse seem like completely normal people, if emotionally traumatized by the fact that most of their friends and family have been brutally slaughtered over the preceding months. Some few, however, realize the truth of their condition, and depending on their natures, they either kill themselves before their next transformation or learn to revel in the butchery.</p><p><strong>Motive:</strong> Slaughter when transformed; searching for answers when human</p><p><strong>Environment:</strong> Anywhere dark, usually alone but sometimes as part of a small pack of two to five</p><p><strong>Movement:</strong> Short; long when in wolf form</p><p><strong>Modifications:</strong> Attacks as level 6 when half lupine; Speed defense as level 6 when full lupine; perception as level 7 when half or full lupine</p><p><strong>Combat:</strong> In normal human form, a werewolf has no natural attacks, though it may use a weapon. It also lacks the abilities described below; its only power is to transform into a half-lupine form or full-lupine form, which takes 1d6 agonizing rounds. A handful of werewolves can control their transformation, but most change at night in response to moon-related cues.</p><ul><li><em>Half Lupine.</em> A half-lupine werewolf is part humanoid and part wolf, but completely terrifying. It attacks with its claws.</li><li><em>Full Lupine.</em> A full-lupine werewolf is a particularly large and vicious-looking wolf. It normally bites foes and @NewCypher[inflicts a moderate wound]{deals 2 additional points of damage (7 points total)} but can also use its claws.</li><li><em>Half and Full Lupine.</em> Half-lupine and full-lupine werewolves both enjoy enhanced senses and regain 2 points of health per round. However, a werewolf that takes damage from a silver weapon or bullet stops regenerating for several minutes.</li></ul><p><strong>Interaction:</strong> In human form, werewolves have the goals and aspirations of normal people, and they often don’t recall what they did while transformed or even realize that they suffer the curse of lycanthropy. In half- or full-lupine form, there’s no negotiating with one.</p><p><strong>Use:</strong> When the moon is full, werewolves hunt</p><p><strong>GM Intrusion:</strong> A PC who @NewCypher[takes a major wound from a werewolf]{moves down one step on the damage track due to damage inflicted by a werewolf} must succeed on a Might defense roll or be afflicted with the curse of lycanthropy.</p><p><strong>Genres:</strong> Horror, Modern Magic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 367@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Werewolf",
+    "texture": {
+      "src": "icons/creatures/abilities/wolf-howl-moon-white.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Horror",
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 367
+      }
+    }
+  }
+}

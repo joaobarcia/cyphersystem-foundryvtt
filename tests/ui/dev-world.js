@@ -5,7 +5,7 @@ import {openCharacterAdvancement} from "/systems/cyphersystem/module/forms/chara
 import {openCharacterBuilder} from "/systems/cyphersystem/module/forms/character-builder-sheet.js";
 
 // Change this to what is being worked on
-const SHOWN = "advancement";
+const SHOWN = "creatures";
 
 const NAME = "New Character";
 
@@ -21,6 +21,13 @@ const OPEN = {
     // GMs and players have different groups of tabs
     actor.sheet.element.querySelector("nav [data-tab=advancement]")?.click();
     openCharacterAdvancement(actor);
+  },
+
+  async creatures() {
+    const pack = game.packs.get("cyphersystem.older-creatures");
+    await pack.render({force: true, position: {left: 110, top: 60}});
+    const dragon = await pack.getDocument(pack.index.getName("Dragon")._id);
+    dragon.sheet.render({force: true, position: {left: 500, top: 60}});
   }
 };
 

@@ -1,0 +1,43 @@
+{
+  "_id": "7beb96f657a0ed70",
+  "name": "The Blind Witch",
+  "type": "npc",
+  "img": "icons/consumables/food/candy-lollipop.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>The Blind Witch is skinny and always hungry. She lives deep in the forest in a house made of confectionery, which allows her to catch, fatten, and eventually eat any children unlucky enough to get caught in her trap.</p><p><strong>Modifications:</strong> Cooking as level 6, deception and trickery as level 7, seeing through deception and trickery as level 4</p><p><strong>Combat:</strong> She can use the following abilities: <em>charm</em>, <em>protect</em>, and <em>vitality</em>. She is immune to visual effects, including hallucinations.</p><p><strong>Interaction:</strong> The Blind Witch can appear sweet and charming, and might play up her blindness and apparent frailty for sympathy.</p><p><strong>Use:</strong> Characters wandering the woods might come upon a candy house, and woe to them should they take a bite. A rescue mission could lead here.</p><p><strong>Loot:</strong> She usually has at least one magical animal in a cage, along with various children and even adults. Two or three cyphers can be found in her kitchen, along with her magic oven, which bakes children into gingerbread.</p><p><strong>Descriptions of the abilities:</strong> @UUID[Compendium.cyphersystem.older-creatures.Actor.29446e72e8e5aa90]{Witch}</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 133</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "The Blind Witch",
+    "texture": {
+      "src": "icons/consumables/food/candy-lollipop.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 133
+      }
+    }
+  }
+}

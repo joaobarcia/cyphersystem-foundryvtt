@@ -1,0 +1,43 @@
+{
+  "_id": "0bb55e59fe8ffad8",
+  "name": "Prince(ss) of Summer",
+  "type": "npc",
+  "img": "icons/magic/nature/leaf-flower-wreath-glow-green-blue.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 22,
+        "max": 22
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>Fey nobility are as numberless as cottonwood seeds on the June breeze. But that doesn’t mean each isn’t unique, with a quirky personality and a specific role to play in the mysterious Court of Summer. Demonstrating life, vigor, predation, growth, and competition, the princesses and princes of summer are beings of warmth and generosity, usually. But catch them during the change of the season, and they can be deadly adversaries just as easily. Fey nobles dress in costly diaphanous and flowing garments, and often wear some sign of their noble lineage, such as a circlet or diadem.</p><p><strong>Motive:</strong> Unpredictable; defend fey territory and prerogatives</p><p><strong>Environment:</strong> Almost any wilderness region alone or commanding a small group of lesser faerie creatures</p><p><strong>Movement:</strong> Short; short when gliding on the wind</p><p><strong>Modifications:</strong> Tasks related to deception, disguise, courtly manners, and positive interactions as level 7</p><p><strong>Combat:</strong> Most fey princesses and princes are armed with an elegant sword and possibly a bow carved of silverwood. Also, each knows one or more faerie spells. Faerie spells include the following.</p><ul><li><em>Brilliant Smile.</em> Target must succeed on an Intellect defense task or do the fey creature’s will for up to one minute.</li><li><em>Golden Mead.</em> Allies who drink from the fey’s flask gain an asset to all defense tasks for ten hours.</li><li><em>Night’s Reward.</em> Target suffers 5 points of Intellect damage (ignores Armor) and must make an Intellect defense roll or fall asleep for up to one minute.</li><li><em>Summer Confidence.</em> Selected targets in short range have an asset on tasks related to resisting fear and acting boldly.</li><li><em>Thorns.</em> Target suffers 5 points of Speed damage (ignores Armor) and must succeed on a Might defense task or lose their next turn entangled in rapidly grown thorny vines.</li></ul><p>Princes and princesses of summer regain 2 points of health per round while their health is above 0 unless they’ve been damaged with a silvered or cold iron weapon.</p><p><strong>Interaction:</strong> Most fey are willing to talk, and those of the Summer Court are especially eager to make deals. However, people who bargain with fey nobles should take care to avoid being tricked.</p><p><strong>Use:</strong> The characters find a fey noble wounded and in need of aid.</p><p><strong>Loot:</strong> In addition to fine clothing, fine equipment, and a considerable sum of currency, a prince or princess of summer might carry a few cyphers and even a faerie artifact.</p><p><strong>GM Intrusion:</strong> The character is blinded for up to one minute by a shaft of brilliant sunlight unless they succeed on a Might defense task.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 348</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Prince(ss) of Summer",
+    "texture": {
+      "src": "icons/magic/nature/leaf-flower-wreath-glow-green-blue.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 348
+      }
+    }
+  }
+}

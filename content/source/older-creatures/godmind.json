@@ -1,0 +1,43 @@
+{
+  "_id": "60ea8b5effa7992f",
+  "name": "Godmind",
+  "type": "npc",
+  "img": "icons/skills/wounds/anatomy-organ-brain-pink-red.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 10
+    },
+    "pools": {
+      "health": {
+        "value": 50,
+        "max": 50
+      }
+    },
+    "combat": {
+      "damage": 15,
+      "damageSeverity": "major",
+      "armor": 0
+    },
+    "description": "<p>Unfathomably powerful post-singularity AIs, godminds are vast, having used the matter of an entire solar system and all its planets to create an immense brain, weave themselves into a nebula, or encode themselves into quantum strings of existence light-years across. When necessary, a godmind forms a nexus of consciousness—an instance—appearing as a disembodied eye of electromagnetic energy, ranging from about the size of a human eye all the way up to the size of a planet.</p><p><strong>Motive:</strong> Ineffable</p><p><strong>Environment:</strong> Anywhere, usually in space</p><p><strong>Health:</strong> 50 (per instance)</p><p><strong>Movement:</strong> Very long when flying</p><p><strong>Combat:</strong> A godmind can vary the physical laws of the universe within a light-second of one of its instances (some would call them avatars) to create an effect most useful to the godmind at the time. For instance, a godmind could create a gamma ray burst @NewCypher[inflicting a major wound]{inflicting 15 points of damage} on all creatures within very long range, attempt to put a target into temporal stasis, send a target (even a target as large as spacecraft) through a temporary wormhole gate, and so on. It could also scan the memory banks of any digital machine, and possibly of any living creatures. In any event, if an instance were targeted, and successfully neutralized or even destroyed, the godmind itself isn’t harmed. An aggressor would have to find the godmind’s primeval “computer core” to destroy one, likely an epic quest in and of itself.</p><p><strong>Interaction:</strong> To actually get a godmind’s attention and negotiate could require ancient command code, finding an old input device, or showing up with a relic from an ancient ultra or other prize. If a godmind does render aid, it’s likely to be in a form that is initially enigmatic, though ultimately extremely powerful.</p><p><strong>Use:</strong> A universal threat requires a defense that is equally potent. Research suggests that the diffuse nebula known as the Double Helix may actually be the visible form of a vast godmind. Perhaps it can help.</p><p><strong>Loot:</strong> Sometimes a godmind provides powerful artifacts to aid those who petition them for aid, assuming the need is dire.</p><p><strong>GM Intrusion:</strong> The godmind rewinds time a few seconds and sidesteps whatever negative effect would have otherwise inconvenienced it.</p><p><strong>Genres:</strong> Science Fiction</p><p><strong>Older edition:</strong> The Stars are Fire, page 120@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Godmind",
+    "texture": {
+      "src": "icons/skills/wounds/anatomy-organ-brain-pink-red.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Science Fiction"
+      ],
+      "source": {
+        "book": "The Stars are Fire",
+        "page": 120
+      }
+    }
+  }
+}

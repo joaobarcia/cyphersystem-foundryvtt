@@ -1,0 +1,43 @@
+{
+  "_id": "c43fd22134edeb1f",
+  "name": "Chronophage",
+  "type": "npc",
+  "img": "icons/magic/time/clock-spinning-gold-pink.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>These segmented, 6-foot (2 m) long creatures look partly like larvae that have grown gargantuan and vicious. They appear in places where time moves more slowly or more quickly than normal, where balls and liquids flow upslope, or where a time traveler has visited.</p><p><strong>Motive:</strong> Hungers for the flesh of those who create, or were created by, time anomalies</p><p><strong>Environment:</strong> Clutches of four to eight fade into existence within long range of space-time fractures in almost any location.</p><p><strong>Movement:</strong> Short; can phase into the dimension of time (and disappear) as a move. On its next action, it can phase back into the world up to 300 feet (90 m) from where it disappeared (as an action).</p><p><strong>Modifications:</strong> Perception as level 5</p><p><strong>Combat:</strong> A chronophage attacks with its crushing mandibles.</p><p>A chronophage can phase back and forth between its home dimension, and it uses this ability to great effect when hunting prey. For instance, it can close on prey otherwise protected by barriers or features of the landscape. It can also use the ability to draw a victim’s attention and then launch a surprise attack from behind after it has effectively teleported. However, it is an action for the creature to shift its phase between the dimension of time and normal reality.</p><p><strong>Interaction:</strong> Chronophages are unswerving in their drive to find prey. Once one marks its target, only killing the creature can sway it from the prey.</p><p><strong>Use:</strong> When the PCs happen upon a location where the rules of space-time are loose and malleable, or if the PCs trigger a cypher or other device that interferes with time’s regular flow, a clutch of chronophages may soon come calling.</p><p><strong>Loot:</strong> The skin of a chronophage can be salvaged to create a silvery cloak that reflects its surroundings, but the reflection is one hour behind the present.</p><p><strong>GM Intrusion:</strong> If a chronophage’s prey fails its Speed defense roll, the attack ignores Armor, and the prey must make an Intellect defense roll (difficulty 4) or be phased into the chronophage’s home dimension of time. Victims automatically phase back into reality on their next turn but are displaced by 100 feet (30 m) straight up or to the closest open space. This usually results in a fall that potentially @NewCypher[inflicts a major wound]{deals 10 points of damage}, knocks victims prone, and dazes them, hindering all actions for a round.</p><p><strong>Genres:</strong> Post-Apocalyptic, Science Fiction</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 317@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Chronophage",
+    "texture": {
+      "src": "icons/magic/time/clock-spinning-gold-pink.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 317
+      }
+    }
+  }
+}

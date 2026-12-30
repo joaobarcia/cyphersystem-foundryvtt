@@ -1,0 +1,43 @@
+{
+  "_id": "1c8795a62e1852a4",
+  "name": "Queen",
+  "type": "npc",
+  "img": "icons/magic/control/control-influence-crown-gold.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Ah, the Evil Queen. Ruler of the land, watcher in the mirror. Full of magic, utterly merciless, and sharp of tongue. Evil and wicked queens abound in fairy tales, from those who have no names and are remembered only for their evil deeds, to those whose names will never be forgotten: Queen Grimhilde, Maleficent, the Queen of Hearts, and the White Witch. These queens seek power for power’s sake, not caring what destruction lies in their wake.</p><p>Of course, not all queens are evil—just the ones you hear about most often. But they are all powerful in their own way, even if they are forced to hide it by their circumstances. While they too crave power, they seek it in order to protect their lands, their people, and their loved ones.</p><p><strong>Motive:</strong> Power</p><p><strong>Environment:</strong> Anywhere, but typically in cities and towns, where there are people to admire and fear them</p><p><strong>Movement:</strong> Short</p><p><strong>Combat:</strong> Queens almost always carry an artifact of great power, such as a staff, crown, mirror, or sword, that grants them unique abilities and skills.</p><p>Queens often have familiars, such as ravens, who fight for or beside them. Most familiars can @NewCypher[inflict a moderate wound]{do 4 points of damage} with an attack.</p><p>Some queens may also be witches or fey creatures, and thus have the ability to use one or two spells and curses that witches and fey also use.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 126@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Queen",
+    "texture": {
+      "src": "icons/magic/control/control-influence-crown-gold.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 126
+      }
+    }
+  }
+}

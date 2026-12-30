@@ -1,0 +1,43 @@
+{
+  "_id": "1750f889f3441f98",
+  "name": "Reanimated",
+  "type": "npc",
+  "img": "icons/skills/wounds/injury-stitched-flesh-red.webp",
+  "folder": "Horror",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 70,
+        "max": 70
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>A reanimated is a humanoid creature patched together from corpses (or crafted directly from muscle, nerves, and sinew), then returned to life through a hard-to-duplicate series of electromagnetic induction events. Though made of flesh, a reanimated’s return to consciousness and mobility is marked by a substantial increase in hardiness, resistance to injury, and longevity. On the other hand, the process usually obliterates whatever mind was once encoded in the donor’s brain, giving rise to a creature of monstrous rage and childlike credulity. Sometimes the reanimated is bound to its creator in service, but such ties are fragile and could be snapped by an ill-timed fit of fury.</p><p><strong>Motive:</strong> Defense, unpredictable</p><p><strong>Environment:</strong> Anywhere in service to a mad scientist, or driven to the edges of civilization</p><p><strong>Movement:</strong> Short; long when jumping</p><p><strong>Modifications:</strong> Speed defense as level 4; interaction as level 2; feats of strength and toughness as level 8</p><p><strong>Combat:</strong> A reanimated attacks foes with its hands. Any time a foe inflicts 7 or more points of damage on the reanimated with a single melee attack, the creature immediately lashes out in reactive rage and makes an additional attack in the same round on the foe who injured it.</p><p>If the reanimated begins combat within long range of foes but outside of short range, it can bridge the distance with an amazing leap that concludes with an attack as a single action. The attack @NewCypher[inflicts a moderate wound]{inflicts 4 points of damage} on all targets within immediate range of the spot where the reanimated lands.</p><p>Some reanimated are psychologically vulnerable to fire, and they fear it. When these reanimated attack or defend against a foe wielding fire, their attacks and defenses are hindered by two steps.</p><p>If struck by electricity, a reanimated regains a number of points of health equal to the damage the electricity would normally inflict.</p><p><strong>Interaction:</strong> Fear and food motivate a reanimated, though sometimes beautiful music or innocence can stay its fists.</p><p><strong>Use:</strong> Depending on where a reanimated falls along its moral and psychological development, it could be a primary foe for the PCs, a secondary guardian to deal with, or a forlorn beast in need of aid.</p><p><strong>GM Intrusion:</strong> The character’s attack bounces harmlessly off the stitched, hardened flesh of the reanimated.</p><p><strong>Genres:</strong> Horror</p><p><strong>Older edition:</strong> Stay Alive!, page 115@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Reanimated",
+    "texture": {
+      "src": "icons/skills/wounds/injury-stitched-flesh-red.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Horror"
+      ],
+      "source": {
+        "book": "Stay Alive!",
+        "page": 115
+      }
+    }
+  }
+}

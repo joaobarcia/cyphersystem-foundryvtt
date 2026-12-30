@@ -1,0 +1,43 @@
+{
+  "_id": "0bc57a71af9a0e0e",
+  "name": "Natathim (Homo aquus)",
+  "type": "npc",
+  "img": "icons/equipment/head/helmet-nautical-diving.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>Genetically engineered to live in the water oceans discovered beneath the ice crusts of various solar moons, natathim (Homo aquus) have human ancestors, but barely look it. Survival in the frigid, lightless depths of extraterrestrial oceans required extreme adaptation. Predominantly dark blue, their undersides countershade to pure white. Though humanoid, their physiology is streamlined, giving their heads a somewhat fish-like shape, complete with gills and large eyes to collect light in the depths. Their bodies are adorned with fins and frills, including a long shark-like tail, and they have webbed extremities with retractable claws.</p><p>Depending on the setting, natathim are either human allies with the same (or even more advanced) tech, enemies with the same or more advanced tech, or genetic anomalies treated like laboratory rats burning with genocidal fury at what’s been done to them. Alternatively, natathim could be discovered in Earth’s deepest oceans, their origin mysterious, but able to interbreed with humans as a method for maintaining their line.</p><p><strong>Motive:</strong> Just as with humans, natathim have many and varied motivations and drives.</p><p><strong>Environment:</strong> Anywhere in or near water, or in suits/craft with marine environments, in schools of three to twelve. Natathim can act normally in air for up to twenty-four hours before they must return to water.</p><p><strong>Movement:</strong> Short on land; long in the water</p><p><strong>Modifications:</strong> Swims as level 6</p><p><strong>Combat:</strong> Natathim attack with their retractable claws or, if available, technological weapons. Some have a magnetoreception ability that allows them to see into frequencies other creatures can’t, or even stranger abilities to interact magnetically with their surroundings, though this is little understood.</p><p><strong>Interaction:</strong> Natathim can be sympathetic to humans, partners in space exploration, or consider humans to be bitter foes for having created their species in the first place, depending on the setting.</p><p><strong>Use:</strong> The PCs find evidence of an illegal gene tailoring experiment, with evidence pointing to research being done somewhere in the Opulence of Outer Planets.</p><p><strong>Loot:</strong> Some natathim carry valuable items and equipment.</p><p><strong>GM Intrusion:</strong> The natathim spontaneously magnetizes the character’s possessions, which hold them helpless against the nearest wall or floor (if also metallic). The PC can take no actions other than attempt to escape.</p><p><strong>Genres:</strong> Science Fiction</p><p><strong>Older edition:</strong> The Stars are Fire, page 126</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Natathim (Homo aquus)",
+    "texture": {
+      "src": "icons/equipment/head/helmet-nautical-diving.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Science Fiction"
+      ],
+      "source": {
+        "book": "The Stars are Fire",
+        "page": 126
+      }
+    }
+  }
+}

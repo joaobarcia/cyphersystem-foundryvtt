@@ -1,0 +1,43 @@
+{
+  "_id": "2ada22d26c6cc48b",
+  "name": "Zorp",
+  "type": "npc",
+  "img": "icons/creatures/magical/humanoid-silhouette-aliens-green.webp",
+  "folder": "Modern Magic",
+  "system": {
+    "basic": {
+      "level": 1
+    },
+    "pools": {
+      "health": {
+        "value": 6,
+        "max": 6
+      }
+    },
+    "combat": {
+      "damage": 2,
+      "damageSeverity": "minor",
+      "armor": 0
+    },
+    "description": "<p>Zorps are an obnoxious but mostly harmless kind of gremlin. Nobody is quite sure where they come from; they tend to show up randomly with no prompting, but seem to be drawn to people who use magic. As soon as there’s one causing trouble somewhere, more are soon to follow. Zorps combine the most destructive aspects of puppies and young children; they tear up clothing and decorations to craft simple “costumes,” scribble on walls and papers, eat ingredients left out on the kitchen counter, make armpit farts during sentimental moments, whisper insults at guests, spill potted plants, and leave little poops in the middle of the floor.</p><p>Zorps communicate effectively with each other using grunts, nonsense words, gestures, and facial expressions. After hearing any spoken language, they can speak and understand that language for a few minutes, but their grammar and vocabulary are childlike. They can easily mimic a person’s voice, but only seem to do so to make fun of them or mislead others.</p><p>Zorps using their native “language” sound vaguely French. “Zagree goo!” “Zoot lorz!” “Encroy!” “Stoopy fohn!” “Say tee nowee!”</p><p>Zorps also tend to “die” if startled or hurt—it’s their automatic reaction to a potential threat, much like a possum “playing possum.”</p><p><strong>Motive:</strong> Mischief and curiosity</p><p><strong>Environment:</strong> Anywhere there is potential for trouble</p><p><strong>Movement:</strong> Short; immediate when climbing or jumping</p><p><strong>Modifications:</strong> Attacks as level 2; Speed defense as level 3 due to size and quickness; stealing and stealth as level 4</p><p><strong>Combat:</strong> Zorps only attack when they are threatened, usually by biting or stabbing with an improvised sharp object, but they can just as easily harm foes by dropping heavy things from above, activating dangerous devices in the area, or tripping opponents onto pointy edges and corners. Any of these attacks @NewCypher[inflicts a minor wound]{inflicts 2 points of damage}.</p><p>Zorps are notoriously hard to kill. If an attack would reduce a zorp’s health to 0, it does so only if the number rolled in the attack was an even number; otherwise, the zorp takes no damage but appears to “die” in a burst of purple liquid resembling paint, leaving behind no body. (The zorp actually has scuttled to a hiding space within immediate range and will move farther away as soon as they can do so safely, returning later after recovering health or when their curiosity gets the better of them.)</p><p><strong>Interaction:</strong> Zorps seem to have the intelligence of a smart dog or a typical toddler but are easily distracted from attempts to communicate. Bribes of candy, wrapping paper, and loud toys can hold their attention for a minute or so.</p><p><strong>Use:</strong> Zorps are chaotic and mischievous, with no regard for the consequences of their actions or the feelings of others. They’re not intentionally malicious, but they can cause trouble and outright harm simply by “playing” too hard with important things.</p><p><strong>Loot:</strong> Zorps rarely hold onto anything for more than a few minutes, but sometimes they might have a stolen manifest cypher.</p><p><strong>Genres:</strong> Modern Magic</p><p><strong>Older edition:</strong> It’s Only Magic, page 110@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Zorp",
+    "texture": {
+      "src": "icons/creatures/magical/humanoid-silhouette-aliens-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "It's Only Magic",
+        "page": 110
+      }
+    }
+  }
+}

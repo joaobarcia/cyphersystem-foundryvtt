@@ -1,0 +1,43 @@
+{
+  "_id": "08406542f1773b20",
+  "name": "Fusion Hound",
+  "type": "npc",
+  "img": "icons/magic/nature/wolf-paw-glow-large-orange.webp",
+  "folder": "Post-Apocalyptic",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>In radiation-scoured wastelands, either creatures adapt to the deadly energies of their environment, or they die. Fusion hounds are mutant canines able to absorb unbelievable amounts of radiation and thrive on it. They roam in packs, killing and devouring everything they come upon.</p><p>A fusion hound’s entire head appears to be a blast of flame, and gouts of dangerous radiation flare from its body.</p><p><strong>Motive:</strong> Hungers for flesh</p><p><strong>Environment:</strong> Packs of three to eight can be found almost anywhere.</p><p><strong>Movement:</strong> Long</p><p><strong>Modifications:</strong> Speed defense as level 4; stealth and climbing as level 2</p><p><strong>Combat:</strong> Fusion hounds move very fast and use that speed to their advantage in combat. A hound can move a long distance and still attack as a single action. It can also use its action to run about in random patterns, hindering attacks against it by two steps.</p><p>A fusion hound’s head is completely haloed in a seething mass of radioactive energy, so unlike traditional canines, it has no bite attack. Instead, it pounces on prey with its clawed forelimbs, which causes a burst of radiation to flare from its body, burning whatever it touches.</p><p>Anyone within close distance of a fusion hound for more than one round @NewCypher[takes a minor wound]{suffers 1 point of damage} in each round after the first.</p><p><strong>Interaction:</strong> Fusion hounds are animals. Creatures immune to radiation sometimes train the hounds to become guardians or hunting dogs, but such creatures are rare.</p><p><strong>Use:</strong> An NPC delivering something the characters need never made it to the rendezvous. If they backtrack to where the NPC should have come from, the PCs are attacked by a pack of fusion hounds on the road. Clearly, the courier was attacked by the pack as well, and the characters must discover if the NPC is dead or merely injured, and where the package now lies.</p><p><strong>GM Intrusion:</strong> The hound flares with energy and the character must succeed on a Might defense task or go blind for ten minutes.</p><p><strong>Genres:</strong> Post-Apocalyptic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 330@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Fusion Hound",
+    "texture": {
+      "src": "icons/magic/nature/wolf-paw-glow-large-orange.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 330
+      }
+    }
+  }
+}

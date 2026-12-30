@@ -1,0 +1,43 @@
+{
+  "_id": "8c1a5410d8e51d31",
+  "name": "Crafter",
+  "type": "npc",
+  "img": "icons/skills/trades/smithing-anvil-silver-red.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 8,
+        "max": 8
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "damageSeverity": "minor",
+      "armor": 0
+    },
+    "description": "<p>Crafters include bakers, cobblers, candlemakers, butchers, millers, tailors, woodworkers, and cooks. While most crafters aren’t particularly agile fighters, they are usually clever and strong, and have a number of familiar tools at their disposal for weapons.</p><p><strong>Motive:</strong> Defense</p><p><strong>Environment:</strong> In their workshops or peddling their trade while traveling</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Appropriate craft as level 3</p><p><strong>Combat:</strong> Crafters are unlikely to initiate combat, as most just want to be left alone to do their work (or to convince you to buy their wares). If they’re forced to fight, they will typically use any item they have at hand (such as a rolling pin, butcher’s knife, crafting tool, or length of wood).</p><p><strong>Interaction:</strong> Most crafters are happy to talk about their craft or the objects that they’ve made and have for sale. They take pride in their work, and flattery and attention can go a long way.</p><p><strong>Use:</strong> To the PCs, crafters can be allies, obstacles, or both. Being friends with a crafter often has obvious long-term benefits, while stealing from them has short-term advantages (and possible long-term disadvantages).</p><p><strong>Loot:</strong> A crafter has currency equivalent to an inexpensive item, as well as crafting tools and materials and anything they’ve crafted that they’re carrying or wearing.</p><p><strong>GM Intrusion:</strong> The crafter uses their crafting tool in a way that the character didn’t anticipate, putting the character in a disadvantaged position.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 138</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Crafter",
+    "texture": {
+      "src": "icons/skills/trades/smithing-anvil-silver-red.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 138
+      }
+    }
+  }
+}

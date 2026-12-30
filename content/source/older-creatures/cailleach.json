@@ -1,0 +1,43 @@
+{
+  "_id": "c14788510d04d294",
+  "name": "Cailleach",
+  "type": "npc",
+  "img": "icons/magic/water/ice-crystal-white.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Not actually a water spirit, but one who has made her peace with the sea in an eternal bargain, Cailleach once lived on land. Now she is a recluse deep in the ocean in the realm known as the Expanse of Halirane. She appears ancient, and in fact is much older than that. She shaves her head bald, wears dozens of shell earrings in each ear, and has a glass eye that allows her to see three views of the future. As part of her bargain with the sea, she can never return to dry land again, or she will lose all of her powers forever.</p><p><strong>Motive:</strong> To be left alone</p><p><strong>Environment:</strong> A home hidden inside a coral reef at the bottom of the ocean. Her home is a large dead whale that the sea magically preserves as part of their bargain.</p><p><strong>Movement:</strong> Short; very long when shapeshifted</p><p><strong>Modifications:</strong> Seeing through deceptions and lies as level 6, healing as level 8</p><p><strong>Combat:</strong> Cailleach has many abilities at her disposal, some of which come from the sea and others that come from her own magic. They include the following:</p><ul><li><em>Healing Pot.</em> If she has the proper ingredients and takes a day to do so, Cailleach can brew a healing salve in her special pot. Depending on what she adds to the mixture, this salve can do one of three things: restore 10 Might points, @NewCypher[remove a major wound]{move someone up one step on the damage track}, or remove a curse (up to level 6).</li><li><em>Reptilian Form.</em> Cailleach takes the form of a reptile of any size. While in this form, she has +3 Armor and @NewCypher[inflicts a moderate wound]{does 6 points of damage} with her bite, claw, or tail lash. In addition, she regains 3 points of health per round.</li><li><em>Restore to Life.</em> Putting her wizened pointer finger into someone’s mouth can bring them back to life, but only if they’ve been dead for less than a day and only if she holds her finger there for exactly as long as they’ve been dead. After that, her finger falls off. It takes three days for her to regrow a new one.</li><li><em>See the Future.</em> Cailleach can use her glass eye to scry the future of an individual. She does so by first removing the eye, and then having the person hold it in their mouth until she asks for it back (sometimes this is for just a second, and sometimes it’s for hours—it’s hard to know if the variable length of time is part of the ritual or just her dark sense of humor). She typically sees three possible futures, and all of them have an equal chance of coming to pass.</li><li><em>Wanton Destruction.</em> As part of her agreement with the sea, Cailleach was given the power to control small parts of it at a time. She can create a whirlpool that catches up all creatures and objects within short range of its center and @NewCypher[inflicts a moderate wound (armor doesn’t help)]{inflicts 5 points of ambient damage (ignores Armor)}.</li></ul><p><strong>Interaction:</strong> Cailleach is a recluse and introvert whose deepest longing is to be left alone to increase her knowledge of magic. She also likes puzzles and games, and out of everything on land, she misses birds most of all (for interacting with, not eating). Those who bring her any of those items are likely to draw Cailleach out of her shell and have a positive interaction.</p><p><strong>Use:</strong> Cailleach can be a beneficial ally, particularly as a healer. She might also be convinced to help fight against an encroaching danger, especially if it’s threatening her solitude and privacy.</p><p><strong>Loot:</strong> She typically carries a number of sea cyphers, and her home is filled with books, scrolls, and journals of all sorts.</p><p><strong>GM Intrusion:</strong> The sea offers additional assistance to Cailleach’s spells, increasing her damage or movement.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 129@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Cailleach",
+    "texture": {
+      "src": "icons/magic/water/ice-crystal-white.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 129
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "334d0cba5e874ae5",
+  "name": "Demigod",
+  "type": "npc",
+  "img": "icons/magic/lightning/bolt-strike-hand-gray.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 9
+    },
+    "pools": {
+      "health": {
+        "value": 99,
+        "max": 99
+      }
+    },
+    "combat": {
+      "damage": 12,
+      "damageSeverity": "major",
+      "armor": 5
+    },
+    "description": "<p>Lesser gods, divine children of gods and mortals, and other beings bequeathed with partly divine power are called demigods. Their capacities so radically exceed those of regular people that they have transcended humanity. Demigods are so physically and mentally powerful that it’s difficult for them to hide their semi-divine appearance to mortal creatures—not that most would make the effort in the first place.</p><p><strong>Motive:</strong> Ineffable</p><p><strong>Environment:</strong> Anywhere other divine entities exist (or once existed)</p><p><strong>Movement:</strong> Short; long when flying</p><p><strong>Combat:</strong> Demigods can attack foes up to half a mile (1 km) away with bolts of divine energy (usually in the form of lightning). A demigod can dial up the level of destruction if it wishes, so that instead of affecting only one target, a bolt @NewCypher[inflicts a major wound on]{deals 9 points of damage to} all targets within short range of the primary target. Targets caught in the conflagration who succeed on a Speed defense roll still @NewCypher[take a moderate wound]{suffer 5 points of damage}.</p><p>Demigods are just as scary in hand-to-hand combat and can attack all targets within immediate range as an action. They can also call on a variety of other abilities that seem like magic to lesser foes and mimic the effect of any cypher of level 5 or lower.</p><p>A demigod doesn’t need to alter reality to heal itself, as it automatically regains 2 points of health per round.</p><p><strong>Interaction:</strong> For all their power, demigods share most human traits and weaknesses. This means it’s possible to negotiate with one, though the consequences for angering a demigod in the process are dire.</p><p><strong>Use:</strong> A demigod was banned from the higher realm of their birth for unknown reasons. Now they seek to show their worth by undertaking a great quest in the mortal world, and they are looking to assemble a group of mortal comrades (sycophants?) to aid them.</p><p><strong>Loot:</strong> Demigods might carry an artifact related to some aspect of their domain (such as wind, messages, or death), if they have one, and 1d6 cyphers.</p><p><strong>GM Intrusion:</strong> The divine nature of the demigod allows it to act out of turn, take control of an object (such as an artifact or a cypher) that the PC is about to use against it, and either deactivate the object or turn it against the character.</p><p><strong>Genres:</strong> Fairy Tale, Fantasy, Modern Magic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 321@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Demigod",
+    "texture": {
+      "src": "icons/magic/lightning/bolt-strike-hand-gray.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale",
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 321
+      }
+    }
+  }
+}

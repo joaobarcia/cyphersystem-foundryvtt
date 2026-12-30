@@ -1,0 +1,44 @@
+{
+  "_id": "d05e0700ec7695a4",
+  "name": "Wizard, Mighty",
+  "type": "npc",
+  "img": "icons/weapons/staves/staff-orb-purple.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 8
+    },
+    "pools": {
+      "health": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "damageSeverity": "major",
+      "armor": 0
+    },
+    "description": "<p>Some wizards learn so many spells and accumulate so much lore that they become incredibly powerful. Some work for a higher purpose, whereas others are concerned only with themselves.</p><p><strong>Motive:</strong> Seek powerful sources of magic (to collect or to keep safe)</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> All tasks related to knowledge of arcane lore as level 9</p><p><strong>Combat:</strong> When a wizard makes a long-range attack with their staff or strikes someone with it, arcane energy damages the target and, if desired, all creatures the wizard selects within short range of the target. Targets that are within immediate range of the wizard when they take damage are thrown out of immediate range.</p><p>A mighty wizard knows many spells, including spells that grant +5 to Armor for an hour, spells of teleportation, spells of finding, and so on. A wizard also likely carries several cyphers useful in combat.</p><p><strong>Interaction:</strong> Care should be taken when negotiating with wizards because they are subtle and quick to anger. Even when negotiations succeed, a wizard’s suggestions are usually cryptic and open to interpretation. A mighty wizard might be convinced to teach a character how to cast a spell.</p><p><strong>Use:</strong> A wizard is putting together a team to challenge a great foe, and the PCs fit the bill.</p><p><strong>Loot:</strong> A mighty wizard has 1d6 cyphers.</p><p><strong>GM Intrusion:</strong> The wizard casts two spells as a single action instead of just one.</p><p><strong>Genres:</strong> Fairy Tale, Fantasy, Modern Magic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 376</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Wizard, Mighty",
+    "texture": {
+      "src": "icons/weapons/staves/staff-orb-purple.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale",
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 376
+      }
+    }
+  }
+}

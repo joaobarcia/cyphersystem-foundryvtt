@@ -1,0 +1,43 @@
+{
+  "_id": "354bb7f192aea0a0",
+  "name": "Zombie Hulk",
+  "type": "npc",
+  "img": "icons/creatures/magical/construct-iron-stomping-yellow.webp",
+  "folder": "Post-Apocalyptic",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 23,
+        "max": 23
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "damageSeverity": "major",
+      "armor": 2
+    },
+    "description": "<p>Most zombies are mindless, shambling, hungry, and infectious. Some varieties, despite their semblance to corpses, enjoy a regenerative process that keeps them active regardless of grievous wounds, rotting flesh, and sometimes missing limbs or organs. That same process kicks into overdrive in zombie hulks, converting everything they eat into additional mass and muscle. The result is three times as massive as a regular zombie and five times as dangerous.</p><p><strong>Motive:</strong> Hunger (for flesh, cerebrospinal fluid, certain human hormones, or whatever it is that nourishes the zombie in the setting)</p><p><strong>Environment:</strong> Almost anywhere, alone or with other zombie varieties</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Speed defense as level 3 due to size; perception as level 7</p><p><strong>Combat:</strong> A zombie hulk bashes with massive, permanently balled fists stained with the gore of past targets.</p><p>Alternatively, a zombie hulk can bite a target. When this occurs, it’s almost impossible to force the hulk’s jaws apart again. When a target takes damage from a bite, they must also succeed on a Speed defense roll or one of their limbs is clamped in the hulk’s mouth. The target automatically takes damage each round they are caught, and all their tasks are hindered, including attempts to escape. Meanwhile, the hulk is free to bash other foes as its action even as it chews on a previously caught target.</p><p>If an attack would reduce the zombie hulk’s health to 0, it does so only if the number rolled for the attack was an even number; otherwise, the zombie is reduced to 1 point of health instead.</p><p><strong>Interaction:</strong> A zombie hulk may choose to smash a nearby structure instead of going straight toward food, but it is typically a mindless, unreasoning monster.</p><p><strong>Use:</strong> Just when it seems like the characters understand the situation with zombies, a zombie hulk appears, making it clear that bizarre and dangerous zombie permutations are possible. If a regular zombie can become a hulk, what other ways can they mutate and evolve?</p><p><strong>Genres:</strong> Post-Apocalyptic</p><p><strong>Older edition:</strong> Rust and Redemption, page 110</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Zombie Hulk",
+    "texture": {
+      "src": "icons/creatures/magical/construct-iron-stomping-yellow.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Rust and Redemption",
+        "page": 110
+      }
+    }
+  }
+}
