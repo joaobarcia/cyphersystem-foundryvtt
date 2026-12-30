@@ -47,7 +47,7 @@
         {{#if showSpecies}}
           {{sentenceInput "system.basic.species" actor.system.basic.species "CYPHERSYSTEM.Species"}}
         {{/if}}
-        {{sentenceInput "system.basic.type" actor.system.basic.type "CYPHERSYSTEM.Type"}}
+        {{sentenceInput "system.basic.type" actor.system.basic.type typeLabel}}
         {{#if actor.system.settings.general.hasFocus}}
           <label>{{localize 'CYPHERSYSTEM.Who'}}</label>
           {{sentenceInput "system.basic.focus" actor.system.basic.focus "CYPHERSYSTEM.Focus" (eq actor.system.settings.general.gameMode "Strange")}}

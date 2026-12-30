@@ -303,6 +303,7 @@ export class CypherActorSheetPC extends CypherActorSheet {
     context.longSentence = !teen && sentenceParts.join(" ").length > 60;
     // Characters that already have a species keep it if the setting is turned off
     context.showSpecies = context.sheetSettings.useSpecies || !!basic.species;
+    context.typeLabel = this.actor.getFlag("cyphersystem", "build")?.realWorld ? "CYPHERSYSTEM.Builder.Profession" : "CYPHERSYSTEM.Type";
     context.pools = this.#pools(context, teen);
     context.canBuild = isNewUI() && canBuild(this.actor);
     context.wounds = getWounds(this.actor, teen);

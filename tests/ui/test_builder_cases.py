@@ -82,6 +82,7 @@ def test(t):
         t.wait(600)
         ann = page.locator(".cypher-sheet", has=page.locator("[name='system.basic.type']")).last
         equal(ann.locator("[name='system.basic.focus']").count(), 0)
+        equal(ann.locator("[name='system.basic.type']").get_attribute("placeholder"), "Profession")
         assert "who" not in ann.locator(".pc-sentence").inner_text(), "focus in the sentence"
         t.shot(ann, "sheet-real-world")
         # It can be turned on again in the settings of the sheet
