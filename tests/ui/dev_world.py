@@ -6,6 +6,8 @@ from harness import run
 def test(t):
     t.login("Gamemaster")
     t.set_edition(True)
+    # The add-on modules from MODULES
+    t.js("game.settings.set('core', 'moduleConfiguration', Object.fromEntries(game.modules.map(module => [module.id, true])))")
     t.js("game.settings.set('core', 'tours', {core: {welcome: 1}}).catch(() => {})")
     t.reload()
     t.js("""async () => {

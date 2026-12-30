@@ -25,6 +25,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
   - Types, foci, descriptors, species, and the lists of genre abilities have designed pages, with their numbers in a panel and a card for each ability. They open without the list of contents at the side.
   - The pages of foci show the flowchart of their abilities. Its description is in a tooltip, and clicking an ability goes to it.
 - Support for Item Piles 3.4, which needs settings from the system.
+- New Cypher: Dice So Nice has dice for each interface style, with the logo of the sheets instead of the 20. Players can still choose their own.
 - New Cypher: Health Estimate and Party Overview show wounds instead of the damage track.
 - The settings for the new Cypher have their own group at the top of the system’s settings, which is only shown if the new Cypher is chosen.
 

@@ -27,6 +27,8 @@ cp -r "$repo"/{packs,system.json} "$system/"
 for folder in assets css icons lang module templates; do
   ln -s "$repo/$folder" "$system/$folder"
 done
+# Add-on modules to try, from a folder that contains them
+if [ -n "${MODULES:-}" ]; then cp -r "$MODULES"/* "$data/Data/modules/"; fi
 cp "$here"/ui/{dev-world.js,barbarian.webp} "$world/"
 cat > "$world/world.json" <<WORLD
 {"id": "test", "title": "Development", "system": "cyphersystem", "systemVersion": "0", "coreVersion": "14", "compatibility": {"minimum": "14"}, "esmodules": ["dev-world.js"]}
