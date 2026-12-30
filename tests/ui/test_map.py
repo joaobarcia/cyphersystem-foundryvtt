@@ -144,4 +144,4 @@ def test(t):
     t.check("npc initiative bonus in the combat tracker", npc_bonus)
 
 
-run(test)
+run(test, canvas=True)

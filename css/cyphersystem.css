@@ -5,6 +5,35 @@ body {
 }
 
 @font-face {
+  font-family: "Libre Franklin";
+  src: url(../assets/fonts/LibreFranklin.woff2) format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+  size-adjust: 95%;
+}
+
+@font-face {
+  font-family: "Saira";
+  src: url(../assets/fonts/Saira.woff2) format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tomorrow";
+  src: url(../assets/fonts/Tomorrow-Regular.woff2) format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tomorrow";
+  src: url(../assets/fonts/Tomorrow-Bold.woff2) format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "Exo 2";
   src: url(../assets/fonts/Exo2.woff2) format("woff2");
   font-weight: 100 900;
@@ -30,6 +59,31 @@ body {
   font-family: "Oxanium";
   src: url(../assets/fonts/Oxanium.woff2) format("woff2");
   font-weight: 200 800;
+  font-display: swap;
+}
+
+/* Only one weight. Without the range, the browser would smear it to make it bold. By itself, it sits too high in its line, so the ascent and descent center its digits. */
+@font-face {
+  font-family: "Special Elite";
+  src: url(../assets/fonts/SpecialElite.woff2) format("woff2");
+  font-weight: 400 700;
+  ascent-override: 91%;
+  descent-override: 20%;
+  font-display: swap;
+}
+
+/* The medium weight is the normal one, because light text on black looks thinner */
+@font-face {
+  font-family: "Spectral";
+  src: url(../assets/fonts/Spectral-Medium.woff2) format("woff2");
+  font-weight: 400 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Spectral";
+  src: url(../assets/fonts/Spectral-Bold.woff2) format("woff2");
+  font-weight: 700;
   font-display: swap;
 }
 
@@ -82,10 +136,11 @@ body {
   --cypher-hindered: red;
 
   /* Red, green, and blue of the glow of rows */
-  --cypher-glow: 255, 0, 0;
+  --cypher-glow: 90, 92, 128;
+  --cypher-die-glow: rgb(90, 92, 128);
 
   /* Default background of sheets and windows */
-  --cypher-sheet: linear-gradient(rgb(203, 203, 218), white);
+  --cypher-sheet: linear-gradient(rgb(226, 224, 220), rgb(252, 251, 250));
 
   /* Height of numbers. Some fonts have small ones that don't line up. */
   --cypher-numbers: normal;
@@ -97,8 +152,32 @@ body {
 
 /* The body has the class cypher-classic-ui or cypher-new-ui, depending on the rules edition */
 .cypher-new-ui {
-  --cypher-font: "Exo 2", "Signika", sans-serif;
+  --cypher-font: "Libre Franklin", "Signika", sans-serif;
   --cypher-title-font: var(--cypher-font);
+}
+
+/* The glow of rows, and what is still open in the character builder, which has the same color. Not in :root, because the glow depends on the style. */
+
+.cypher-new-ui {
+  --cypher-row-glow: 0 0 10px rgb(var(--cypher-glow), 0.125), inset 0 0 10px rgb(var(--cypher-glow), 0.09);
+  --cypher-open: color-mix(in srgb, rgb(var(--cypher-glow)) 30%, var(--cypher-open-light, #d9daf0));
+}
+
+/* Colors that are only different in a dark style */
+
+:root,
+.cypher-new-ui {
+  --cypher-text: #222;
+  --cypher-accent-text: var(--cypher-accent);
+  --cypher-damage-text: var(--cypher-damage);
+  --cypher-open-text: #222;
+  --cypher-badge: white;
+}
+
+/* Links and icons glow in the same color, instead of the red of Foundry */
+
+.cypher-new-ui .cyphersystem {
+  --color-shadow-primary: var(--cypher-die-glow);
 }
 
 /* Styles of the setting "Interface Style". They only change fonts, colors, and corners, but not the layout. */
@@ -120,13 +199,15 @@ body {
   --cypher-damage-hover: #701212;
   --cypher-wound: #a34a3f;
   --cypher-glow: 190, 80, 0;
+  --cypher-open-light: #ffe9c0;  /* with white, orange would look pink */
   --cypher-die-glow: rgb(200, 90, 0);
   --cypher-sheet: linear-gradient(rgb(246, 235, 209, 0.85), rgb(254, 250, 240, 0.88)), url(../icons/background/background-paper.webp);
   --cypher-chat: var(--cypher-sheet);
 }
 
 .cypher-new-ui.cypher-style-scienceFiction {
-  --cypher-title-font: "Oxanium", "Exo 2", sans-serif;
+  --cypher-font: "Saira", "Signika", sans-serif;
+  --cypher-title-font: "Tomorrow", "Saira", sans-serif;
   --cypher-text-muted: #34444d;
   --cypher-line: #8fa5b1;
   --cypher-line-strong: #648090;
@@ -140,10 +221,190 @@ body {
   --cypher-damage-hover: #821723;
   --cypher-glow: 0, 130, 190;
   --cypher-die-glow: rgb(0, 150, 210);
+  --cypher-open-light: white;
   --cypher-sheet: linear-gradient(rgb(224, 234, 240, 0.86), rgb(250, 252, 254, 0.9)), url(../icons/background/background-metal.webp);
   --cypher-chat: var(--cypher-sheet);
   --cypher-corner: 1px;
   --cypher-corner-large: 1px;
+}
+
+/*
+ * Dark, for horror. Windows, chat messages, and pages have Foundry's dark theme, see ui-style.js.
+ * The green is only for what glows, what is chosen, and what is still open.
+ */
+
+.cypher-new-ui.cypher-style-horror {
+  --cypher-font: "Spectral", serif;
+  --cypher-title-font: "Special Elite", "Spectral", serif;
+  --cypher-numbers: lining-nums;
+  --cypher-text: #dedbd0;
+  --cypher-text-muted: #a3a294;
+  --cypher-line: #3a3d36;
+  --cypher-line-strong: #5b5f54;
+  --cypher-line-button: #63675b;
+  --cypher-panel: rgb(230, 235, 215, 0.06);
+  --cypher-panel-hover: rgb(230, 235, 215, 0.13);
+  --cypher-row-hover: rgb(230, 235, 215, 0.1);
+  --cypher-accent: #3f6b2f;
+  --cypher-accent-hover: #4d8039;
+  --cypher-accent-text: #a3d07f;
+  --cypher-damage: #8f2420;
+  --cypher-damage-hover: #a82d28;
+  --cypher-damage-text: #ee8379;
+  --cypher-wound: #a83a33;
+  --cypher-intrusion: #ee8379;
+  --cypher-minor-effect: #93b8ee;
+  --cypher-major-effect: #e3bd6a;
+  --cypher-eased: #7fc9bd;
+  --cypher-eased-more: #93b8ee;
+  --cypher-hindered: #ee8379;
+  --cypher-glow: 130, 225, 60;
+  --cypher-row-glow: 0 0 12px rgb(var(--cypher-glow), 0.26), inset 0 0 12px rgb(var(--cypher-glow), 0.155);
+  --cypher-die-glow: rgb(130, 225, 60);
+  --cypher-open-light: #11150f;
+  --cypher-open: color-mix(in srgb, rgb(var(--cypher-glow)) 24%, var(--cypher-open-light));
+  --cypher-open-text: #eef3e2;
+  --cypher-badge: #10130f;
+  --cypher-sheet: radial-gradient(120% 90% at 50% 0%, #22261f, #161815 60%, #0f100e);
+  --cypher-chat: linear-gradient(#22261f, #171916);
+}
+
+/* The dark theme of Foundry is purple and tan, so its palette is replaced too */
+
+.cypher-style-horror :is(.cyphersystem, .cypher-dialog, .chat-message, .content-page, .journal-entry:has(.content-page), [id="context-menu"], [id="tooltip"]) {
+  --color-light-1: #f0ede2;
+  --color-light-2: var(--cypher-text);
+  --color-light-3: var(--cypher-text);
+  --color-light-4: #c4c2b5;
+  --color-light-5: #8f8e81;
+  --color-light-6: #63675b;
+  --color-cool-3: #63675b;
+  --color-cool-4: #30342c;
+  --color-cool-5: #171916;
+  --color-cool-5-50: rgb(15, 16, 14, 0.5);
+  --color-cool-5-75: rgb(15, 16, 14, 0.75);
+  --color-cool-5-90: rgb(15, 16, 14, 0.9);
+  --color-warm-1: var(--cypher-accent-text);
+  --color-warm-2: var(--cypher-accent-hover);
+  --color-warm-3: var(--cypher-accent-hover);
+  --color-text-hyperlink: var(--cypher-accent-text);
+  --color-text-dark-primary: var(--cypher-text);
+  --color-text-dark-secondary: var(--cypher-text-muted);
+  --color-text-primary: var(--cypher-text);
+}
+
+/* Not chosen or clickable, so not green */
+
+.cypher-style-horror .content-page-tier-label {
+  background: var(--cypher-line);
+}
+
+/* Whispers, blind rolls, and emotes keep a color of their own */
+
+.cypher-style-horror .chat-message {
+  --color-whisper-background: #1b202b;
+  --color-whisper-border: #4d566c;
+  --color-blind-background: #271c28;
+  --color-blind-border: #6b476b;
+  --color-emote-background: #28231a;
+  --color-emote-border: #6b6048;
+  --chat-message-border-color: #4a4e43;
+  color: var(--cypher-text);
+}
+
+:where(.cypher-style-horror) .chat-message a[href] {
+  color: var(--cypher-accent-text);
+}
+
+:where(.cypher-style-horror) .chat-message button {
+  --button-text-color: var(--cypher-text);
+  color: var(--cypher-text);
+}
+
+.cypher-style-horror .chat-message .message-header {
+  color: var(--cypher-text-muted);
+}
+
+.cypher-style-horror .cyphersystem :is(.pc-top, .pc-pools, .item-top, .tab.advancement, .pc-currencies, .items-list) :is(input, textarea):not(:disabled):is(:hover, :focus) {
+  background: var(--cypher-panel-hover);
+}
+
+/* The die is a black picture, so a light one is drawn with its shape */
+
+.cypher-style-horror .cyphersystem .items-list .row-action > i {
+  color: var(--cypher-text);
+}
+
+.cypher-style-horror .cyphersystem .items-list .row-action > .row-die {
+  background: none;
+}
+
+.cypher-style-horror .cyphersystem .items-list .row-action > .row-die::before {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--cypher-text-muted);
+  mask: url("../../../icons/svg/d20-black.svg") center / contain no-repeat;
+  content: "";
+}
+
+.cypher-style-horror .cyphersystem input[type="checkbox"] {
+  --checkbox-background-color: #565b4e;
+}
+
+.cypher-style-horror .cyphersystem .roll-engine-roll:disabled {
+  color: rgb(255, 255, 255, 0.35);
+}
+
+.cypher-style-horror .cyphersystem .roll-engine-not-enough {
+  color: var(--cypher-damage-text);
+}
+
+.cypher-style-horror .cyphersystem .ProseMirror {
+  --color-control-bg: rgb(255, 255, 255, 0.1);
+  --color-hover-bg: rgb(255, 255, 255, 0.15);
+}
+
+.cypher-style-horror .cyphersystem .ProseMirror menu .pm-dropdown ul {
+  background: #22261f;
+}
+
+.cypher-style-horror .cyphersystem prose-mirror[toggled].inactive:not([disabled]):hover {
+  background: var(--cypher-panel);
+}
+
+.cypher-style-horror .cyphersystem .pc-wound[data-action]:hover:not(:has(.wound-box:hover)) {
+  background: var(--cypher-row-hover);
+}
+
+.cypher-style-horror .cyphersystem .stat-pool,
+.cypher-style-horror .cyphersystem .items-list button.file-picker {
+  background: var(--cypher-panel);
+}
+
+.cypher-style-horror .cyphersystem .black {
+  color: var(--cypher-text);
+}
+
+/* Typewriter numbers, like in the character builder */
+
+.cypher-style-horror .cyphersystem .pc-pool-points input.pc-pool-value {
+  font-family: var(--cypher-title-font);
+}
+
+.cypher-style-horror .builder-tasks a {
+  text-decoration-color: rgb(255, 255, 255, 0.4);
+}
+
+/* The panel of the GM is purple in the other styles */
+
+.cypher-style-horror #cypher-bar {
+  background: rgb(18, 20, 16, 0.94);
+}
+
+.cypher-style-horror #cypher-bar button[aria-pressed=true] {
+  border-color: rgb(var(--cypher-glow), 0.5);
+  background: var(--cypher-accent);
 }
 
 @keyframes cypher-dropped {
@@ -155,7 +416,7 @@ body {
 
 /* Chat messages of the standard style have the background of Foundry. Whispers and emotes keep their own colors. */
 
-.cypher-new-ui:is(.cypher-style-fantasy, .cypher-style-scienceFiction) .chat-message:is(:has(.roll-card), :not(.whisper, .blind, .emote)) {
+.cypher-new-ui:not(.cypher-style-standard) .chat-message:is(:has(.roll-card), :not(.whisper, .blind, .emote)) {
   border-color: var(--cypher-line-strong);
   background-image: var(--cypher-chat);
   background-position: center;
@@ -703,6 +964,10 @@ select.bar-attribute {
     background: var(--cypher-panel);
   }
 
+  .roll-card .cypher-request-answer {
+    color: var(--cypher-text-muted);
+  }
+
   /* Softer than the colors of other messages */
 
   .chat-log .roll-card .intrusion {
@@ -774,7 +1039,7 @@ select.bar-attribute {
   }
 
   .roll-card-numbers .damage b {
-    color: var(--cypher-damage);
+    color: var(--cypher-damage-text);
   }
 
   /* Only the number has the color of a special result */
@@ -2067,7 +2332,7 @@ select.settings-input {
 
 .edition-warning i {
   margin-right: 6px;
-  color: var(--cypher-damage);
+  color: var(--cypher-damage-text);
 }
 
 .edition-content ul {
@@ -2212,7 +2477,7 @@ select.settings-input {
 
 .edition-content .import-error {
   margin-top: 16px;
-  color: var(--cypher-damage);
+  color: var(--cypher-damage-text);
   font-weight: bold;
 }
 
@@ -3944,7 +4209,7 @@ section.cypher-note > p {
 
   .cyphersystem.cypher-sheet nav.sheet-tabs {
     flex: 0 0 auto;
-    gap: 17px;
+    gap: 13px;
     margin: 40px 16px 0;
     border-bottom: 1px solid var(--cypher-line);
   }
@@ -3997,7 +4262,7 @@ section.cypher-note > p {
   /* The icons are closer together, which leaves more space between the names */
 
   .cyphersystem.cypher-sheet nav.sheet-tabs .item.narrow + .item.narrow {
-    margin-left: -10px;
+    margin-left: -6px;
   }
 
   .cyphersystem.cypher-sheet .sheet-body .tab {
@@ -4071,7 +4336,7 @@ section.cypher-note > p {
   .cyphersystem .items-list li.item.context {
     border-radius: 3px;
     background: var(--cypher-row-hover);
-    box-shadow: 0 0 10px rgb(var(--cypher-glow), 0.125), inset 0 0 10px rgb(var(--cypher-glow), 0.09);
+    box-shadow: var(--cypher-row-glow);
   }
 
   /* An item that was just dropped on the sheet glows for a moment */
@@ -4086,7 +4351,7 @@ section.cypher-note > p {
   .cyphersystem .items-list li.item:has(> .row-action):hover:not(:has([data-action]:hover)) {
     z-index: 1;
     border-radius: 3px;
-    box-shadow: 0 0 10px rgb(var(--cypher-glow), 0.125), inset 0 0 10px rgb(var(--cypher-glow), 0.09);
+    box-shadow: var(--cypher-row-glow);
   }
 
   .cyphersystem.cypher-sheet .item-icon + .item-name .item-angle {
@@ -4437,7 +4702,7 @@ section.cypher-note > p {
     grid-column: 1 / -1;
     align-items: center;
     margin: 8px 0 4px;
-    padding-left: 46px;
+    justify-content: center;
     color: var(--cypher-text-muted);
     font-size: 12px;
     cursor: default;
@@ -4446,6 +4711,10 @@ section.cypher-note > p {
   .cyphersystem .shield-wounds .wound-box {
     width: 14px;
     height: 14px;
+  }
+
+  .cyphersystem .shield-wounds > b:first-child + .shield-severity {
+    margin-left: 14px;
   }
 
   .cyphersystem .shield-wounds .wound-box + .shield-severity {
@@ -4610,7 +4879,7 @@ section.cypher-note > p {
   border-radius: var(--cypher-corner-large);
   background: var(--cypher-sheet);
   background-size: cover;
-  color: #222;
+  color: var(--cypher-text);
   font-family: var(--cypher-font);
   font-size: 16px;
   font-variant-numeric: var(--cypher-numbers);
@@ -4963,6 +5232,8 @@ section.cypher-note > p {
 
 /* Abilities of the flowchart have their description in a tooltip */
 
+/* Short texts in the character builder use the tooltips of Foundry, with the class "builder-tooltip" */
+
 #tooltip.content-page-tooltip-frame {
   max-width: 440px;
   padding: 0;
@@ -5159,7 +5430,7 @@ section.cypher-note > p {
   display: grid;
   position: relative;
   flex: 1;
-  grid-template: "sentence sentence" auto "steps content" 1fr "footer footer" auto / 220px 1fr;
+  grid-template: "sentence sentence" auto "steps tasks" auto "steps content" 1fr "footer footer" auto / 220px 1fr;
   min-height: 0;
   font-family: var(--cypher-font);
   font-size: 16px;
@@ -5213,7 +5484,7 @@ section.cypher-note > p {
 
 .builder-steps a > i {
   flex: 0 0 16px;
-  color: var(--cypher-accent);
+  color: var(--cypher-accent-text);
   line-height: 24px;
 }
 
@@ -5225,6 +5496,73 @@ section.cypher-note > p {
   color: var(--cypher-text-muted);
   font-size: 14px;
   font-weight: normal;
+}
+
+/* What is still missing in this step. It stays visible while the content scrolls. */
+
+.builder-tasks {
+  display: flex;
+  grid-area: tasks;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+  padding: 12px 28px;
+  background: var(--cypher-open);
+  color: var(--cypher-open-text);
+  font-weight: bold;
+}
+
+.builder-tasks a {
+  text-decoration: underline;
+  text-decoration-color: rgb(0, 0, 0, 0.4);
+  text-underline-offset: 4px;
+}
+
+.builder-tasks a:hover {
+  text-decoration-color: currentcolor;
+  text-shadow: none;
+}
+
+.builder-tasks.done {
+  background: var(--cypher-panel);
+  color: var(--cypher-text-muted);
+  font-weight: normal;
+}
+
+.builder-tasks.done i {
+  margin-right: 6px;
+  color: var(--cypher-accent-text);
+}
+
+/* Space for the title when a part of the step is scrolled into view */
+
+.builder-content :is([data-section], .content-page-chart-row) {
+  border-radius: var(--cypher-corner);
+  scroll-margin-top: 90px;
+}
+
+.builder-weapons > h4:first-child {
+  margin-top: 0;
+}
+
+/* The same for one part of a step, next to its title */
+
+.builder-left {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 10px;
+  border-radius: 12px;
+  background: var(--cypher-open);
+  color: var(--cypher-open-text);
+  font-family: var(--cypher-font);
+  font-size: 14px;
+  font-weight: bold;
+  vertical-align: 2px;
+}
+
+.builder-left.done {
+  padding: 1px 0;
+  background: none;
+  color: var(--cypher-accent-text);
 }
 
 .builder-content {
@@ -5275,11 +5613,6 @@ section.cypher-note > p {
   background: var(--cypher-row-hover);
 }
 
-.builder .builder-hint {
-  margin: 16px 0 0;
-  font-weight: bold;
-}
-
 /* Everything that can be chosen */
 
 .builder-cards {
@@ -5294,7 +5627,8 @@ section.cypher-note > p {
   gap: 8px;
 }
 
-.builder :is(.builder-cards, .builder-chips) button {
+.builder :is(.builder-cards, .builder-chips) button,
+.builder .builder-chips > span.builder-option {
   display: flex;
   align-items: center;
   justify-content: flex-start;
@@ -5313,6 +5647,44 @@ section.cypher-note > p {
   line-height: 1.25;
   text-align: left;
   white-space: normal;
+}
+
+/* Skills are in columns. The badge is on the edge of the button, because it isn't part of the name. */
+
+.builder .builder-skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 18px 12px;
+  padding-top: 10px;
+}
+
+.builder .builder-skills .builder-option {
+  position: relative;
+}
+
+.builder-badge {
+  position: absolute;
+  top: -12px;
+  right: 8px;
+  padding: 1px 8px;
+  border: 1px solid var(--cypher-accent);
+  border-radius: 10px;
+  background: var(--cypher-badge);
+  color: var(--cypher-accent-text);
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 16px;
+  white-space: nowrap;
+  pointer-events: auto;
+}
+
+/* What another click on a skill does, below its description */
+
+.content-page-tooltip .builder-hint {
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--cypher-line);
+  font-weight: bold;
 }
 
 .builder .builder-cards button {
@@ -5409,6 +5781,53 @@ section.cypher-note > p {
   border-bottom-color: var(--cypher-accent);
 }
 
+.builder div.builder-profession input[type="text"] {
+  margin-left: 0;
+}
+
+.builder-portrait {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.builder-portrait img {
+  flex: 0 0 220px;
+  width: 220px;
+  height: 220px;
+  border: none;
+  border-radius: var(--cypher-corner-large);
+  background: var(--cypher-panel);
+  object-fit: cover;
+  object-position: top;
+}
+
+.builder-portrait > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.builder-summary-name {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  font-family: var(--cypher-title-font);
+  font-size: 26px;
+}
+
+.builder-summary-name img {
+  width: 72px;
+  height: 72px;
+  border: none;
+  border-radius: var(--cypher-corner-large);
+  background: var(--cypher-panel);
+  object-fit: cover;
+  object-position: top;
+}
+
 /* Rows with a number */
 
 .builder-rows > div {
@@ -5458,30 +5877,210 @@ section.cypher-note > p {
 /* Equipment and summary */
 
 .builder-bundle {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px 20px;
-  margin-top: 16px;
-  padding: 18px 20px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 20px;
+  padding: 22px 24px;
   border-radius: var(--cypher-corner-large);
   background: var(--cypher-panel);
 }
 
-.builder-bundle.unused {
-  opacity: 0.45;
+.builder-cypher {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  align-items: start;
+  gap: 20px;
+  margin-bottom: 16px;
+  padding: 22px 24px;
+  border-radius: var(--cypher-corner-large);
+  background: var(--cypher-panel);
+}
+
+.builder-cypher > img {
+  width: 64px;
+  height: 64px;
+  border: none;
+  border-radius: var(--cypher-corner);
+}
+
+.builder .builder-cypher .content-page-text h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.builder-requested {
+  max-width: 90px;
+  color: var(--cypher-text-muted);
+  font-size: 14px;
+  text-align: right;
+}
+
+.builder .builder-cypher > button {
+  width: 40px;
+  padding: 0;
+}
+
+/* The bundle, or choosing everything */
+
+.builder-alternatives {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: stretch;
+  gap: 16px;
+}
+
+.builder-or {
+  align-self: center;
+  color: var(--cypher-text-muted);
+}
+
+.builder .builder-alternatives button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 18px;
+  height: auto;
+  margin: 0;
+  padding: 14px 18px;
+  border: 1px solid var(--cypher-line-button);
+  border-radius: var(--cypher-corner-large);
+  background: transparent;
+  color: inherit;
+  font-family: var(--cypher-font);
+  font-size: 15px;
+  line-height: 1.35;
+  text-align: left;
+  white-space: normal;
+}
+
+.builder .builder-alternatives button:hover {
+  background: var(--cypher-row-hover);
+}
+
+.builder-alternatives img {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  border: none;
+  border-radius: var(--cypher-corner);
+}
+
+.builder-alternatives b {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 18px;
+}
+
+/* Equipment that can be chosen more than once */
+
+/* The whole row opens or closes a price category */
+
+.builder .builder-price button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  width: calc(100% + 20px);
+  height: auto;
+  min-height: 44px;
+  margin: 0 -10px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: var(--cypher-corner);
+  text-align: left;
+  background: none;
+  color: inherit;
+  font: inherit;
+}
+
+.builder .builder-price button:hover {
+  background: var(--cypher-row-hover);
+}
+
+.builder-price button > :not(small) {
+  flex: none;
+}
+
+.builder-price button > i {
+  width: 16px;
+  font-size: 14px;
+  text-align: center;
+  transition: rotate 200ms ease;
+}
+
+.builder-price [aria-expanded=true] > i {
+  rotate: 90deg;
+}
+
+.builder-price [aria-expanded=true] > small {
+  display: none;
+}
+
+.builder-price-items:not([hidden]) {
+  display: flow-root;
+}
+
+.builder-price .builder-left {
+  margin-left: 0;
+}
+
+.builder .builder-content > .builder-price:not(:first-child) {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--cypher-line);
+}
+
+.builder-items > h4:first-child {
+  margin-top: 0;
+}
+
+.builder-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.builder .builder-items .builder-cards {
+  align-items: start;
+}
+
+.builder .builder-item > button {
+  min-height: 56px;
+}
+
+.builder .builder-item > .full {
+  opacity: 0.4;
+}
+
+.builder .builder-item .window-steps {
+  align-self: center;
+}
+
+.builder .builder-item .window-steps button {
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  min-height: 28px;
+  padding: 0;
+}
+
+.builder .builder-item .window-steps b {
+  font-size: 17px;
 }
 
 .builder-bundle span {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
+  line-height: 1.25;
 }
 
 .builder-bundle img {
-  width: 28px;
-  height: 28px;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
   border: none;
-  border-radius: 3px;
+  border-radius: var(--cypher-corner);
 }
 
 .builder .content-page-text a.content-link {
@@ -5500,8 +6099,10 @@ section.cypher-note > p {
 }
 
 .builder .builder-bundle p {
-  flex: 1 0 100%;
-  margin: 4px 0 0;
+  grid-column: 1 / -1;
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--cypher-line);
   color: var(--cypher-text-muted);
   font-size: 15px;
 }
@@ -5512,18 +6113,59 @@ section.cypher-note > p {
 
 /* A description appears on names from the compendium */
 
-.builder-summary span:not(:last-child)::after {
-  content: ", ";
+/* Columns, so that everything has the same space. Rows with only text use the full width. */
+
+.builder-summary-items dd:has(> span) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px 20px;
+}
+
+.builder-summary-items dd > span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.builder-summary-items img {
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: var(--cypher-corner);
+  object-fit: cover;
+}
+
+/* Titles are in line with the first row of pictures */
+
+.builder .builder-summary-items dt {
+  line-height: 32px;
+}
+
+.builder-summary-items dd > span {
+  min-height: 32px;
+  line-height: 1.25;
+}
+
+.builder .builder-summary-items > :is(dt, dd) {
+  padding-top: 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--cypher-line);
+}
+
+.builder .builder-summary-items > :is(dt, dd):nth-last-child(-n + 2) {
+  border-bottom: none;
 }
 
 .builder-bundle span[data-tooltip-html]:hover,
 .builder-summary span[data-tooltip-html]:hover {
-  color: var(--cypher-accent);
+  color: var(--cypher-accent-text);
 }
 
 .builder-pools {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
   margin: 8px 0 24px;
   padding: 18px;
   border-radius: var(--cypher-corner-large);
@@ -5531,21 +6173,74 @@ section.cypher-note > p {
   text-align: center;
 }
 
-.builder-pools :is(b, small) {
+.builder-totals :is(b, small) {
   display: block;
 }
 
-.builder-pools b {
+.builder-totals b {
   font-family: var(--cypher-title-font);
   font-size: 34px;
   line-height: 1.2;
 }
 
+/* Pools look like on the character sheet, with the source of their points below */
+
+.builder-pool {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.builder-pool :is(.builder-pool-label, .builder-pool-edge, li) {
+  color: var(--cypher-text-muted);
+  font-size: 15px;
+}
+
+.builder-pool-edge b {
+  color: var(--color-text-dark-primary);
+}
+
+.builder .builder-pool .window-steps b {
+  min-width: 60px;
+  font-family: var(--cypher-title-font);
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.builder .builder-pool ul {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.builder .builder-pool li {
+  margin: 0;
+}
+
+.builder .builder-pool-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0 18px;
+}
+
+.builder .builder-pool-options button {
+  justify-content: center;
+}
+
 .builder-summary {
   display: grid;
   grid-template-columns: max-content 1fr;
-  gap: 12px 28px;
+  gap: 18px 28px;
   margin: 0;
+}
+
+.builder .builder-summary-items {
+  gap: 0;
+}
+
+.builder .builder-summary-items dt {
+  padding-right: 32px;
 }
 
 .builder-summary :is(dt, dd) {
@@ -5559,37 +6254,16 @@ section.cypher-note > p {
   font-weight: bold;
 }
 
-.builder .builder-open {
-  margin: 0 0 24px;
-  padding: 0;
-  list-style: none;
-}
-
-.builder-open li {
-  display: flex;
-  gap: 16px;
-  padding: 6px 0;
-}
-
-.builder-open a {
-  flex: 0 0 160px;
-  font-weight: bold;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 .builder-footer {
   display: flex;
   grid-area: footer;
   align-items: center;
+  justify-content: flex-end;
   gap: 12px;
   padding: 16px 28px;
   border-top: 1px solid var(--cypher-line);
 }
 
-.builder-footer > span {
-  display: flex;
-  flex: 1;
-  gap: 24px;
-  color: var(--cypher-text-muted);
+.builder .builder-start-over {
+  margin-right: auto;
 }

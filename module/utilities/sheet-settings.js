@@ -137,6 +137,7 @@ export function settingsSections(actor, context) {
     const strange = settings.general.gameMode == "Strange";
     return [
       {label: "CYPHERSYSTEM.GameMode", hint: "GeneralGameMode", selects: [field("settings.general.gameMode", {choices: context.gameModeChoices})]},
+      {label: "CYPHERSYSTEM.Focus", hint: "GeneralHasFocus", toggle: field("settings.general.hasFocus")},
       {
         label: "CYPHERSYSTEM.AdditionalSentenceField", hint: "GeneralAdditionalSentence",
         toggle: field("settings.general.additionalSentence.active"),

@@ -3,9 +3,10 @@
 from harness import equal, run
 
 STYLES = {
-    "standard": ("Exo 2", "rgb(90, 92, 128)"),
+    "standard": ("Libre Franklin", "rgb(90, 92, 128)"),
     "fantasy": ("Alegreya", "rgb(110, 74, 42)"),
-    "scienceFiction": ("Exo 2", "rgb(14, 102, 128)"),
+    "scienceFiction": ("Saira", "rgb(14, 102, 128)"),
+    "horror": ("Spectral", "rgb(63, 107, 47)"),
 }
 
 # Texts that are cut off or reach over the edge of their element
@@ -58,7 +59,7 @@ def test(t):
         t.js("ChatMessage.create({content: '<p>Hello there!</p>'}).then(() => ChatMessage.create({content: '<p>Psst!</p>', whisper: [game.user.id]}))")
         t.wait(600)
         hello, whisper = [page.locator("#chat .chat-message", has_text=text).last for text in ("Hello there!", "Psst!")]
-        look = lambda message: message.evaluate("""e => [getComputedStyle(e.querySelector('p')).fontFamily.split(',')[0].replace(/"/g, ''), /background-(paper|metal)/.test(getComputedStyle(e).backgroundImage)]""")
+        look = lambda message: message.evaluate("""e => [getComputedStyle(e.querySelector('p')).fontFamily.split(',')[0].replace(/"/g, ''), /background-(paper|metal)|linear-gradient/.test(getComputedStyle(e).backgroundImage)]""")
         equal((look(hello), look(whisper)), ([font, name != "standard"], [font, False]))
         t.shot(hello, f"style-{name}-chat")
         t.shot(whisper, f"style-{name}-whisper")

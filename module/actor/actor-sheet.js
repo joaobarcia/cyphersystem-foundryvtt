@@ -8,7 +8,7 @@ import {openSections} from "../utilities/sheet-settings.js";
 import {actorHeader} from "../utilities/sheet-headers.js";
 import {actorSettings} from "../utilities/other-settings.js";
 import { chatCardItem, chatCardMarkItemIdentified, diceDetails, messageCard } from "../utilities/chat-cards.js";
-import { isNewUI } from "../utilities/ui-style.js";
+import { isNewUI, uiTheme } from "../utilities/ui-style.js";
 import {
   itemRollMacro
 } from "../macros/macros.js";
@@ -46,6 +46,8 @@ import {
 // "Compatible with Cypher", or "Compatible with the Cypher System" for the classic rules
 export function compatibleLogo(color) {
   const folder = "systems/cyphersystem/icons/background/";
+  // The black one can't be seen on a dark sheet
+  if (color == "black" && uiTheme() == "theme-dark") color = "white";
   return isNewUI() ? `${folder}compatible-cypher-${color}.png` : `${folder}compatible-cypher-system-${color}.webp`;
 }
 

@@ -1,8 +1,10 @@
+import {withArticle} from "./article.js";
 import {CYPHER_KINDS, CYPHER_POWERS, cypherKind, cypherPower} from "./cypher-types.js";
 import {canUse} from "./item-use.js";
 import {standardName} from "./cypher-style.js";
 import {byNameAscending} from "./sorting.js";
 import {actionTiming, ARMOR_STEPS, isShieldBroken, WEAPONS} from "./rules-edition.js";
+import {uiTheme} from "./ui-style.js";
 
 const ARMOR_TYPES = {
   "light armor": "CYPHERSYSTEM.AttackTypeLight",
@@ -93,6 +95,14 @@ export async function registerHandlebars() {
       output += `<a data-action="toggleWoundBox" class="wound-box ${filled} ${disabled}" data-severity="${severity}" data-box="${i}" aria-label="${i}">${markerHtml}</a>`
     }
     return output;
+  });
+
+  // The theme of Foundry that fits the interface style
+  Handlebars.registerHelper("uiTheme", uiTheme);
+
+  // "is a" or "is an", depending on the next word, or its placeholder
+  Handlebars.registerHelper("withArticle", function (key, next, placeholder) {
+    return withArticle(game.i18n.localize(key), next || game.i18n.localize(placeholder));
   });
 
   // Input that is as wide as its text, for the sentence of a character
@@ -225,7 +235,7 @@ export async function registerHandlebars() {
   // Wound boxes of a shield, grouped by severity
   Handlebars.registerHelper("shieldBoxes", function (item, isObserver) {
     const disabled = (isObserver) ? "disabled" : "";
-    let output = "";
+    let output = `<b>${game.i18n.localize("CYPHERSYSTEM.ShieldWounds")}</b>`;
     for (const severity of ["minor", "moderate", "major"]) {
       const {value, max} = item.system.shield[severity];
       const label = game.i18n.localize("CYPHERSYSTEM.Wound" + severity.capitalize());

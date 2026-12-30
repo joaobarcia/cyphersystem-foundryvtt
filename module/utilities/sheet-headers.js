@@ -2,6 +2,7 @@
  * New UI: what the headers of actors other than characters, and of items, show.
  */
 
+import {withArticle} from "./article.js";
 import {CYPHER_KINDS, CYPHER_POWERS, cypherKind, cypherPower} from "./cypher-types.js";
 
 const LONG_NAME = 30;
@@ -41,7 +42,7 @@ export function actorHeader(actor, context) {
   };
   const sentence = actor.type != "companion" ? [] : [
     {
-      label: "CYPHERSYSTEM.IsA",
+      label: withArticle(game.i18n.localize("CYPHERSYSTEM.IsA"), actor.system.basic.disposition || game.i18n.localize("CYPHERSYSTEM.Disposition")),
       fields: [
         field("basic.disposition", {placeholder: "CYPHERSYSTEM.Disposition"}),
         field("basic.category", {placeholder: "CYPHERSYSTEM.Category"})

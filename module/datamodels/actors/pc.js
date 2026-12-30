@@ -111,6 +111,7 @@ export class PCData extends BaseActorData {
         general: new fields.SchemaField({
           gameMode: new fields.StringField({ initial: "Cypher" }),
           rollTwoD20: new fields.BooleanField({ initial: false }),
+          hasFocus: new fields.BooleanField({ initial: true }),  // new Cypher
           additionalSentence: new fields.SchemaField({
             active: new fields.BooleanField({ initial: false }),
             label: new fields.StringField({ initial: "" })

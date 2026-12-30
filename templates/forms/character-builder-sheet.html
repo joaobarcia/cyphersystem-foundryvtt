@@ -2,7 +2,6 @@
   <div class="background-image-rectangle {{sheetSettings.backgroundImage}}"></div>
   <section class="builder">
     <header class="builder-sentence">
-      <span>{{localize "CYPHERSYSTEM.Builder.IAm"}}</span>
       {{#each sentence as |part|}}
         {{#if part.word}}<span>{{part.word}}</span>
         {{else}}<a class="{{#if part.isEmpty}}empty{{/if}}" data-action="showStep" data-step="{{part.step}}">{{part.text}}</a>{{/if}}
@@ -18,10 +17,19 @@
       {{/each}}
     </nav>
 
+    {{!-- Doesn't scroll with the content --}}
+    <div class="builder-tasks {{#unless step.tasks}}done{{/unless}}" role="status">
+      {{#each step.tasks as |task|}}
+        {{#if task.section}}<a data-action="showSection" data-section="{{task.section}}" data-step="{{task.step}}">{{task.text}}</a>{{else}}<span>{{task.text}}</span>{{/if}}
+      {{else}}
+        <span><i class="fas fa-check"></i> {{localize "CYPHERSYSTEM.Builder.StepDone"}}</span>
+      {{/each}}
+    </div>
+
     <div class="builder-content" data-step="{{step.id}}" data-tooltip-class="content-page-tooltip-frame">
       {{#if choice}}
         {{#if choice.cards}}
-          <div class="builder-cards">
+          <div class="builder-cards" data-section="entry">
             {{#each choice.cards as |card|}}
               <button type="button" data-action="chooseEntry" data-uuid="{{card.uuid}}"><img src="{{card.img}}" alt="" loading="lazy" /><span>{{card.name}}</span></button>
             {{/each}}
@@ -40,22 +48,21 @@
               <input type="text" name="profession" value="{{choice.profession}}" placeholder="{{localize 'CYPHERSYSTEM.Builder.ProfessionExample'}}" />
             </label>
           {{else}}
-            {{#if choice.isFocus}}<p class="builder-hint">{{localize "CYPHERSYSTEM.Builder.ChooseInFlowchart" number=choice.amount}}</p>{{/if}}
             {{> systems/cyphersystem/templates/journal/content-page-article.html content=choice.page}}
           {{/if}}
         {{/if}}
       {{/if}}
 
       {{#if powers}}
-        <h3>{{localize "CYPHERSYSTEM.Builder.Origin"}}</h3>
-        <div class="builder-cards">
+        <h3>{{localize "CYPHERSYSTEM.Builder.Origin"}} {{> systems/cyphersystem/templates/forms/character-builder-left.html left=powers.originLeft}}</h3>
+        <div class="builder-cards" data-section="origin">
           {{#each powers.origins as |ability|}}
             <button type="button" class="builder-option {{#if ability.isChosen}}chosen{{/if}}" aria-pressed="{{ability.isChosen}}" data-action="chooseOrigin" data-uuid="{{ability.uuid}}" data-tooltip-html="{{ability.tooltip}}"><img src="{{ability.img}}" alt="" /><span>{{ability.name}}</span></button>
           {{/each}}
         </div>
-        <h3>{{localize "CYPHERSYSTEM.PowerShifts"}} <small>{{localize "CYPHERSYSTEM.Builder.Left" number=powers.left}}</small></h3>
+        <h3>{{localize "CYPHERSYSTEM.PowerShifts"}} {{> systems/cyphersystem/templates/forms/character-builder-left.html left=powers.left}}</h3>
         <p>{{localize "CYPHERSYSTEM.Builder.ShiftsHint"}}</p>
-        <div class="builder-rows">
+        <div class="builder-rows" data-section="shifts">
           {{#each powers.shifts as |shift|}}
             <div>
               <div><b>{{shift.name}}</b><div class="builder-description">{{{shift.description}}}</div></div>
@@ -66,27 +73,31 @@
       {{/if}}
 
       {{#if pools}}
-        <h3>{{localize "CYPHERSYSTEM.Builder.FreePoints"}} <small>{{localize "CYPHERSYSTEM.Builder.Left" number=pools.left}}</small></h3>
-        <div class="builder-rows">
+        <h3>{{localize "CYPHERSYSTEM.Builder.FreePoints"}} {{> systems/cyphersystem/templates/forms/character-builder-left.html left=pools.left}}</h3>
+        {{!-- The same layout as on the character sheet. The choices below are in the column of their Pool. --}}
+        <div class="builder-pools" data-section="points">
           {{#each pools.list as |pool|}}
-            <div>
-              <div>
-                <b>{{pool.label}}</b>
-                <small>{{pool.start}}{{#each pool.sources as |source|}} · +{{source.points}} {{source.name}}{{/each}}{{#if pool.points}} · +{{pool.points}} {{localize "CYPHERSYSTEM.Builder.ByYou"}}{{/if}}</small>
-              </div>
+            <div class="builder-pool">
+              <span class="builder-pool-label">{{pool.label}}</span>
               {{> systems/cyphersystem/templates/forms/character-builder-number.html action="changePoints" name=pool.pool number=pool.total canRemove=pool.points canAdd=pool.canAdd}}
+              <span class="builder-pool-edge">{{localize "CYPHERSYSTEM.Edge"}} <b>{{pool.edge}}</b></span>
+              <ul>
+                <li>{{localize "CYPHERSYSTEM.Builder.StartPoints" points=pool.start}}</li>
+                {{#each pool.sources as |source|}}<li>+{{source.points}} {{source.name}}</li>{{/each}}
+                {{#if pool.points}}<li>+{{pool.points}} {{localize "CYPHERSYSTEM.Builder.ByYou"}}</li>{{/if}}
+              </ul>
             </div>
           {{/each}}
         </div>
         {{#each pools.choices as |choice|}}
-          <h3>{{choice.name}} <small>{{localize "CYPHERSYSTEM.Builder.PoolChoice" points=choice.points}}</small></h3>
-          <div class="builder-chips">
-            {{#each choice.options as |option|}}<button type="button" class="builder-option {{#if option.isChosen}}chosen{{/if}}" aria-pressed="{{option.isChosen}}" data-action="choosePool" data-choice="{{choice.id}}" data-pool="{{option.pool}}">{{option.label}}</button>{{/each}}
+          <h3>{{choice.name}} <small>{{localize "CYPHERSYSTEM.Builder.PoolChoice" points=choice.points}}</small> {{> systems/cyphersystem/templates/forms/character-builder-left.html left=choice.left}}</h3>
+          <div class="builder-chips builder-pool-options" data-section="pool-{{choice.id}}">
+            {{#each choice.options as |option|}}{{#if option.isOffered}}<button type="button" class="builder-option {{#if option.isChosen}}chosen{{/if}}" aria-pressed="{{option.isChosen}}" data-action="choosePool" data-choice="{{choice.id}}" data-pool="{{option.pool}}">{{option.label}} +{{choice.points}}</button>{{else}}<span></span>{{/if}}{{/each}}
           </div>
         {{/each}}
         {{#if pools.edges}}
-          <h3>{{localize "CYPHERSYSTEM.Edge"}} <small>{{localize "CYPHERSYSTEM.Builder.EdgeHint"}}</small></h3>
-          <div class="builder-chips">
+          <h3>{{localize "CYPHERSYSTEM.Edge"}} <small>{{localize "CYPHERSYSTEM.Builder.EdgeHint"}}</small> {{> systems/cyphersystem/templates/forms/character-builder-left.html left=pools.edgeLeft}}</h3>
+          <div class="builder-chips builder-pool-options" data-section="edge">
             {{#each pools.edges as |option|}}<button type="button" class="builder-option {{#if option.isChosen}}chosen{{/if}}" aria-pressed="{{option.isChosen}}" data-action="chooseEdge" data-pool="{{option.pool}}">{{option.label}}</button>{{/each}}
           </div>
         {{/if}}
@@ -94,17 +105,19 @@
 
       {{#if skills}}
         {{#each skills.choices as |choice|}}
-          <h3>{{choice.name}}</h3>
+          <h3>{{choice.name}} {{> systems/cyphersystem/templates/forms/character-builder-left.html left=choice.left}}</h3>
           <p>{{choice.text}}</p>
-          <div class="builder-chips">
-            {{#each choice.options as |option|}}<button type="button" class="builder-option {{#if option.isChosen}}chosen{{/if}}" aria-pressed="{{option.isChosen}}" {{disabled (or choice.isFixed option.isTaken)}} data-action="chooseSkillOption" data-choice="{{choice.id}}" data-uuid="{{option.uuid}}">{{option.name}}{{#if option.rating}}<small>{{option.rating}}</small>{{/if}}</button>{{/each}}
+          <div class="builder-chips builder-skills" data-section="skill-{{choice.id}}">
+            {{#each choice.options as |option|}}
+              {{#if choice.isFixed}}<span class="builder-option chosen" {{#if option.tooltip}}data-tooltip-html="{{option.tooltip}}"{{/if}}>{{option.name}}{{#if option.badge}}<span class="builder-badge">{{option.badge}}</span>{{/if}}</span>
+              {{else}}{{> systems/cyphersystem/templates/forms/character-builder-skill.html action="chooseSkillOption" choice=choice.id skill=option}}{{/if}}
+            {{/each}}
           </div>
         {{/each}}
-        <h3>{{localize "CYPHERSYSTEM.Builder.OwnSkills"}} <small>{{localize "CYPHERSYSTEM.Builder.Left" number=skills.left}}</small></h3>
-        <p>{{localize (ifThen skills.realWorld "CYPHERSYSTEM.Builder.OwnSkillsRealWorld" "CYPHERSYSTEM.Builder.OwnSkillsHint")}}</p>
-        <p>{{localize "CYPHERSYSTEM.Builder.SpecializeHint"}}</p>
-        <div class="builder-chips">
-          {{#each skills.list as |skill|}}<button type="button" class="builder-option {{#if skill.isChosen}}chosen{{/if}}" aria-pressed="{{skill.isChosen}}" {{disabled skill.isTaken}} data-action="chooseSkill" data-uuid="{{skill.uuid}}">{{skill.name}}{{#if skill.rating}}<small>{{skill.rating}}</small>{{/if}}</button>{{/each}}
+        <h3>{{localize "CYPHERSYSTEM.Builder.OwnSkills"}} {{> systems/cyphersystem/templates/forms/character-builder-left.html left=skills.left}}</h3>
+        {{#if skills.realWorld}}<p>{{localize "CYPHERSYSTEM.Builder.OwnSkillsRealWorld"}}</p>{{/if}}
+        <div class="builder-chips builder-skills" data-section="skills">
+          {{#each skills.list as |skill|}}{{> systems/cyphersystem/templates/forms/character-builder-skill.html action="chooseSkill" skill=skill}}{{/each}}
         </div>
         <h3>{{localize "CYPHERSYSTEM.Builder.ExtraSkill"}}</h3>
         <p>{{localize "CYPHERSYSTEM.Builder.ExtraSkillHint"}}</p>
@@ -112,28 +125,32 @@
           <button type="button" class="builder-option {{#if skills.extraSkill}}chosen{{/if}}" aria-pressed="{{skills.extraSkill}}" data-action="toggleExtraSkill">{{localize "CYPHERSYSTEM.Builder.TakeExtraSkill"}}</button>
         </div>
         {{#if skills.inabilities}}
-          <h3>{{localize "CYPHERSYSTEM.Inability"}}</h3>
-          <div class="builder-chips">
-            {{#each skills.inabilities as |skill|}}<button type="button" class="builder-option {{#if skill.isChosen}}chosen{{/if}}" aria-pressed="{{skill.isChosen}}" {{disabled skill.isTaken}} data-action="chooseInability" data-uuid="{{skill.uuid}}">{{skill.name}}</button>{{/each}}
+          <h3>{{localize "CYPHERSYSTEM.Inability"}} {{> systems/cyphersystem/templates/forms/character-builder-left.html left=skills.inabilityLeft}}</h3>
+          <div class="builder-chips builder-skills" data-section="inability">
+            {{#each skills.inabilities as |skill|}}{{> systems/cyphersystem/templates/forms/character-builder-skill.html action="chooseInability" skill=skill}}{{/each}}
           </div>
         {{/if}}
       {{/if}}
 
       {{#if equipment}}
         {{#if equipment.hasBundle}}
-          <h3>{{localize "CYPHERSYSTEM.Builder.Bundle"}}</h3>
-          <p>{{localize "CYPHERSYSTEM.Builder.BundleHint"}}</p>
-          <div class="builder-chips">
-            <button type="button" class="builder-option {{#unless equipment.takesBundle}}chosen{{/unless}}" data-action="toggleBundle">{{localize (ifThen equipment.takesBundle "CYPHERSYSTEM.Builder.RemoveBundle" "CYPHERSYSTEM.Builder.TakeBundle")}}</button>
+          <div class="builder-alternatives">
+            <button type="button" class="builder-option {{#if equipment.takesBundle}}chosen{{/if}}" aria-pressed="{{equipment.takesBundle}}" data-action="chooseBundle" data-bundle="true"><img src="{{equipment.pictures.bundle}}" alt="" /><span><b>{{localize "CYPHERSYSTEM.Builder.Bundle"}}</b>{{localize "CYPHERSYSTEM.Builder.BundleHint"}}</span></button>
+            <span class="builder-or">{{localize "CYPHERSYSTEM.Builder.Or"}}</span>
+            <button type="button" class="builder-option {{#unless equipment.takesBundle}}chosen{{/unless}}" aria-pressed="{{not equipment.takesBundle}}" data-action="chooseBundle" data-bundle="false"><img src="{{equipment.pictures.own}}" alt="" /><span><b>{{localize "CYPHERSYSTEM.Builder.OwnEquipment"}}</b>{{equipment.ownHint}}</span></button>
           </div>
-          <div class="builder-bundle {{#unless equipment.takesBundle}}unused{{/unless}}">
-            {{#each equipment.bundle as |item|}}<span {{#if item.tooltip}}data-tooltip-html="{{item.tooltip}}"{{/if}}><img src="{{item.img}}" alt="" />{{item.name}}{{#if item.amount}} <b>{{item.amount}}</b>{{/if}}</span>{{/each}}
-            {{#if equipment.restOfBundle}}<p><b>{{localize "CYPHERSYSTEM.Builder.RestOfBundle"}}</b> {{equipment.restOfBundle}}</p>{{/if}}
-          </div>
+          {{#if equipment.takesBundle}}
+            <h3>{{localize "CYPHERSYSTEM.Builder.BundleContents"}}</h3>
+            <div class="builder-bundle">
+              {{#each equipment.bundle as |item|}}<span {{#if item.tooltip}}data-tooltip-html="{{item.tooltip}}"{{/if}}><img src="{{item.img}}" alt="" />{{item.name}}</span>{{/each}}
+              {{#if equipment.restOfBundle}}<p><b>{{localize "CYPHERSYSTEM.Builder.RestOfBundle"}}</b> {{equipment.restOfBundle}}</p>{{/if}}
+            </div>
+          {{/if}}
         {{/if}}
         {{#if equipment.weapons}}
-        <h3>{{localize "CYPHERSYSTEM.Weapons"}} <small>{{localize "CYPHERSYSTEM.Builder.Left" number=equipment.left}}</small></h3>
+        <h3>{{localize "CYPHERSYSTEM.Weapons"}} {{> systems/cyphersystem/templates/forms/character-builder-left.html left=equipment.left}}</h3>
           {{#if equipment.bundleWeapon}}<p>{{localize "CYPHERSYSTEM.Builder.BundleWeapon" weapon=equipment.bundleWeapon}}</p>{{/if}}
+        <div class="builder-weapons" data-section="weapons">
         {{#each equipment.weapons as |group|}}
           {{#if group.list}}
             <h4>{{group.label}}</h4>
@@ -142,23 +159,79 @@
             </div>
           {{/if}}
         {{/each}}
-        {{else unless equipment.hasBundle}}
-          <p>{{localize equipment.hint}}</p>
+        </div>
         {{/if}}
+        {{#each equipment.categories as |group|}}
+          <h3 class="builder-price">
+            <button type="button" data-action="togglePrice" data-category="{{group.category}}" aria-expanded="{{group.isOpen}}"><i class="fas fa-chevron-right"></i> <span>{{group.label}}</span>
+              {{> systems/cyphersystem/templates/forms/character-builder-left.html left=group.left}}
+              <small>{{group.chosen}}</small>
+            </button>
+          </h3>
+          <div class="builder-price-items" {{#unless group.isOpen}}hidden{{/unless}}>
+          <div class="builder-items" data-section="items-{{group.category}}">
+            {{#each group.groups as |kind|}}
+              <h4>{{localize kind.label}}</h4>
+              <div class="builder-cards">
+                {{#each kind.list as |item|}}
+                  <div class="builder-item {{#if item.number}}chosen{{/if}}" data-category="{{group.category}}" data-uuid="{{item.uuid}}">
+                    <button type="button" class="builder-option {{#if item.number}}chosen{{/if}} {{#if item.isFull}}full{{/if}}" aria-pressed="{{#if item.number}}true{{else}}false{{/if}}" data-action="chooseItem" data-category="{{group.category}}" data-uuid="{{item.uuid}}" {{#if item.tooltip}}data-tooltip-html="{{item.tooltip}}"{{/if}}><img src="{{item.img}}" alt="" loading="lazy" /><span>{{item.name}}</span></button>
+                    {{#if item.number}}{{> systems/cyphersystem/templates/forms/character-builder-number.html action="changeItem" name=item.name number=item.number canRemove=true canAdd=item.canAdd}}{{/if}}
+                  </div>
+                {{/each}}
+              </div>
+            {{/each}}
+          </div>
+          </div>
+        {{/each}}
+        {{#unless (or equipment.hasBundle equipment.categories)}}{{#if equipment.hint}}<p>{{localize equipment.hint}}</p>{{/if}}{{/unless}}
+      {{/if}}
+
+      {{#if cyphers}}
+        <p>{{cyphers.hint}}</p>
+        <div data-section="cyphers">
+          {{#each cyphers.list as |cypher|}}
+            <article class="builder-cypher">
+              <img src="{{cypher.img}}" alt="" />
+              <div class="content-page-text">
+                <h3>{{cypher.name}} <small>{{cypher.kind}}</small></h3>
+                {{{cypher.description}}}
+              </div>
+              {{#if ../cyphers.canRedraw}}<button type="button" class="builder-button" data-action="redrawCypher" data-uuid="{{cypher.uuid}}" data-tooltip="CYPHERSYSTEM.Builder.RedrawCypher" data-tooltip-class="builder-tooltip" aria-label="{{localize 'CYPHERSYSTEM.Builder.RedrawCypher'}}"><i class="fas fa-rotate"></i></button>
+              {{else if cypher.isRequested}}<small class="builder-requested">{{localize "CYPHERSYSTEM.Builder.CypherRequested"}}</small>
+              {{else}}<button type="button" class="builder-button" data-action="requestCypher" data-uuid="{{cypher.uuid}}" data-tooltip="CYPHERSYSTEM.Builder.RequestCypher" data-tooltip-class="builder-tooltip" aria-label="{{localize 'CYPHERSYSTEM.Builder.RequestCypher'}}"><i class="fas fa-rotate"></i></button>{{/if}}
+            </article>
+          {{/each}}
+          {{#if cyphers.button}}<button type="button" class="builder-button ready" data-action="drawCyphers"><i class="fas fa-cards-blank"></i> {{cyphers.button}}</button>{{/if}}
+        </div>
+      {{/if}}
+
+      {{#if identity}}
+        <h3>{{localize "CYPHERSYSTEM.Name"}}</h3>
+        <div class="builder-profession" data-section="name">
+          <input type="text" name="characterName" value="{{identity.name}}" aria-label="{{localize 'CYPHERSYSTEM.Name'}}" />
+        </div>
+        <h3>{{localize "CYPHERSYSTEM.Builder.Portrait"}}</h3>
+        <div class="builder-portrait">
+          <img src="{{identity.img}}" alt="" />
+          <div>
+            {{#if identity.canUpload}}
+              <input type="file" name="portraitFile" accept="image/*" hidden />
+              <button type="button" class="builder-button" data-action="uploadPortrait"><i class="fas fa-upload"></i> {{localize "CYPHERSYSTEM.Builder.Upload"}}</button>
+            {{/if}}
+            {{#if identity.canBrowse}}<button type="button" class="builder-button" data-action="browsePortrait"><i class="fas fa-folder-open"></i> {{localize "CYPHERSYSTEM.Builder.Browse"}}</button>{{/if}}
+            {{#unless identity.canChange}}<p>{{localize "CYPHERSYSTEM.Builder.PortraitByGM"}}</p>{{/unless}}
+          </div>
+        </div>
       {{/if}}
 
       {{#if summary}}
-        {{#if summary.open}}
-          <h3>{{localize "CYPHERSYSTEM.Builder.StillOpen"}}</h3>
-          <ul class="builder-open">
-            {{#each summary.open as |step|}}<li><a data-action="showStep" data-step="{{step.id}}">{{step.label}}</a>{{#each step.texts as |text|}}<span>{{text}}</span>{{/each}}</li>{{/each}}
-          </ul>
-        {{/if}}
-        <div class="builder-pools">
+        <div class="builder-summary-name"><img src="{{summary.identity.img}}" alt="" /><b>{{summary.identity.name}}</b></div>
+        <div class="builder-pools builder-totals">
           {{#each summary.pools as |pool|}}<div><small>{{pool.label}}</small><b>{{pool.total}}</b><small>{{#if pool.edge}}{{localize "CYPHERSYSTEM.Edge"}} {{pool.edge}}{{/if}}</small></div>{{/each}}
         </div>
-        <dl class="builder-summary">
-          {{#each summary.rows as |row|}}<dt>{{localize row.label}}</dt><dd>{{#each row.items as |item|}}<span {{#if item.tooltip}}data-tooltip-html="{{item.tooltip}}"{{/if}}>{{item.name}}{{#if item.amount}} <small>{{item.amount}}</small>{{/if}}</span>{{/each}}{{row.text}}</dd>{{/each}}
+        <dl class="builder-summary builder-summary-items">
+          {{#each summary.rows as |row|}}<dt>{{localize row.label}}</dt><dd>{{#each row.items as |item|}}<span {{#if item.tooltip}}data-tooltip-html="{{item.tooltip}}"{{/if}}>{{#if item.img}}<img src="{{item.img}}" alt="" />{{/if}}{{item.name}}{{#if item.amount}} <small>{{item.amount}}</small>{{/if}}</span>{{/each}}{{row.text}}</dd>{{/each}}
         </dl>
         {{#if summary.reminders}}
           <h3>{{localize "CYPHERSYSTEM.Builder.Reminders"}}</h3>
@@ -171,9 +244,9 @@
     </div>
 
     <footer class="builder-footer">
-      <span>{{#each step.missing as |text|}}<span>{{text}}</span>{{/each}}</span>
+      {{#if canStartOver}}<button type="button" class="builder-button builder-start-over" data-action="startOver"><i class="fas fa-rotate-left"></i> {{localize "CYPHERSYSTEM.Builder.StartOver"}}</button>{{/if}}
       {{#if previous}}<button type="button" class="builder-button" data-action="showStep" data-step="{{previous}}">{{localize "CYPHERSYSTEM.Builder.Back"}}</button>{{/if}}
-      {{#if next}}<button type="button" class="builder-button {{#unless step.missing}}ready{{/unless}}" data-action="showStep" data-step="{{next}}">{{localize "CYPHERSYSTEM.Builder.Next" step=nextLabel}}</button>
+      {{#if next}}<button type="button" class="builder-button {{#unless step.tasks}}ready{{/unless}}" data-action="showStep" data-step="{{next}}">{{localize "CYPHERSYSTEM.Builder.Next" step=nextLabel}}</button>
       {{else}}<button type="button" class="builder-button ready" data-action="applyBuild">{{localize "CYPHERSYSTEM.Builder.Apply"}}</button>{{/if}}
     </footer>
   </section>

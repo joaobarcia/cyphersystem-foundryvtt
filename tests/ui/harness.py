@@ -139,11 +139,12 @@ def equal(actual, expected):
     assert actual == expected, f"got {actual}, want {expected}"
 
 
-def run(test):
+def run(test, canvas=False):
+    """Without a canvas, screenshots are much faster, because WebGL has to be drawn by the processor."""
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(
             executable_path=os.environ.get("CHROMIUM"),
-            args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader"],
+            args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] if canvas else ["--disable-gpu"],
         )
         t = Tester(browser)
         test(t)

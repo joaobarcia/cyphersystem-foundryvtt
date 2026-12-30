@@ -5,6 +5,7 @@
 
 import {isNewCypher} from "./rules-edition.js";
 import {activateChatTables} from "./chat-tables.js";
+import {activateCypherRequests} from "./cypher-requests.js";
 import {activateOfferedItems} from "./offered-items.js";
 import {activateTextEditors} from "./text-editors.js";
 import {activateTooltips} from "./tooltips.js";
@@ -18,6 +19,24 @@ export function rollIcon() {
   return isNewUI() ? "cypher-die" : "fa-item fas fa-dice-d20";
 }
 
+/** The theme of Foundry for windows, messages, and pages of the interface style. */
+export function uiTheme() {
+  return isNewUI() && game.settings.get("cyphersystem", "interfaceStyle") == "horror" ? "theme-dark" : "theme-light";
+}
+
+// The windows have the light theme in their options, because these are read before the setting is known
+function useDarkTheme() {
+  const makeDark = element => {
+    element.classList.remove("theme-light");
+    element.classList.add("themed", "theme-dark");
+  };
+  Hooks.on("renderApplicationV2", (_app, element) => {
+    const ours = element.matches(".cyphersystem, .cypher-dialog, .chat-popout") || element.querySelector(".content-page");
+    if (ours) makeDark(element);
+  });
+  Hooks.on("renderChatMessageHTML", (_message, html) => makeDark(html));
+}
+
 // Has to run after the rules edition and the interface style are registered
 export function applyUIStyle() {
   const classes = isNewUI()
@@ -29,15 +48,18 @@ export function applyUIStyle() {
   if (!isNewUI()) return;
   activateChatTables();
   activateOfferedItems();
+  activateCypherRequests();
   for (const activate of [activateTooltips, activateTextEditors]) {
     activate(document.body);
     Hooks.on("openDetachedWindow", (id, win) => activate(win.document.body));
   }
 
-  // Small dialogs have the same light background as the other windows, also in Foundry's dark theme
+  // Small dialogs have the same background as the other windows, also in Foundry's dark theme
   Hooks.on("renderDialogV2", (dialog, element) => {
     if (element.classList.contains("cypher-dialog")) element.classList.add("themed", "theme-light");
   });
+
+  if (uiTheme() == "theme-dark") useDarkTheme();
 
   // Some texts are different, for example because the New UI doesn't use the Alt key
   Hooks.once("i18nInit", () => {

@@ -301,6 +301,8 @@ export class CypherActorSheetPC extends CypherActorSheet {
     const sentenceParts = [basic.descriptor, basic.species, basic.type, basic.focus, basic.additionalSentence];
     context.longName = (teen ? this.actor.system.teen.basic.name : this.actor.name).length > 30;
     context.longSentence = !teen && sentenceParts.join(" ").length > 60;
+    // Characters that already have a species keep it if the setting is turned off
+    context.showSpecies = context.sheetSettings.useSpecies || !!basic.species;
     context.pools = this.#pools(context, teen);
     context.canBuild = isNewUI() && canBuild(this.actor);
     context.wounds = getWounds(this.actor, teen);

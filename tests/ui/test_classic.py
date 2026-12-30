@@ -128,7 +128,7 @@ def test(t):
         new = t.open_sheet("Tess")
         equal(new.locator(".pc-top").count(), 1)
         equal(new.locator("nav [data-tab=abilities]").count(), 0)
-        assert "Exo 2" in new.locator(".window-content").evaluate("e => getComputedStyle(e).fontFamily")
+        assert "Libre Franklin" in new.locator(".window-content").evaluate("e => getComputedStyle(e).fontFamily")
         equal(t.js("game.i18n.localize('CYPHERSYSTEM.ShowDescription')"), "Show Description")
         assert new.locator("img.pc-logo").evaluate("e => e.naturalWidth > 0 && e.src.includes('compatible-cypher-black')"), "logo"
     t.check("new interface with the new Cypher", switch)

@@ -42,14 +42,16 @@
         <label>{{localize 'CYPHERSYSTEM.Is'}}</label>
         {{sentenceInput "system.teen.basic.descriptor" actor.system.teen.basic.descriptor "CYPHERSYSTEM.Descriptor"}}
       {{else}}
-        <label>{{localize 'CYPHERSYSTEM.IsA'}}</label>
+        <label>{{withArticle 'CYPHERSYSTEM.IsA' actor.system.basic.descriptor 'CYPHERSYSTEM.Descriptor'}}</label>
         {{sentenceInput "system.basic.descriptor" actor.system.basic.descriptor "CYPHERSYSTEM.Descriptor"}}
-        {{#if sheetSettings.useSpecies}}
+        {{#if showSpecies}}
           {{sentenceInput "system.basic.species" actor.system.basic.species "CYPHERSYSTEM.Species"}}
         {{/if}}
         {{sentenceInput "system.basic.type" actor.system.basic.type "CYPHERSYSTEM.Type"}}
-        <label>{{localize 'CYPHERSYSTEM.Who'}}</label>
-        {{sentenceInput "system.basic.focus" actor.system.basic.focus "CYPHERSYSTEM.Focus" (eq actor.system.settings.general.gameMode "Strange")}}
+        {{#if actor.system.settings.general.hasFocus}}
+          <label>{{localize 'CYPHERSYSTEM.Who'}}</label>
+          {{sentenceInput "system.basic.focus" actor.system.basic.focus "CYPHERSYSTEM.Focus" (eq actor.system.settings.general.gameMode "Strange")}}
+        {{/if}}
         {{#if actor.system.settings.general.additionalSentence.active}}
           {{sentenceInput "system.basic.additionalSentence" actor.system.basic.additionalSentence sheetSettings.additionalSentenceLabel (eq actor.system.settings.general.gameMode "Strange")}}
         {{/if}}

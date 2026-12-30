@@ -19,6 +19,13 @@ def test(t):
     def header():
         inputs = sheet.locator(".pc-sentence input").evaluate_all("list => list.map(e => e.value)")
         equal(inputs, ["Brash", "Barbarian", "Blazes With Fire"])
+        # "an" depends on the descriptor
+        article = sheet.locator(".pc-sentence label").first
+        for descriptor, text in (("Appealing", "is an"), ("Honorable", "is an"), ("Unique", "is a"), ("", "is a"), ("Brash", "is a")):
+            sheet.locator("[name='system.basic.descriptor']").fill(descriptor)
+            sheet.locator("[name='system.basic.descriptor']").press("Tab")
+            t.wait()
+            equal((descriptor, article.inner_text()), (descriptor, text))
         equal(sheet.locator(".sheet-header .pc-facts input").evaluate_all("list => list.map(e => e.value)"), ["2", "3"])
         labels = sheet.locator(".pc-advancement-numbers label").evaluate_all("list => list.map(e => e.textContent.trim())")
         equal(labels, ["Effort", "Resource Points", "Recovery roll bonus"])

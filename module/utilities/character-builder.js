@@ -12,11 +12,16 @@ export const POOLS = ["might", "speed", "intellect"];
 export const FREE_POINTS = 6;
 export const MAX_SHIFTS = 3;  // of the same kind
 const START_POOL = 8;
+const CYPHER_LIMIT = 2;
 const MAX_SKILL_LEVEL = 2;
+// Equipment that can be chosen instead of the bundle, by price category
+export const ITEM_AMOUNTS = {expensive: 1, moderate: 5, inexpensive: 6};
 const WOUNDS = ["minor", "moderate", "major"];
 
 export function newBuild() {
   return {
+    name: null,               // null keeps the name and the portrait of the character
+    img: null,
     entries: {},              // uuid of the type, descriptor, species, and focus
     realWorld: false,         // characters without a type and focus
     profession: "",
@@ -32,7 +37,9 @@ export function newBuild() {
     inability: "",
     skillChoices: {},         // skill for each choice of a descriptor or species
     bundle: true,
-    weapons: []
+    weapons: [],
+    items: {},                // amounts by price category and uuid, for example {moderate: {uuid: 2}}
+    cyphers: []               // uuids. They are saved on the character, see forms/character-builder-sheet.js.
   };
 }
 
@@ -48,7 +55,7 @@ function hasAbility(entry, name) {
  * The steps for this character. Some depend on earlier choices: humans have a second descriptor, some superheroes have a
  * second focus, and characters of the real world have no type or focus.
  */
-export function buildSteps(build, entries, useSpecies) {
+export function buildSteps(build, entries, {useSpecies, drawCyphers}) {
   const {type, species} = entries;
   const hasSecondDescriptor = !!changesOf(species).other?.some(text => text.startsWith("Choose a second descriptor"));
   const steps = [
@@ -62,6 +69,8 @@ export function buildSteps(build, entries, useSpecies) {
     {id: "pools"},
     {id: "skills"},
     {id: "equipment"},
+    drawCyphers && {id: "cyphers"},
+    {id: "identity"},
     {id: "summary"}
   ];
   return steps.filter(Boolean);
@@ -126,6 +135,25 @@ export function takesBundle(build, type) {
   return build.bundle && !build.realWorld && !!changesOf(type).equipmentBundle?.length;
 }
 
+/** Superheroes have no bundle and no equipment to choose. Characters of the real world have no bundle in the compendium. */
+export function choosesItems(build, type) {
+  return build.realWorld || (!build.bundle && !!changesOf(type).equipmentBundle?.length);
+}
+
+export function itemsLeft(build, category) {
+  return ITEM_AMOUNTS[category] - Object.values(build.items[category] ?? {}).reduce((sum, amount) => sum + amount, 0);
+}
+
+/** The equipment besides the chosen weapons, and what only exists as text. */
+export function chosenEquipment(build, type) {
+  if (takesBundle(build, type)) return readBundle(type);
+  if (!choosesItems(build, type)) return {items: [], rest: []};
+  return {
+    items: Object.keys(ITEM_AMOUNTS).flatMap(category => Object.entries(build.items[category] ?? {}).map(([uuid, amount]) => ({uuid, amount}))),
+    rest: ["Clothing", "Money"].map(key => game.i18n.localize("CYPHERSYSTEM.Builder.Own" + key))
+  };
+}
+
 /** How many weapons can be chosen. The type gives them, unless the ones of the equipment bundle are taken instead. */
 export function weaponAmount(build, type) {
   if (build.realWorld) return 0;
@@ -148,6 +176,14 @@ export function canUseWeapon(item, type) {
   return weight == "light" || freelyUse.includes(weight + "Weapon") || other.some(text => WEAPON_KINDS[text]?.test(item.name));
 }
 
+/** Characters of the real world have no type that says what they can use. */
+export function canUseItem(item, build, type) {
+  if (build.realWorld) return true;
+  if (item.type == "attack") return canUseWeapon(item, type);
+  const [weight, kind] = item.system.basic.type?.split(" ") ?? [];
+  return item.type != "armor" || kind != "armor" || !!changesOf(type).freelyUse?.includes(weight + "Armor");
+}
+
 /** The chosen weapons that count. The others stay in the draft, in case the bundle is removed again. */
 export function chosenWeapons(build, type) {
   const amount = weaponAmount(build, type);
@@ -166,30 +202,67 @@ export function wounds(entries, steps) {
   }));
 }
 
-/** What is still missing in a step, as a list of {key, number} for the texts CYPHERSYSTEM.Builder.Missing… */
+// The abilities of the first tier. Types give all of them, foci only those that are chosen.
+function abilityUuids(build, entries, steps) {
+  const uuids = activeEntries(entries, steps).flatMap(({id, changes}) => {
+    return changes.choose ? (build.abilities[id] ?? []) : (changes.abilities ?? []).filter(({tier}) => tier == 1).map(({uuid}) => uuid);
+  });
+  if (build.origin && steps.some(({id}) => id == "powers")) uuids.push(build.origin);
+  return uuids;
+}
+
+/** How many cyphers the character can have. "Cypher Use" and "Power Cypher Use" allow one more. */
+export function cypherLimit(build, entries, steps) {
+  return CYPHER_LIMIT + abilityUuids(build, entries, steps).filter(uuid => /^(Power )?Cypher Use\b/.test(fromUuidSync(uuid)?.name)).length;
+}
+
+/** The cyphers that count. There can be more of them if the limit was higher before. */
+export function drawnCyphers(build, entries, steps) {
+  return steps.some(({id}) => id == "cyphers") ? build.cyphers.slice(0, cypherLimit(build, entries, steps)) : [];
+}
+
+/**
+ * What is still missing in a step, as a list of {key, number, section, name} for the texts CYPHERSYSTEM.Builder.Missing…
+ * The section is the part of the step where it can be chosen, and the name is the entry that gives the choice.
+ */
 export function missing(step, build, entries, steps) {
   const choices = openChoices(entries, steps);
   const list = [];
-  const need = (key, number) => {
-    if (number > 0) list.push({key, number});
+  const need = (key, number, section, name) => {
+    if (number > 0) list.push({key, number, section, name});
   };
 
   if (step.pack) {
-    if (!entries[step.id] && !(step.id == "type" && build.realWorld)) need("Entry", 1);
-    else if (step.pack == "foci") need("Abilities", (changesOf(entries[step.id]).choose?.first ?? 0) - (build.abilities[step.id]?.length ?? 0));
+    if (!entries[step.id] && !(step.id == "type" && build.realWorld)) need("Entry", 1, "entry");
+    else if (step.pack == "foci") need("Abilities", (changesOf(entries[step.id]).choose?.first ?? 0) - (build.abilities[step.id]?.length ?? 0), "flowchart");
   } else if (step.id == "powers") {
-    if (changesOf(entries.type).originAbilities && !build.origin) need("Origin", 1);
-    need("Shifts", shiftsLeft(build, entries.type));
+    if (changesOf(entries.type).originAbilities && !build.origin) need("Origin", 1, "origin");
+    need("Shifts", shiftsLeft(build, entries.type), "shifts");
   } else if (step.id == "pools") {
-    need("Points", pointsLeft(build));
-    need("Pool", choices.pools.filter(choice => !chosenPool(build, choice)).length);
-    if (choices.hasEdge && !build.edge) need("Edge", 1);
+    need("Points", pointsLeft(build), "points");
+    for (const choice of choices.pools) {
+      if (!chosenPool(build, choice)) need("Pool", 1, `pool-${choice.id}`, choice.name);
+    }
+    if (choices.hasEdge && !build.edge) need("Edge", 1, "edge");
   } else if (step.id == "skills") {
-    need("Skills", skillAmount(build) - build.skills.length + choices.skills.filter(choice => !chosenSkill(build, choice)).length);
-    if (build.extraSkill && !build.inability) need("Inability", 1);
+    // One text for each entry, also if it gives several choices
+    const open = choices.skills.filter(choice => !chosenSkill(build, choice));
+    for (const name of new Set(open.map(choice => choice.name))) {
+      const ofEntry = open.filter(choice => choice.name == name);
+      need("SkillOf", ofEntry.length, `skill-${ofEntry[0].id}`, name);
+    }
+    need("Skills", skillAmount(build) - build.skills.length, "skills");
+    if (build.extraSkill && !build.inability) need("Inability", 1, "inability");
   } else if (step.id == "equipment") {
-    if (!entries.type && !build.realWorld) need("Type", 1);
-    need("Weapons", weaponsLeft(build, entries.type));
+    if (!entries.type && !build.realWorld) need("Type", 1, "entry");
+    need("Weapons", weaponsLeft(build, entries.type), "weapons");
+    if (choosesItems(build, entries.type)) {
+      for (const category of Object.keys(ITEM_AMOUNTS)) need(category.capitalize(), itemsLeft(build, category), `items-${category}`);
+    }
+  } else if (step.id == "cyphers") {
+    need("Cyphers", cypherLimit(build, entries, steps) - build.cyphers.length, "cyphers");
+  } else if (step.id == "identity") {
+    if (build.name != null && !build.name.trim()) need("Name", 1, "name");
   }
   return list;
 }
@@ -269,16 +342,10 @@ async function createEquipment(uuid, amount) {
 }
 
 async function collectItems(build, entries, steps) {
-  const active = activeEntries(entries, steps);
   const items = [];
 
-  // Types give all of their abilities, foci only those that are chosen
-  for (const {id, changes} of active) {
-    const uuids = changes.choose ? (build.abilities[id] ?? []) : (changes.abilities ?? []).filter(({tier}) => tier == 1).map(({uuid}) => uuid);
-    for (const uuid of uuids) items.push(await createData(uuid));
-  }
+  for (const uuid of abilityUuids(build, entries, steps)) items.push(await createData(uuid));
   if (steps.some(step => step.id == "powers")) {
-    if (build.origin) items.push(await createData(build.origin));
     for (const {name, description} of await powerShifts()) {
       if (build.shifts[name]) items.push({name, type: "power-shift", system: {description, basic: {shifts: build.shifts[name]}}});
     }
@@ -296,9 +363,8 @@ async function collectItems(build, entries, steps) {
   }
   if (build.extraSkill && build.inability) items.push(await createData(build.inability, {"system.basic.rating": "Inability"}));
 
-  const equipment = takesBundle(build, entries.type) ? readBundle(entries.type).items : [];
-  for (const {uuid, amount} of equipment) items.push(await createEquipment(uuid, amount));
-  for (const uuid of chosenWeapons(build, entries.type)) items.push(await createData(uuid));
+  for (const {uuid, amount} of chosenEquipment(build, entries.type).items) items.push(await createEquipment(uuid, amount));
+  for (const uuid of [...chosenWeapons(build, entries.type), ...drawnCyphers(build, entries, steps)]) items.push(await createData(uuid));
   return items.filter(Boolean);
 }
 
@@ -310,10 +376,19 @@ export async function applyBuild(actor, build, entries, steps) {
     "system.basic.descriptor": parts.descriptor,
     "system.basic.type": parts.type,
     "system.basic.focus": parts.focus,
+    "system.settings.general.hasFocus": steps.some(step => step.id == "focus"),
+    "system.equipment.cypherLimit": cypherLimit(build, entries, steps),
     // For later tiers, and to see where everything came from
     "flags.cyphersystem.build": build
   };
   if (useSpecies) update["system.basic.species"] = parts.species;
+  const name = build.name?.trim();
+  if (name) {
+    update.name = name;
+    // The name of the token only changes if it wasn't a different one. Foundry does the same for the picture.
+    if (actor.prototypeToken.name == actor.name) update["prototypeToken.name"] = name;
+  }
+  if (build.img) update.img = build.img;
   for (const {pool, total, edge} of calculatePools(build, entries, steps)) {
     update[`system.pools.${pool}`] = {value: total, max: total, edge};
   }
@@ -324,11 +399,12 @@ export async function applyBuild(actor, build, entries, steps) {
   for (const {changes} of activeEntries(entries, steps)) {
     for (const use of changes.freelyUse ?? []) update[`system.settings.combat.freelyUse.${use}`] = true;
   }
+  if (items.some(item => item.type == "cypher")) update["system.settings.equipment.cyphers.active"] = true;
   if (items.some(item => item.type == "power-shift")) update["system.settings.skills.powerShifts.active"] = true;
 
   if (build.background && entries.type && !build.realWorld) update["system.description"] = `${actor.system.description}<p>${build.background}</p>`;
   const notes = reminders(build, entries, steps);
-  const rest = takesBundle(build, entries.type) ? readBundle(entries.type).rest : [];
+  const {rest} = chosenEquipment(build, entries.type);
   if (rest.length) notes.push({name: game.i18n.localize("CYPHERSYSTEM.Builder.RestOfBundle"), html: htmlEscape(rest.join(", "))});
   if (notes.length) {
     const list = notes.map(({name, html}) => `<li><strong>${htmlEscape(name)}:</strong> ${html}</li>`).join("");

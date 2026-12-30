@@ -76,12 +76,25 @@ export async function randomCypher() {
 }
 
 /**
+ * Cyphers for a new character: standard and manifest ones, but neither nonstandard ones nor the two highest powers.
+ * @param {string[]} uuids  Cyphers that shouldn't appear
+ */
+export async function startingCyphers(amount, uuids = []) {
+  // The power of a teleporter can be too high
+  const isUnfit = item => cypherKind(item) == "nonstandard" || (cypherKind(item) == "manifest" && !item.flags.cyphersystem.power);
+  const cyphers = await game.packs.get(CYPHERS).getDocuments();
+  return randomLoot(["standard", "manifest"], amount, ["low", "medium", "advanced"], cyphers.filter(item => isUnfit(item) || uuids.includes(item.uuid)));
+}
+
+/**
  * Each kind is equally likely. The powers are for manifest cyphers.
  * An item only appears once, also if it's in the list already. There are fewer items if not enough fit.
  */
 export async function randomLoot(kinds, amount, powers = Object.keys(POWER_CHANCES), list = []) {
   const available = new Map();
-  for (const kind of kinds) available.set(kind, (await availableItems(kind)).filter(item => !list.includes(item)));
+  // The compendium can load an item again, so it isn't always the same object
+  const uuids = new Set(list.map(({uuid}) => uuid));
+  for (const kind of kinds) available.set(kind, (await availableItems(kind)).filter(item => !uuids.has(item.uuid)));
   if (available.has("manifest")) {
     available.set("manifest", available.get("manifest").filter(cypher => powers.some(power => fitsPower(cypher, power))));
   }

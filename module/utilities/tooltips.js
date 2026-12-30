@@ -1,10 +1,13 @@
 /**
  * Tooltips of the New UI appear at once, instead of after the delay of Foundry or the browser.
+ * Only the large descriptions in the character builder keep the delay of Foundry, because they would cover the options
+ * while the mouse moves across them.
  */
 
 // Everything that belongs to this system
 const AREAS = ".cyphersystem, .cypher-dialog, .roll-card, .cypher-round-action";
 const TOOLTIPS = "[data-tooltip], [data-tooltip-text], [data-tooltip-html]";
+const WITH_DELAY = ".builder [data-tooltip-html]";
 const TEXT_EDITORS = "prose-mirror, .ProseMirror";
 
 export function activateTooltips(body) {
@@ -17,7 +20,7 @@ function showTooltip(event) {
   if (!element.closest(AREAS) || element.closest(TEXT_EDITORS)) return;
   if (foundry.nue.Tour.tourInProgress) return;
   if (element.title) replaceTitle(element);
-  if (element.matches(TOOLTIPS)) activate(element);
+  if (element.matches(TOOLTIPS) && !element.matches(WITH_DELAY)) activate(element);
 }
 
 function hideTooltip(event) {

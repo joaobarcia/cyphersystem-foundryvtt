@@ -1,26 +1,25 @@
-// Part of the world of dev.sh: opens the sheet, the roll window, and the chat, and reloads the page after changes to the code.
+// Part of the world of dev.sh: opens the character builder, and reloads the page after changes to the code.
+
+import {canBuild} from "/systems/cyphersystem/module/utilities/character-builder.js";
+import {openCharacterBuilder} from "/systems/cyphersystem/module/forms/character-builder-sheet.js";
+
+const NAME = "New Character";
 
 Hooks.on("hotReload", function (data) {
   if (data.extension == "js") foundry.utils.debouncedReload();
 });
 
 Hooks.once("ready", async function () {
-  const actor = game.actors.getName("Tess");
-  if (!actor || !game.user.isGM) return;
-  ui.sidebar.expand();
-  ui.sidebar.changeTab("chat", "primary");
-  await actor.sheet.render(true, {position: {left: 110, top: 20}});
-  const tab = sessionStorage.getItem("dev-tab") || "combat";
-  actor.sheet.element.querySelector(`nav [data-tab="${tab}"], .tabs [data-tab="${tab}"]`)?.click();
-  await game.cyphersystem.rollEngineMain({actorUuid: actor.uuid, skipDialog: false, pool: "Might", title: "Climbing"});
-  setTimeout(function () {
-    const roll = foundry.applications.instances.values().find((app) => app.constructor.name == "RollEngineDialogSheet");
-    roll?.setPosition({left: 790, top: 20});
-  }, 300);
+  // The world is empty until dev_world.py has created the example characters
+  if (!game.actors.getName("Tess") || !game.user.isGM) return;
+  const actor = game.actors.find((actor) => actor.name == NAME && canBuild(actor)) ?? await Actor.create({name: NAME, type: "pc"});
+  openCharacterBuilder(actor);
 });
 
-// Remember the open tab of the sheet
-document.addEventListener("click", function (event) {
-  const tab = event.target.closest?.(".application.actor nav [data-tab], .application.actor .tabs [data-tab]");
-  if (tab) sessionStorage.setItem("dev-tab", tab.dataset.tab);
+// Go back to the same step after the page was loaded again
+Hooks.on("renderCharacterBuilderSheet", function (app, element) {
+  const step = sessionStorage.getItem("dev-step");
+  if (!app.devStepShown && step) element.querySelector(`.builder-steps [data-step="${step}"]`)?.click();
+  else sessionStorage.setItem("dev-step", element.querySelector(".builder-content").dataset.step);
+  app.devStepShown = true;
 });

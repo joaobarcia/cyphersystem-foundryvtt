@@ -7,7 +7,7 @@
  */
 
 import {genreNames} from "../utilities/genres.js";
-import {isNewUI} from "../utilities/ui-style.js";
+import {isNewUI, uiTheme} from "../utilities/ui-style.js";
 
 const {JournalEntryPageProseMirrorSheet, JournalEntrySheet} = foundry.applications.sheets.journal;
 
@@ -307,7 +307,7 @@ export function activateContentPage(element) {
 
 // For elements within data-tooltip-class="content-page-tooltip-frame"
 export function abilityTooltip(html) {
-  return `<div class="content-page content-page-text content-page-tooltip themed theme-light">${html}</div>`;
+  return `<div class="content-page content-page-text content-page-tooltip themed ${uiTheme()}">${html}</div>`;
 }
 
 // Go from the flowchart to the description

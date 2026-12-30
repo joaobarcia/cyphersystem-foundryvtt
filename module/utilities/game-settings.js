@@ -65,7 +65,8 @@ export async function registerGameSettings() {
     choices: {
       standard: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleStandard"),
       fantasy: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleFantasy"),
-      scienceFiction: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleScienceFiction")
+      scienceFiction: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleScienceFiction"),
+      horror: game.i18n.localize("CYPHERSYSTEM.SettingInterfaceStyleHorror")
     },
     config: true,
     requiresReload: true
@@ -139,6 +140,15 @@ export async function registerGameSettings() {
     default: false,
     config: true,
     requiresReload: true
+  });
+
+  game.settings.register("cyphersystem", "drawCyphers", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingDrawCyphers"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingDrawCyphersHint"),
+    scope: "world",
+    type: Boolean,
+    default: true,
+    config: true
   });
 
   // Roll settings
