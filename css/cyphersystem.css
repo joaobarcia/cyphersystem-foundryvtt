@@ -182,6 +182,15 @@ body {
 
 /* Styles of the setting "Interface Style". They only change fonts, colors, and corners, but not the layout. */
 
+.cypher-new-ui.cypher-style-standard {
+  --cypher-eased: #356a42;
+  --cypher-eased-more: #3d549c;
+  --cypher-hindered: #a03a32;
+  --cypher-row-hover: rgb(80, 84, 150, 0.13);
+  --cypher-row-glow: 0 0 10px rgb(80, 84, 150, 0.32), inset 0 0 10px rgb(80, 84, 150, 0.16);
+  --cypher-die-glow: rgb(80, 84, 150);
+}
+
 .cypher-new-ui.cypher-style-fantasy {
   --cypher-font: "Alegreya", serif;
   --cypher-title-font: "Almendra", "Alegreya", serif;
@@ -198,6 +207,9 @@ body {
   --cypher-damage: #8e1b1b;
   --cypher-damage-hover: #701212;
   --cypher-wound: #a34a3f;
+  --cypher-eased: #56631c;
+  --cypher-eased-more: #345878;
+  --cypher-hindered: #9c381f;
   --cypher-glow: 190, 80, 0;
   --cypher-open-light: #ffe9c0;  /* with white, orange would look pink */
   --cypher-die-glow: rgb(200, 90, 0);
@@ -219,6 +231,9 @@ body {
   --cypher-accent-hover: #0a4f64;
   --cypher-damage: #a3212f;
   --cypher-damage-hover: #821723;
+  --cypher-eased: #10695a;
+  --cypher-eased-more: #2a55a0;
+  --cypher-hindered: #a8324a;
   --cypher-glow: 0, 130, 190;
   --cypher-die-glow: rgb(0, 150, 210);
   --cypher-open-light: white;
