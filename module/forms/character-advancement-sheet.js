@@ -10,7 +10,7 @@ import {
 } from "../utilities/character-advancement.js";
 import {abilityName, POOLS} from "../utilities/character-builder.js";
 import {fittingEntries} from "../utilities/genres.js";
-import {abilityTooltip, activateContentPage, prepareContentPage} from "./content-page-sheet.js";
+import {abilityTooltip, activateContentPage, prepareContentPage, showArrows, showLocked} from "./content-page-sheet.js";
 import {getDialogBackground} from "./sheet-customization.js";
 
 const {ApplicationV2, HandlebarsApplicationMixin} = foundry.applications.api;
@@ -311,7 +311,6 @@ export class CharacterAdvancementSheet extends HandlebarsApplicationMixin(Applic
         if (this.#activePages.has(page)) continue;
         this.#activePages.add(page);
         activateContentPage(page, {followsCursor: false});
-        for (const button of page.querySelectorAll(".content-page-chart button")) button.dataset.description = button.dataset.tooltipHtml ?? "";
       }
       this.#activateFlowchart(section, step);
     }
@@ -360,27 +359,11 @@ export class CharacterAdvancementSheet extends HandlebarsApplicationMixin(Applic
         check.className = "advance-check fas fa-check";
         button.append(check);
       } else if (reasons.length) {
-        const list = reasons.map(({key, tier, names}) => `<li>${localize("Locked" + key, {tier, names: names?.join(", ")})}</li>`).join("");
-        const hint = `<div class="advance-reasons"><b>${localize("Locked")}</b><ul>${list}</ul></div>`;
-        // Above the description
-        button.dataset.tooltipHtml = button.dataset.description.replace(/^<div[^>]*>/, frame => frame + hint) || abilityTooltip(hint);
+        showLocked(button, reasons.map(({key, tier, names}) => localize("Locked" + key, {tier, names: names?.join(", ")})));
       }
     }
 
-    // Arrows are active if they come from such an ability
-    for (const line of section.querySelectorAll(".content-page-chart path")) {
-      const isActive = isTaken(line.dataset.from);
-      line.classList.toggle("active", isActive);
-      if (isActive) {
-        line.parentElement.append(line);  // above the others
-        section.querySelector(`.content-page-chart button[data-uuid="${line.dataset.to}"]`)?.parentElement.classList.add("reached");
-      }
-    }
-    // Between abilities of the same tier
-    for (const arrow of section.querySelectorAll(".content-page-chart-node > i")) {
-      const [left, right] = [arrow.parentElement, arrow.parentElement.nextElementSibling].map(node => node?.querySelector("button").dataset.uuid);
-      arrow.classList.toggle("active", !!(leads(left, right) || leads(right, left)));
-    }
+    showArrows(section, isTaken, leads);
   }
 
   /* Actions */

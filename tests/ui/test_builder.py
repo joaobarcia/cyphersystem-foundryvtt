@@ -68,11 +68,23 @@ def test(t):
         equal(content.locator(".content-page-heading .content-page-tag").all_inner_texts(), ["Choose 2"])
         t.shot(window, "builder-focus-open")
         texts = []
+        chart.evaluate("e => { e.isSame = true; }")
+        equal(chart.locator("path.active").count(), 0)
         for name in ("Hunter’s Determination", "Knowledge of Nature", "Sneak Attack"):
             chart.locator("button", has_text=name).first.click()
             t.wait()
             texts.append(tasks.inner_text().strip())
         equal(texts, ["Choose 1 more ability of tier 1 in the flowchart", "Everything is chosen", "Everything is chosen"])
+        # The same looks and arrows as in the window for advancing. The flowchart stays the same element, so it doesn't flash.
+        equal(chart.evaluate("e => e.isSame"), True)
+        locked = chart.locator("button", has_text="Quarry").first
+        equal([chart.locator(".builder-option").count() + chart.locator(".locked").count(), "locked" in locked.get_attribute("class")], [chart.locator("button").count(), True])
+        taken = "e => [...new Set([...e.querySelectorAll('path.active')].map(line => e.querySelector(`button[data-uuid=\"${line.dataset.from}\"]`).className))]"
+        arrows = chart.evaluate(taken)
+        assert all("chosen" in name for name in arrows), arrows
+        locked.hover()
+        page.wait_for_function("document.querySelector('#tooltip.active')?.innerText.includes('Available from tier')")
+        equal(chart.evaluate(taken), arrows)
         # Only two, so the first one is replaced
         equal(chart.locator(".chosen").evaluate_all("list => list.map(e => e.innerText.trim().replace(/\\s+/g, ' '))"), ["Knowledge of Nature", "Sneak Attack"])
         chart.evaluate("e => e.scrollIntoView({block: 'start'})")

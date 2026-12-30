@@ -44,6 +44,24 @@ def test(t):
         equal(t.wounds(), [0, 0, 0])
     t.check("take and treat a wound", treat_self)
 
+    def limited():
+        gm.evaluate("""async () => {
+            const pack = game.packs.get('cyphersystem.older-creatures');
+            for (const [name, level] of [['Dragon', 1], ['Lich', 2]]) {
+                const creature = await pack.getDocument(pack.index.getName(name)._id);
+                await Actor.create({...game.actors.fromCompendium(creature), ownership: {default: level}});
+            }
+            await Actor.create({name: 'Innkeeper', type: 'npc', ownership: {default: 1}, system: {description: '<p>Friendly</p><p><strong>Secret:</strong> None</p>'}});
+        }""")
+        t.wait(600)
+        for name, shown, hidden in (("Dragon", "Dragons are exceptionally territorial", "Motive"), ("Lich", "Motive", None), ("Innkeeper", "Secret", None)):
+            npc = t.open_sheet(name)
+            text = npc.inner_text()
+            assert shown in text and not (hidden and ("Older edition" in text or hidden in text)), text
+            t.shot(npc, "creature-player-" + name.lower())
+            t.js("name => game.actors.getName(name).sheet.close()", name)
+    t.check("players with limited permission only see the introduction of creatures", limited)
+
     def treat_other():
         t.js("() => { CONFIG.Dice.randomUniform = () => 0.03; }")  # rolls a 20
         t.open_tab(sheet, "healing")

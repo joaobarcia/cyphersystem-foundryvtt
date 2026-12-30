@@ -5771,8 +5771,7 @@ section.cypher-note > p {
   background: var(--cypher-row-hover);
 }
 
-.builder .builder-option.builder-option.chosen,
-.builder .content-page-chart-node .builder-option.chosen {
+.builder .builder-option.builder-option.chosen {
   border-color: var(--cypher-accent);
   background: var(--cypher-accent);
   color: white;
@@ -5785,13 +5784,6 @@ section.cypher-note > p {
 
 .builder .builder-option:disabled:not(.chosen) {
   opacity: 0.4;
-}
-
-/* Abilities of the first tier can be chosen, the others are for later */
-
-.builder .content-page-chart-node button:not(.builder-option) {
-  background: none;
-  font-weight: normal;
 }
 
 .builder .builder-button {
@@ -6440,48 +6432,48 @@ section.cypher-note > p {
   background: var(--cypher-row-hover);
 }
 
-/* What the character has is bright, what is chosen now also has a border, what can be chosen is paler, and the rest is faded */
+/* Flowcharts where abilities are chosen. What the character has is bright, what is chosen now also has a border, what can be chosen is paler, and the rest is faded */
 
-.builder.advance .content-page-chart-node button {
+.builder .content-page-chart .content-page-chart-node button {
   border: 2px solid transparent;
   cursor: default;
 }
 
-.builder.advance .content-page-chart-node .builder-option {
+.builder .content-page-chart .content-page-chart-node .builder-option {
   background: color-mix(in srgb, var(--cypher-open) 35%, transparent);
   cursor: pointer;
 }
 
-.builder.advance .content-page-chart-node button:is(.owned, .chosen) {
+.builder .content-page-chart .content-page-chart-node button:is(.owned, .chosen) {
   background: var(--cypher-open);
   color: var(--cypher-open-text);
 }
 
-.builder.advance .content-page-chart-node .builder-option:is(.chosen, :hover, :focus-visible) {
+.builder .content-page-chart .content-page-chart-node .builder-option:is(.chosen, :hover, :focus-visible) {
   border-color: var(--cypher-accent-text);
 }
 
-.builder.advance .content-page-chart-node button.locked {
+.builder .content-page-chart .content-page-chart-node button.locked {
   border: 1px dashed var(--cypher-line-button);
   background: none;
   opacity: 0.45;
 }
 
-.advance .content-page-chart path:not(.active),
-.advance .content-page-chart-node:not(.reached)::before,
-.advance .content-page-chart-node > i:not(.active) {
+.builder .content-page-chart path:not(.active),
+.builder .content-page-chart-node:not(.reached)::before,
+.builder .content-page-chart-node > i:not(.active) {
   opacity: 0.35;
 }
 
-.advance .content-page-chart-node.reached::before {
+.builder .content-page-chart-node.reached::before {
   border-top-color: var(--cypher-accent-text);
 }
 
-.advance .content-page-chart path.active {
+.builder .content-page-chart path.active {
   stroke: var(--cypher-accent-text);
 }
 
-.advance .content-page-chart-node > i.active {
+.builder .content-page-chart-node > i.active {
   color: var(--cypher-accent-text);
 }
 

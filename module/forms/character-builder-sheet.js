@@ -13,7 +13,7 @@ import {CYPHER_KINDS, CYPHER_POWERS, cypherKind, cypherPower} from "../utilities
 import {drawCyphers, isRequested, redrawCypher, requestCypher, savedCyphers} from "../utilities/cypher-requests.js";
 import {readBundle} from "../utilities/equipment-bundle.js";
 import {fittingEntries} from "../utilities/genres.js";
-import {abilityTooltip, activateContentPage, prepareContentPage, showAbility} from "./content-page-sheet.js";
+import {abilityTooltip, activateContentPage, prepareContentPage, showArrows, showLocked} from "./content-page-sheet.js";
 import {getDialogBackground} from "./sheet-customization.js";
 
 const {ApplicationV2, HandlebarsApplicationMixin} = foundry.applications.api;
@@ -78,7 +78,6 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
       chooseEntry: this.#onChooseEntry,
       chooseAnother: this.#onChooseAnother,
       chooseRealWorld: this.#onChooseRealWorld,
-      showAbility: this.#onShowAbility,
       chooseAbility: this.#onChooseAbility,
       chooseBackground: this.#onRandomBackground,
       chooseOrigin: this.#onChooseOrigin,
@@ -507,7 +506,8 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
     if (content.dataset.step != this.#shownStep) content.scrollTop = 0;
     this.#shownStep = content.dataset.step;
 
-    activateContentPage(content);
+    activateContentPage(content, {followsCursor: false, isActive: chart => this.#activeCharts.has(chart)});
+    for (const chart of content.querySelectorAll(".content-page-chart")) this.#activeCharts.add(chart);
     this.#activateFlowchart(content);
     this.#activateBackgrounds(content);
     content.querySelector("[name=characterName]")?.addEventListener("change", (event) => {
@@ -523,24 +523,50 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
 
   #shownStep = "";
 
-  // Abilities of the first tier can be chosen in the flowchart. The others only go to their description.
+  // The flowchart stays the same element, because a new one would flash with every choice
+  _syncPartState(partId, newElement, priorElement, state) {
+    const [chart, before] = [newElement, priorElement].map(element => element.querySelector(".content-page-chart"));
+    const first = element => element?.querySelector("button")?.dataset.uuid;
+    if (chart && first(chart) == first(before)) chart.replaceWith(before);
+    super._syncPartState(partId, newElement, priorElement, state);
+  }
+
+  #activeCharts = new WeakSet();  // flowcharts that already have their tooltips
+
+  // Abilities of the first tier can be chosen in the flowchart. It looks the same as in the window for advancing.
   #activateFlowchart(content) {
+    const chart = content.querySelector(".content-page-chart");
+    const focus = this.#entries[this.#step];
+    if (!chart || !focus) return;
     const chosen = this.#build.abilities[this.#step] ?? [];
+    const nodes = focus.flags.cyphersystem.flowchart ?? [];
+    const first = new Set((changesOf(focus).abilities ?? []).filter(({tier}) => tier == 1).map(({uuid}) => uuid));
     const ofType = this.#build.realWorld ? [] : changesOf(this.#entries.type).abilities ?? [];
     const names = new Set(ofType.map(({uuid}) => abilityName(fromUuidSync(uuid)?.name ?? "")));
-    for (const {uuid} of (changesOf(this.#entries[this.#step]).abilities ?? []).filter(({tier}) => tier == 1)) {
-      const button = content.querySelector(`.content-page-chart button[data-uuid="${uuid}"]`);
-      if (!button) continue;
+
+    for (const button of chart.querySelectorAll("button[data-uuid]")) {
+      const {uuid} = button.dataset;
+      const isOpen = first.has(uuid);
+      button.classList.toggle("builder-option", isOpen);
+      button.classList.toggle("locked", !isOpen);
+      button.querySelector(".of-type")?.remove();
+      if (!isOpen) {
+        delete button.dataset.action;
+        showLocked(button, [game.i18n.format("CYPHERSYSTEM.Advance.LockedTier", {tier: nodes.find(node => node.uuid == uuid)?.tier})]);
+        continue;
+      }
       button.dataset.action = "chooseAbility";
-      button.classList.add("builder-option");
       button.classList.toggle("chosen", chosen.includes(uuid));
       button.setAttribute("aria-pressed", chosen.includes(uuid));
       if (names.has(abilityName(fromUuidSync(uuid)?.name ?? ""))) {
         const note = document.createElement("small");
+        note.className = "of-type";
         note.textContent = localize("FromType");
         button.querySelector("span").append(note);
       }
     }
+    const isTaken = uuid => chosen.includes(uuid);
+    showArrows(chart.parentElement, isTaken, (from, to) => isTaken(from) && nodes.find(({uuid}) => uuid == from)?.to.includes(to));
   }
 
   // The chosen background becomes part of the description
@@ -609,10 +635,6 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
   static #onChooseRealWorld() {
     this.#build.realWorld = true;
     this.#change();
-  }
-
-  static #onShowAbility(_event, target) {
-    showAbility(this.element, target.dataset.uuid);
   }
 
   static #onChooseAbility(_event, target) {

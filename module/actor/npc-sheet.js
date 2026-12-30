@@ -42,6 +42,21 @@ export class CypherActorSheetNPC extends CypherActorSheet {
   async _prepareContext(options) {
     const context = await super._prepareContext(options);
     context.sheetSettings.rollButtons = false;
+    if (context.sheetSettings.isLimited && this.actor.flags.cyphersystem?.olderEdition) {
+      context.enrichedHTML.description = introduction(context.enrichedHTML.description);
+    }
     return context;
   }
+}
+
+/**
+ * Creatures of the older edition have an introduction, and then paragraphs such as "Motive:" and "Combat:". Players with
+ * limited permission only see the introduction.
+ */
+function introduction(html) {
+  const {body} = new DOMParser().parseFromString(html, "text/html");
+  const elements = [...body.children];
+  const first = elements.findIndex(({firstChild}) => firstChild?.nodeName == "STRONG" && firstChild.textContent.trim().endsWith(":"));
+  if (first >= 0) for (const element of elements.slice(first)) element.remove();
+  return body.innerHTML;
 }

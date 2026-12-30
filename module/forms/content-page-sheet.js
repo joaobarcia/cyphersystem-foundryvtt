@@ -283,7 +283,8 @@ function highlightLines(element, uuid) {
 }
 
 // Pictures in links to equipment, and tooltips in the flowchart. Its lines can also stand for something else than the cursor.
-export function activateContentPage(element, {followsCursor = true} = {}) {
+// Flowcharts that stay the same after a change are only activated once.
+export function activateContentPage(element, {followsCursor = true, isActive = () => false} = {}) {
   for (const link of element.querySelectorAll(".content-page a.content-link[data-uuid*='.new-cypher-equipment.']")) {
     const img = fromUuidSync(link.dataset.uuid)?.img;
     if (!img) continue;
@@ -293,6 +294,7 @@ export function activateContentPage(element, {followsCursor = true} = {}) {
     link.querySelector("i")?.replaceWith(picture);
   }
   for (const node of element.querySelectorAll(".content-page-chart button")) {
+    if (isActive(node.closest(".content-page-chart"))) continue;
     for (const event of ["pointerenter", "focus"]) node.addEventListener(event, () => {
       if (followsCursor) highlightLines(element, node.dataset.uuid);
       // The description is next to the ability, on the side with enough space
@@ -302,7 +304,32 @@ export function activateContentPage(element, {followsCursor = true} = {}) {
     if (followsCursor) for (const event of ["pointerleave", "blur"]) node.addEventListener(event, () => highlightLines(element, null));
     const description = findAbility(element, node.dataset.uuid)?.querySelector(".content-page-text");
     if (description) node.dataset.tooltipHtml = abilityTooltip(description.innerHTML);
+    node.dataset.description = node.dataset.tooltipHtml ?? "";
   }
+}
+
+// Where abilities are chosen, arrows are active if they come from one that the character has or that is chosen
+export function showArrows(element, isTaken, leads) {
+  for (const node of element.querySelectorAll(".content-page-chart-node.reached")) node.classList.remove("reached");
+  for (const line of element.querySelectorAll(".content-page-chart path")) {
+    const isActive = isTaken(line.dataset.from);
+    line.classList.toggle("active", isActive);
+    if (!isActive) continue;
+    line.parentElement.append(line);  // above the others
+    element.querySelector(`.content-page-chart button[data-uuid="${line.dataset.to}"]`)?.parentElement.classList.add("reached");
+  }
+  // Between abilities of the same tier
+  for (const arrow of element.querySelectorAll(".content-page-chart-node > i")) {
+    const [left, right] = [arrow.parentElement, arrow.parentElement.nextElementSibling].map(node => node?.querySelector("button").dataset.uuid);
+    arrow.classList.toggle("active", !!(leads(left, right) || leads(right, left)));
+  }
+}
+
+// The tooltip says above the description why an ability can't be chosen
+export function showLocked(button, reasons) {
+  const list = reasons.map(reason => `<li>${reason}</li>`).join("");
+  const hint = `<div class="advance-reasons"><b>${game.i18n.localize("CYPHERSYSTEM.Advance.Locked")}</b><ul>${list}</ul></div>`;
+  button.dataset.tooltipHtml = button.dataset.description.replace(/^<div[^>]*>/, frame => frame + hint) || abilityTooltip(hint);
 }
 
 // For elements within data-tooltip-class="content-page-tooltip-frame"
