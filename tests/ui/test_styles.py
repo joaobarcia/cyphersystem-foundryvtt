@@ -3,7 +3,7 @@
 from harness import equal, run
 
 STYLES = {
-    "standard": ("Libre Franklin", "rgb(90, 92, 128)"),
+    "standard": ("Alegreya Sans", "rgb(200, 16, 46)"),
     "fantasy": ("Alegreya", "rgb(110, 74, 42)"),
     "scienceFiction": ("Saira", "rgb(14, 102, 128)"),
     "horror": ("Spectral", "rgb(63, 107, 47)"),
@@ -87,7 +87,7 @@ def test(t):
         t.wait(600)
         hello, whisper = [page.locator("#chat .chat-message", has_text=text).last for text in ("Hello there!", "Psst!")]
         look = lambda message: message.evaluate("""e => [getComputedStyle(e.querySelector('p')).fontFamily.split(',')[0].replace(/"/g, ''), /background-(paper|metal)|linear-gradient/.test(getComputedStyle(e).backgroundImage)]""")
-        equal((look(hello), look(whisper)), ([font, name != "standard"], [font, False]))
+        equal((look(hello), look(whisper)), ([font, True], [font, False]))
         t.shot(hello, f"style-{name}-chat")
         t.shot(whisper, f"style-{name}-whisper")
         for tab in ("skills", "combat", "healing", "items", "advancement"):

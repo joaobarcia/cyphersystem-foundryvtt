@@ -463,11 +463,13 @@ export async function registerGameSettings() {
     default: 0.5
   });
 
+  // The standard style is black and red
+  const redLogo = isNewUI() && game.settings.get("cyphersystem", "interfaceStyle") == "standard";
   game.settings.register("cyphersystem", "sheetCustomizationLogoImage", {
     scope: "world",
     config: false,
     type: String,
-    default: "black"
+    default: redLogo ? "color" : "black"
   });
 
   game.settings.register("cyphersystem", "sheetCustomizationLogoImagePath", {

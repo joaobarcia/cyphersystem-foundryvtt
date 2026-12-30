@@ -12,6 +12,31 @@ body {
   size-adjust: 95%;
 }
 
+/* The titles of the standard style. Modesto comes with Foundry, where it's smaller. */
+@font-face {
+  font-family: "Cypher Modesto";
+  src: url(../../../fonts/modesto-condensed/modesto-condensed-bold.woff2) format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+  size-adjust: 128%;
+}
+
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url(../assets/fonts/AlegreyaSans-Regular.woff2) format("woff2");
+  font-weight: 400;
+  font-display: swap;
+  size-adjust: 112%;
+}
+
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url(../assets/fonts/AlegreyaSans-Bold.woff2) format("woff2");
+  font-weight: 700;
+  font-display: swap;
+  size-adjust: 112%;
+}
+
 @font-face {
   font-family: "Saira";
   src: url(../assets/fonts/Saira.woff2) format("woff2");
@@ -169,6 +194,8 @@ body {
 .cypher-new-ui {
   --cypher-text: #222;
   --cypher-accent-text: var(--cypher-accent);
+  --cypher-accent-line: var(--cypher-accent);
+  --cypher-done: var(--cypher-accent-text);
   --cypher-damage-text: var(--cypher-damage);
   --cypher-open-text: #222;
   --cypher-badge: white;
@@ -182,13 +209,38 @@ body {
 
 /* Styles of the setting "Interface Style". They only change fonts, colors, and corners, but not the layout. */
 
+/* Black and red on warm white, like the website of Cypher. Red is only for lines, small labels, and damage, so nothing looks like an error. */
+
 .cypher-new-ui.cypher-style-standard {
+  --cypher-font: "Alegreya Sans", "Signika", sans-serif;
+  --cypher-title-font: "Cypher Modesto", "Alegreya Sans", sans-serif;
+  --cypher-numbers: lining-nums;
+  --cypher-accent: #1d1b1f;
+  --cypher-accent-hover: #3a363d;
+  --cypher-accent-text: #c8102e;
+  --cypher-accent-line: #c8102e;
+  --cypher-done: #1d1b1f;
+  --cypher-damage: #c8102e;
+  --cypher-damage-hover: #a50d26;
+  --cypher-damage-text: #b80f2a;
+  --cypher-wound: #a8494f;
+  --cypher-intrusion: #b80f2a;
   --cypher-eased: #356a42;
   --cypher-eased-more: #3d549c;
-  --cypher-hindered: #a03a32;
-  --cypher-row-hover: rgb(80, 84, 150, 0.13);
-  --cypher-row-glow: 0 0 10px rgb(80, 84, 150, 0.32), inset 0 0 10px rgb(80, 84, 150, 0.16);
-  --cypher-die-glow: rgb(80, 84, 150);
+  --cypher-hindered: #96500a;
+  --cypher-row-hover: rgb(70, 50, 40, 0.1);
+  --cypher-row-glow: 0 0 10px rgb(200, 16, 46, 0.22), inset 0 0 10px rgb(200, 16, 46, 0.1);
+  --cypher-die-glow: rgb(223, 0, 36);
+  --cypher-glow: 200, 16, 46;
+  --cypher-open: #f3dad7;  /* very faded, because a stronger red would look like an error */
+  --cypher-sheet: linear-gradient(#efebe5, #fdfcfa);
+  --cypher-chat: var(--cypher-sheet);
+}
+
+.cypher-style-standard .cyphersystem .cypher-round-bar.active .cypher-round-bar-badge {
+  border-color: var(--cypher-accent-line);
+  background: var(--cypher-accent-line);
+  color: white;
 }
 
 .cypher-new-ui.cypher-style-fantasy {
@@ -413,6 +465,15 @@ body {
 
 /* The panel of the GM is purple in the other styles */
 
+.cypher-style-standard #cypher-bar {
+  background: rgb(22, 20, 23, 0.94);
+}
+
+.cypher-style-standard #cypher-bar button[aria-pressed=true] {
+  border-color: var(--cypher-accent-line);
+  background: var(--cypher-accent-line);
+}
+
 .cypher-style-horror #cypher-bar {
   background: rgb(18, 20, 16, 0.94);
 }
@@ -429,9 +490,9 @@ body {
   }
 }
 
-/* Chat messages of the standard style have the background of Foundry. Whispers and emotes keep their own colors. */
+/* Whispers and emotes keep their own colors. */
 
-.cypher-new-ui:not(.cypher-style-standard) .chat-message:is(:has(.roll-card), :not(.whisper, .blind, .emote)) {
+.cypher-new-ui .chat-message:is(:has(.roll-card), :not(.whisper, .blind, .emote)) {
   border-color: var(--cypher-line-strong);
   background-image: var(--cypher-chat);
   background-position: center;
@@ -3064,9 +3125,9 @@ section.cypher-note > p {
   top: -11px;
   left: 14px;
   padding: 0 9px;
-  border: 1px solid var(--cypher-accent);
+  border: 1px solid var(--cypher-accent-line);
   border-radius: 10px;
-  background: var(--cypher-accent);
+  background: var(--cypher-accent-line);
   color: white;
   font-size: 12px;
   line-height: 18px;
@@ -4357,7 +4418,7 @@ section.cypher-note > p {
   }
 
   .cyphersystem .logo-choices label:has(:checked) {
-    border-color: var(--cypher-accent);
+    border-color: var(--cypher-accent-line);
   }
 
   .cyphersystem .logo-choices input {
@@ -4429,7 +4490,7 @@ section.cypher-note > p {
   }
 
   .cyphersystem.cypher-sheet nav.sheet-tabs .item.active {
-    border-bottom-color: var(--cypher-accent);
+    border-bottom-color: var(--cypher-accent-line);
     color: var(--color-text-dark-primary);
   }
 
@@ -5327,7 +5388,7 @@ section.cypher-note > p {
 }
 
 .content-page-chart path.active {
-  stroke: var(--cypher-accent);
+  stroke: var(--cypher-accent-line);
   stroke-width: 3px;
   opacity: 1;
 }
@@ -5396,7 +5457,7 @@ section.cypher-note > p {
 }
 
 .content-page .content-page-chart-node button:is(:hover, :focus-visible) {
-  border-color: var(--cypher-accent);
+  border-color: var(--cypher-accent-line);
   background: var(--cypher-panel-hover);
 }
 
@@ -5582,7 +5643,7 @@ section.cypher-note > p {
 
 .content-page-note {
   padding-left: 12px;
-  border-left: 3px solid var(--cypher-accent);
+  border-left: 3px solid var(--cypher-accent-line);
 }
 
 .content-page-note em:first-child {
@@ -5645,7 +5706,7 @@ section.cypher-note > p {
 }
 
 .content-page-backgrounds li.chosen {
-  border-left-color: var(--cypher-accent);
+  border-left-color: var(--cypher-accent-line);
   background: var(--cypher-panel-hover);
 }
 
@@ -5745,7 +5806,7 @@ section.cypher-note > p {
 
 .builder-steps a > i {
   flex: 0 0 16px;
-  color: var(--cypher-accent-text);
+  color: var(--cypher-done);
   line-height: 24px;
 }
 
@@ -5791,7 +5852,7 @@ section.cypher-note > p {
 
 .builder-tasks.done i {
   margin-right: 6px;
-  color: var(--cypher-accent-text);
+  color: var(--cypher-done);
 }
 
 /* Space for the title when a part of the step is scrolled into view */
@@ -5823,7 +5884,7 @@ section.cypher-note > p {
 .builder-left.done {
   padding: 1px 0;
   background: none;
-  color: var(--cypher-accent-text);
+  color: var(--cypher-done);
 }
 
 .builder-content {
@@ -5928,7 +5989,7 @@ section.cypher-note > p {
   top: -12px;
   right: 8px;
   padding: 1px 8px;
-  border: 1px solid var(--cypher-accent);
+  border: 1px solid var(--cypher-accent-line);
   border-radius: 10px;
   background: var(--cypher-badge);
   color: var(--cypher-accent-text);
@@ -6031,7 +6092,7 @@ section.cypher-note > p {
 }
 
 .builder .builder-profession input[type="text"]:focus {
-  border-bottom-color: var(--cypher-accent);
+  border-bottom-color: var(--cypher-accent-line);
 }
 
 .builder div.builder-profession input[type="text"] {

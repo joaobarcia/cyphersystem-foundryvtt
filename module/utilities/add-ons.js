@@ -11,7 +11,7 @@ import {getWounds} from "./wound-utilities.js";
 // Dice So Nice: dice for each interface style, with its fonts. Only dark dice glow, because numbers on light ones get hard to read.
 const DICE = {
   standard: {
-    foreground: "#ffffff", background: "#34365a", edge: "#34365a", texture: "none", material: "plastic", font: "Libre Franklin", labelInk: "glowing"
+    foreground: "#a04a4e", background: "#141216", edge: "#2a2529", texture: "none", material: "plastic", font: "Modesto Condensed", labelInk: "glowing"
   },
   // Ivory
   fantasy: {foreground: "#3b1c08", background: "#d9c9a0", edge: "#d9c9a0", texture: "stone", material: "pristine", font: "Almendra"},
