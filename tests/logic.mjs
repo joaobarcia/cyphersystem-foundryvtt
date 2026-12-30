@@ -610,6 +610,16 @@ await T("last action of the last combatant", () => {
   assert.equal(combat.state(), "A [B]");
   assert.equal(combat.choose("A", "last"), false);
 });
+const A = await import(`${process.argv[2]}/module/utilities/add-ons.js`);
+await T("wounds as a fraction for other modules", () => {
+  const fraction = (minor, moderate, major) => A.woundFraction({
+    minor: {value: minor, max: 3}, moderate: {value: moderate, max: 3}, major: {value: major, max: 3}
+  });
+  assert.equal(fraction(0, 0, 0), 1);
+  assert.equal(fraction(0, 0, 3), 0);
+  assert.ok(fraction(3, 0, 0) > fraction(0, 3, 0) && fraction(0, 3, 0) > fraction(0, 0, 2));
+  assert.ok(fraction(3, 3, 0) > 0.5);
+});
 const V = await import(R + "/module/utilities/character-advancement.js");
 await T("skills improve with the tier", () => {
   assert.equal(V.nextRating("Inability", 1), "Practiced");

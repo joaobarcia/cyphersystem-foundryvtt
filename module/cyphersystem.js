@@ -81,6 +81,7 @@ import { showChecklistAfterSwitch } from "./forms/edition-checklist-sheet.js";
 import { registerGameSettings } from "./utilities/game-settings.js";
 import { registerHandlebars } from "./utilities/handlebars.js";
 import { gameSockets } from "./utilities/game-sockets.js";
+import { activateAddOns } from "./utilities/add-ons.js";
 import { initiativeSettings } from "./utilities/initiative-settings.js";
 import { dataMigration, dataMigrationPacks } from "./utilities/migration.js";
 import { rollEngineMain } from "./utilities/roll-engine/roll-engine-main.js";
@@ -239,6 +240,9 @@ Hooks.once("init", async function () {
 
   // Load initiative settings
   initiativeSettings();
+
+  // Add-on modules that show data of this system
+  activateAddOns();
 
   // Register system settings
   registerGameSettings();
