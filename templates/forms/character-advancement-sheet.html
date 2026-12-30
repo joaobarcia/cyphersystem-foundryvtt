@@ -1,0 +1,95 @@
+<div class="{{sheetSettings.backgroundImageBaseSetting}} {{sheetSettings.backgroundImage}} flexcol" autocomplete="off">
+  <div class="background-image-rectangle {{sheetSettings.backgroundImage}}"></div>
+  <section class="builder advance">
+    <header class="builder-sentence advance-status">
+      <div><b>{{status.tier}}</b>{{#if status.taken}}<small>{{status.taken}}</small>{{/if}}</div>
+      {{#if status.xp}}<div><b>{{status.xp}}</b></div>{{/if}}
+    </header>
+
+    <div class="advance-pages">
+    <div class="advance-page">
+    <div class="builder-content" data-tooltip-class="content-page-tooltip-frame">
+      {{#each steps as |step|}}
+      <section class="advance-step" data-step="{{step.id}}">
+      {{#unless step.advancement}}<h3>{{step.label}} {{> systems/cyphersystem/templates/forms/character-builder-left.html left=step.left}}</h3>{{/unless}}
+      {{#if step.advancement}}
+        <p class="advance-rules">{{step.advancement.hint}}</p>
+        <div class="advance-kinds">
+          {{#each step.advancement.kinds as |option|}}
+            <button type="button" class="builder-option {{#if option.isChosen}}chosen{{/if}}" aria-pressed="{{option.isChosen}}" {{disabled (not option.isPossible)}} data-action="chooseKind" data-kind="{{option.kind}}"><b>{{#if option.isTaken}}<i class="fas fa-check"></i> {{/if}}{{option.label}}</b><small>{{option.hint}}</small></button>
+          {{/each}}
+        </div>
+
+        {{#if step.advancement.pools}}
+          <h3>{{localize "CYPHERSYSTEM.Builder.FreePoints"}} {{> systems/cyphersystem/templates/forms/character-builder-left.html left=step.advancement.pools.left}}</h3>
+          <div class="builder-pools">
+            {{#each step.advancement.pools.list as |pool|}}
+              <div class="builder-pool">
+                <span class="builder-pool-label">{{pool.label}}</span>
+                {{> systems/cyphersystem/templates/forms/character-builder-number.html action="changePoints" name=pool.pool number=pool.total canRemove=pool.points canAdd=pool.canAdd}}
+                <span class="builder-pool-edge">{{localize "CYPHERSYSTEM.Edge"}} <b>{{pool.edge}}</b></span>
+                <ul>{{#if pool.points}}<li>{{localize "CYPHERSYSTEM.Advance.PointsAdded" before=pool.before points=pool.points}}</li>{{/if}}</ul>
+              </div>
+            {{/each}}
+          </div>
+        {{/if}}
+
+        {{#if step.advancement.edge}}
+          <h3>{{localize "CYPHERSYSTEM.Edge"}} {{> systems/cyphersystem/templates/forms/character-builder-left.html left=step.advancement.edge.left}}</h3>
+          <div class="builder-chips builder-pool-options">
+            {{#each step.advancement.edge.list as |option|}}<button type="button" class="builder-option {{#if option.isChosen}}chosen{{/if}}" aria-pressed="{{option.isChosen}}" data-action="chooseEdge" data-pool="{{option.pool}}">{{option.label}} <small>{{option.before}} → {{option.after}}</small></button>{{/each}}
+          </div>
+        {{/if}}
+
+        {{#if step.advancement.skills}}
+          <h3>{{localize "CYPHERSYSTEM.Advance.ChooseSkill"}} {{> systems/cyphersystem/templates/forms/character-builder-left.html left=step.advancement.skills.left}}</h3>
+          {{> systems/cyphersystem/templates/forms/character-advancement-skills.html skills=step.advancement.skills}}
+        {{/if}}
+
+        {{#if step.advancement.others}}
+          <h3>{{localize "CYPHERSYSTEM.Advance.OneOfThese"}} {{> systems/cyphersystem/templates/forms/character-builder-left.html left=step.advancement.others.left}}</h3>
+          <div class="advance-kinds">
+            {{#each step.advancement.others.list as |option|}}
+              <button type="button" class="builder-option {{#if option.isChosen}}chosen{{/if}}" aria-pressed="{{option.isChosen}}" {{disabled (not option.isPossible)}} data-action="chooseOther" data-other="{{option.other}}"><b>{{option.label}}</b><small>{{option.hint}}</small></button>
+            {{/each}}
+          </div>
+        {{/if}}
+      {{/if}}
+
+      {{#if step.skills}}{{> systems/cyphersystem/templates/forms/character-advancement-skills.html skills=step.skills}}{{/if}}
+
+      {{#each step.pages as |page|}}{{> systems/cyphersystem/templates/journal/content-page-article.html content=page}}{{/each}}
+
+      {{#if step.foci}}
+        <p>{{localize "CYPHERSYSTEM.Advance.FocusHint"}}</p>
+        <div class="builder-cards">
+          {{#each step.foci as |card|}}<button type="button" data-action="chooseFocus" data-uuid="{{card.uuid}}"><img src="{{card.img}}" alt="" loading="lazy" /><span>{{card.name}}</span></button>{{/each}}
+        </div>
+      {{/if}}
+
+      {{#if step.genre}}
+        <div>
+        {{#if step.genre.hint}}<p>{{genre.hint}}</p>{{/if}}
+        {{#each step.genre.groups as |group|}}
+          <h4>{{group.label}}</h4>
+          <div class="builder-cards">
+            {{#each group.list as |ability|}}
+              <button type="button" class="builder-option {{#if ability.isChosen}}chosen{{/if}}" aria-pressed="{{ability.isChosen}}" data-action="chooseAbility" data-uuid="{{ability.uuid}}" {{disabled (not ability.isOpen)}} data-tooltip-html="{{ability.tooltip}}"><img src="{{ability.img}}" alt="" /><span>{{ability.name}}</span>{{#if ability.amount}}<i class="advance-check fas fa-check"></i>{{/if}}</button>
+            {{/each}}
+          </div>
+        {{/each}}
+        </div>
+      {{/if}}
+      </section>
+      {{/each}}
+    </div>
+    </div>
+    </div>
+
+    <footer class="builder-footer">
+      {{#each buttons as |button|}}
+        <span {{#if button.problem}}data-tooltip="{{button.problem}}"{{/if}}><button type="button" class="builder-button {{#if button.isMain}}ready{{/if}}" data-action="{{button.action}}" data-pays="{{button.pays}}" {{disabled button.problem}}>{{button.label}}</button></span>
+      {{/each}}
+    </footer>
+  </section>
+</div>

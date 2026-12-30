@@ -610,5 +610,47 @@ await T("last action of the last combatant", () => {
   assert.equal(combat.state(), "A [B]");
   assert.equal(combat.choose("A", "last"), false);
 });
+const V = await import(R + "/module/utilities/character-advancement.js");
+await T("skills improve with the tier", () => {
+  assert.equal(V.nextRating("Inability", 1), "Practiced");
+  assert.equal(V.nextRating("Practiced", 1), "Trained");
+  assert.equal(V.nextRating("Trained", 1), "");
+  assert.equal(V.nextRating("Trained", 2), "Specialized");
+  assert.equal(V.nextRating("Specialized", 6), "");
+  assert.equal(V.nextRating("Specialized", 5, {canBeExpert: true}), "");
+  assert.equal(V.nextRating("Specialized", 6, {canBeExpert: true}), "Expert");
+  // Attacks and defenses
+  assert.equal(V.nextRating("Practiced", 1, {isCombat: true}), "");
+  assert.equal(V.nextRating("Practiced", 2, {isCombat: true}), "Trained");
+  assert.equal(V.nextRating("Trained", 3, {isCombat: true}), "");
+  assert.equal(V.nextRating("Trained", 4, {isCombat: true}), "Specialized");
+  assert.equal(V.nextRating("Trained", 2, {isCombat: true, canSpecialize: true}), "Specialized");
+});
+await T("abilities of a flowchart", () => {
+  const chart = [
+    {uuid: "a", name: "Quarry", tier: 1, to: ["c"]},
+    {uuid: "b", name: "Tracker", tier: 1, to: ["c", "d"]},
+    {uuid: "c", name: "Drive", tier: 2, to: ["e"], note: "Requires Quarry"},
+    {uuid: "d", name: "Trap", tier: 2, to: ["e"]},
+    {uuid: "e", name: "Kill", tier: 3, to: []}
+  ];
+  const open = (own, tier, limits = []) => [...V.flowchartOptions(chart, tier, new Map(own.map(id => [id, 1])), new Map(limits))]
+    .filter(([, {isOpen}]) => isOpen).map(([id]) => id).join("");
+  assert.equal(open(["b"], 2), "ad");  // c needs Quarry
+  assert.equal(open(["a"], 2), "bc");
+  assert.equal(open(["a", "c"], 2), "b");
+  assert.equal(open(["a", "c"], 3), "be");
+  assert.equal(open(["a"], 2, [["a", 3]]), "abc");
+  const reasons = (own, tier, id) => V.flowchartOptions(chart, tier, new Map(own.map(id => [id, 1])), new Map()).get(id).reasons;
+  assert.deepEqual(reasons(["a"], 2, "e"), [{key: "Tier", tier: 3}, {key: "OneOf", names: ["Drive", "Trap"]}]);
+  assert.deepEqual(reasons(["b"], 2, "c"), [{key: "Note", names: ["Requires Quarry"]}]);
+  assert.deepEqual(reasons(["a"], 2, "d"), [{key: "From", names: ["Tracker"]}]);
+});
+await T("abilities that can be taken again", () => {
+  assert.equal(V.abilityLimit("You can select this ability up to three times."), 3);
+  assert.equal(V.abilityLimit("You can take this ability multiple times, each time gaining another follower."), Infinity);
+  assert.equal(V.abilityLimit("You can’t use this ability more than once per round."), 1);
+  assert.deepEqual([1, 2, 3, 4, 5, 6].map(V.resourcePoints), [1, 1, 2, 2, 3, 3]);
+});
 console.log("logic ok", ok, "fail", fail);
 process.exitCode = fail ? 1 : 0;

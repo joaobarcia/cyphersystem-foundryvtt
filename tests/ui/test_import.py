@@ -59,7 +59,13 @@ def test(t):
         t.reload()
         open_actors()
         equal(button.count(), 1)
-        t.shot(gm.locator("#sidebar"), "import-button")
+        equal(button.inner_text().strip(), "Import Character")
+        [outer, inner] = [button.bounding_box(), button.locator("img").bounding_box()]
+        assert inner["height"] > 30 and outer["y"] < inner["y"] and inner["y"] + inner["height"] < outer["y"] + outer["height"], [outer, inner]
+        button.hover()
+        gm.wait_for_function("document.querySelector('#tooltip.active')?.innerText == 'From the Cypher Character Builder'")
+        t.wait(300)
+        t.shot(gm, "import-button")
     t.check("the button is only there with the new Cypher", classic)
 
     def wrong_files():

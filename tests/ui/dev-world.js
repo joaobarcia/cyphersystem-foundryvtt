@@ -1,19 +1,36 @@
-// Part of the world of dev.sh: opens the character builder, and reloads the page after changes to the code.
+// Part of the world of dev.sh: opens what is being worked on, and reloads the page after changes to the code.
 
 import {canBuild} from "/systems/cyphersystem/module/utilities/character-builder.js";
+import {openCharacterAdvancement} from "/systems/cyphersystem/module/forms/character-advancement-sheet.js";
 import {openCharacterBuilder} from "/systems/cyphersystem/module/forms/character-builder-sheet.js";
 
+// Change this to what is being worked on
+const SHOWN = "advancement";
+
 const NAME = "New Character";
+
+const OPEN = {
+  async builder() {
+    const actor = game.actors.find((actor) => actor.name == NAME && canBuild(actor)) ?? await Actor.create({name: NAME, type: "pc"});
+    openCharacterBuilder(actor);
+  },
+
+  async advancement() {
+    const actor = game.actors.getName("Tess");
+    await actor.sheet.render({force: true, position: {left: 110, top: 60}});
+    // GMs and players have different groups of tabs
+    actor.sheet.element.querySelector("nav [data-tab=advancement]")?.click();
+    openCharacterAdvancement(actor);
+  }
+};
 
 Hooks.on("hotReload", function (data) {
   if (data.extension == "js") foundry.utils.debouncedReload();
 });
 
-Hooks.once("ready", async function () {
+Hooks.once("ready", function () {
   // The world is empty until dev_world.py has created the example characters
-  if (!game.actors.getName("Tess") || !game.user.isGM) return;
-  const actor = game.actors.find((actor) => actor.name == NAME && canBuild(actor)) ?? await Actor.create({name: NAME, type: "pc"});
-  openCharacterBuilder(actor);
+  if (game.actors.getName("Tess") && game.user.isGM) OPEN[SHOWN]();
 });
 
 // Go back to the same step after the page was loaded again

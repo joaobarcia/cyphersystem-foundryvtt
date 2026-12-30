@@ -324,7 +324,7 @@ def test(t):
         t.wait()
         names = tab.locator("[name^='system.']").evaluate_all("list => list.map(e => e.name)")
         equal(len(names), len(set(names)))
-        equal(len(names), 70)
+        equal(len(names), 71)
         cut_off = sheet.locator("nav.sheet-tabs a").evaluate_all("list => list.filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.innerText)")
         equal(cut_off, [])
         t.shot(sheet, "sheet-settings-tags")

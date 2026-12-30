@@ -324,7 +324,7 @@ export function abilityName(name) {
 
 /* Apply everything */
 
-async function createData(uuid, changes = {}) {
+export async function createData(uuid, changes = {}) {
   const item = await fromUuid(uuid);
   if (!item) return null;
   const data = foundry.utils.mergeObject(game.items.fromCompendium(item), changes);

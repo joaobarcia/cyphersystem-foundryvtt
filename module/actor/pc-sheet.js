@@ -16,6 +16,8 @@ import { disableMultiRoll } from "../forms/roll-engine-dialog-sheet.js";
 import { RALLY_COSTS, recoveryFormula, usualSteps } from "../utilities/rules-edition.js";
 import { canBuild } from "../utilities/character-builder.js";
 import { openCharacterBuilder } from "../forms/character-builder-sheet.js";
+import { canAdvance } from "../utilities/character-advancement.js";
+import { openCharacterAdvancement } from "../forms/character-advancement-sheet.js";
 import { clearWounds, getWounds, setWounds } from "../utilities/wound-utilities.js";
 import { defenseRoll, initiativeRoll, poolDamageDialog, rally, takeWound, treatmentDialog } from "../utilities/new-cypher-actions.js";
 
@@ -67,6 +69,7 @@ export class CypherActorSheetPC extends CypherActorSheet {
     },
     actions: {
       buildCharacter: this.#onBuildCharacter,
+      advanceCharacter: this.#onAdvanceCharacter,
       incStress: this.#onIncStress,
       decStress: this.#onDecStress,
       incStressLevel: this.#onIncStressLevel,
@@ -306,6 +309,7 @@ export class CypherActorSheetPC extends CypherActorSheet {
     context.typeLabel = this.actor.getFlag("cyphersystem", "build")?.realWorld ? "CYPHERSYSTEM.Builder.Profession" : "CYPHERSYSTEM.Type";
     context.pools = this.#pools(context, teen);
     context.canBuild = isNewUI() && canBuild(this.actor);
+    context.canAdvance = isNewUI() && canAdvance(this.actor) && !context.canBuild;
     context.wounds = getWounds(this.actor, teen);
     const sentence = this.actor.system.settings.general.additionalSentence;
     const strange = (this.actor.system.settings.general.gameMode == "Strange");
@@ -440,6 +444,10 @@ export class CypherActorSheetPC extends CypherActorSheet {
   // Add to stress points
   static #onBuildCharacter() {
     openCharacterBuilder(this.actor);
+  }
+
+  static #onAdvanceCharacter() {
+    openCharacterAdvancement(this.actor);
   }
 
   static async #onIncStress(event, target) {

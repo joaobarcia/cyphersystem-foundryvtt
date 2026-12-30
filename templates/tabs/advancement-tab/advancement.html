@@ -3,7 +3,7 @@
     <input class="{{sheetSettings.multiRollEffort}}" type="number" name="system.basic.effort" value="{{actor.system.basic.effort}}" {{sheetSettings.disabledStaticStats}} />
   </label>
   {{#if sheetSettings.c2Damage}}
-    <label title="{{localize 'CYPHERSYSTEM.ResourcePointsHint'}}">{{localize 'CYPHERSYSTEM.ResourcePoints'}}
+    <label data-tooltip="CYPHERSYSTEM.ResourcePointsHint" data-tooltip-class="pc-large-tooltip">{{localize 'CYPHERSYSTEM.ResourcePoints'}}
       <input type="number" name="system.equipment.resourcePoints" value="{{actor.system.equipment.resourcePoints}}" />
     </label>
     <label title="{{localize 'CYPHERSYSTEM.AdditionalRecoveryBonus'}}">{{localize 'CYPHERSYSTEM.RecoveryRollBonus'}}
@@ -13,10 +13,10 @@
 </div>
 <ol class="items-list">
   <li class="item flexrow item-header">
-    <div class="item-name">{{localize 'CYPHERSYSTEM.Advancement'}}</div>
-    <div class="item-controls">
-      <a class="{{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ResetAdvancement'}}" data-action="resetAdvancement"><i class="fa-item fas fa-sync-alt"></i></a>
-    </div>
+    <div class="item-name pc-advancement-title">{{localize 'CYPHERSYSTEM.Advancement'}} <a class="{{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ResetAdvancement'}}" data-action="resetAdvancement"><i class="fa-item fas fa-sync-alt"></i></a></div>
+    {{#if canAdvance}}
+      <button type="button" class="pc-advance" data-action="advanceCharacter"><i class="fas fa-arrow-up"></i> {{localize "CYPHERSYSTEM.Advance.Title"}}</button>
+    {{/if}}
   </li>
   {{#each advancements as |advancement|}}
     <li class="item non-draggable">

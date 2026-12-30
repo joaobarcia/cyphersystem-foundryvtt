@@ -75,6 +75,7 @@ export async function preloadTemplates() {
     "systems/cyphersystem/templates/item-lists/item-icon.html",
     "systems/cyphersystem/templates/journal/content-page-ability.html",
     "systems/cyphersystem/templates/journal/content-page-article.html",
+    "systems/cyphersystem/templates/forms/character-advancement-skills.html",
     "systems/cyphersystem/templates/forms/character-builder-left.html",
     "systems/cyphersystem/templates/forms/character-builder-number.html",
     "systems/cyphersystem/templates/forms/character-builder-skill.html",

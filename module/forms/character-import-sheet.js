@@ -93,13 +93,15 @@ export function addImportButton(html) {
   const buttons = html.querySelector(".directory-header .header-actions");
   if (!isNewCypher() || !buttons || buttons.querySelector(".cypher-import") || !game.user.can("ACTOR_CREATE")) return;
   const button = document.createElement("button");
-  const icon = document.createElement("i");
-  const label = document.createElement("span");
   button.type = "button";
   button.className = "cypher-import";
-  icon.className = "fa-solid fa-file-import";
-  label.textContent = game.i18n.localize("CYPHERSYSTEM.Import.Title");
-  button.append(icon, label);
+  button.dataset.tooltip = "CYPHERSYSTEM.Import.ButtonHint";
+  const logo = document.createElement("img");
+  const color = document.body.classList.contains("theme-light") ? "black" : "white";
+  logo.src = `systems/cyphersystem/icons/background/compatible-cypher-${color}.png`;
+  logo.alt = "";
+  logo.width = logo.height = 34;
+  button.append(logo, game.i18n.localize("CYPHERSYSTEM.Import.Title"));
   button.addEventListener("click", () => new CharacterImportSheet().render({force: true}));
   buttons.append(button);
 }

@@ -282,8 +282,8 @@ function highlightLines(element, uuid) {
   }
 }
 
-// Pictures in links to equipment, and tooltips in the flowchart
-export function activateContentPage(element) {
+// Pictures in links to equipment, and tooltips in the flowchart. Its lines can also stand for something else than the cursor.
+export function activateContentPage(element, {followsCursor = true} = {}) {
   for (const link of element.querySelectorAll(".content-page a.content-link[data-uuid*='.new-cypher-equipment.']")) {
     const img = fromUuidSync(link.dataset.uuid)?.img;
     if (!img) continue;
@@ -294,12 +294,12 @@ export function activateContentPage(element) {
   }
   for (const node of element.querySelectorAll(".content-page-chart button")) {
     for (const event of ["pointerenter", "focus"]) node.addEventListener(event, () => {
-      highlightLines(element, node.dataset.uuid);
+      if (followsCursor) highlightLines(element, node.dataset.uuid);
       // The description is next to the ability, on the side with enough space
       const hasSpace = node.getBoundingClientRect().right + TOOLTIP_WIDTH < window.innerWidth;
       node.dataset.tooltipDirection = hasSpace ? "RIGHT" : "LEFT";
     });
-    for (const event of ["pointerleave", "blur"]) node.addEventListener(event, () => highlightLines(element, null));
+    if (followsCursor) for (const event of ["pointerleave", "blur"]) node.addEventListener(event, () => highlightLines(element, null));
     const description = findAbility(element, node.dataset.uuid)?.querySelector(".content-page-text");
     if (description) node.dataset.tooltipHtml = abilityTooltip(description.innerHTML);
   }

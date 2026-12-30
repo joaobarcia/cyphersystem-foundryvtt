@@ -1,0 +1,7 @@
+{{#each skills.groups as |group|}}
+  <h4>{{group.label}}</h4>
+  {{#if group.hint}}<p>{{group.hint}}</p>{{/if}}
+  <div class="builder-chips builder-skills">
+    {{#each group.list as |skill|}}<button type="button" class="builder-option {{#if skill.isChosen}}chosen{{/if}}" aria-pressed="{{skill.isChosen}}" data-action="chooseSkill" data-key="{{skill.key}}" {{#if skill.tooltip}}data-tooltip-html="{{skill.tooltip}}"{{/if}}>{{skill.name}}{{#if skill.badge}}<span class="builder-badge">{{skill.badge}}</span>{{/if}}</button>{{/each}}
+  </div>
+{{/each}}

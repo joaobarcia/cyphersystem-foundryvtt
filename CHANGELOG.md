@@ -10,11 +10,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - The window to change the rules edition explains what changes. After switching to the new Cypher, a checklist shows what to check in each character, and can set the wounds caused by NPCs from their old damage.
 - New Cypher: block and dodge rolls, armor that eases block rolls and hinders dodge rolls, the expert skill level, a third asset, rallying, treatment, shields, and recoveries that can be used in any order and remove wounds.
 - New Cypher: weapons with standard damage and easement, settings for the weapons and armor a character can freely use, First and Last action labels, starting Pools of 8, resource points, and species.
-- New Cypher: button in the list of actors to import a character from the official character generator (the export “MCG Character”). Afterwards, a window shows what to check.
+- New Cypher: button in the list of actors to import a character from the Cypher Character Builder (the export “MCG Character”). Afterwards, a window shows what to check.
 - New Cypher: initiative button on the Combat tab. Rolling a PC’s initiative in the combat tracker makes the same Speed roll, including their initiative skill.
 - New Cypher: buttons and sections for First and Last actions in the combat tracker. They change the order for the current round only.
 - New Cypher: compendiums with the types, foci, descriptors, species, abilities, skills, cyphers, and equipment from the Cypher Reference Document. They aren’t listed with the classic rules. Every entry has a picture.
 - New Cypher: “Build Character” on the sheet of a new character opens a window with a step for the type, descriptor, species, focus, Pools, skills, and equipment. It shows what is still open, and only changes the character at the end. What the sheet can’t do by itself is added to the notes.
+- New Cypher: “Advance” on the Advancement tab opens a window for the next advancement. It shows what the rules allow at the current tier, subtracts the XP, and adds the resource points. With the fourth advancement, the character reaches the next tier, and a second page is for choosing a new ability in the flowchart of the focus, and a genre ability at tiers 3 and 6.
 - New Cypher: settings for a standard, fantasy, or science fiction style. One is for the fonts, colors, and backgrounds of the interface, and one for the names and pictures of manifest cyphers.
   - The GM can choose the genres of the world. Players then only see entries of the compendiums that fit. The setting offers all genres that the compendiums have, also those of modules.
   - The lists of genre abilities aren’t in the list of compendiums. The types link to them.

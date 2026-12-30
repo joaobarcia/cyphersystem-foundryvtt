@@ -5249,6 +5249,32 @@ section.cypher-note > p {
 
 /* Short texts in the character builder use the tooltips of Foundry, with the class "builder-tooltip" */
 
+/* The logo has to stay legible, so the button is higher than the others */
+
+.directory-header .header-actions .cypher-import.cypher-import {
+  flex: 1 0 100%;
+  gap: 4px;
+  height: 40px;
+  min-height: 40px;
+  padding: 0 8px;
+}
+
+.header-actions .cypher-import img {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  margin: 0;
+  border: none;
+}
+
+#tooltip.pc-large-tooltip {
+  max-width: 340px;
+  padding: 12px 16px;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: left;
+}
+
 #tooltip.content-page-tooltip-frame {
   max-width: 440px;
   padding: 0;
@@ -5419,7 +5445,7 @@ section.cypher-note > p {
 
 /* Building a new character */
 
-.pc-build {
+:is(.pc-build, .pc-advance) {
   align-self: flex-start;
   width: auto;
   height: 32px;
@@ -5433,7 +5459,7 @@ section.cypher-note > p {
   font-size: 15px;
 }
 
-.pc-build:hover {
+:is(.pc-build, .pc-advance):hover {
   filter: brightness(1.15);
 }
 
@@ -6281,4 +6307,182 @@ section.cypher-note > p {
 
 .builder .builder-start-over {
   margin-right: auto;
+}
+
+/* Advancing a character. The window shares its style with the one for new characters, but has only one page. */
+
+.pc-advance {
+  flex: 0 0 auto;
+  align-self: center;
+  height: 28px;
+  margin: 0 0 4px 8px;
+}
+
+.pc-advancement-title a {
+  margin-left: 8px;
+  font-size: 14px;
+}
+
+.builder.advance {
+  display: flex;
+  flex-direction: column;
+}
+
+.advance-pages {
+  position: relative;
+  overflow: hidden;
+}
+
+/* The previous page, while it moves out of the window */
+
+.advance-page.leaving {
+  position: absolute;
+  inset: 0 0 auto;
+}
+
+.advance-page {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 330px);
+}
+
+.advance-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.advance-status small {
+  display: block;
+  margin-top: 2px;
+  color: var(--cypher-text-muted);
+  font-family: var(--cypher-font);
+  font-size: 15px;
+}
+
+.advance-step + .advance-step {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--cypher-line);
+}
+
+.advance-step h3 {
+  margin: 28px 0 12px;
+  border: none;
+  font-family: var(--cypher-title-font);
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.advance-step > h3:first-child {
+  margin-top: 0;
+}
+
+/* The descriptions are only for the tooltips */
+
+.advance .content-page > :not(.content-page-chart) {
+  display: none;
+}
+
+.advance-kinds {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.builder .advance-kinds button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 4px;
+  height: auto;
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--cypher-line-button);
+  border-radius: var(--cypher-corner-large);
+  background: transparent;
+  color: inherit;
+  font-family: var(--cypher-font);
+  font-size: 16px;
+  line-height: 1.35;
+  text-align: left;
+  white-space: normal;
+}
+
+.builder .advance-kinds button:not(:disabled, .chosen):hover {
+  background: var(--cypher-row-hover);
+}
+
+/* What the character has is bright, what is chosen now also has a border, what can be chosen is paler, and the rest is faded */
+
+.builder.advance .content-page-chart-node button {
+  border: 2px solid transparent;
+  cursor: default;
+}
+
+.builder.advance .content-page-chart-node .builder-option {
+  background: color-mix(in srgb, var(--cypher-open) 35%, transparent);
+  cursor: pointer;
+}
+
+.builder.advance .content-page-chart-node button:is(.owned, .chosen) {
+  background: var(--cypher-open);
+  color: var(--cypher-open-text);
+}
+
+.builder.advance .content-page-chart-node .builder-option:is(.chosen, :hover, :focus-visible) {
+  border-color: var(--cypher-accent-text);
+}
+
+.builder.advance .content-page-chart-node button.locked {
+  border: 1px dashed var(--cypher-line-button);
+  background: none;
+  opacity: 0.45;
+}
+
+.advance .content-page-chart path:not(.active),
+.advance .content-page-chart-node:not(.reached)::before,
+.advance .content-page-chart-node > i:not(.active) {
+  opacity: 0.35;
+}
+
+.advance .content-page-chart-node.reached::before {
+  border-top-color: var(--cypher-accent-text);
+}
+
+.advance .content-page-chart path.active {
+  stroke: var(--cypher-accent-text);
+}
+
+.advance .content-page-chart-node > i.active {
+  color: var(--cypher-accent-text);
+}
+
+.content-page-tooltip .advance-reasons {
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--cypher-line);
+}
+
+.content-page-tooltip .advance-reasons ul {
+  margin: 4px 0 0;
+}
+
+.advance-check {
+  margin-left: auto;
+  padding-left: 8px;
+  color: inherit;
+  font-size: 18px;
+}
+
+.advance-rules {
+  white-space: pre-line;
+}
+
+/* The tooltip belongs to the element around the button */
+
+.builder .builder-footer button:disabled {
+  opacity: 0.45;
+  pointer-events: none;
 }
