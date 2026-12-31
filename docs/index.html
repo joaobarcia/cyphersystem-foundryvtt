@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cypher for Foundry: Help</title>
+<!-- The fonts and colors of the interface styles come from the system itself -->
+<link rel="stylesheet" href="../css/cyphersystem.css">
+<link rel="stylesheet" href="help.css">
+</head>
+<body class="cypher-new-ui cypher-style-standard">
+<header>
+<h1><a href="https://cypher-rpg.com/" target="_blank" rel="noopener" title="Cypher website" aria-label="Cypher website"><img class="logo black" src="../icons/background/compatible-cypher-black.png" alt=""><img class="logo white" src="../icons/background/compatible-cypher-white.png" alt=""></a><a class="home" href="index.html">Cypher for Foundry</a><a href="https://foundryvtt.com/" target="_blank" rel="noopener" title="Foundry website" aria-label="Foundry website"><img class="foundry" src="pictures/foundry.webp" alt=""></a></h1>
+<div class="tools"><div class="styles" role="group" aria-label="Interface style"><button type="button" data-style="standard" aria-pressed="false">Standard</button><button type="button" data-style="fantasy" aria-pressed="false">Fantasy</button><button type="button" data-style="scienceFiction" aria-pressed="false">Science Fiction</button><button type="button" data-style="horror" aria-pressed="false">Horror</button></div><a class="github" href="https://github.com/joaobarcia/cyphersystem-foundryvtt" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub</a></div>
+</header>
+<div class="columns">
+<nav aria-label="Contents"><div><a class="part" href="#gms">For GMs</a><a href="#customize">Customize Your World</a><a href="#gm">Cypher GM Tools</a><a href="#loot">Generate Loot</a><a href="#tracker">The combat tracker</a><a href="#settings">All settings</a></div><div><a class="part" href="#players">For players</a><a href="#sheet">The character sheet</a><a href="#roll">Rolling</a><a href="#builder">Building a character</a><a href="#advance">Advancing</a><a href="#combat">Combat</a><a href="#options">Settings of a character</a></div><div><a class="part" href="#everyone">For everyone</a><a href="#rules">Rules</a><a href="#compendiums">Compendiums</a><a href="#faq">Questions</a><a href="#about">About</a></div></nav>
+<main>
+<h2 class="part" id="gms">For GMs</h2>
+<section id="customize"><h3>Customize Your World</h3>
+<p class="where">Game Settings → Configure Settings → Cypher System</p>
+<div class="cards">
+<div><h4>Rules</h4><div class="content"><ul class="options"><li>Cypher <span class="years">(2026)</span></li><li>Classic Cypher System <span class="years">(2015–2025)</span></li></ul></div><p>Classic rules and interface, or the new Cypher.</p></div>
+<div><h4>Style</h4><div class="content"><ul class="options"><li><button type="button" class="link" data-style="standard" aria-pressed="false">Standard</button></li><li><button type="button" class="link" data-style="fantasy" aria-pressed="false">Fantasy</button></li><li><button type="button" class="link" data-style="scienceFiction" aria-pressed="false">Science Fiction</button></li><li><button type="button" class="link" data-style="horror" aria-pressed="false">Horror</button></li></ul></div><p>Changes interface and names/icons of cyphers.</p></div>
+<div><h4>Genres</h4><div class="content"><ul class="options"><li>Dungeon Fantasy</li><li>Space Opera</li><li>Postapocalypse</li><li>Superheroes</li><li hidden>Real World</li><li hidden>Swords &amp; Sorcery</li><li hidden>Epic Fantasy</li><li hidden>Hard Science Fiction</li></ul><button type="button" class="link more" aria-expanded="false">Show all</button></div><p>Filters compendiums and the character builder.</p></div>
+</div></section>
+<section id="gm"><h3>Cypher GM Tools</h3>
+<div class="beside"><figure class=""><a><img data-picture="gm-panel" width="200" height="242" alt="The GM Tools, above the list of players"></a></figure><div>
+<ul>
+<li><b>Offer Cypher:</b> send a random cypher to the chat to be claimed by the players</li>
+<li><b>Propose Intrusion:</b> the player accepts or refuses</li>
+<li><b>Generate Loot:</b> <a href="#loot">see below</a></li>
+<li><b>Target Difficulty:</b> applies to all rolls</li>
+<li><b>Horror Mode:</b> intrusions get more likely</li>
+</ul></div></div></section>
+<section id="loot"><h3>Generate Loot</h3>
+<div class="beside"><figure class=""><a><img data-picture="loot" width="620" height="852" alt="Generate Loot, with random cyphers and equipment"></a></figure><div>
+<p>Give it to a character, or let players claim it in the chat.</p>
+</div></div></section>
+<section id="tracker"><h3>The combat tracker</h3>
+<div class="beside"><figure class=""><a><img data-picture="tracker" width="300" height="502" alt="The combat tracker, with a First action and its follow-up"></a></figure><div>
+<ul>
+<li><b>Drag</b> to First or Last actions</li>
+<li><b>Click</b> to go to the token</li>
+<li><b>Double-click</b> to open the sheet</li>
+<li><b>Hover</b> over a row to find its token, or the other way around</li>
+</ul>
+</div></div></section>
+<section id="settings"><h3>All settings</h3>
+<!-- system settings -->
+<details><summary>Rules</summary><dl>
+<dt>Rules Edition</dt><dd>This world uses Cypher (2026).</dd>
+</dl></details>
+<details><summary>Cypher (2026)</summary><dl>
+<dt>New Cypher Checklist</dt><dd>What to check in characters and creatures made with the older rules.</dd>
+<dt>Genres</dt><dd>Compendiums and the character builder only show entries that fit the chosen genres. Without a choice, they show everything. GMs can show all entries with a button in each compendium.</dd>
+<dt>Interface Style</dt><dd>Fonts, colors, and backgrounds of sheets, windows, and chat messages.<span class="choices">Standard · Fantasy · Science Fiction · Horror (dark)</span></dd>
+<dt>Item Style</dt><dd>Names and pictures of manifest cyphers. For example, an Adhesion Bomb is a Scroll of Web in fantasy, and a Restraint Grenade in science fiction. Names and pictures you changed yourself stay the same.<span class="choices">Standard · Fantasy · Science Fiction</span></dd>
+<dt>Enable Species</dt><dd>Characters have a species, which is a step of the character builder and part of the sentence on the character sheet.</dd>
+<dt>Draw Cyphers for New Characters</dt><dd>The character builder has a step to draw random cyphers, up to the limit of the character. Turn it off to hand out the first cyphers yourself.</dd>
+<dt>Treatment Time</dt><dd>How long it takes to treat a wound. Depends on the genre.<span class="choices">Realistic (such as real world, epic fantasy, hard science fiction) · Standard (such as dungeon fantasy, swords &amp; sorcery) · Heroic (such as action, space opera, superheroes)</span></dd>
+<dt>First and Last Actions in Combat</dt><dd>Players choose them on the character sheet, in a bar that appears during encounters. GMs also have buttons in the combat tracker.</dd>
+<dt>Skip Follow-up Actions</dt><dd>The combat tracker doesn&#x27;t stop after the regular actions for those who took a First action.</dd>
+<dt>Show the Cypher GM Tools</dt><dd>A panel above the list of players with loot, intrusions, a target difficulty, and Horror Mode. Players see the GM intrusion range during Horror Mode.</dd>
+</dl></details>
+<details><summary>Other Settings</summary><dl>
+<dt>Rolls Use Effective Difficulty</dt><dd>If rolls use effective difficulty, easements and hindrances modify the beaten difficulty after the roll instead of modifying the difficulty before the roll.<span class="choices">Never · Always · Only when no difficulty is set before the roll</span></dd>
+<dt>Roll Buttons on Character Sheets</dt><dd>This enables roll buttons on all character sheets.<span class="choices">Disabled · Enabled · Enabled on Stats and Recovery Rolls</span></dd>
+<dt>Show Buttons on Hover</dt><dd>Show the buttons on the sheets of NPCs, companions, and other actors only when the mouse is over them. Characters have their own setting.</dd>
+<dt>Open the Roll Window by Default</dt><dd>With this setting, the item macros created by dragging an item to the macro bar and the optional roll buttons on character sheets open the Roll window instead of rolling right away. Alt-click an item macro for a quick roll with this setting.</dd>
+<dt>Show Roll Details</dt><dd>Enable this setting to show all roll details by default.</dd>
+<dt>Dice Tray</dt><dd>Show dice tray for simple d6, d10, d20, and d100 rolls on PC sheets<span class="choices">Disabled · Show dice tray on the left · Show dice tray on the right</span></dd>
+<dt>Default Identification Status</dt><dd>When dragging and dropping a cypher or an artifact to an actor sheet, should that cypher or artifact be identified by default?<span class="choices">Use item setting · Cyphers &amp; artifacts are identified by default · Cyphers &amp; artifacts are unidentified by default</span></dd>
+<dt>Ultimate Damage</dt><dd>Effort used for damage ignores the personal maximum Effort, but is still limited to six levels of Effort in total.</dd>
+<dt>Allow Rule Breaking</dt><dd>Rolls can be made and Pool costs can be paid even if it breaks the rules.</dd>
+<dt>Show token ruler on gridless scenes</dt><dd>Configure the token ruler on gridless scenes. On scenes with a grid, the token ruler is always shown.<span class="choices">Only when setting waypoints · When in combat · Always</span></dd>
+<dt>Disable token ruler</dt><dd>Disable the token ruler completely (even on scenes with a grid) based on actor types. This also disables waypoints for these tokens. Possible types: pc, npc, companion, community, vehicle, marker. Separate each type with a comma.</dd>
+<dt>Token movement speed</dt><dd>This changes the movement speed of tokens. Default: 1.</dd>
+<dt>Show Welcome Message</dt><dd>Show the welcome message at the next launch of this world.</dd>
+</dl></details>
+<!-- end --></section>
+<h2 class="part" id="players">For players</h2>
+<section id="sheet"><h3>The character sheet</h3>
+<div class="beside"><figure class=""><a><img data-picture="sheet" width="650" height="750" alt="The character sheet, with abilities and skills"></a></figure><div>
+<ul>
+<li><b>Click a row</b> to use it</li>
+<li><b>Click the arrow</b> to read the description</li>
+<li><b>Right-click a row</b> for more, such as giving an item away</li>
+<li><b>Click a section title</b> to open its page in the rules</li>
+</ul>
+</div></div></section>
+<section id="roll"><h3>Rolling</h3>
+<div class="pair"><figure class=""><a><img data-picture="roll" width="390" height="610" alt="The Roll window"></a></figure><figure class=""><a><img data-picture="chat" width="292" height="378" alt="The result of a roll in the chat"></a></figure></div>
+<ul>
+<li><b>More options:</b> a bonus, free levels of Effort, or a different Pool</li>
+<li><b>Pay:</b> spend the points without a roll</li>
+<li><b>More rolls in this action:</b> for several targets, with one cost</li>
+</ul></section>
+<section id="builder"><h3>Building a character</h3>
+<p>Create a PC, and click <i>Build Character</i>.</p>
+<figure class="wide"><a><img data-picture="builder" width="1080" height="860" alt="The character builder, one step at a time"></a></figure>
+<div class="tip"><span class="tip-label"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a5 5 0 0 0-3 9c.6.5 1 1.1 1 1.8V12h4v-.2c0-.7.4-1.3 1-1.8a5 5 0 0 0-3-9ZM6 13h4v.8A1.2 1.2 0 0 1 8.800 15H7.200A1.200 1.200 0 0 1 6 13.800Z"/></svg>Tip</span><b>Made one in the Cypher Character Builder?</b><p>Export it as “MCG Character”, and import it in the list of actors.</p></div>
+</section>
+<section id="advance"><h3>Advancing</h3>
+<p class="where">Character sheet → Advancement → Advance</p><figure class="wide"><a><img data-picture="advance" width="900" height="428" alt="The choices for the next advancement"></a></figure></section>
+<section id="combat"><h3>Combat</h3>
+<div class="beside"><figure class=""><a><img data-picture="combat" width="650" height="750" alt="The Combat tab. A click on the highlighted row attacks."></a></figure><div>
+<p>Attack, defend, or use an ability/cypher with a single click from your character sheet.</p>
+</div></div>
+<h4>First and Last actions</h4>
+<p>The lock keeps your choice for the next rounds.</p><figure class="full"><a><img data-picture="round-bar" width="620" height="78" alt="The bar on the character sheet during combat"></a></figure></section>
+<section id="options"><h3>Settings of a character</h3>
+<p class="where">Character sheet → Gear icon</p>
+<!-- character settings -->
+<details><summary>Character</summary><dl>
+<dt>Can Freely Use</dt><dd>The weapons and armor this character can use without penalty. Attacks with other weapons are hindered, and other armor hinders all Speed tasks.</dd>
+<dt>Extra Wounds</dt><dd>Wounds the character can take in addition to the usual ones.</dd>
+<dt>Recovery Rolls per Day</dt><dd>How many one-action and ten-minute recovery rolls the character has each day.</dd>
+<dt>Additional Pool</dt><dd>Adds a fourth Pool, for example for luck or power.</dd>
+<dt>Stat Rolls Use 2d20 Keep Highest</dt><dd>Rolls two d20s for every Stat roll and keeps the higher one.</dd>
+</dl></details>
+<details><summary>Lists</summary><dl>
+<dt>Skills</dt><dd>Sorts skills by their rating first, instead of only by name.</dd>
+<dt>Power Shifts</dt><dd>Adds a list of power shifts for superhero games. You can give it another name.</dd>
+<dt>Armor List</dt><dd>Shows the list of armor and shields.</dd>
+<dt>Ammo List</dt><dd>Adds a list for arrows, bullets, and other ammunition.</dd>
+<dt>Lasting/Permanent Damage</dt><dd>Adds a list for damage that takes long to heal or never does.</dd>
+<dt>Cyphers</dt><dd>Shows the list of cyphers. You can give it another name.</dd>
+<dt>Artifacts</dt><dd>Shows the list of artifacts. You can give it another name.</dd>
+<dt>Oddities</dt><dd>Shows the list of oddities. You can give it another name.</dd>
+<dt>Crafting Material</dt><dd>Adds a list for crafting materials. You can give it another name.</dd>
+</dl></details>
+<details><summary>Names of Lists</summary><dl>
+<dt>Skills</dt><dd>The names of the lists of skills. Naming a list shows it on the sheet.</dd>
+<dt>Abilities</dt><dd>The names of the lists of abilities and spells. Naming a list shows it on the sheet.</dd>
+<dt>Equipment</dt><dd>The names of the lists of equipment. Naming a list shows it on the sheet.</dd>
+</dl></details>
+<details><summary>Display</summary><dl>
+<dt>Actions of Items</dt><dd>Where to find edit, archive, delete, and other actions of items: in a menu when you right-click them, or as buttons in the row.</dd>
+<dt>Currency</dt><dd>Shows money above the equipment, and how many kinds of it.</dd>
+<dt>Show Price in Item Description</dt><dd>Shows the price of equipment below its description, as a category, an amount, or both.</dd>
+<dt>Hide Archive</dt><dd>Hides archived items instead of crossing them out.</dd>
+<dt>Hide Empty Categories</dt><dd>Hides lists without items, even if you have named them.</dd>
+<dt>Hide Star of Pinned Items</dt><dd>Hides the star of pinned items. They still stay at the top.</dd>
+</dl></details>
+<details><summary>Optional Rules</summary><dl>
+<dt>Game Mode</dt><dd>Unmasked adds a teen form, and The Strange adds recursions.</dd>
+<dt>Focus</dt><dd>Shows the focus in the sentence of the character. The character builder turns it off for real-world characters.</dd>
+<dt>Additional Sentence Field</dt><dd>Adds another field to the sentence of the character, for example a flavor or second focus.</dd>
+<dt>Stress</dt><dd>Tracks levels of stress. Each level hinders Stat rolls by one step. You can give it another name.</dd>
+<dt>Tags Tab</dt><dd>Adds a tab for tags. Tags can archive or change several items at once.</dd>
+</dl></details>
+<!-- end --></section>
+<h2 class="part" id="everyone">For everyone</h2>
+<section id="rules"><h3>Rules</h3>
+<p>Hover over a game term to see what it means. Click a section title on the character sheet to open its rules.</p><figure class="wide"><a><img data-picture="book" width="900" height="700" alt="The rules as a book"></a></figure></section>
+<section id="compendiums"><h3>Compendiums</h3>
+<p>They only show what fits the <a href="#customize">selected genres</a>.</p>
+<p>Drag anything to a character sheet, or a creature to the map.</p>
+<ul class="columns-list">
+<li>Types <span>49</span></li>
+<li>Foci <span>42</span></li>
+<li>Descriptors <span>33</span></li>
+<li>Species <span>20</span></li>
+<li>Abilities <span>697</span></li>
+<li>Skills <span>58</span></li>
+<li>Cyphers <span>198</span></li>
+<li>Equipment <span>210</span></li>
+<li>Creatures <span>227</span></li>
+</ul>
+<div class="gallery"><figure class=""><a><img data-picture="cypher" width="575" height="675" alt="A cypher. Its name and picture change with the style."></a><figcaption>A cypher. Its name and picture change with the style.</figcaption></figure><figure class=""><a><img data-picture="focus" width="860" height="700" alt="A focus, with the flowchart of its abilities"></a><figcaption>A focus</figcaption></figure><figure class=""><a><img data-picture="creature" width="650" height="700" alt="A creature, with its level, health, damage, and armor"></a><figcaption>A creature</figcaption></figure></div></section>
+<section id="faq"><h3>Questions</h3><details><summary>What happens to my characters when I switch to the new Cypher?</summary><p>They stay. A checklist shows what to look at in each one.</p></details>
+<details><summary>Why are entries missing in the compendiums?</summary><p>They don’t fit the chosen genres. GMs have a button to show everything.</p></details>
+<details><summary>Why does a cypher have a different name than in the rules?</summary><p>The <i>Item Style</i> renames it to fit the genre. The standard style keeps the names.</p></details>
+<details><summary>How do I roll without the window?</summary><p>Turn off <i>Open the Roll Window by Default</i>.</p></details>
+<details><summary>How do players trade items?</summary><p>Right-click an item, or drop it on the other sheet. A GM has to be online.</p></details>
+<details><summary>Which modules work with it?</summary><p>Tested: Bar Brawl, Dice So Nice, Health Estimate, Item Piles, Party Overview, and Token Action HUD Cyphersystem.</p></details>
+</section>
+<section id="about"><h3>About</h3>
+<p>A free game system for Foundry Virtual Tabletop, based on <a href="https://github.com/mrkwnzl/cyphersystem-foundryvtt" target="_blank" rel="noopener">Cypher System for Foundry VTT</a> by Marko Wenzel.</p>
+<p>The code has the MIT license. The other licenses are on the <a href="https://github.com/joaobarcia/cyphersystem-foundryvtt#licenses" target="_blank" rel="noopener">project page</a>.</p>
+<details><summary>People</summary><dl>
+<dt><a href="https://github.com/mrkwnzl" target="_blank" rel="noopener">Marko Wenzel</a> (mrkwnzl)</dt><dd>Author and maintainer of the original system</dd>
+<dt><a href="https://github.com/farling42" target="_blank" rel="noopener">farling42</a></dt><dd>Data models, and the new kind of windows for sheets and dialogs</dd>
+<dt><a href="https://github.com/olterman" target="_blank" rel="noopener">olterman</a></dt><dd>Proposal for the new wound rules</dd>
+<dt><a href="https://github.com/bloy" target="_blank" rel="noopener">Mike Bloy</a> (bloy)</dt><dd>The new wound rules, where this project started, and fixes for the sheets</dd>
+<dt><a href="https://github.com/Nikofrom94" target="_blank" rel="noopener">Nikofrom94</a></dt><dd>Another version of the new wounds. No code from it is used here.</dd>
+<dt><a href="https://callmepartario.github.io/og-csrd/" target="_blank" rel="noopener">callmepartario</a></dt><dd>The og-csrd site, for checking the rules, and the source of the older creatures’ text</dd>
+<dt>Monte Cook Games</dt><dd>The rules and texts, from the Cypher Reference Document and the Cypher System Reference Document</dd>
+</dl></details>
+<details><summary>Images and fonts</summary><dl>
+<dt>Portraits in the pictures of this page</dt><dd><a href="https://www.pexels.com/photo/viking-warrior-woman-portrait-with-makeup-29426270/" target="_blank" rel="noopener">Sigrun Ashmane</a> by Omar Tapia. <a href="https://www.pexels.com/photo/person-in-red-hoodie-wearing-red-mask-6203471/" target="_blank" rel="noopener">Red Sentinel</a>, <a href="https://www.pexels.com/photo/portrait-of-woman-in-sci-fi-costume-7180656/" target="_blank" rel="noopener">Nova Kade</a>, and <a href="https://www.pexels.com/photo/person-wearing-black-gas-mask-and-brown-jacket-4888457/" target="_blank" rel="noopener">Ash Mercer</a> by cottonbro studio. All from Pexels, cropped, under the <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels License</a>.</dd>
+<dt>Icons of the content</dt><dd>They come with Foundry Virtual Tabletop.</dd>
+<dt>Icons of the original system</dt><dd>Delapouite, Lorc, sbed, Skoll, and Willdabeast, from <a href="https://game-icons.net" target="_blank" rel="noopener">game-icons.net</a>, under <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a></dd>
+<dt>Fonts</dt><dd>Alegreya, Alegreya Sans, Almendra, Chakra Petch, Libre Franklin, Saira, Spectral, and Tomorrow, under the SIL Open Font License. Special Elite, under the Apache License 2.0.</dd>
+<dt>Everything else</dt><dd>Listed on the <a href="https://github.com/joaobarcia/cyphersystem-foundryvtt#credits" target="_blank" rel="noopener">project page</a>, with the translators</dd>
+</dl></details>
+<div class="legal">
+<p>Compatible with Cypher and the Cypher System.</p>
+<p>This product is an independent production and is not affiliated with Monte Cook Games, LLC. It is published under the Cypher Open License, found at <a href="https://col.montecookgames.com" target="_blank" rel="noopener">https://col.montecookgames.com</a>, and the Cypher System Open License, found at <a href="http://csol.montecookgames.com" target="_blank" rel="noopener">http://csol.montecookgames.com</a>.</p>
+<p>CYPHER, CYPHER SYSTEM, and their logos are trademarks of Monte Cook Games, LLC in the U.S.A. and other countries. All Monte Cook Games characters and character names, and the distinctive likenesses thereof, are trademarks of Monte Cook Games, LLC.</p>
+<p>Foundry Virtual Tabletop and its logo belong to Foundry Gaming LLC, which isn’t affiliated with this project either.</p>
+</div></section>
+</main>
+</div>
+<dialog id="viewer" aria-label="Pictures"><span class="number"></span><figure><img alt=""><figcaption></figcaption></figure><button type="button" class="previous" aria-label="Previous" title="Previous">‹</button><button type="button" class="next" aria-label="Next" title="Next">›</button><button type="button" class="close" aria-label="Close" title="Close">×</button></dialog>
+<script src="help.js"></script>
+</body>
+</html>

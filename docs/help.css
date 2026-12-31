@@ -1,0 +1,679 @@
+/* The variables are from css/cyphersystem.css and depend on the interface style */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--cypher-text);
+  font: 15px/1.6 var(--cypher-font);
+  font-variant-numeric: var(--cypher-numbers);
+}
+
+/* It stays in place while scrolling */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--cypher-sheet);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--cypher-title-font);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: 19px;
+}
+
+/* The parts for GMs, for players, and for everyone */
+h2 {
+  margin-bottom: 41px;
+  color: var(--cypher-accent-text);
+  font-size: 34px;
+}
+
+section + h2 {
+  margin-top: 116px;
+}
+
+h3 {
+  margin-bottom: 17px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--cypher-line-strong);
+  font-size: 27px;
+}
+
+h4 {
+  margin: 37px 0 10px;
+  font-size: 20px;
+}
+
+a {
+  color: var(--cypher-accent-text);
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 27px;
+  padding: 8px 34px;
+  border-bottom: 2px solid var(--cypher-accent-line);
+  background: var(--cypher-sheet);
+}
+
+h1 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+h1 a {
+  flex: none;
+}
+
+h1 img {
+  width: auto;
+  max-width: none;
+  height: 29px;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* As high as the anvil, without the empty space around the logo in its picture */
+h1 .logo {
+  height: 26px;
+  margin: 0 -1px;
+}
+
+h1 .foundry {
+  height: 20px;
+}
+
+/* Black logos on light styles, and white ones on dark styles */
+body:is(.cypher-style-scienceFiction, .cypher-style-horror) h1 .black,
+body:is(.cypher-style-standard, .cypher-style-fantasy) h1 .white {
+  display: none;
+}
+
+body:is(.cypher-style-scienceFiction, .cypher-style-horror) h1 .foundry {
+  filter: invert(1);
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+}
+
+.github {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: inherit;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.github:hover {
+  text-decoration: underline;
+}
+
+.github svg {
+  width: 17px;
+  fill: currentcolor;
+}
+
+.styles {
+  display: flex;
+}
+
+/* One group: the buttons share their borders, and only the ends are rounded */
+.styles button {
+  position: relative;
+  border-radius: 0;
+}
+
+.styles button + button {
+  margin-left: -1px;
+}
+
+.styles button:first-child {
+  border-radius: var(--cypher-corner) 0 0 var(--cypher-corner);
+}
+
+.styles button:last-child {
+  border-radius: 0 var(--cypher-corner) var(--cypher-corner) 0;
+}
+
+.styles button:is([aria-pressed=true], :focus-visible) {
+  z-index: 1;
+}
+
+button {
+  padding: 3px 11px;
+  border: 1px solid var(--cypher-line-button);
+  border-radius: var(--cypher-corner);
+  background: var(--cypher-panel);
+  color: inherit;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--cypher-panel-hover);
+}
+
+.styles button[aria-pressed=true] {
+  border-color: var(--cypher-accent);
+  background: var(--cypher-accent);
+  color: white;
+}
+
+:focus-visible {
+  outline: 2px solid var(--cypher-accent-line);
+  outline-offset: 2px;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 178px minmax(0, 646px);
+  gap: 61px;
+  justify-content: center;
+  padding: 48px 34px 102px;
+}
+
+nav {
+  position: sticky;
+  top: 95px;
+  align-self: start;
+  max-height: calc(100vh - 110px);
+  overflow-y: auto;
+}
+
+nav a {
+  display: block;
+  padding: 3px 12px;
+  border-left: 2px solid transparent;
+  color: var(--cypher-text-muted);
+  text-decoration: none;
+}
+
+nav div + div {
+  margin-top: 19px;
+}
+
+nav a.part {
+  color: var(--cypher-accent-text);
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--cypher-text);
+}
+
+nav a.current {
+  border-color: var(--cypher-accent-line);
+  color: var(--cypher-text);
+}
+
+section {
+  margin-bottom: 75px;
+}
+
+p,
+ul,
+ol {
+  margin: 0 0 17px;
+}
+
+li {
+  margin-bottom: 7px;
+}
+
+figure {
+  margin: 27px 0;
+}
+
+figure a {
+  display: inline-block;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--cypher-corner-large);
+  box-shadow: 0 3px 19px rgb(0 0 0 / 28%);
+}
+
+.pair,
+.beside {
+  display: flex;
+  align-items: flex-start;
+  gap: 31px;
+}
+
+.pair figure,
+.beside figure {
+  flex: 0 1 auto;
+  margin-top: 7px;
+}
+
+.beside > div {
+  flex: 1 1 238px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(178px, 1fr));
+  gap: 0 17px;
+}
+
+/* The headers, contents, and footers of cards next to each other are equally high */
+.cards > div {
+  display: grid;
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+  margin-bottom: 17px;
+  overflow: hidden;
+  border: 1px solid var(--cypher-line);
+  border-radius: var(--cypher-corner-large);
+  background: var(--cypher-panel);
+}
+
+.cards h4 {
+  margin: 0;
+  padding: 10px 19px;
+  border-bottom: 1px solid var(--cypher-line);
+}
+
+.cards .content {
+  padding: 14px 19px;
+}
+
+.cards p {
+  margin: 0;
+  padding: 11px 19px;
+  border-top: 1px solid var(--cypher-line);
+  color: var(--cypher-text-muted);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.options {
+  padding: 0;
+  list-style: none;
+}
+
+.cards .options {
+  margin: 0;
+}
+
+.options li {
+  margin: 0;
+}
+
+/* Buttons that look like text */
+.link {
+  width: auto;
+  height: auto;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.link:hover {
+  background: none;
+  color: var(--cypher-accent-text);
+  text-decoration: underline;
+}
+
+.link[aria-pressed="true"] {
+  font-weight: 600;
+}
+
+.more {
+  padding: 3px 0;
+  color: var(--cypher-accent-text);
+  font-size: 14px;
+}
+
+h1 .home {
+  color: inherit;
+  text-decoration: none;
+}
+
+.years {
+  display: block;
+  color: var(--cypher-text-muted);
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.options li:has(.years) + li {
+  margin-top: 14px;
+}
+
+/* Something that is easy to miss */
+.tip {
+  margin: 0 0 17px;
+  padding: 14px 19px;
+  border-left: 3px solid var(--cypher-accent-line);
+  border-radius: var(--cypher-corner-large);
+  background: var(--cypher-panel);
+}
+
+.tip-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+  color: var(--cypher-accent-text);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.tip-label svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+
+.tip p {
+  margin: 3px 0 0;
+}
+
+/* The compendiums, with the number of their entries */
+.columns-list {
+  padding: 0;
+  columns: 3 150px;
+  column-gap: 31px;
+  list-style: none;
+}
+
+.columns-list span {
+  color: var(--cypher-text-muted);
+  font-size: 13px;
+}
+
+.legal {
+  margin-top: 27px;
+  color: var(--cypher-text-muted);
+  font-size: 13px;
+}
+
+.legal p {
+  margin-bottom: 10px;
+}
+
+.where {
+  color: var(--cypher-text-muted);
+  font-size: 14px;
+}
+
+details {
+  border-bottom: 1px solid var(--cypher-line);
+}
+
+summary {
+  padding: 11px 3px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+summary:hover {
+  background: var(--cypher-row-hover);
+}
+
+details > :is(p, dl) {
+  margin: 3px 0 20px 19px;
+}
+
+dt {
+  font-weight: bold;
+}
+
+dd {
+  margin: 0 0 15px;
+}
+
+.choices {
+  display: block;
+  color: var(--cypher-text-muted);
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  html {
+    scroll-padding-top: 14px;
+  }
+
+  header {
+    position: static;
+    padding: 17px;
+  }
+
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+    padding: 24px 17px 68px;
+  }
+
+  nav {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
+    gap: 19px;
+    max-height: none;
+  }
+
+  nav div + div {
+    margin-top: 0;
+  }
+
+  .pair,
+  .beside {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* The style buttons fit on one line on phones */
+@media (max-width: 480px) {
+  .styles button {
+    padding: 3px 8px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+}
+
+/* The pictures are smaller than in Foundry. A click shows them in full size. */
+figure a {
+  cursor: zoom-in;
+}
+
+figure img {
+  max-width: min(100%, 300px);
+}
+
+figure.wide img {
+  max-width: min(100%, 400px);
+}
+
+figure.full img {
+  max-width: 100%;
+}
+
+.beside figure {
+  max-width: 300px;
+}
+
+.beside [data-picture="tracker"] {
+  max-width: 240px;
+}
+
+.pair figure {
+  max-width: 230px;
+}
+
+.pair figure img {
+  max-width: min(100%, 230px);
+}
+
+figcaption {
+  margin-top: 8px;
+  color: var(--cypher-text-muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(178px, 1fr));
+  gap: 19px;
+  margin-top: 27px;
+}
+
+.gallery figure {
+  margin: 0;
+}
+
+/* Below the header */
+#viewer {
+  position: fixed;
+  z-index: 1;
+  inset: var(--header-height) 0 0;
+  box-sizing: border-box;
+  width: auto;
+  max-width: none;
+  height: auto;
+  max-height: none;
+  margin: 0;
+  padding: 19px;
+  border: 0;
+  background: rgb(0 0 0 / 95%);
+  cursor: zoom-out;
+}
+
+#viewer[open] {
+  display: grid;
+  place-items: center;
+}
+
+#viewer figure {
+  margin: 0;
+}
+
+#viewer img {
+  max-width: min(100%, 100vw - 160px);
+  max-height: calc(100dvh - var(--header-height) - 90px);
+  margin: 0 auto;
+}
+
+#viewer figcaption {
+  margin-top: 14px;
+  color: white;
+  font-size: 15px;
+  text-align: center;
+}
+
+#viewer .number {
+  position: absolute;
+  top: 24px;
+  left: 27px;
+  color: rgb(255 255 255 / 60%);
+  font-size: 14px;
+}
+
+#viewer button {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 60%);
+  color: white;
+  font: 30px/1 sans-serif;
+  cursor: pointer;
+}
+
+#viewer button:hover {
+  background: rgb(255 255 255 / 20%);
+}
+
+#viewer .close {
+  top: 14px;
+  right: 19px;
+}
+
+#viewer :is(.previous, .next) {
+  top: calc(50% - 22px);
+}
+
+#viewer .previous {
+  left: 19px;
+}
+
+#viewer .next {
+  right: 19px;
+}
+
+/* The page behind the picture stays where it is */
+html:has(#viewer[open]) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+
+html:has(#viewer[open]) header {
+  position: sticky;
+}
+
+/* No space for buttons at the sides */
+@media (max-width: 700px) {
+  #viewer img {
+    max-width: 100%;
+    max-height: calc(100dvh - var(--header-height) - 160px);
+  }
+
+  #viewer :is(.previous, .next) {
+    top: auto;
+    bottom: 19px;
+  }
+}
