@@ -6,6 +6,7 @@ repo="$(dirname "$here")"
 : "${FOUNDRY_APP:?Set FOUNDRY_APP to the folder that contains the foundryvtt program}"
 FOUNDRY_DATA="${FOUNDRY_DATA:-$HOME/.local/share/FoundryVTT}"
 export PYTHONDONTWRITEBYTECODE=1
+export PORTRAITS="${PORTRAITS:-$HOME/.local/share/cyphersystem-tests/portraits}"
 
 if curl -s -o /dev/null http://localhost:30001/; then echo "Port 30001 is already in use."; exit 1; fi
 
@@ -29,7 +30,8 @@ for folder in assets css icons lang module templates; do
 done
 # Add-on modules to try, from a folder that contains them
 if [ -n "${MODULES:-}" ]; then cp -r "$MODULES"/* "$data/Data/modules/"; fi
-cp "$here"/ui/{dev-world.js,barbarian.webp} "$world/"
+cp "$here/ui/dev-world.js" "$world/"
+"$here/portraits.sh" barbarian && cp "$PORTRAITS/barbarian.webp" "$world/" || echo "Tess has no portrait."
 cat > "$world/world.json" <<WORLD
 {"id": "test", "title": "Development", "system": "cyphersystem", "systemVersion": "0", "coreVersion": "14", "compatibility": {"minimum": "14"}, "esmodules": ["dev-world.js"]}
 WORLD

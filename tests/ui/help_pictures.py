@@ -60,7 +60,7 @@ def picture(target, style, name, more=(0, 0, 0), height=None):
 def prepare(t, style):
     """A new world for this style, instead of the one before"""
     world = WORLDS[style]
-    with open(f"{HERE}/{world['portrait']}.webp", "rb") as file:
+    with open(f"{os.environ['PORTRAITS']}/{world['portrait']}.webp", "rb") as file:
         portrait = "data:image/webp;base64," + base64.b64encode(file.read()).decode()
     t.js("""async ([style, world, img]) => {
         for (const collection of [game.combats, game.actors, game.messages]) for (const document of [...collection]) await document.delete();

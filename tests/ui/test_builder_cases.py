@@ -1,6 +1,6 @@
 """Special cases of the character builder: superheroes, the real world, bundles, genres, and players."""
 
-import pathlib
+import os
 
 from harness import equal, run
 
@@ -324,7 +324,7 @@ def test(t):
         content.locator("[name=portraitFile]").set_input_files({"name": "notes.txt", "mimeType": "text/plain", "buffer": b"no"})
         t.wait()
         assert "isn’t a picture" in t.notifications(), "wrong file"
-        content.locator("[name=portraitFile]").set_input_files(str(pathlib.Path(__file__).with_name("barbarian.webp")))
+        content.locator("[name=portraitFile]").set_input_files(f"{os.environ['PORTRAITS']}/barbarian.webp")
         page.wait_for_function("document.querySelector('.builder-portrait img')?.src.includes('/worlds/test/')")
         t.wait()
         equal(content.locator(".builder-portrait img").evaluate("e => e.decode().then(() => e.naturalWidth > 100)"), True)

@@ -6,6 +6,7 @@ export FOUNDRY_DATA="${FOUNDRY_DATA:-$HOME/.local/share/FoundryVTT}"
 export SCREENSHOTS="${SCREENSHOTS:-$PWD/screenshots}"
 export PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 mkdir -p "$SCREENSHOTS"
+export PORTRAITS="${PORTRAITS:-$HOME/.local/share/cyphersystem-tests/portraits}"
 
 results="$(mktemp -d)"
 trap 'rm -rf "$results"' EXIT
@@ -31,6 +32,8 @@ if [ $# -eq 0 ]; then
 fi
 
 : "${FOUNDRY_APP:?Set FOUNDRY_APP to the folder that contains the foundryvtt program}"
+# The tests have no network access, so the portrait has to be there before
+case " $* " in *" builder_cases "*) ./portraits.sh barbarian ;; esac
 printf '%s\n' "$@" | xargs -P 3 -I{} bash -c 'run_ui "$1" "$2"' _ {} "$results"
 for name in "$@"; do
   echo "== $name"

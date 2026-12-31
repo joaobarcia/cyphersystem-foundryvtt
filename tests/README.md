@@ -21,11 +21,11 @@ To try add-on modules, put them in a folder and add it: `MODULES=~/modules tests
 
 It needs a copy of your license while it runs, and deletes it together with the world when it stops. Only your own computer can connect to it. Close your own Foundry first.
 
-The portraits of the example characters (`ui/barbarian.webp`, `ui/vigilante.webp`, `ui/starpilot.webp`, and `ui/survivor.webp`) are details of photos from Pexels ([1](https://www.pexels.com/photo/viking-warrior-woman-portrait-with-makeup-29426270/), [2](https://www.pexels.com/photo/person-in-red-hoodie-wearing-red-mask-6203471/), [3](https://www.pexels.com/photo/portrait-of-woman-in-sci-fi-costume-7180656/), [4](https://www.pexels.com/photo/person-wearing-black-gas-mask-and-brown-jacket-4888457/)), used under the [Pexels License](https://www.pexels.com/license/).
+The portraits of the example characters are details of photos from Pexels, whose terms don't allow passing them on as separate files, so never commit them. The scripts read them from `~/.local/share/cyphersystem-tests/portraits` (set `PORTRAITS` for another folder), and `portraits.sh` downloads those that are missing. The photos: barbarian, vigilante, starpilot, and survivor ([1](https://www.pexels.com/photo/viking-warrior-woman-portrait-with-makeup-29426270/), [2](https://www.pexels.com/photo/person-in-red-hoodie-wearing-red-mask-6203471/), [3](https://www.pexels.com/photo/portrait-of-woman-in-sci-fi-costume-7180656/), [4](https://www.pexels.com/photo/person-wearing-black-gas-mask-and-brown-jacket-4888457/)), used under the [Pexels License](https://www.pexels.com/license/).
 
 ## Requirements
 
-- Linux, with `unshare`, `ip`, `curl`, and Node
+- Linux, with `unshare`, `ip`, `curl`, ImageMagick, and Node
 - The Linux version of Foundry V14, with an activated license
 - Python with Playwright: `pip install playwright && playwright install chromium`. Set `CHROMIUM` to use another Chromium.
 
