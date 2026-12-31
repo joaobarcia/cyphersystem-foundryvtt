@@ -1,0 +1,204 @@
+{
+  "_id": "KeG3gssCi88PQhpF",
+  "name": "Crafts Illusions",
+  "content": "<p>You fashion images from light that are so perfect they seem real.</p><ul><li><em>Genre themes:</em> illusionist (fantasy), hologram artist (science fiction, superhero)</li><li><em>GM intrusions:</em> The illusion isn’t believable. The illusion is pierced at just the wrong moment.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ykFvUyX7YQWLvVMi]{Hedge Magic} (1 Intellect)</h3><p>You can perform small tricks: temporarily change the color or basic appearance of a small object, cause small objects to float through the air, clean a small area, mend a broken object, prepare (but not create) food, and so on. You can’t use Hedge Magic to harm another creature or object. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.eRXOLAJqWcfytwtd]{Minor Illusion} (1 Intellect)</h3><p>You create a single image of a creature or object within immediate range. The image must fit within an immediate area. The image can move (for example, you could make the illusion of a person walk or attack), but it can’t leave the area. The illusion includes sound but not smell. It lasts until you use a ten-minute or longer recovery, but if you want to change the original illusion significantly—such as making a creature appear to be wounded—you must use an action to concentrate on it again. If you move out of range, the illusion vanishes.</p><p>Instead of a realistic illusion, you can create a confusing pattern of images around a creature within short range. As long as you use your action to change this pattern, you hinder the creature’s attacks and defenses (no attack roll needed to affect them).</p><p>Action to create; action to modify.</p><blockquote><p>You usually don’t have to make a roll against a casual observer to get them to believe your illusion is real, but you probably do if they’re doubtful or searching for unusual details. An observer who recognizes something as an illusion can ignore it, but it can still distract them and interfere with what they can see.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Ws1qjZziigZip2BM]{Sense Magic} (1 Intellect)</h3><p>If there is magic of any kind at work within short range, you are aware of that fact (but not the specifics). Last action.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.2yFitigiWPfSz6nQ]{Illusory Disguise} (2+ Intellect)</h3><p>You appear to be someone or something else, roughly of your size and shape, until you use a one-hour or longer recovery. Once created, the disguise requires no concentration.</p><p><em>Effort:</em> Disguise one additional creature (1 Intellect); if you lose sight of a disguised creature, they lose their disguise.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.iFCIUeL56L0pzyAo]{Reveal Illusion} (2+ Intellect)</h3><p>When you roll to find an illusion or invisible target within short range and your roll is less than a 12, treat the roll as a 12. (This means you don’t get a GM intrusion if you roll a 1.) This ability lasts until you use a ten‑minute or longer recovery. Action to initiate.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 15.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.cXjRZymnZHAX2V3v]{Cast Illusion}</h3><p>Your immediate-range illusions (such as Minor Illusion, Major Illusion, and Grandiose Illusion) increase to short range.</p><p>Disguises created by your Illusory Disguise last about a minute after the disguised creatures move out of your sight.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.qleaErLFuMa4oZUG]{Major Illusion} (3+ Intellect)</h3><p>You create a complex scene of images within immediate range. The entire scene must fit within a long area. The images can move, but they can’t leave the area. The illusion includes sound and smell. It lasts until you use a ten-minute or longer recovery and changes as you direct (no concentration is needed). If you move beyond immediate range of the illusion’s edge, the illusion vanishes.</p><p>Instead of a realistic illusion, you can create illusory confusing images around a creature within short range, hindering their attacks and defenses until you use a ten-minute or longer recovery (no attack roll needed to affect them). You do not need to use your action each round to maintain this effect.</p><p><em>Effort:</em> Affect an additional creature with confusing images.</p><p>Action to create.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.PeH884iF7wS9SeAO]{Illusion Cocoon} (4 Intellect)</h3><p>With a successful Intellect attack, you wrap a target within long range in a full-sensory illusion so all‑encompassing that they are helpless, losing their turn each round until you use a ten-minute or longer recovery, or until they take direct physical damage. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.NeOyaXMx6gwNxjww]{Illusory Selves} (4 Intellect)</h3><p>You create four illusions of yourself within short range. These each last until you use a ten-minute or longer recovery. You mentally direct their actions; they aren’t mirror images, and each one can do different things. If an image is struck violently, you choose whether it freezes motionless or disappears permanently. Action to initiate.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.nqT5qstANJ503wub]{Invisibility} (4+ Intellect)</h3><p>You become invisible. This effect ends if you do something to reveal your presence or position—attacking, using an ability, moving a large object, and so on—or if you use a ten-minute or longer recovery.</p><p><em>Effort:</em> Use this ability on a creature you touch instead of yourself; they remain invisible until they act precipitously or they or you use a ten‑minute or longer recovery.</p><p>Action to initiate.</p><blockquote><p>An invisible character’s attack is eased by two steps. Attacks on an invisible character are hindered by four steps or are nearly impossible if the attacker has no idea where they might be.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.N2ATRelF45Eug1JK]{Terrifying Image} (6 Intellect)</h3><p>You can terrify foes with illusions created from their own fears. Make separate Intellect attacks against up to five creatures within long range. Success means a creature flees in terror, pursued by their nightmares until they’ve fled at least a very long distance or you use a ten-minute or longer recovery. Failure means the creature ignores the images, which do not hamper them in any way. Action.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ZcRDS4CQ3fb004dq]{Grandiose Illusion} (8 Intellect)</h3><p>You create a fantastically complex scene of images that fit within a 1-mile (1.6 km) cube, the nearest edge of which must be within immediate range of you. You must be able to see the images when you create them. The images can move in the cube and act in accordance with your desires. They can also act logically (such as reacting appropriately to fire or attacks) when you aren’t directly observing them. The illusion includes sound and smell. For example, armies can clash in battle, with air support from machines or flying creatures, on and above terrain of your creation. The illusion lasts until you stop concentrating on it or you use a one-hour or longer recovery. Last action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.V8cQUmy5zWp4c5gq]{Permanent Illusion} (9 Intellect)</h3><p>You make one of your ongoing illusions permanent. Choose an illusion (or portion of an illusion) that you created. The illusion must fit within an immediate area and remains in that area. The illusion is permanent, persisting on its own without your attention or presence. You can permanently end the illusion as an action, but anyone else who wants to end it must expend exceptional ingenuity to prevent it from regenerating after a while. Enabler.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ],
+      "icon": "icons/magic/defensive/illusion-evasion-echo-purple.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ykFvUyX7YQWLvVMi"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.eRXOLAJqWcfytwtd"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Ws1qjZziigZip2BM"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2yFitigiWPfSz6nQ"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.iFCIUeL56L0pzyAo"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cXjRZymnZHAX2V3v"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qleaErLFuMa4oZUG"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.PeH884iF7wS9SeAO"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NeOyaXMx6gwNxjww"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.nqT5qstANJ503wub"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N2ATRelF45Eug1JK"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZcRDS4CQ3fb004dq"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.V8cQUmy5zWp4c5gq"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Sense Magic",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.eRXOLAJqWcfytwtd",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.iFCIUeL56L0pzyAo"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Ws1qjZziigZip2BM"
+        },
+        {
+          "name": "Minor Illusion",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Ws1qjZziigZip2BM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ykFvUyX7YQWLvVMi",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.iFCIUeL56L0pzyAo"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.eRXOLAJqWcfytwtd"
+        },
+        {
+          "name": "Hedge Magic",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.eRXOLAJqWcfytwtd",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2yFitigiWPfSz6nQ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ykFvUyX7YQWLvVMi"
+        },
+        {
+          "name": "Reveal Illusion",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qleaErLFuMa4oZUG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cXjRZymnZHAX2V3v"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.iFCIUeL56L0pzyAo"
+        },
+        {
+          "name": "Illusory Disguise",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qleaErLFuMa4oZUG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cXjRZymnZHAX2V3v"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2yFitigiWPfSz6nQ"
+        },
+        {
+          "name": "Major Illusion",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cXjRZymnZHAX2V3v",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.PeH884iF7wS9SeAO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qleaErLFuMa4oZUG"
+        },
+        {
+          "name": "Cast Illusion",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qleaErLFuMa4oZUG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NeOyaXMx6gwNxjww"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cXjRZymnZHAX2V3v"
+        },
+        {
+          "name": "Illusion Cocoon",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.N2ATRelF45Eug1JK",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.nqT5qstANJ503wub"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.PeH884iF7wS9SeAO"
+        },
+        {
+          "name": "Illusory Selves",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.nqT5qstANJ503wub"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NeOyaXMx6gwNxjww"
+        },
+        {
+          "name": "Terrifying Image",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZcRDS4CQ3fb004dq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N2ATRelF45Eug1JK"
+        },
+        {
+          "name": "Invisibility",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.V8cQUmy5zWp4c5gq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.nqT5qstANJ503wub"
+        },
+        {
+          "name": "Grandiose Illusion",
+          "tier": 6,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.V8cQUmy5zWp4c5gq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZcRDS4CQ3fb004dq"
+        },
+        {
+          "name": "Permanent Illusion",
+          "tier": 6,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZcRDS4CQ3fb004dq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.V8cQUmy5zWp4c5gq"
+        }
+      ]
+    }
+  }
+}

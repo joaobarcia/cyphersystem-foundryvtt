@@ -1,0 +1,27 @@
+{
+  "_id": "YllFkWmGwWC1wOVs",
+  "name": "HUD",
+  "type": "ability",
+  "img": "icons/equipment/head/glasses-tech-sighted.webp",
+  "system": {
+    "description": "<p>You have a heads-up display (HUD) system that helps you perceive your environment. You can see in very dim light as though it were bright light. You can see in total darkness as if it were very dim light. You can see up to a short distance through fog, smoke, and other obscuring phenomena.</p><p><em>Effort:</em> You can use Effort in varying amounts to gain alternate effects as follows:</p><ul><li><em>Combat HUD:</em> If you use two levels of Effort, the HUD outlines your foes and predicts their attacks this round, giving you an asset on your next block or dodge task.</li><li><em>Magnifier HUD:</em> If you use one level of Effort, for the next two rounds the HUD magnifies your vision range to 5 miles (8 km) and allows you to see through level 4 or lower basic materials (such as wood, concrete, plastic, and stone) to a short distance in false color images.</li><li><em>Scanner HUD:</em> If you use two levels of Effort, for the next two rounds the HUD lets you see through level 4 or lower special materials (such as solid lead or an opaque force field) to an immediate distance in false color images. If you succeed on an Intellect task, you can see through level 5 or higher materials.</li></ul><p>Enabler.</p>",
+    "basic": {
+      "cost": "0+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

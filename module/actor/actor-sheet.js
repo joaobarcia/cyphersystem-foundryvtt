@@ -3,9 +3,12 @@
 * @extends {ActorSheet}
 */
 
-import {
-  chatCardMarkItemIdentified
-} from "../utilities/chat-cards.js";
+import {byCypherKind} from "../utilities/cypher-types.js";
+import {openSections} from "../utilities/sheet-settings.js";
+import {actorHeader} from "../utilities/sheet-headers.js";
+import {actorSettings} from "../utilities/other-settings.js";
+import { chatCardItem, chatCardMarkItemIdentified, diceDetails, messageCard } from "../utilities/chat-cards.js";
+import { isNewUI, uiTheme } from "../utilities/ui-style.js";
 import {
   itemRollMacro
 } from "../macros/macros.js";
@@ -13,12 +16,16 @@ import {
   byNameAscending,
   bySkillRating,
   byArchiveStatus,
+  byEquippedStatus,
   byIdentifiedStatus,
   byItemLevel,
   byFavoriteStatus,
   byCypherType,
   byPriceCategory
 } from "../utilities/sorting.js";
+import { canGive, canReceiveItems, chooseRecipient, giveItem } from "../utilities/give-items.js";
+import { rollHint, useHint, useItem } from "../utilities/item-use.js";
+import { openRules } from "../utilities/rules-book.js";
 import { useRecoveries } from "../utilities/actor-utilities.js";
 import { taggingEngineMain } from "../utilities/tagging-engine/tagging-engine-main.js";
 import {
@@ -37,10 +44,24 @@ import {
   removeTagFromItem
 } from "../utilities/tagging-engine/tagging-engine-computation.js";
 
+// "Compatible with Cypher", or "Compatible with the Cypher System" for the classic rules
+export function compatibleLogo(color) {
+  const folder = "systems/cyphersystem/icons/background/";
+  // The black one can't be seen on a dark sheet
+  if (color == "black" && uiTheme() == "theme-dark") color = "white";
+  return isNewUI() ? `${folder}compatible-cypher-${color}.png` : `${folder}compatible-cypher-system-${color}.webp`;
+}
+
+// The Alt key only changes what buttons on the sheets do in the Classic UI
+export function isClassicAlt() {
+  return !isNewUI() && game.keyboard.isModifierActive("Alt");
+}
+
 export class CypherActorSheet extends foundry.applications.api.HandlebarsApplicationMixin(foundry.applications.sheets.ActorSheetV2) {
 
   static DEFAULT_OPTIONS = {
-    classes: ["cyphersystem", "actor"],
+    // The sheet backgrounds are light, so the text has to be dark even if Foundry's interface is dark
+    classes: ["cyphersystem", "cypher-sheet", "actor", "themed", "theme-light"],
     position: {
       width: 650,
       height: 700,
@@ -57,16 +78,20 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
       itemEdit: this.#onItemEdit,
       identifyItem: this.#onItemIdentify,
       itemDelete: this.#onItemDelete,
+      itemRemove: this.#onItemRemove,
+      itemToChat: this.#onItemToChat,
       toggleTag: this.#onToggleTag,
       toggleCypherType: this.#onToggleCypherType,
       rollForLevel: this.#onRollForLevel,
       itemRoll: this.#onItemRoll,
       itemRollPay: this.#onItemRollPay,
+      itemUse: this.#onItemUse,
       castSpell: this.#onCastSpell,
       incField: this.#onIncField,
       decField: this.#onDecField,
       resetField: this.#onResetField,
       toggleField: this.#onToggleField,
+      openRules: (_event, target) => openRules(target.dataset.page, target.dataset.anchor)
     }
   }
 
@@ -83,6 +108,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
 
     // Sheet settings
     context.sheetSettings = {};
+    context.sheetSettings.isNewUI = isNewUI();
     context.sheetSettings.isGM = game.user.isGM;
     context.sheetSettings.isLimited = (this.actor.permission === CONST.DOCUMENT_OWNERSHIP_LEVELS.LIMITED);
     context.sheetSettings.isObserver = (this.actor.permission === CONST.DOCUMENT_OWNERSHIP_LEVELS.OBSERVER || this.actor.compendium?.locked) ? true : false;
@@ -90,6 +116,19 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     context.sheetSettings.slashForFractions = game.settings.get("cyphersystem", "useSlashForFractions") ? "/" : "|";
     context.sheetSettings.editor = (game.settings.get("cyphersystem", "sheetEditor") == 1) ? "tinymce" : "prosemirror";
     context.sheetSettings.showOnHover = (game.settings.get("cyphersystem", "showButtonsOnHover")) ? "show-on-hover" : "";
+    context.sheetSettings.c2Damage = game.settings.get("cyphersystem", "damageRules") == "c2";
+    context.sheetSettings.useSpecies = context.sheetSettings.c2Damage && game.settings.get("cyphersystem", "useSpecies");
+
+    context.woundSeverityChoices = {
+      "minor": "CYPHERSYSTEM.WoundMinor",
+      "moderate": "CYPHERSYSTEM.WoundModerate",
+      "major": "CYPHERSYSTEM.WoundMajor",
+    }
+
+    if (isNewUI() && this.actor.type != "pc") {
+      context.header = actorHeader(this.actor, context);
+      context.settingsSections = actorSettings(this.actor);
+    }
 
     // Enriched HTML
     context.enrichedHTML = {};
@@ -392,7 +431,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     // Sort by type
     if (this.actor.type == "pc") {
       if (actorData.system.settings.equipment.cyphers.sortByType) {
-        cyphers.sort(byCypherType);
+        cyphers.sort(isNewUI() ? byCypherKind : byCypherType);
       }
     }
 
@@ -425,6 +464,10 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     teenAbilities.sort(byFavoriteStatus);
     teenAttacks.sort(byFavoriteStatus);
     teenArmor.sort(byFavoriteStatus);
+    if (isNewUI() && this.actor.type == "pc") {
+      armor.sort(byEquippedStatus);
+      teenArmor.sort(byEquippedStatus);
+    }
     teenLastingDamage.sort(byFavoriteStatus);
     materials.sort(byFavoriteStatus);
     ammo.sort(byFavoriteStatus);
@@ -600,8 +643,10 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     // Get root css variables
     let root = document.querySelector(':root');
 
-    let teenCustomSheetDesign = (this.actor.type == "pc") ? actorData.system.teen.settings.general.customSheetDesign : false;
-    let customSheetDesign = (this.actor.type == "pc") ? actorData.system.settings.general.customSheetDesign : false;
+    // The New UI has the same design for all characters. The choice of the character stays saved for the Classic UI.
+    const canCustomize = this.actor.type == "pc" && !isNewUI();
+    let teenCustomSheetDesign = canCustomize ? actorData.system.teen.settings.general.customSheetDesign : false;
+    let customSheetDesign = canCustomize ? actorData.system.settings.general.customSheetDesign : false;
 
     if (game.modules.get("cyphersheets")?.active) {
       context.sheetSettings.backgroundImage = "foundry";
@@ -674,7 +719,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
         }
         context.sheetSettings.logoImageOpacity = actorData.system.teen.settings.general.logo.imageOpacity;
       } else {
-        context.sheetSettings.logoPath = "systems/cyphersystem/icons/background/compatible-cypher-system-" + actorData.system.teen.settings.general.logo.image + ".webp";
+        context.sheetSettings.logoPath = compatibleLogo(actorData.system.teen.settings.general.logo.image);
       }
     } else if (customSheetDesign) {
       context.sheetSettings.logoImage = actorData.system.settings.general.logo.image;
@@ -686,7 +731,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
         }
         context.sheetSettings.logoImageOpacity = actorData.system.settings.general.logo.imageOpacity;
       } else {
-        context.sheetSettings.logoPath = "systems/cyphersystem/icons/background/compatible-cypher-system-" + actorData.system.settings.general.logo.image + ".webp";
+        context.sheetSettings.logoPath = compatibleLogo(actorData.system.settings.general.logo.image);
       }
     } else {
       context.sheetSettings.logoImage = getLogoImage();
@@ -697,7 +742,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
           context.sheetSettings.logoPath = "/systems/cyphersystem/icons/background/icon-transparent.webp";
         }
       } else {
-        context.sheetSettings.logoPath = "systems/cyphersystem/icons/background/compatible-cypher-system-" + context.sheetSettings.logoImage + ".webp";
+        context.sheetSettings.logoPath = compatibleLogo(context.sheetSettings.logoImage);
       }
     }
   }
@@ -709,10 +754,8 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
   /** @override */
   static async #onClickItemDescription(event, target) {
     const itemID = target.closest('.item').dataset.itemId;
-    if (game.keyboard.isModifierActive("Alt"))
-      return this.#sendItemToChat(itemID);
-    else
-      return this.#expandItem(itemID);
+    if (isClassicAlt()) return this.#sendItemToChat(itemID);
+    return this.#expandItem(itemID);
   }
 
   async #expandItem(itemID) {
@@ -733,40 +776,9 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     const item = this.actor.items.get(itemId);
 
     if (item.system.basic.identified === false) return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.WarnSentUnidentifiedToChat"));
-    let message = "";
-    let brackets = "";
-    let description = `<hr style="margin:3px 0;"><img class="description-image-chat" src="${item.img}" width="50" height="50"/>` + item.system.description;
-    let points = "";
-    let notes = "";
-    let name = item.name;
-    if (item.system.basic.notes != "") notes = ", " + item.system.basic.notes;
-    if (item.type == "skill") {
-      brackets = " (" + item.system.basic.rating + ")";
-    } else if (item.type == "power-shift") {
-      brackets = " (" + item.system.basic.shifts + " " + game.i18n.localize("CYPHERSYSTEM.Shifts") + ")";
-    } else if (item.type == "ability") {
-      points = (item.system.basic.cost == "1") ? " " + game.i18n.localize("CYPHERSYSTEM.point") : " " + game.i18n.localize("CYPHERSYSTEM.points");
-      if (item.system.basic.cost != 0 && item.system.basic.cost != 0) brackets = " (" + item.system.basic.cost + " " + item.system.basic.pool + points + ")";
-    } else if (item.type == "attack") {
-      points = (item.system.basic.damage == 1) ? " " + game.i18n.localize("CYPHERSYSTEM.PointOfDamage") : " " + game.i18n.localize("CYPHERSYSTEM.PointsOfDamage");
-      let damage = ", " + item.system.basic.damage + " " + points;
-      let attackType = item.system.basic.type;
-      let range = "";
-      if (item.system.basic.range != "") range = ", " + item.system.basic.range;
-      brackets = " (" + attackType + damage + range + notes + ")";
-    } else if (item.type == "armor") {
-      brackets = " (" + item.system.basic.type + notes + ")";
-    } else if (item.type == "lasting-damage") {
-      let permanent = "";
-      if (item.system.basic.type == "Permanent") permanent = ", " + game.i18n.localize("CYPHERSYSTEM.permanent");
-      brackets = " (" + item.system.basic.pool + permanent + ")";
-    } else {
-      if (item.system.basic.level) brackets = " (" + game.i18n.localize("CYPHERSYSTEM.level") + " " + item.system.basic.level + ")";
-    }
-    message = "<b>" + item.type.capitalize() + ": " + name + "</b>" + brackets + description;
     ChatMessage.create({
       speaker: ChatMessage.getSpeaker(),
-      content: message
+      content: await chatCardItem(item)
     });
   }
 
@@ -793,36 +805,85 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
       item.update({ "system.basic.identified": true });
     } else {
       ChatMessage.create({
-        content: chatCardMarkItemIdentified(this.actor, item),
+        content: await chatCardMarkItemIdentified(this.actor, item),
         whisper: ChatMessage.getWhisperRecipients("GM"),
         blind: true
       });
     }
   }
 
-  // Delete Inventory Item
+  // (Un)Archive Inventory Item
   static async #onItemDelete(event, target) {
     const item = this.actor.items.get(target.closest('.item').dataset.itemId);
-    if (game.keyboard.isModifierActive("Alt")) {
-      if (["tag", "recursion"].includes(item.type)) {
-        if (item.system.active) {
-          await changeTagStats(this.actor, {
-            mightModifier: item.system.settings.statModifiers.might.value,
-            mightEdgeModifier: item.system.settings.statModifiers.might.edge,
-            speedModifier: item.system.settings.statModifiers.speed.value,
-            speedEdgeModifier: item.system.settings.statModifiers.speed.edge,
-            intellectModifier: item.system.settings.statModifiers.intellect.value,
-            intellectEdgeModifier: item.system.settings.statModifiers.intellect.edge,
-            itemActive: item.system.active
-          });
-        }
-        await removeTagFromItem(this.actor, item._id);
+    if (isClassicAlt()) return this.#deleteItem(item, true);
+    await item.update({ "system.archived": !item.system.archived });
+  }
+
+  static async #onItemRemove(event, target) {
+    return this.#deleteItem(this.actor.items.get(target.closest('.item').dataset.itemId));
+  }
+
+  static async #onItemToChat(event, target) {
+    return this.#sendItemToChat(target.closest('.item').dataset.itemId);
+  }
+
+  // Menu that opens with a right-click on an item. It has the same entries as the buttons in the row of the item.
+  #itemMenu() {
+    const getItem = (element) => this.actor.items.get(element.dataset.itemId);
+    const getButton = (element, action) => element.querySelector(`.item-controls [data-action=${action}]:not(.disabled)`);
+    const entry = (action, label, icon, visible = () => true) => ({
+      label: "CYPHERSYSTEM." + label,
+      icon: "fa-solid " + icon,
+      visible: (element) => !!getButton(element, action) && visible(getItem(element)),
+      onClick: (event, element) => getButton(element, action).click()
+    });
+    return [
+      entry("itemEdit", "MenuEdit", "fa-pen-to-square"),
+      entry("identifyItem", "MarkIdentified", "fa-eye"),
+      entry("castSpell", "CastSpell", "fa-sparkles"),
+      entry("powerShiftTemporary", "ToggleTemporaryPowerShift", "fa-hourglass"),
+      entry("toggleTag", "MenuActivate", "fa-toggle-on", item => !item.system.active),
+      entry("toggleTag", "MenuDeactivate", "fa-toggle-off", item => item.system.active),
+      entry("itemFavorite", "MenuPin", "fa-star", item => !item.system.favorite),
+      entry("itemFavorite", "MenuUnpin", "fa-star", item => item.system.favorite),
+      entry("itemToChat", "SendToChat", "fa-comment"),
+      {
+        label: "CYPHERSYSTEM.MenuGive",
+        icon: "fa-solid fa-hand-holding",
+        visible: (element) => canGive(getItem(element)),
+        onClick: (event, element) => chooseRecipient(element, getItem(element))
+      },
+      entry("itemDelete", "MenuArchive", "fa-archive", item => !item.system.archived),
+      entry("itemDelete", "MenuUnarchive", "fa-arrow-rotate-left", item => item.system.archived),
+      entry("itemRemove", "Delete", "fa-trash")
+    ];
+  }
+
+  async #deleteItem(item, skipDialog = false) {
+    const confirmed = skipDialog || await foundry.applications.api.DialogV2.confirm({
+      classes: ["cypher-dialog"],
+      window: { title: `${game.i18n.localize("CYPHERSYSTEM.Delete")}: ${item.name}` },
+      content: `<p>${game.i18n.localize("COMMON.AreYouSure")}</p>`,
+      rejectClose: false
+    });
+    if (!confirmed) return;
+
+    if (["tag", "recursion"].includes(item.type)) {
+      if (item.system.active) {
+        const modifiers = item.system.settings.statModifiers;
+        await changeTagStats(this.actor, {
+          mightModifier: modifiers.might.value,
+          mightEdgeModifier: modifiers.might.edge,
+          speedModifier: modifiers.speed.value,
+          speedEdgeModifier: modifiers.speed.edge,
+          intellectModifier: modifiers.intellect.value,
+          intellectEdgeModifier: modifiers.intellect.edge,
+          itemActive: true
+        });
       }
-      await item.delete();
-    } else {
-      let archived = (item.system.archived) ? false : true;
-      await item.update({ "system.archived": archived });
+      await removeTagFromItem(this.actor, item._id);
     }
+    await item.delete();
   }
 
   // (Un)Archive tag
@@ -830,6 +891,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     const item = this.actor.items.get(target.closest('.item').dataset.itemId);
     await taggingEngineMain(this.actor, {
       item: item,
+      ignoreAlt: true,
       macroUuid: item.system.settings.macroUuid,
       statChanges: {
         mightModifier: item.system.settings.statModifiers.might.value,
@@ -843,7 +905,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     });
   }
 
-  // Toggle cypher type
+  // Toggle cypher type. In the New UI, only the sheet of the cypher can change it.
   static async #onToggleCypherType(event, target) {
     const item = this.actor.items.get(target.closest('.item').dataset.itemId);
 
@@ -853,7 +915,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     let fantastic = typeArray[1];
 
     // New state
-    if (game.keyboard.isModifierActive("Alt")) {
+    if (isClassicAlt()) {
       fantastic = (fantastic === 1) ? 0 : 1;
     } else {
       type = (type === 2) ? 0 : type + 1;
@@ -871,7 +933,13 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     let roll = await new Roll(item.system.basic.level).evaluate();
     roll.toMessage({
       speaker: ChatMessage.getSpeaker(),
-      flavor: game.i18n.format("CYPHERSYSTEM.RollForLevel", { item: item.name })
+      flavor: await messageCard({
+        classic: game.i18n.format("CYPHERSYSTEM.RollForLevel", { item: item.name }),
+        image: item.img,
+        title: item.name,
+        numbers: [{ label: "CYPHERSYSTEM.Level", value: roll.total, class: "main" }],
+        details: diceDetails(roll, item.system.basic.level)
+      })
     });
     item.update({ "system.basic.level": roll.total });
   }
@@ -885,7 +953,11 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     const item = this.actor.items.get(target.closest('.item').dataset.itemId);
     const macroUuid = item.system.settings.rollButton.macroUuid;
 
-    itemRollMacro(this.actor, item.id, "", "", "", "", "", "", "", "", "", "", "", "", false, "", macroUuid, "");
+    itemRollMacro(this.actor, item.id, "", "", "", "", "", "", "", "", "", "", "", "", false, "", macroUuid, "", true);
+  }
+
+  static async #onItemUse(event, target) {
+    await useItem(this.actor.items.get(target.closest('.item').dataset.itemId));
   }
 
   // Item pay pool points buttons
@@ -893,7 +965,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     const item = this.actor.items.get(target.closest('.item').dataset.itemId);
     const macroUuid = item.system.settings.rollButton.macroUuid;
 
-    itemRollMacro(this.actor, item.id, "", "", "", "", "", "", "", "", "", "", "", "", true, "", macroUuid, "");
+    itemRollMacro(this.actor, item.id, "", "", "", "", "", "", "", "", "", "", "", "", true, "", macroUuid, "", true);
   }
 
   // Item cast spell button
@@ -903,12 +975,18 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     let recoveryUsed = useRecoveries(this.actor, true);
     if (!recoveryUsed) return;
 
+    const text = game.i18n.format("CYPHERSYSTEM.CastingASpell", {
+      name: this.actor.name,
+      recoveryUsed: recoveryUsed,
+      spellName: item.name
+    });
     ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor: this.actor }),
-      content: game.i18n.format("CYPHERSYSTEM.CastingASpell", {
-        name: this.actor.name,
-        recoveryUsed: recoveryUsed,
-        spellName: item.name
+      content: await messageCard({
+        classic: text,
+        image: item.img,
+        title: item.name,
+        texts: [text]
       }),
       flags: { "itemID": item.id }
     });
@@ -918,15 +996,33 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
   * General sheet functions
   */
 
-  // Toggle item visibility
+  async _onFirstRender(context, options) {
+    await super._onFirstRender(context, options);
+    if (!isNewUI()) return this.#addAltListener();
+    // Characters choose between the menu and buttons
+    const list = (this.actor.type == "pc") ? ".buttons-in-menu " : "";
+    this._createContextMenu(this.#itemMenu, list + ".item[data-item-id]", { fixed: true });
+  }
+
+  _syncPartState(partId, newElement, priorElement, state) {
+    openSections(newElement, state.details);
+    super._syncPartState(partId, newElement, priorElement, state);
+  }
+
+  async _onRender(context, options) {
+    await super._onRender(context, options);
+    if (isNewUI()) this.#addRowActions();
+  }
+
+  // Classic UI: show what the buttons do while the Alt key is pressed
   #keyHandler;
 
   #swapClass(selector, removeClass, addClass) {
     const elements = this.element.querySelectorAll(selector);
     if (!elements) return;
     for (const element of elements) {
-      element.classList.remove(removeClass.split(' '));
-      element.classList.add(addClass.split(' '));
+      element.classList.remove(...removeClass.split(' '));
+      element.classList.add(...addClass.split(' '));
     }
   }
 
@@ -994,16 +1090,12 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     this.#swapClass('.fa-item.quantity', 'fa-solid', 'fa-regular');
   }
 
-  async _onFirstRender(context, options) {
-    await super._onFirstRender(context, options);
-
-    if (game.keyboard.isModifierActive("Alt"))
-      this.#showAlt();
-
+  #addAltListener() {
+    if (game.keyboard.isModifierActive("Alt")) this.#showAlt();
     this.#keyHandler ??= this.#onKeyUpDown.bind(this);
     document.addEventListener('keydown', this.#keyHandler);
     document.addEventListener('keyup', this.#keyHandler);
-  };
+  }
 
   #onKeyUpDown(event) {
     if (event.type === 'keydown' && event.altKey)
@@ -1019,6 +1111,31 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     this.#keyHandler = undefined;
   }
 
+  // What a click on a row does, shown when the mouse is over it. The name shows the description, which the arrow makes clear.
+  #addRowActions() {
+    for (const name of this.element.querySelectorAll(".item-name [data-action=clickItemDescription]")) name.removeAttribute("title");
+    // Without buttons, the star of a favorite is in front of its name
+    for (const button of this.element.querySelectorAll(".buttons-in-menu .item-favorite.starred")) {
+      const arrow = button.closest("li.item").querySelector(".item-name .item-angle");
+      if (!arrow || arrow.nextElementSibling) continue;
+      const star = document.createElement("i");
+      star.className = "fa-solid fa-star item-star";
+      arrow.after(star);
+    }
+    for (const row of this.element.querySelectorAll("li.item:is([data-action*='Roll'], [data-action=itemUse]):not(:has(> .row-action))")) {
+      const item = this.actor.items.get(row.dataset.itemId);
+      const hint = (row.dataset.action == "itemUse") ? useHint(item) : rollHint(item);
+      const action = document.createElement("span");
+      const icon = document.createElement("i");
+      const text = document.createElement("span");
+      action.className = "row-action";
+      text.textContent = game.i18n.localize(hint.label);
+      icon.className = hint.icon;
+      action.append(icon, text);
+      row.append(action);
+    }
+  }
+
   /**
   * Health management for NPCs, Companions, and Communities
   */
@@ -1029,8 +1146,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     const field = target.dataset.field;
     const item = this.actor.items.get(target.closest('.item')?.dataset.itemId);
     const document = item ?? this.actor;
-    let amount = (game.keyboard.isModifierActive("Alt")) ? 10 : 1;
-    let newValue = foundry.utils.getProperty(document, field) + amount;
+    let newValue = foundry.utils.getProperty(document, field) + (isClassicAlt() ? 10 : 1);
     return document.update({ [field]: newValue });
   };
 
@@ -1040,8 +1156,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     const field = target.dataset.field;
     const item = this.actor.items.get(target.closest('.item')?.dataset.itemId);
     const document = item ?? this.actor;
-    let amount = (game.keyboard.isModifierActive("Alt")) ? 10 : 1;
-    let newValue = foundry.utils.getProperty(document, field) - amount;
+    let newValue = foundry.utils.getProperty(document, field) - (isClassicAlt() ? 10 : 1);
     return document.update({ [field]: newValue });
   }
 
@@ -1062,6 +1177,24 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
     document.update({ [`${field}`]: !foundry.utils.getProperty(document, field) });
   }
 
+  // New UI: open the tab of an item that was dropped on the sheet or claimed in the chat
+  async showItem(itemId) {
+    if (!isNewUI()) return;
+    await this.render({ force: true });
+    if (this.minimized) await this.maximize();
+    const row = this.element?.querySelector(`.tab li.item[data-item-id="${itemId}"]`);
+    if (!row) return;
+    const tab = row.closest(".tab");
+    this.changeTab(tab.dataset.tab, tab.dataset.group);
+    row.scrollIntoView({ block: "center" });
+    row.classList.add("dropped");
+  }
+
+  // New UI: players can drop their items on the sheets of other characters
+  _canDragDrop(selector) {
+    return super._canDragDrop(selector) || canReceiveItems(this.actor);
+  }
+
   /**
   * Handle dropping of an item reference or item data onto an Actor Sheet
   * @param {DragEvent} event     The concluding DragEvent which contains drop data
@@ -1078,9 +1211,14 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
 
     // Define items & actors
     const originItem = await Item.fromDropData(data);
+    if (!this.actor.isOwner) {
+      if (canGive(originItem)) await giveItem(originItem, this.actor);
+      return;
+    }
     let originItemData = foundry.utils.deepClone(originItem.toObject());
     const originActor = originItem.actor;
     const targetActor = this.actor;
+    const sheet = this;
     let targetItem = null;
 
     // Sort item into category
@@ -1122,16 +1260,14 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
       }
 
       // Create Item
-      targetActor.createEmbeddedDocuments("Item", [originItemData]);
-
-      // Enable the appropriate list
-      enableItemLists();
+      await addItem();
     }
 
     // Handle unique items
     if (typesUniqueItems.includes(originItem.type)) {
       if (originActor) {
         let d = new foundry.applications.api.DialogV2({
+          classes: ["cypher-dialog"],
           window: {
             title: game.i18n.localize("CYPHERSYSTEM.ItemShouldBeArchivedOrDeleted"),
           },
@@ -1173,8 +1309,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
         }
 
         // Create item
-        targetActor.createEmbeddedDocuments("Item", [originItemData]);
-        enableItemLists();
+        await addItem();
       }
     }
 
@@ -1186,6 +1321,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
 
       function moveDialog() {
         let d = new foundry.applications.api.DialogV2({
+          classes: ["cypher-dialog"],
           window: { title: game.i18n.format("CYPHERSYSTEM.MoveItem", { name: originItem.name }) },
           content: createContent(),
           buttons: createButtons(),
@@ -1244,7 +1380,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
         }
       }
 
-      function moveItems(quantity) {
+      async function moveItems(quantity) {
         quantity = parseInt(quantity);
         if (quantity == null) { quantity = 0; };
         if (originActor && (quantity > originItem.system.basic.quantity || quantity <= 0)) {
@@ -1258,62 +1394,66 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
         }
         if (!targetItem) {
           originItemData.system.basic.quantity = quantity;
-          targetActor.createEmbeddedDocuments("Item", [originItemData]);
-          enableItemLists();
+          await addItem();
         } else {
           let newQuantity = parseInt(targetItem.system.basic.quantity) + quantity;
-          targetItem.update({ "system.basic.quantity": newQuantity });
-          enableItemLists();
+          await targetItem.update({ "system.basic.quantity": newQuantity });
+          await enableItemLists();
+          sheet.showItem(targetItem.id);
         }
       }
     }
 
+    async function addItem() {
+      const [item] = await targetActor.createEmbeddedDocuments("Item", [originItemData]);
+      await enableItemLists();
+      if (item) sheet.showItem(item.id);
+    }
+
     async function enableItemLists() {
       if (originItem.type == "artifact") {
-        targetActor.update({ "system.settings.equipment.artifacts.active": true });
+        await targetActor.update({ "system.settings.equipment.artifacts.active": true });
       }
       else if (originItem.type == "cypher") {
-        targetActor.update({ "system.settings.equipment.cyphers.active": true });
+        await targetActor.update({ "system.settings.equipment.cyphers.active": true });
       }
       else if (originItem.type == "oddity") {
-        targetActor.update({ "system.settings.equipment.oddities.active": true });
+        await targetActor.update({ "system.settings.equipment.oddities.active": true });
       }
       else if (originItem.type == "material") {
-        targetActor.update({ "system.settings.equipment.materials.active": true });
+        await targetActor.update({ "system.settings.equipment.materials.active": true });
       }
       else if (originItem.type == "ammo" && targetActor.type == "pc") {
-        targetActor.update({ "system.settings.combat.ammo.active": true });
+        await targetActor.update({ "system.settings.combat.ammo.active": true });
       }
       else if (originItem.type == "ammo" && targetActor.type != "pc") {
-        targetActor.update({ "system.settings.equipment.ammo.active": true });
+        await targetActor.update({ "system.settings.equipment.ammo.active": true });
       }
       else if (originItem.type == "power-shift" && targetActor.type == "pc") {
-        targetActor.update({ "system.settings.skills.powerShifts.active": true });
+        await targetActor.update({ "system.settings.skills.powerShifts.active": true });
       }
       else if (originItem.type == "lasting-damage" && targetActor.type == "pc") {
-        targetActor.update({ "system.settings.combat.lastingDamage.active": true });
+        await targetActor.update({ "system.settings.combat.lastingDamage.active": true });
       }
       else if (originItem.type == "attack" && targetActor.type != "pc") {
-        targetActor.update({ "system.settings.equipment.attacks.active": true });
+        await targetActor.update({ "system.settings.equipment.attacks.active": true });
       }
       else if (originItem.type == "armor" && targetActor.type != "pc") {
-        targetActor.update({ "system.settings.equipment.armor.active": true });
+        await targetActor.update({ "system.settings.equipment.armor.active": true });
       }
       else if (originItem.type == "tag" && targetActor.type == "pc") {
-        targetActor.update({ "system.settings.general.tags.active": true });
+        await targetActor.update({ "system.settings.general.tags.active": true });
       }
     }
 
     async function archiveItem() {
       originItem.update({ "system.archived": true });
-      targetActor.createEmbeddedDocuments("Item", [originItemData]);
-      enableItemLists();
+      await addItem();
     }
 
-    function deleteItem() {
+    async function deleteItem() {
       originItem.delete();
-      targetActor.createEmbeddedDocuments("Item", [originItemData]);
-      enableItemLists();
+      await addItem();
     }
 
     async function sortItemsIntoCategories(event, item) {

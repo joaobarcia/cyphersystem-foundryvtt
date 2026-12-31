@@ -1,0 +1,43 @@
+{
+  "_id": "ce4acbde96111d97",
+  "name": "The Red Queen",
+  "type": "npc",
+  "img": "icons/equipment/head/crown-gold-blue.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "damageSeverity": "minor",
+      "armor": 1
+    },
+    "description": "<p>The Red Queen has never once yelled “Off with her head!” In fact, she has never yelled. It’s horrible manners, and besides, when you know how to wield power, you don’t need all that noise and chaos. You need only whisper and be still, and everyone will politely fall quiet and listen.</p><p><strong>Environment:</strong> Polite dinner parties and social gatherings</p><p><strong>Combat:</strong> Prefers verbal sparring over the physical sort, and @NewCypher[inflicts a minor wound]{inflicts 3 points of damage} with a single cutting remark or sharp-tongued retort.</p><p><strong>Interaction:</strong> The Red Queen is quite proper and chatty, the perfect host and the perfect guest. The only time she ever grows irate is when the subject of her sister, the Queen of Hearts, comes up.</p><p><strong>Use:</strong> While attending a party to steal something, the characters are caught by the Red Queen</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 126@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "The Red Queen",
+    "texture": {
+      "src": "icons/equipment/head/crown-gold-blue.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 126
+      }
+    }
+  }
+}

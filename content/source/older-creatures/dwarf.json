@@ -1,0 +1,43 @@
+{
+  "_id": "08cc20e83de9a319",
+  "name": "Dwarf",
+  "type": "npc",
+  "img": "icons/skills/melee/hand-grip-hammer-spiked-blue.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>A typical dwarf found outside of their homeland is an explorer, warrior, and tradesperson of some skill. Dwarves travel to find work as mercenaries, sell the goods they create, or find unusual materials to use in their crafting.</p><p><strong>Motive:</strong> Defense, loyalty, honor</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Crafting (metal or stone), Intellect defense, and Might defense as level 5</p><p><strong>Combat:</strong> Dwarves traditionally use weapons like axes, hammers, and crossbows. They’re used to working together to defend their halls; three or more dwarves attacking the same target act as a level 6 creature that @NewCypher[inflicts a major wound]{inflicts 8 points of damage}.</p><p>Dwarf leaders are usually officers or priests.</p><p><strong>Dwarf officer</strong></p><p>level 5; health 16; @NewCypher[inflicts a moderate wound]{damage inflicted 7 points}</p><p><strong>Dwarf priest</strong></p><p>level 5; health 16; can heal one creature for 10 points or all within immediate range for 5 points</p><p><strong>Interaction:</strong> Dwarves are proud and hardworking, but they tend to be stubborn, gruff, and unforgiving of offenses to them or their clan. It takes time to gain their trust, but they respect a fair deal, a hard bargain, a sharp axe, and a sturdy hammer.</p><p><strong>Use:</strong> A stoic old dwarf is looking to go on one more quest before retiring. A clan of dwarves seeks a trade agreement with a human city leader—or redress for an old insult.</p><p><strong>Loot:</strong> In addition to their weapons and light or medium armor, a dwarf probably has several moderately priced items (such as tools or exploration gear) and perhaps a cypher or two.</p><p><strong>Genres:</strong> Fantasy</p><p><strong>Older edition:</strong> Godforsaken, page 135@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Dwarf",
+    "texture": {
+      "src": "icons/skills/melee/hand-grip-hammer-spiked-blue.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fantasy"
+      ],
+      "source": {
+        "book": "Godforsaken",
+        "page": 135
+      }
+    }
+  }
+}

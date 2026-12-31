@@ -1,0 +1,31 @@
+{
+  "_id": "aGWIb7Gib9SL3KlD",
+  "name": "Slippery Customer",
+  "type": "ability",
+  "img": "icons/environment/creatures/fish-smooth-grey-blue.webp",
+  "system": {
+    "description": "<p>You ignore all penalties from very dim light and darkness.</p><p>You ignore penalties for actions in cramped spaces.</p><p>You gain an asset on stealth tasks in dim light, very dim light, and darkness.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{{!-- Foundry leaves out the outer element --}}
+<div>
+  <article class="content-page cypher-book-page {{#if logo}}cypher-book-cover{{/if}} themed {{uiTheme}}">
+    {{#if logo}}
+      <img class="nopopout" src="{{logo}}" alt="" />
+    {{else}}
+      <h1 class="content-page-title">{{name}}</h1>
+    {{/if}}
+    <div class="content-page-text">{{{text.enriched}}}</div>
+  </article>
+</div>

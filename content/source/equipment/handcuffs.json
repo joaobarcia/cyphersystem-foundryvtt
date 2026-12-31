@@ -1,0 +1,23 @@
+{
+  "_id": "jFbYfknThR1Kn9h2",
+  "name": "Handcuffs",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/survival/cuffs-shackles-steel.webp",
+  "system": {
+    "description": "<p>Level 4 restraints</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

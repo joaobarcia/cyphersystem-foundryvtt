@@ -1,0 +1,28 @@
+{
+  "_id": "yWBCZSyHB6wtAUql",
+  "name": "Quick Control (Talks to Machines)",
+  "type": "ability",
+  "img": "icons/commodities/tech/electronics-button-skull-red.webp",
+  "system": {
+    "description": "<p>A successful Intellect attack allows you to command a machine (intelligent or not) within short range to take one action within its capabilities on its next turn, regardless of its normal programming or attitudes. If this action would cause the machine direct harm to itself or its allies, your Intellect attack against it is hindered. (If you use this ability to command an intelligent machine, it likely becomes hostile to you afterward.) Action.</p>",
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

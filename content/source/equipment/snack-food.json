@@ -1,0 +1,23 @@
+{
+  "_id": "mXSdoh1IT9fzEaer",
+  "name": "Snack food",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/grains/donut-baked-brown.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

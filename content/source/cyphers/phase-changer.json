@@ -1,0 +1,40 @@
+{
+  "_id": "iC5FzFgvIcVF077e",
+  "name": "Phase Changer",
+  "type": "cypher",
+  "img": "icons/magic/death/undead-ghost-strike-white.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you can go out of phase, allowing you to pass through solid objects up to level 6. When in this insubstantial state, you cannot make physical attacks or be physically attacked. You can remain out of phase until you use a recovery, and can end the effect whenever you want.</p><p><strong>Power:</strong> Advanced</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Phase Changer",
+        "fantasy": "Ghost Salve",
+        "scienceFiction": "Paradimensional Shield"
+      },
+      "icons": {
+        "standard": "icons/magic/death/undead-ghost-strike-white.webp",
+        "fantasy": "icons/consumables/potions/potion-jar-capped-teal.webp",
+        "scienceFiction": "icons/commodities/tech/battery-chemical-blue.webp"
+      },
+      "power": "advanced"
+    }
+  }
+}

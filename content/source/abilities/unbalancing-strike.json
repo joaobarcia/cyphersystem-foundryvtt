@@ -1,0 +1,31 @@
+{
+  "_id": "dkjrlvpkp7EikVeN",
+  "name": "Unbalancing Strike",
+  "type": "ability",
+  "img": "icons/skills/melee/strike-chain-whip-blue.webp",
+  "system": {
+    "description": "<p>Make a melee attack to knock your foe off balance. This attack is eased by two steps. If you succeed, you inflict damage and all actions they attempt on their next turn are hindered. Action.</p>",
+    "basic": {
+      "cost": "4",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

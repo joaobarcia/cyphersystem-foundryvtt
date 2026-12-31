@@ -1,0 +1,26 @@
+{
+  "_id": "Jw1jpAI2IOOCbkYe",
+  "name": "Escaping",
+  "type": "skill",
+  "img": "icons/magic/control/debuff-chains-shackle-movement-red.webp",
+  "system": {
+    "description": "<p>You’re talented at slipping restraints, squeezing through bars, breaking the grip of a creature holding you, pulling free from sucking quicksand, or some similar circumstance.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

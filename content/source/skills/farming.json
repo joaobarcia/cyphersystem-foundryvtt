@@ -1,0 +1,32 @@
+{
+  "_id": "aJpCmNDhXhnj3ovx",
+  "name": "Farming",
+  "type": "skill",
+  "img": "icons/skills/trades/farming-sickle-harvest-wheat.webp",
+  "system": {
+    "description": "<p>You are knowledgeable when it comes to cultivating land, raising crops, and harvesting what you’ve grown to provide food and resources at the end of the growing seasons. (Tending to livestock in any but the most general way requires training in animal care.)</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

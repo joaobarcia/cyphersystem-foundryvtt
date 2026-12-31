@@ -1,0 +1,39 @@
+{{!-- For the module Party Overview, with the wounds of the new Cypher --}}
+<div>
+  <section class="content">
+    <div class="tab" data-group="party">
+      <div class="table-row header">
+        {{> "modules/party-overview/templates/parts/FilterButton.html"}}
+        <div class="text">{{localize "Name"}}</div>
+        <div class="widenum">{{localize "CYPHERSYSTEM.Might"}}</div>
+        <div class="widenum">{{localize "CYPHERSYSTEM.Speed"}}</div>
+        <div class="widenum">{{localize "CYPHERSYSTEM.Intellect"}}</div>
+        {{#if showAdditional}}<div class="widenum">{{localize "CYPHERSYSTEM.AdditionalPool"}}</div>{{/if}}
+        <div class="num">{{localize "CYPHERSYSTEM.Tier"}}</div>
+        <div class="num">{{localize "CYPHERSYSTEM.Effort"}}</div>
+        <div class="num">{{localize "CYPHERSYSTEM.XP"}}</div>
+        <div class="num">{{localize "CYPHERSYSTEM.WoundMinor"}}</div>
+        <div class="widenum">{{localize "CYPHERSYSTEM.WoundModerate"}}</div>
+        <div class="num">{{localize "CYPHERSYSTEM.WoundMajor"}}</div>
+      </div>
+      {{#each actors as |actor|}}
+        {{#if (eq actor.type "pc")}}
+          <div class="table-row">
+            {{> "modules/party-overview/templates/parts/ToggleVisibilityButton.html" actor=actor}}
+            <div class="text">{{actor.shortestName}}</div>
+            <div class="widenum">{{actor.might.value}}/{{actor.might.max}} ({{actor.might.edge}})</div>
+            <div class="widenum">{{actor.speed.value}}/{{actor.speed.max}} ({{actor.speed.edge}})</div>
+            <div class="widenum">{{actor.intellect.value}}/{{actor.intellect.max}} ({{actor.intellect.edge}})</div>
+            {{#if ../showAdditional}}<div class="widenum">{{#if actor.additionalPool.active}}{{actor.additional.value}}/{{actor.additional.max}}{{else}}–{{/if}}</div>{{/if}}
+            <div class="num">{{actor.tier}}</div>
+            <div class="num">{{actor.effort}}</div>
+            <div class="num">{{actor.xp}}</div>
+            <div class="num">{{actor.wounds.minor.value}}/{{actor.wounds.minor.max}}</div>
+            <div class="widenum">{{actor.wounds.moderate.value}}/{{actor.wounds.moderate.max}}</div>
+            <div class="num">{{actor.wounds.major.value}}/{{actor.wounds.major.max}}</div>
+          </div>
+        {{/if}}
+      {{/each}}
+    </div>
+  </section>
+</div>

@@ -1,0 +1,21 @@
+{
+  "_id": "H5APQ5BXrcamEuoU",
+  "name": "Large boat",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/nautical/steering-wheel.webp",
+  "system": {
+    "description": "<p>Sail or engine, comfortably carries twenty people</p>",
+    "price": {
+      "category": "exorbitant"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

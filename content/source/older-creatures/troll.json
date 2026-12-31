@@ -1,0 +1,44 @@
+{
+  "_id": "794bf20aae223b98",
+  "name": "Troll",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-curved-jagged-gray.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>A troll is a hideous humanoid standing at least 10 feet (3 m) tall that hunts more by smell than by sight. They are dangerous but not particularly intelligent. Always ravenous, trolls eat anything, and rarely take the time to cook a meal. Usually, they distend their mouths and throats and swallow subdued prey whole.</p><p><strong>Motive:</strong> Hungers for flesh</p><p><strong>Environment:</strong> Nearly anywhere, hunting alone or in pairs</p><p><strong>Movement:</strong> Long</p><p><strong>Modifications:</strong> Speed defense as level 5 due to size; Might defense as level 7; sees through deception as level 4</p><p><strong>Combat:</strong> The troll attacks with its claws. If it hits, it grabs a foe tightly, then squeezes and bites until the victim is dead or it releases that victim to attack another creature. Each round that a held creature does not escape, they @NewCypher[take a major wound]{take 10 points of damage}.</p><p>Trolls regain 3 points of health per round. If a troll suffers a particularly egregious wound (10 or more points of damage in one round), rather than regain health in that round (and instead of taking any other action), the troll divides into two level 4 trolls that are 3 feet (1 m) tall. Spawned trolls that survive the battle and have access to food grow into full-power trolls within a few weeks.</p><p><strong>Interaction:</strong> Trolls speak their own simple language, but a few know a little bit of a local human language. Most prefer to attack and eat other creatures, but might be bargained with after a successful show of force.</p><p><strong>Spawned troll</strong></p><p>level 4; Might defense as level 5; health 15; Armor 1; claws @NewCypher[inflict a moderate wound]{inflict 5 points of damage}; grabbed victim @NewCypher[takes a moderate wound]{suffers 5 points of damage} each round held by troll</p><p><strong>Use:</strong> Trolls may be chance encounters in the wilderness for unlucky travelers. Sometimes captured trolls are used by slavers, armies, and powerful wizards as guards and warriors.</p><p><strong>GM Intrusion:</strong> The struck troll divides into two separate trolls that immediately attack the character in the same action.</p><p><strong>Genres:</strong> Fairy Tale, Fantasy</p><p><strong>Older edition:</strong> Godforsaken, page 129@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Troll",
+    "texture": {
+      "src": "icons/creatures/claws/claw-curved-jagged-gray.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale",
+        "Fantasy"
+      ],
+      "source": {
+        "book": "Godforsaken",
+        "page": 129
+      }
+    }
+  }
+}

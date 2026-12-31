@@ -1,0 +1,31 @@
+{
+  "_id": "PrtKW7lnPRWm3prA",
+  "name": "Invisibility (Infiltrates)",
+  "type": "ability",
+  "img": "icons/creatures/magical/humanoid-silhouette-glowing-pink.webp",
+  "system": {
+    "description": "<p>You become invisible. This effect ends if you do something to reveal your presence or position—attacking, using an ability, moving a large object, and so on.</p><p><em>Effort:</em> Use this ability on a creature you touch instead of yourself; it lasts until they do something to reveal their presence or until you (not they) use a ten-minute or longer recovery.</p><p>Action to initiate.</p><blockquote><p>An invisible character’s attack is eased by two steps. Attacks on an invisible character are hindered by four steps or are nearly impossible if the attacker has no idea where they might be.</p></blockquote>",
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

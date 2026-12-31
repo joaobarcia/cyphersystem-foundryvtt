@@ -1,0 +1,30 @@
+{
+  "_id": "7xbdSZWtJNeWWyn7",
+  "name": "Saber",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/swords/scimitar-guard.webp",
+  "system": {
+    "description": "<p>Medium weapon</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

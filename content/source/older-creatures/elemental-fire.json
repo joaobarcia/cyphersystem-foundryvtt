@@ -1,0 +1,43 @@
+{
+  "_id": "c42b5e125cc2d9a5",
+  "name": "Fire Elemental",
+  "type": "npc",
+  "img": "icons/magic/fire/elemental-fire-humanoid.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Searing flame in a vaguely humanoid shape, a fire elemental exists only to burn that which is not already ash. They sometimes spin into being where great conflagrations burn.</p><p><strong>Motive:</strong> Burn</p><p><strong>Environment:</strong> Anywhere fires can burn</p><p><strong>Damage Inflicted:</strong> @NewCypher[Moderate; see Combat]{4 to 7 points; see Combat}</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> See Combat for escalating attack level modification.</p><p><strong>Combat:</strong> A fire elemental attacks with a flaming limb. The more the elemental burns foes, the more powerful it grows. Its power increases according to the number of successful attacks (that dealt fire damage) it made on another creature during the previous minute.</p><ul><li><em>0 successful attacks.</em> @NewCypher[inflicts a moderate wound]{deals 4 points of damage}; attacks as level 4</li><li><em>1 successful attack.</em> @NewCypher[inflicts a moderate wound]{deals 5 points of damage}; attacks as level 5</li><li><em>3 successful attacks.</em> @NewCypher[inflicts a moderate wound]{deals 6 points of damage}; attacks as level 6</li><li><em>4+ successful attacks.</em> @NewCypher[inflicts a moderate wound]{deals 7 points of damage}; attacks as level 7</li></ul><p>If a fire elemental hasn’t burned a foe within the last minute, its combat stats drop back to its level 4 baseline.</p><p>A fire elemental is immune to fire attacks but vulnerable to cold; every time it takes 1 point of cold damage, it takes 1 additional point of damage.</p><p><strong>Interaction:</strong> Fire elementals are barely sapient and usually respond only to those who know spells able to command them. However, there’s a chance (about 10%) that a fire elemental commanded to accomplish a particular task breaks free and instead burns whatever’s around until it exhausts all possible fuel sources.</p><p><strong>Use:</strong> A rash of fires leads some people to suspect that an arsonist is on the loose, but the truth is worse.</p><p><strong>GM Intrusion:</strong> A character hit by the fire elemental’s attack catches on fire and @NewCypher[takes a minor wound]{takes 3 points of damage} each round until they use an action patting, rolling, or smothering the flames.</p><p><strong>Genres:</strong> Fantasy, Modern Magic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 326@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Fire Elemental",
+    "texture": {
+      "src": "icons/magic/fire/elemental-fire-humanoid.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 326
+      }
+    }
+  }
+}

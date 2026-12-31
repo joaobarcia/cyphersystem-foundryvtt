@@ -1,0 +1,27 @@
+{
+  "_id": "MLmlS33JyjEyNI9Y",
+  "name": "Summon Giant Spider",
+  "type": "ability",
+  "img": "icons/creatures/invertebrates/spider-large-white-green.webp",
+  "system": {
+    "description": "<p>You conjure a giant spider, which appears within immediate range. The spider acts according to its nature, attacking a nearby creature that looks like suitable prey. The spider remains until you use a ten-minute or longer recovery, then fades away.</p><p><em>Effort:</em> Make the spider understand you and obey your verbal instructions.</p><p>Action to initiate.</p><blockquote><p><strong>Giant spider:</strong> level 3, perception as level 5, Speed defense as level 4 due to quickness; health 12; bite inflicts 3 damage plus 1 Speed damage from poison (ignores armor); moves a long distance each round when on webs</p></blockquote>",
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

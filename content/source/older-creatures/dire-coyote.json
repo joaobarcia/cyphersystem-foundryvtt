@@ -1,0 +1,43 @@
+{
+  "_id": "c61a7a7b03defa68",
+  "name": "Dire Coyote",
+  "type": "npc",
+  "img": "icons/creatures/abilities/wolf-howl-moon-purple.webp",
+  "folder": "Weird West",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>Remnants of ancient populations reinvigorated by cursed magic, dire coyotes hunt lost and isolated creatures, regardless of whether the prey is alive or already dead. Dire coyotes are gaunt and sinewy, almost as large as a horse. Their hides are branded with arcane sigils that still glow and smoke with the sorcery that pulses through them.</p><p>Dire coyotes usually hunt in teams of two or three. However, their howls give the impression of a far larger number of individuals in the night.</p><p><strong>Motive:</strong> Hungers for flesh, defense</p><p><strong>Environment:</strong> Almost anywhere dark and isolated or near places ghosts haunt, individually and in teams of two or three</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Perception as level 6; attacks and defense against ghosts, wraiths, and other spirits as level 6</p><p><strong>Combat:</strong> A dire coyote bites each round.</p><p>A dire coyote also has one or more of the following traits.</p><ul><li><em>Forlorn Howl.</em> The dire coyote unleashes a forlorn howl that magically resonates within an adjacent short area (no more than once every few minutes). Creatures in the area take 4 points of Intellect damage (ignores Armor), causing them to run terrified in a random direction determined by the GM for several minutes, unless they succeed on an Intellect defense roll to end the effect early.</li><li><em>Ghost eater.</em> A dire coyote’s attacks affect incorporeal ghosts, wraiths, and similar spirits. If a dire coyote destroys a ghost or wraith, that usually ends the haunting, even if the spirit normally returns. Destroying a ghost heals a dire coyote to full health, but afterward the dire coyote must sleep for a few hours to “digest” the essence.</li><li><em>Ignite Gun.</em> If a dire coyote is damaged by a gun attack (or bow, or similar mechanism), the gun wielder must immediately succeed on an Intellect defense roll or their gun ignites, burning anyone holding it @NewCypher[for a moderate wound]{for 4 points of damage} each round for three rounds.</li></ul><p><strong>Interaction:</strong> Dire coyotes have a secret language and society, but usually present to outsiders as just particularly dangerous coyotes. However, if they wish, dire coyotes can speak with the voice and memories of any ghost they have personally destroyed.</p><p><strong>Use:</strong> A sheriff who posted a bounty on dire coyotes has gone missing, and their spouse needs someone to go find them.</p><p><strong>GM Intrusion:</strong> The dire coyote takes on the likeness of a ghost of someone the character knew—the ghost is someone the dire coyote has recently destroyed</p><p><strong>Genres:</strong> Weird West</p><p><strong>Older edition:</strong> High Noon at Midnight, page 80@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Dire Coyote",
+    "texture": {
+      "src": "icons/creatures/abilities/wolf-howl-moon-purple.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Weird West"
+      ],
+      "source": {
+        "book": "High Noon at Midnight",
+        "page": 80
+      }
+    }
+  }
+}

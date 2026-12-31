@@ -1,0 +1,26 @@
+{
+  "_id": "edYLQ4HZTl1CIQ6n",
+  "name": "Defending",
+  "type": "skill",
+  "img": "icons/skills/melee/shield-block-gray-orange.webp",
+  "system": {
+    "description": "<p><em>Tier restricted</em></p><p>Choose one kind of defense per training you gain in this skill: blocking an attack (a Might task), dodging an attack (a Speed task), a Might defense roll to endure an unwanted physical effect, or an Intellect defense roll to resist an unwanted mental effect.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Pool"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

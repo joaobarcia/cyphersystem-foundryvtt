@@ -1,0 +1,26 @@
+{
+  "_id": "ib9wyLBPEVnkoAx9",
+  "name": "Shapechanger Healing",
+  "type": "ability",
+  "img": "icons/magic/nature/wolf-paw-glow-large-teal-blue.webp",
+  "system": {
+    "description": "<p>When you change into an animal form, you are healed of one wound of any severity. This ability renews after you take a ten-hour recovery. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

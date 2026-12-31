@@ -1,0 +1,26 @@
+{
+  "_id": "aKv23eRYjU8WOULf",
+  "name": "Wounded Fury",
+  "type": "ability",
+  "img": "icons/skills/wounds/injury-face-impact-orange.webp",
+  "system": {
+    "description": "<p>While you have at least three moderate wounds or at least one major wound, you gain one free level of Effort you can apply to one of your attacks each round. Enabler.</p><p><em>At tier 3:</em> The benefit increases to two free levels of Effort.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery"
+      ]
+    }
+  }
+}

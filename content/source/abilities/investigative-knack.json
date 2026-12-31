@@ -1,0 +1,28 @@
+{
+  "_id": "SSWLXp4Gk4B7TK14",
+  "name": "Investigative Knack",
+  "type": "ability",
+  "img": "icons/skills/trades/academics-investigation-puzzles.webp",
+  "system": {
+    "description": "<p>You have a keen eye for detail and can pick up subtle cues that indicate someone is lying or withholding information.</p><p>When you study an area for clues or converse with (or interrogate) someone for information, if you roll a 9 or less on your perception, interaction, or recognizing motive task, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) This ability lasts until you use a ten-minute or longer recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action to initiate.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p>",
+    "basic": {
+      "cost": "2+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

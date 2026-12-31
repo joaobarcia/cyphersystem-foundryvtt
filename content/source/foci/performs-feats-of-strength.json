@@ -1,0 +1,202 @@
+{
+  "_id": "3dWMzcbhIiFfo8SL",
+  "name": "Performs Feats of Strength",
+  "content": "<p>A muscled prodigy, you can haul incredible weight, hurl your body through the air, and punch through doors.</p><ul><li><em>Genre themes:</em> fighter (fantasy), athlete (real world, science fiction), brick (superhero)</li><li><em>GM intrusions:</em> It’s easy to break delicate things or hurt someone accidentally.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.6Rnq6Bsgy2XkhwEK]{Always Mighty}</h3><p>Every time you use a recovery, if your Might Pool isn’t already full, you get 1 extra point to restore to your Might Pool. You can select this ability up to three times.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.D4gAQeYmDye1iWBz]{Hitting Harder}</h3><p>You inflict an additional 1 damage with unarmed attacks.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Hnead8cAp0QJxzzA]{Inspiring Display} (2 Might)</h3><p>After succeeding at a task that depends on brute force (such as smashing down a barred door, tearing open a locked container, lifting or moving a heavy object, or striking someone with a melee weapon), choose an ally who saw you. A chosen PC regains 2 points to a Pool of their choice; a chosen NPC regains 2 health. Enabler.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH]{Desperate Feat}</h3><p>While you have at least one moderate or major wound, you add +1 Edge to the Pool of your choice. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.hDtLdgaIkop3AOyu]{Feat of Strength} (1 Might)</h3><p>Your physical action is impressive, inspiring an ally or intimidating a foe. After succeeding at a task that depends on brute force (such as smashing down a barred door, tearing open a locked container, lifting or moving a heavy object, or striking someone with a melee weapon), choose a creature who saw you succeed. If they are an ally, you ease their next task. If they are a foe, you can either hinder one of their tasks on their next turn or immediately attempt an eased intimidation task against them. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.eFqRpcpHe1dH1tKX]{Naturally Strong} (2+ Might)</h3><p>When you roll on a task to carry, climb, jump, or smash, and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.)</p><p>This ability renews when you take a recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr]{Deep Reserves}</h3><p>When others are exhausted, you can push through. You can transfer up to 6 points among your Pools in any combination, at a rate of 1 point per round. For example, you could transfer 3 points of Speed to Might and 3 points of Intellect to Might, which would take a total of six rounds. This ability renews when you take a ten-hour recovery. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Md1W1Rb6hiQ7S6ri]{Iron Fist}</h3><p>You inflict an additional 3 damage with unarmed attacks.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.tvUzyV58Wx4y7ZgX]{Amazing Strength}</h3><p>When you use Effort from your Might Pool on a noncombat task, you get a free level of Effort on that task. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.HwOn09qRLbkgaB22]{Throw} (2 Might)</h3><p>When your unarmed attack damages a creature of your size or smaller, you throw that creature 1d20 feet away from you. The creature lands prone. Enabler.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.KqNQVDqmjqLb4ksB]{Brute Strike} (4 Might)</h3><p>When you hit with a Might attack, you deal an additional 6 damage. You can’t use this ability in two consecutive rounds. Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.52omjT3FeJpHKnmO]{Brute Squad} (8 Might)</h3><p>You can perform two Might tasks on this turn, one with your normal action and one with an extra action. For example, you could make a melee attack and smash open a door, throw a heavy couch and jump over a wall, or make two melee attacks. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.0878xhmyxQyyk3eh]{Jump Attack} (5+ Might)</h3><p>You jump up to 4 feet (1 m) into the air and make a melee attack against a foe on the way up or down. If you hit, you inflict damage and can attempt a difficulty 4 Might roll to inflict an additional 4 damage and knock them prone.</p><p><em>Effort:</em> Add 2 feet to the jump height and an additional 2 damage to the attack (whether or not you knock the target prone).</p><p>Action.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "icon": "icons/magic/control/buff-strength-muscle-damage-orange.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6Rnq6Bsgy2XkhwEK"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.D4gAQeYmDye1iWBz"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Hnead8cAp0QJxzzA"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hDtLdgaIkop3AOyu"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.eFqRpcpHe1dH1tKX"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Md1W1Rb6hiQ7S6ri"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.tvUzyV58Wx4y7ZgX"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HwOn09qRLbkgaB22"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KqNQVDqmjqLb4ksB"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.52omjT3FeJpHKnmO"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0878xhmyxQyyk3eh"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Always Mighty",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.D4gAQeYmDye1iWBz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hDtLdgaIkop3AOyu",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6Rnq6Bsgy2XkhwEK"
+        },
+        {
+          "name": "Hitting Harder",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6Rnq6Bsgy2XkhwEK",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Hnead8cAp0QJxzzA",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.D4gAQeYmDye1iWBz"
+        },
+        {
+          "name": "Inspiring Display",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.D4gAQeYmDye1iWBz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.eFqRpcpHe1dH1tKX"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Hnead8cAp0QJxzzA"
+        },
+        {
+          "name": "Feat of Strength",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hDtLdgaIkop3AOyu"
+        },
+        {
+          "name": "Desperate Feat",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Md1W1Rb6hiQ7S6ri"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH"
+        },
+        {
+          "name": "Naturally Strong",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Md1W1Rb6hiQ7S6ri"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.eFqRpcpHe1dH1tKX"
+        },
+        {
+          "name": "Deep Reserves",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.tvUzyV58Wx4y7ZgX"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr"
+        },
+        {
+          "name": "Iron Fist",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.HwOn09qRLbkgaB22"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Md1W1Rb6hiQ7S6ri"
+        },
+        {
+          "name": "Amazing Strength",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KqNQVDqmjqLb4ksB"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.tvUzyV58Wx4y7ZgX"
+        },
+        {
+          "name": "Throw",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KqNQVDqmjqLb4ksB"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HwOn09qRLbkgaB22"
+        },
+        {
+          "name": "Brute Strike",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0878xhmyxQyyk3eh",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.52omjT3FeJpHKnmO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KqNQVDqmjqLb4ksB"
+        },
+        {
+          "name": "Jump Attack",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0878xhmyxQyyk3eh"
+        },
+        {
+          "name": "Brute Squad",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.52omjT3FeJpHKnmO"
+        }
+      ]
+    }
+  }
+}

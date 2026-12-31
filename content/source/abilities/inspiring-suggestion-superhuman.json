@@ -1,0 +1,25 @@
+{
+  "_id": "ZuQRN27RI7S7hKFo",
+  "name": "Inspiring Suggestion (Superhuman)",
+  "type": "ability",
+  "img": "icons/magic/holy/angel-winged-humanoid-blue.webp",
+  "system": {
+    "description": "<p>Choose an ally who can see and easily understand you. Suggest a specific action for them to take, such as “attack the leader” or “climb the wall.” If the ally chooses to take that exact action, they gain two assets on that task. First action.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": "first"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

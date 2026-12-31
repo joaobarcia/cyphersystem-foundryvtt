@@ -1,0 +1,24 @@
+{
+  "_id": "J2s7tQOekHY6E1Jb",
+  "name": "Riot gear",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/head/helmet-motorcycle.webp",
+  "system": {
+    "description": "<p>Medium armor</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "medium armor",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

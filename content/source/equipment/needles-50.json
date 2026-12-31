@@ -1,0 +1,21 @@
+{
+  "_id": "OiggdKmFByNAMnLq",
+  "name": "Needles (50)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/hand/needle-grey.webp",
+  "system": {
+    "description": "<p>Ammunition for needler</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "9VDw7PI0XgXBghE8",
+  "name": "Electric Armor",
+  "type": "ability",
+  "img": "icons/magic/lightning/barrier-shield-crackling-orb-pink.webp",
+  "system": {
+    "description": "<p>Lightning crackles across your body until you use a ten-minute or longer recovery. The electricity doesn’t harm you, but it automatically inflicts 3 damage on anyone who tries to touch you or strike you with a melee attack (no roll required).</p><p>While this ability is active, you ignore moderate and minor wounds from electricity.</p><p>While this ability is active, you can make a touch attack that inflicts 2 damage from electricity.</p><p>Enabler.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

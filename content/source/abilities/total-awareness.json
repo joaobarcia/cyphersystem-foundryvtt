@@ -1,0 +1,28 @@
+{
+  "_id": "VMUnAgn1M6M1RQUU",
+  "name": "Total Awareness",
+  "type": "ability",
+  "img": "icons/creatures/slimes/slime-giant-face-eyes.webp",
+  "system": {
+    "description": "<p>You automatically and frequently use your special senses to check your immediate vicinity, making it very difficult to surprise, hide from, or sneak up on you. When you use Effort on initiative and perception tasks, you gain two free levels of Effort. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{{#each items as |item|}}
+  <div class="offered-item" data-index="{{@index}}">
+    <div class="offered-item-header">
+      <img src="{{item.img}}" alt="" />
+      <div><b class="offered-item-name">{{item.name}}</b><small>{{itemNote item}}</small></div>
+      <div class="offered-item-claim"></div>
+    </div>
+    {{#if item.system.description}}
+      <details {{#if @root.single}}open{{/if}}>
+        <summary>{{localize "CYPHERSYSTEM.Details"}}</summary>
+        <div class="chat-card-item-description">{{{item.system.description}}}{{#if (standardName item)}}<p class="chat-standard-name">{{localize "CYPHERSYSTEM.StandardNameNote" name=(standardName item)}}</p>{{/if}}</div>
+      </details>
+    {{/if}}
+  </div>
+{{/each}}

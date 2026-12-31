@@ -1,0 +1,31 @@
+{
+  "_id": "Z6Zplr09KL3mXk7L",
+  "name": "Scratching and Kicking",
+  "type": "ability",
+  "img": "icons/creatures/claws/claw-straight-orange.webp",
+  "system": {
+    "description": "<p>Your melee attack deals an additional 1 damage due to it including some combination of scratching, kicking, and/or biting. Enabler.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_id": "JiWMWzTN62AQbxMh",
+  "name": "Fortunate Fluke",
+  "type": "cypher",
+  "img": "icons/sundries/gaming/dice-pair-white-green.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Reroll the die you just rolled, even if it was a natural 1. You must use the new result, even if it’s a 1.</p><p><strong>Explanation:</strong> Things don’t always turn out like they first appear. Luck favors the prepared. It’s not that you were lucky—it was that they were unlucky.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

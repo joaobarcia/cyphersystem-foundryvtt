@@ -1,0 +1,43 @@
+{
+  "_id": "31176b0b3e0ace93",
+  "name": "Minotaur, the",
+  "type": "npc",
+  "img": "icons/creatures/mammals/bull-horns-eyes-glowin-orange.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 33,
+        "max": 33
+      }
+    },
+    "combat": {
+      "damage": 10,
+      "damageSeverity": "major",
+      "armor": 3
+    },
+    "description": "<p>The most famous minotaur is the Minotaur, the singular beast from which all lesser minotaur myths descend. The product of a god-cursed union between human and bull, the Minotaur is monstrous, and only the flesh of people can nourish it. It is usually lost in a labyrinth created to contain it. But it occasionally gets free to hunt the wider world before the labyrinth pulls it back. Some demigods claim to have slain the Minotaur, but the Minotaur always returns.</p><p><strong>Motive:</strong> Hungers for flesh</p><p><strong>Environment:</strong> Usually in mythological labyrinths, but sometimes metaphorical ones</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Breaking through barriers as level 9</p><p><strong>Combat:</strong> The Minotaur attacks by goring foes on its horns, @NewCypher[inflicting a major wound]{inflicting 10 points of damage} on a successful attack. If the Minotaur charges a short distance, it can attack as part of the same action and @NewCypher[inflict a major wound]{inflict an additional 5 points of damage}.</p><p>The Minotaur is trapped by the labyrinth, but also part of it. Whenever a character attacks the Minotaur, they must succeed on an Intellect defense task or be claimed by the labyrinth themselves until they can escape with a successful difficulty 7 Intellect task. Those claimed by the labyrinth seem to disappear and find themselves wandering a dark maze. Once a character successfully escapes, they are no longer subject to being claimed by the labyrinth for several days.</p><p>If killed, the Minotaur’s body is claimed by the labyrinth. Thirty-three days later, the Minotaur is resuscitated.</p><p><strong>Interaction:</strong> The Minotaur can speak, but usually chooses not to. It is belligerent and cruel, and always hungry.</p><p><strong>Use:</strong> The Minotaur has escaped the labyrinth and now wanders the narrow streets of a metropolis, treating the winding alleys and twisting roads as its new maze.</p><p><strong>GM Intrusion:</strong> The Minotaur smashes into the wall, causing a section of the tunnel or hallway to collapse on the character(s), @NewCypher[inflicting a major wound]{inflicting 10 points of damage} and trapping them until they can escape the rubble</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 117@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Minotaur, the",
+    "texture": {
+      "src": "icons/creatures/mammals/bull-horns-eyes-glowin-orange.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 117
+      }
+    }
+  }
+}

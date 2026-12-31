@@ -1,0 +1,43 @@
+{
+  "_id": "eeb34f6ceb9680c8",
+  "name": "Huntsman/Woodcutter",
+  "type": "npc",
+  "img": "icons/skills/trades/woodcutting-logging-axe-stump.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 8,
+        "max": 8
+      }
+    },
+    "combat": {
+      "damage": 2,
+      "damageSeverity": "minor",
+      "armor": 1
+    },
+    "description": "<p>A huntsman may be in the employ of a powerful magic user, protecting a section of the woods they consider their own, or just trying to provide for their family by chopping wood and hunting game.</p><p><strong>Motive:</strong> Follow orders, support their loved ones, protect the innocent</p><p><strong>Environment:</strong> Woods, forests, and other wild lands</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Tracking and pathfinding as level 4</p><p><strong>Combat:</strong> Huntsmen and woodcutters both understand the power of the perfectly aimed shot or swing. They take their time, steady their hand and breath, and hit with precision and force.</p><p><strong>When they ta</strong>ke no action on a turn, their next attack @NewCypher[inflicts a moderate wound]{inflicts twice the normal damage}. Interaction: Many huntsmen and woodcutters are motivated by a deep need to be loyal, but they’re also soft of heart and have a strong moral center. If they’re tasked with something they deem unpalatable, they may forgo their promises and go rogue.</p><p><strong>Use:</strong> They are hunting the characters on the orders of a higher authority. They save the PCs from a dangerous foe, then ask for assistance for their own tasks.</p><p><strong>Loot:</strong> In addition to their clothing and mundane weapon, they likely have an expensive token of promise or affection from someone they have helped or who they owe fealty to.</p><p><strong>GM Intrusion:</strong> A perfectly timed cut sends a tree down in the direction of the character.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 139@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Huntsman/Woodcutter",
+    "texture": {
+      "src": "icons/skills/trades/woodcutting-logging-axe-stump.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 139
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "v5DCP9Njwhov8dO9",
+  "name": "Light handgun",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/guns/pistol-revolver-steel.webp",
+  "system": {
+    "description": "<p>Light weapon, short range</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "light weapon",
+      "damage": 2,
+      "modifier": "eased",
+      "steps": 1,
+      "range": "short range",
+      "notes": ""
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "uJVtv8vMsQcJDcAO",
+  "name": "On the Crew",
+  "type": "ability",
+  "img": "icons/skills/trades/profession-sailing-ship.webp",
+  "system": {
+    "description": "<p>While you are working with a team of at least two other allies, you give them a short pep talk and grant yourself and them one of the following abilities until you use a ten-minute or longer recovery.</p><ul><li>+1 damage on attacks</li><li>Ignore the first minor wound taken</li><li>Add +6 to next recovery</li></ul><p>Last action to initiate.</p>",
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

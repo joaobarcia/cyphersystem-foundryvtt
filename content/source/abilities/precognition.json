@@ -1,0 +1,27 @@
+{
+  "_id": "2paACx701yPUn49X",
+  "name": "Precognition",
+  "type": "ability",
+  "img": "icons/magic/time/clock-spinning-gold-pink.webp",
+  "system": {
+    "description": "<p>You dimly sense the future. Until you use a ten-minute or longer recovery, you gain the following benefits:</p><ul><li>You gain an asset on defense tasks.</li><li>You can predict the actions of those around you. You gain an asset to seeing through deceptions and attempts to betray you as well as avoiding traps and ambushes.</li><li>You know what people are probably thinking and what they will say before they say it. You gain an asset to all interaction tasks.</li></ul><p>Enabler.</p>",
+    "basic": {
+      "cost": "6",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

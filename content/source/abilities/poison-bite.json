@@ -1,0 +1,28 @@
+{
+  "_id": "XKe0UG9BJv6qpnMJ",
+  "name": "Poison Bite",
+  "type": "ability",
+  "img": "icons/creatures/reptiles/snake-fangs-bite-green.webp",
+  "system": {
+    "description": "<p>You grow fangs and an extended overbite or underbite, allowing you to make poisonous bite attacks as light unarmed attacks (eased attack, 2 damage) until you use a ten-minute or longer recovery. If your bite attack succeeds, the target takes an additional 5 damage (ignores armor) from poison and their tasks are hindered for one round. Action when in your normal form; enabler when using Beast Form.</p>",
+    "basic": {
+      "cost": "4",
+      "pool": "Might"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

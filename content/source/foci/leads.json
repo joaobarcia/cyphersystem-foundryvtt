@@ -1,0 +1,207 @@
+{
+  "_id": "LhvjTsWM3PWSFIvY",
+  "name": "Leads",
+  "content": "<p>Your natural leadership capability allows you to command others, including a loyal band of followers.</p><ul><li><em>Genre themes:</em> bard (fantasy, historical), politician (historical, real world, science fiction)</li><li><em>GM intrusions:</em> Followers fail, betray, lie, become corrupted, get kidnapped, or die. A political opponent becomes prominent. An ally becomes aware of a broken promise.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.zALeogaCJWsiqMFR]{Always Witty}</h3><p>Every time you use a recovery, if your Intellect Pool isn’t already full, you get 1 extra point to restore to your Intellect Pool. You can select this ability up to three times.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.MH1pJIhrLHbB9W2H]{Inspiring Suggestion} (2 Intellect)</h3><p>When you make a helpful suggestion to an ally, they have a better chance of succeeding at what they’re doing. Choose an ally who can see and understand you, then suggest a specific action for them to take, such as “attack the leader” or “climb the wall.” If the ally chooses to take that exact action, they gain two assets on that task. First action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.S95aXsPBnHJQkvsp]{Lighting a Fire Under Them}</h3><p>You issue a command to a follower or ally within short range and that person’s next action is a First action (if the action would have been Last, it happens normally). You can’t use this ability again until after your next ten-minute or longer recovery. Last action.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.O1vIvPe50Ve8Fvsj]{Basic Follower}</h3><p>You gain a level 2 follower who has two level 3 modifications (one of which is charm).</p><p>You can take this ability multiple times, each time gaining another follower.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.NLGAVnXWhVRBHYzv]{Natural Leader} (3+ Intellect)</h3><p>When you roll to bargain, bluff, charm, interrogate, or intimidate a character and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.)</p><p>This ability renews when you take a recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><blockquote><p>A person manipulated by Natural Leader becomes more difficult to work with; the GM should treat them as one level higher for later uses of the ability.</p></blockquote><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.B89qTsYZFEaX5NcA]{Advanced Command} (4+ Intellect)</h3><p>You give a command to a creature within short range who can hear and understand you. If you succeed at an Intellect roll against them, they obey that command for one round. If the command would cause direct harm to them or their allies, the attack is hindered.</p><p><em>Effort:</em> Attempt to give them one command each following round (make an Intellect attack for each additional command); the ability ends when you fail the attack.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.FFHHZKTsIXTojleJ]{Expert Follower}</h3><p>You gain a level 3 follower who has three level 4 modifications of your choice.</p><p>Instead of gaining a new level 3 follower, you can advance an existing follower to level 3 and gain a new level 2 follower.</p><p>You can take this ability multiple times, each time gaining another follower.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.DulWbcqWGKvS98lK]{Calm} (3 Intellect)</h3><p>Through jokes, song, or other art, you prevent a living foe from attacking anyone or anything for one round. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.DwzQVTI0E7qhBOrp]{Captivate or Inspire}</h3><p>You can use this ability in one of two ways.</p><p><em>Captivate:</em> Your words keep the attention of all NPCs that hear them for as long as you speak.</p><p><em>Inspire:</em> Your words inspire all NPCs that hear them, allowing them to perform tasks as if one level higher until you use a one-hour or longer recovery.</p><p>In either case, you choose which NPCs are affected. If anyone in the crowd is attacked while you’re trying to speak to them, you lose the crowd’s attention.</p><p>Action to initiate.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.EZcgzTDbAbRWTtH9]{Improved Follower}</h3><p>One of your followers increases their overall power, knowledge, and ability. Choose one of your followers. Their level increases by 1, their existing modifications each increase by 1, and they gain a new modification (equal to their base level plus 1).</p><p>You can take this ability once per tier, each time improving a follower (the same one or a different one).</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.qvVN078v4I2KcNud]{Stimulate} (6 Intellect)</h3><p>Your words encourage a target in immediate range who can understand you. The next action they take is eased by three steps. (For this task, the asset limit is three instead of two.) Action.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.gREfLSsBXmuebScB]{Band of Followers}</h3><p>You gain four level 3 followers, each with three level 4 modifications of your choice.</p><p>Instead of gaining four new level 3 followers, you can advance four existing level 2 followers to level 3 and gain a new level 2 follower in place of each of them.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xQQUEYCFMIGueOvp]{Mind of a Leader} (6 Intellect)</h3><p>When you develop a course of action to deal with a future situation, you can ask the GM one very general question about what is likely to happen if you carry out the plan, and you will get a simple, brief answer.</p><p>Each of the allies who know the plan (including you) gain an asset to one roll of their choice related to that future situation, as long as the situation occurs within a few days of creating the plan.</p><p>Action to initiate planning; enabler for asset.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "icon": "icons/sundries/flags/banner-flag-blue.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zALeogaCJWsiqMFR"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MH1pJIhrLHbB9W2H"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.S95aXsPBnHJQkvsp"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.O1vIvPe50Ve8Fvsj"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NLGAVnXWhVRBHYzv"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.B89qTsYZFEaX5NcA"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.FFHHZKTsIXTojleJ"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DulWbcqWGKvS98lK"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DwzQVTI0E7qhBOrp"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.EZcgzTDbAbRWTtH9"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qvVN078v4I2KcNud"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gREfLSsBXmuebScB"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xQQUEYCFMIGueOvp"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Lighting a Fire Under Them",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.zALeogaCJWsiqMFR",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NLGAVnXWhVRBHYzv",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.O1vIvPe50Ve8Fvsj"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.S95aXsPBnHJQkvsp"
+        },
+        {
+          "name": "Always Witty",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.S95aXsPBnHJQkvsp",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MH1pJIhrLHbB9W2H"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zALeogaCJWsiqMFR"
+        },
+        {
+          "name": "Inspiring Suggestion",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.zALeogaCJWsiqMFR",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NLGAVnXWhVRBHYzv",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.O1vIvPe50Ve8Fvsj"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MH1pJIhrLHbB9W2H"
+        },
+        {
+          "name": "Natural Leader",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.O1vIvPe50Ve8Fvsj",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.B89qTsYZFEaX5NcA"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NLGAVnXWhVRBHYzv"
+        },
+        {
+          "name": "Basic Follower",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NLGAVnXWhVRBHYzv",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.B89qTsYZFEaX5NcA",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.FFHHZKTsIXTojleJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.O1vIvPe50Ve8Fvsj"
+        },
+        {
+          "name": "Advanced Command",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DulWbcqWGKvS98lK"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.B89qTsYZFEaX5NcA"
+        },
+        {
+          "name": "Expert Follower",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DulWbcqWGKvS98lK",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DwzQVTI0E7qhBOrp"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.FFHHZKTsIXTojleJ"
+        },
+        {
+          "name": "Calm",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qvVN078v4I2KcNud"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DulWbcqWGKvS98lK"
+        },
+        {
+          "name": "Captivate or Inspire",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qvVN078v4I2KcNud",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.EZcgzTDbAbRWTtH9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DwzQVTI0E7qhBOrp"
+        },
+        {
+          "name": "Stimulate",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xQQUEYCFMIGueOvp",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gREfLSsBXmuebScB"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qvVN078v4I2KcNud"
+        },
+        {
+          "name": "Improved Follower",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xQQUEYCFMIGueOvp",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gREfLSsBXmuebScB"
+          ],
+          "note": "Requires Basic and/or Expert Follower",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.EZcgzTDbAbRWTtH9"
+        },
+        {
+          "name": "Mind of a Leader",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xQQUEYCFMIGueOvp"
+        },
+        {
+          "name": "Band of Followers",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gREfLSsBXmuebScB"
+        }
+      ]
+    }
+  }
+}

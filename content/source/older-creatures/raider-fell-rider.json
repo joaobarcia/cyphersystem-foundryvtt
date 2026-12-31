@@ -1,0 +1,43 @@
+{
+  "_id": "2acd755952ecf375",
+  "name": "Fell Rider",
+  "type": "npc",
+  "img": "icons/equipment/head/helmet-motorcycle.webp",
+  "folder": "Post-Apocalyptic",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>Stripped of humanity by brutal living conditions and their determination to survive no matter the cost, raiders still look human. But beneath that veneer, they’re feral.</p><p>Motorcycle riding raiders keep their “motor wheels” alive through constant tinkering and repair. The two wheeled machines are modified with spears, spikes, lances, and sometimes guns and flamethrowers. Fell riders wear heavy protective garments made from fur, salvaged clothing, and leather from past targets. Goggles protect their eyes, and bones are sewn through their wild, greasy hair as decoration.</p><p><strong>Movement:</strong> Short; long while riding motorcycle</p><p><strong>Modifications:</strong> Motorcycle repair and modification as level 5; stealth tasks as level 0 due to screaming engines</p><p><strong>Combat:</strong> Using pikes, spears, or lances welded to the front of their bike, a fell rider typically makes ride-by attacks against foes from just outside short range. A fell rider is one with their bike, always moving to engage and disengage. If knocked from their bike (possibly a minor effect), a fell rider’s attacks and Speed defenses are hindered until they regain the seat as their action. Some riders use larger four-wheeled vehicles with open canopies instead of motorcycles. These fell riders have 2 Armor and can attempt a run-down attack on up to three targets that are next to each other and not in a vehicle, @NewCypher[inflicting a major wound]{inflicting 8 points of damage}. Struck targets that fail a Might defense roll @NewCypher[take an additional major wound]{descend one step on the damage track}.</p><p><strong>Loot:</strong> A fell rider’s motorcycle, when repaired, is a useful vehicle with enough gas for miles of travel.</p><p><strong>Motive:</strong> Raid and kill for what they want</p><p><strong>Environment:</strong> Groups of four to six roaming the ruins</p><p><strong>Interaction:</strong> If a raider believes a just met survivor has food, water, or shelter, or might prove to be a threat immediately or at any later date, they laugh off any suggestion of parley and attack.</p><p><strong>Use:</strong> The raider encampment has a new leader, a warlord whose presence doubles raider activity.</p><p><strong>Genres:</strong> Post-Apocalyptic</p><p><strong>Older edition:</strong> Rust and Redemption, page 107@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Fell Rider",
+    "texture": {
+      "src": "icons/equipment/head/helmet-motorcycle.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Rust and Redemption",
+        "page": 107
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "eFu835FO1diuKHXg",
+  "name": "Multitool knife",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/daggers/knife-utility-red.webp",
+  "system": {
+    "description": "<p>Light weapon; asset to small repair tasks</p>",
+    "price": {
+      "category": "moderate"
+    },
+    "basic": {
+      "type": "light weapon",
+      "damage": 2,
+      "modifier": "eased",
+      "steps": 1,
+      "range": "",
+      "notes": "asset to small repair tasks"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

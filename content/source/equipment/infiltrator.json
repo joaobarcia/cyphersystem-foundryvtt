@@ -1,0 +1,21 @@
+{
+  "_id": "w3RWis1aGXMdvQzw",
+  "name": "Infiltrator",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/electronics-tech-interface-teal.webp",
+  "system": {
+    "description": "<p>Asset on lockpicking for mechanical locks</p>",
+    "price": {
+      "category": "very expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

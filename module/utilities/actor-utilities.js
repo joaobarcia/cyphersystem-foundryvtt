@@ -74,14 +74,14 @@ export async function regainPoolPoints(actor, cost, pool, teen) {
   if (pool == "might") {
     (teen) ? actor.update({"system.teen.pools.might.value": mightValue + cost}) : actor.update({"system.pools.might.value": mightValue + cost});
   } else if (pool == "speed") {
-    (teen) ? actor.update({"system.teen.pools.speed.value": intellectValue + cost}) : actor.update({"system.pools.speed.value": speedValue + cost});
+    (teen) ? actor.update({"system.teen.pools.speed.value": speedValue + cost}) : actor.update({"system.pools.speed.value": speedValue + cost});
   } else if (pool == "intellect") {
     (teen) ? actor.update({"system.teen.pools.intellect.value": intellectValue + cost}) : actor.update({"system.pools.intellect.value": intellectValue + cost});
   }
 
   ChatMessage.create({
     speaker: ChatMessage.getSpeaker({actor: actor}),
-    content: chatCardRegainPoints(actor, cost, pool, teen)
+    content: await chatCardRegainPoints(actor, cost, pool, teen)
   });
 }
 
@@ -145,7 +145,7 @@ export function deleteChatMessage(data) {
 }
 
 // Function to apply XP when an intrusion is accepted
-export function applyXPFromIntrusion(actor, selectedActorId, messageId, modifier) {
+export async function applyXPFromIntrusion(actor, selectedActorId, messageId, modifier) {
   actor.update({"system.basic.xp": actor.system.basic.xp + modifier});
 
   // Emit a socket event
@@ -165,7 +165,7 @@ export function applyXPFromIntrusion(actor, selectedActorId, messageId, modifier
     }
   }
 
-  let content = (modifier == 1) ? chatCardIntrusionAccepted(actor, selectedActorId) : chatCardIntrusionRefused(actor, selectedActorId);
+  let content = (modifier == 1) ? await chatCardIntrusionAccepted(actor, selectedActorId) : await chatCardIntrusionRefused(actor);
 
   ChatMessage.create({
     content: content
@@ -180,16 +180,18 @@ export function giveAdditionalXP(data) {
 }
 
 export async function addCharacterToCombatTracker(actor) {
-  for (let token of canvas.tokens.objects.children) {
-    if (token.actor.id == actor.id && !token.inCombat) {
-      await token.toggleCombat();
-    }
-  }
+  const scene = game.scenes.viewed ?? game.scenes.active;
+  const tokens = scene?.tokens.filter(token => token.actorId == actor.id && !token.inCombat) ?? [];
+  if (tokens.length == 0) return;
+
+  // Only GMs can start an encounter
+  if (!game.combat && !game.user.isGM) return ui.notifications.warn(game.i18n.localize("COMBAT.NoneActive"));
+  await foundry.utils.getDocumentClass("Token").createCombatants(tokens);
 }
 
 export async function setInitiativeForCharacter(actor, initiative) {
-  for (let combatant of game.combat.combatants) {
-    if (combatant.actor.id == actor.id) {
+  for (const combatant of game.combat?.combatants ?? []) {
+    if (combatant.actorId == actor.id) {
       await game.combat.setInitiative(combatant.id, initiative);
     }
   }

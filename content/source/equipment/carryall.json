@@ -1,0 +1,20 @@
+{
+  "_id": "RsyIRJ8ECnT8M1lK",
+  "name": "Carryall",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/containers/bags/duffel-simple-leather.webp",
+  "system": {
+    "description": "<p>Backpack with dimensional-folding tech and unlimited capacity for items that fit through its mouth; fantastic-level technology</p>",
+    "price": {
+      "category": "very expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "D8pHZ5J5kWEnFarY",
+  "name": "Case of beer",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/drinks/bottle-modern-capped.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

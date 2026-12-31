@@ -1,0 +1,23 @@
+{
+  "_id": "pNRKv3RyLD2uIxFC",
+  "name": "Luxury car",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/misc/key-modern.webp",
+  "system": {
+    "description": "<p>SUV, limousine, or anything with advanced features, comfortably seats four to six people</p>",
+    "price": {
+      "category": "exorbitant"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

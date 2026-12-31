@@ -1,0 +1,25 @@
+{
+  "_id": "nwoAgvMAaegRRxW3",
+  "name": "Flex Skill",
+  "type": "ability",
+  "img": "icons/weapons/daggers/knife-utility-red.webp",
+  "system": {
+    "description": "<p>Choose one task (other than an attack or defense skill) on which you will concentrate. For the rest of the day, you’re trained in that task. You can’t use this ability with a skill in which you’re already trained to become specialized. This ability refreshes when you use a ten-hour recovery. Enabler.</p><blockquote><p>Androids using Flex Skill usually accomplish the training by expanding data they already downloaded, compressed, and stored in their system, though in some cases accessing a specialized skill might require connecting to an external data hub.</p></blockquote>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

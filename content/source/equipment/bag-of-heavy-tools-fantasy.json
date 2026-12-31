@@ -1,0 +1,22 @@
+{
+  "_id": "bOpOw5Fq19rJd77o",
+  "name": "Bag of heavy tools (Fantasy)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/smithing/hammer-sledge-steel-grey.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

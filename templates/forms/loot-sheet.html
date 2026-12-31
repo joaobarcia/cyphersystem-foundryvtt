@@ -1,0 +1,71 @@
+<div class="{{sheetSettings.backgroundImageBaseSetting}} {{sheetSettings.backgroundImage}} flexcol" autocomplete="off">
+  <div class="background-image-rectangle {{sheetSettings.backgroundImage}}"></div>
+  <section class="sheet-body roll-engine loot">
+    <h3>{{localize "CYPHERSYSTEM.DrawFrom"}}</h3>
+    <div class="loot-genres"><b>{{localize "CYPHERSYSTEM.SettingGenres"}}:</b> {{genres}} <small>{{localize "CYPHERSYSTEM.GenresFromSettings"}}</small></div>
+    <div class="loot-kinds">
+      {{#each kindGroups as |group|}}
+        <fieldset>
+          <legend>{{group.label}}</legend>
+          {{#each group.kinds as |kind|}}
+            <input type="checkbox" name="kinds" id="loot-{{kind.value}}" value="{{kind.value}}" {{checked kind.chosen}} />
+            <label for="loot-{{kind.value}}"><i class="fas {{kind.icon}}"></i>{{localize kind.label}}</label>
+          {{/each}}
+        </fieldset>
+      {{/each}}
+    </div>
+
+    {{#if powers}}
+      <div class="loot-powers" role="group" aria-label="{{localize 'CYPHERSYSTEM.ManifestPower'}}">
+        <span>{{localize "CYPHERSYSTEM.ManifestPower"}}</span>
+        <div class="roll-engine-numbers">
+          <input type="checkbox" name="allPowers" id="loot-power-all" {{checked allPowers}} /><label for="loot-power-all">{{localize "CYPHERSYSTEM.AllPowers"}}</label>
+          {{#each powers as |power|}}
+            <input type="checkbox" name="powers" id="loot-power-{{power.value}}" value="{{power.value}}" {{checked power.chosen}} /><label for="loot-power-{{power.value}}">{{localize power.label}}</label>
+          {{/each}}
+        </div>
+      </div>
+    {{/if}}
+
+    <div class="loot-draw">
+      <div class="window-steps" role="group" aria-label="{{localize 'CYPHERSYSTEM.Amount'}}">
+        <button type="button" data-action="changeAmount" data-change="-1" aria-label="{{localize 'CYPHERSYSTEM.DecreaseAmount'}}"><i class="fas fa-minus"></i></button>
+        <b>{{amount}}</b>
+        <button type="button" data-action="changeAmount" data-change="1" aria-label="{{localize 'CYPHERSYSTEM.IncreaseAmount'}}"><i class="fas fa-plus"></i></button>
+        <span class="button-tooltip" {{#if cannotRoll}}data-tooltip="{{localize 'CYPHERSYSTEM.ChooseTypeFirst'}}"{{/if}}>
+          <button type="button" class="loot-roll" data-action="rollItems" {{disabled cannotRoll}}><i class="cypher-die"></i> {{localize "CYPHERSYSTEM.Options.Roll"}}</button>
+        </span>
+      </div>
+    </div>
+
+    <h3>
+      {{localize "CYPHERSYSTEM.Loot"}}{{#if items}} ({{items.length}}){{/if}}
+      {{#if items}}<a data-action="removeAll">{{localize "CYPHERSYSTEM.RemoveAll"}}</a>{{/if}}
+    </h3>
+    {{#if items}}
+      <div class="loot-list">
+        {{#each items as |entry|}}
+          <div class="loot-item" {{#if entry.tooltip}}data-tooltip-html="{{entry.tooltip}}" data-tooltip-class="content-page-tooltip-frame" data-tooltip-direction="RIGHT"{{/if}}>
+            <a data-action="openItem" data-index="{{@index}}">
+              <img src="{{entry.item.img}}" alt="" />
+              <span><b>{{entry.item.name}}</b><small>{{itemNote entry.item}}</small></span>
+            </a>
+            <a class="loot-remove" data-action="removeItem" data-index="{{@index}}" data-tooltip="{{localize 'CYPHERSYSTEM.Remove'}}"><i class="fas fa-xmark"></i></a>
+          </div>
+        {{/each}}
+      </div>
+    {{else}}
+      <p class="loot-empty">{{localize "CYPHERSYSTEM.LootEmpty"}}</p>
+    {{/if}}
+
+    <h3>{{localize "CYPHERSYSTEM.GiveOut"}}</h3>
+    <div class="loot-actions">
+      <span class="button-tooltip" {{#if isEmpty}}data-tooltip="{{localize 'CYPHERSYSTEM.LootFirst'}}"{{/if}}>
+        <button type="button" class="dialog-button" data-action="giveItems" {{disabled isEmpty}}><i class="fas fa-user"></i> {{localize "CYPHERSYSTEM.ToCharacter"}}</button>
+      </span>
+      <span class="button-tooltip" {{#if isEmpty}}data-tooltip="{{localize 'CYPHERSYSTEM.LootFirst'}}"{{/if}}>
+        <button type="button" class="dialog-button" data-action="sendItems" {{disabled isEmpty}}><i class="fas fa-comment"></i> {{localize "CYPHERSYSTEM.SendToChat"}}</button>
+      </span>
+    </div>
+  </section>
+</div>

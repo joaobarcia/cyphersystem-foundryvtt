@@ -1,0 +1,40 @@
+{
+  "_id": "uZM7z8Jg5OsZZ17e",
+  "name": "Sleep Inducer",
+  "type": "cypher",
+  "img": "icons/magic/control/sleep-bubble-purple.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Make an Intellect attack against each living creature in an immediate area within short range (if the creature is level 7 or higher, the attack is hindered by two steps). Success means the creature falls asleep until you use a ten-minute or longer recovery. Damage, extremely loud noise, or a violent action (such as shaking them) awakens a sleeper.</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Sleep Inducer",
+        "fantasy": "Scroll of Sleep",
+        "scienceFiction": "Somnotron"
+      },
+      "icons": {
+        "standard": "icons/magic/control/sleep-bubble-purple.webp",
+        "fantasy": "icons/sundries/scrolls/scroll-symbol-spiral.webp",
+        "scienceFiction": "icons/commodities/tech/antenna-powered-purple.webp"
+      },
+      "power": "medium"
+    }
+  }
+}

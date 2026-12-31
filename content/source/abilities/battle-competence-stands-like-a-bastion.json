@@ -1,0 +1,28 @@
+{
+  "_id": "2gnIWtBeeE1gJrxL",
+  "name": "Battle Competence (Stands Like a Bastion)",
+  "type": "ability",
+  "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
+  "system": {
+    "description": "<p>You can freely use all weapons and all armor.</p><p>As an action, you learn the level of up to three creatures that you can see within short range. This ability can be foiled by disguises or shapechanging.</p><p>Enabler for weapon use; action for evaluating creatures.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

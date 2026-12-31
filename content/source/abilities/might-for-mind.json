@@ -1,0 +1,25 @@
+{
+  "_id": "H2S54uE8WVefvQky",
+  "name": "Might for Mind",
+  "type": "ability",
+  "img": "icons/commodities/biological/organ-brain-red.webp",
+  "system": {
+    "description": "<p>When performing a task that would normally require spending points from your Might Pool, you can spend points from your Intellect Pool instead, and vice versa.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

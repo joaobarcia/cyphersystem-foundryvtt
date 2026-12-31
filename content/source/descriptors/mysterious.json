@@ -1,0 +1,30 @@
+{
+  "_id": "Wo6wf9JeONxGYiUI",
+  "name": "Mysterious",
+  "content": "<p>The dark figure lurking silently in the corner? That’s you. No one really knows where you came from or what your motives are—you play things close to the vest. Your manner perplexes and confounds others, but that doesn’t make you a poor friend or ally. You’re just good at keeping things to yourself, moving about unseen, and concealing your presence and identity.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect or Speed Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.mVQI4iTsTGg8fFud]{deception} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.mLjhF9PyaaHif3O7]{stealth}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "icon": "icons/magic/symbols/mask-metal-silver-white.webp",
+      "changes": {
+        "choosePool": {
+          "points": 2,
+          "from": [
+            "intellect",
+            "speed"
+          ]
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.mVQI4iTsTGg8fFud",
+              "Compendium.cyphersystem.new-cypher-skills.Item.mLjhF9PyaaHif3O7"
+            ],
+            "text": "Trained in deception or stealth"
+          }
+        ]
+      }
+    }
+  }
+}

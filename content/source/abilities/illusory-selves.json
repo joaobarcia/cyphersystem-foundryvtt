@@ -1,0 +1,28 @@
+{
+  "_id": "NeOyaXMx6gwNxjww",
+  "name": "Illusory Selves",
+  "type": "ability",
+  "img": "icons/magic/fire/orbs-silhouette-sun.webp",
+  "system": {
+    "description": "<p>You create four illusions of yourself within short range. These each last until you use a ten-minute or longer recovery. You mentally direct their actions; they aren’t mirror images, and each one can do different things. If an image is struck violently, you choose whether it freezes motionless or disappears permanently. Action to initiate.</p>",
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

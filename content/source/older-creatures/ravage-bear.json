@@ -1,0 +1,43 @@
+{
+  "_id": "271fd4bb87154cf8",
+  "name": "Ravage Bear",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-red.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 20,
+        "max": 20
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>A ravage bear is a hideous predator that hunts entirely by sense of smell. It is blind and nearly deaf, but it still tracks and senses prey easily. It is very protective of its young, and if hungry, it is extremely dangerous. Otherwise, it gives most creatures a wide berth.</p><p><strong>Motive:</strong> Hungers for flesh</p><p><strong>Environment:</strong> Alone or in pairs (usually with a few cubs) in wooded, rocky, or mountainous areas, typically in cold or temperate climes</p><p><strong>Movement:</strong> Long</p><p><strong>Modifications:</strong> Makes Might defense rolls as level 6; runs, climbs, and jumps as level 7</p><p><strong>Combat:</strong> A ravage bear grabs foes with its powerful arms, holds them fast, and then squeezes and tears at them until they are dead. It can hold only one creature at a time. While a ravage bear is holding a creature, it can attack only the held creature. In each round that a held creature does not escape, it @NewCypher[takes a moderate wound]{suffers 4 points of damage} in addition to damage from attacks made against it.</p><p>A ravage bear can move very quickly in short sprints. In combat, it can go into an insane fury and will fight to the death. If it takes 10 or more points of damage, its defenses are hindered, but its attacks are eased.</p><p>Ravage bears are immune to visual effects, such as illusions. However, olfactory effects can confuse and “blind” them temporarily.</p><p><strong>Interaction:</strong> Ravage bears are animals and act like animals.</p><p><strong>Use:</strong> Ravage bears are likely chance encounters in the wilderness for unlucky travelers.</p><p><strong>GM Intrusion:</strong> In its rage, the ravage bear makes an extra attack that @NewCypher[inflicts a major wound]{does 2 additional points of damage}.</p><p><strong>Genres:</strong> Cyberpunk, Fantasy</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 350@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Ravage Bear",
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-red.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Cyberpunk"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 350
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_id": "6l8lZcLsMORWjgCr",
+  "name": "Arrows (12)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/containers/ammunition/arrows-quiver-brown.webp",
+  "system": {
+    "description": "<p>Ammunition for bow</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

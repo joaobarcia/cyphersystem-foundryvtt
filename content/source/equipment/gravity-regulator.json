@@ -1,0 +1,20 @@
+{
+  "_id": "wbi5P6TpriN2quYP",
+  "name": "Gravity regulator",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/electronics-tech-sensor-gold-blue.webp",
+  "system": {
+    "description": "<p>Belt device that regulates wearer’s gravity to 1G if within 0–3 G conditions; fantastic-level technology</p>",
+    "price": {
+      "category": "very expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "2b6e14330f9802fb",
+  "name": "Enthraller",
+  "type": "npc",
+  "img": "icons/magic/control/hypnosis-mesmerism-swirl.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>Hundreds of thousands of years ago, enthraller ancestors psychically dominated a group of interstellar spacefarers who had the misfortune to land on the enthraller homeworld. Leapfrogging technological prowess by mentally commandeering the know-how of every new species they encountered using their stolen space vessel, the aliens fashioned the Enthraller Dominion, which stretches across vast swaths of space, cemented by the psychic control.</p><p>Individual enthrallers are scary, but enthraller overlords are even more powerful thanks to technological aids. These include cranial circlets that give a single enthraller governor the ability to dominate a small city, solar-system-sized ring relays that boost their control across interstellar distances, and more.</p><p>Recently, a newly contacted species of aliens developed the technological means to resist the mental influence of the enthrallers. Now war bubbles across the Enthraller Dominion. Sometimes individual enthrallers, stripped of their technological enhancements as a consequence of this war, flee into virgin space, looking for new soldiers to dominate.</p><p><strong>Motive:</strong> Domination of other creatures</p><p><strong>Environment:</strong> Almost anywhere, alone or in groups of three</p><p><strong>Damage Inflicted:</strong> @NewCypher[Intellect damage; see Combat]{4 points; see Combat}</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Speed defense as level 4; perception and ability to detect falsehoods as level 8</p><p><strong>Combat:</strong> An enthraller usually relies on dominated minions to make physical attacks on its behalf. An enthraller can make a psychic attack on a creature within short range. On a failed Intellect defense roll, the target acts as the enthraller mentally commands on its next action. If the same target is affected by this dominating attack a second time within a minute, the enthraller’s mental control lasts for one minute.</p><p>Alternatively, as its action, an enthraller can emit a psychic burst that can target up to three creatures in short range. On a failed Intellect defense roll, a victim suffers 4 points of Intellect damage (ignores Armor) and is unable to take actions on their subsequent turn. If the victim is attacked while so stunned, their defense rolls are hindered by two steps.</p><p>The enthraller’s attack is a form of mental feeding. @NewCypher[If it inflicts a wound on a PC]{If it moves a PC down the damage track}, the creature regains 4 points of health.</p><p><strong>Interaction:</strong> An enthraller can communicate telepathically with characters within short range. It tries to mentally dominate whoever it runs across and will negotiate only with characters who are strong enough to harm it. Even if an enthraller makes a deal, it eventually reneges if it senses any advantage for doing so because it implicitly believes that other creatures are cattle.</p><p><strong>Use:</strong> A spacecraft (or perhaps an escape pod) crash lands. Inside, a hurt enthraller lies in suspended animation. Investigators are unlikely to realize the enthraller’s nature beforehand, but they certainly learn if they wake the alien.</p><p><strong>Loot:</strong> Enthrallers wear light armor suited for their forms. They might have one or two cyphers and, rarely, an artifact that boosts their already-fearsome mental capabilities.</p><p><strong>GM Intrusion:</strong> The enthraller’s intrusion into the character’s mind stirs up forgotten memories. The character must deal with the contents of these memories and perhaps why they were repressed.</p><p><strong>Genres:</strong> Post-Apocalyptic, Science Fiction</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 328@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Enthraller",
+    "texture": {
+      "src": "icons/magic/control/hypnosis-mesmerism-swirl.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 328
+      }
+    }
+  }
+}

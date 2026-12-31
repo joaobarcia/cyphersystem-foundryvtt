@@ -1,0 +1,202 @@
+{
+  "_id": "YltpABKZGwLVbWvd",
+  "name": "Talks to Machines",
+  "content": "<p>You use your brain like a computer, interfacing “wirelessly” with any electronic device. You can control and influence them in ways that others can’t.</p><ul><li><em>Genre themes:</em> golem whisperer (fantasy), coder (real world), cyber mind (science fiction, superhero)</li><li><em>GM intrusions:</em> The machine malfunctions or acts unpredictably.</li></ul><blockquote><p>If you Talk to Machines, you can use your abilities at the indicated range, use them within range of a device you can remotely transmit data from, and (regardless of physical distance) affect networked machines that are on the same network you’re accessing.</p></blockquote><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.XJGnqKBM4kjmV4oY]{Charm Machine} (2 Intellect)</h3><p>You convince an unintelligent machine or robot within immediate range to “like” you with a successful Intellect attack roll. A machine that likes you is 50 percent less likely to function if said function would cause you harm. For example, if a foe attempts to detonate a bomb near you controlled by a detonator that likes you, there is a 50 percent chance that it won’t explode. The target likes you until you use a ten-minute or longer recovery. Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.gW93IiMakYxlaNTQ]{Control Electric Device} (2+ Intellect)</h3><p>You can attempt to control or disrupt an electric device (in other words, a non-intelligent device or machine that is powered by electricity) at long range. Make an Intellect attack against the device. If your roll is less than a 12, treat the roll as a 12. (This means you don’t get a GM intrusion if you roll a 1.)</p><p>If you succeed, you can control the device as if you were next to it, even if normally you would have to touch it, read a screen, or manually operate it. If the machine is protected against casual access via some kind of security protocol, your tasks to hack or otherwise bypass that security are hindered unless you are within immediate range. If it is held by another creature, you must succeed against the creature’s level or the device’s level, whichever is higher.</p><p>If attempting to disrupt the device, success means it shorts out and, if you wish, also explodes in an immediate radius, dealing 1 damage to all creatures in the area (make separate Intellect attack rolls against each creature).</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 15.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ynlG7YGTAUoNpPU5]{Friend to Intelligent Machines}</h3><p>You have an asset to tasks to charm or positively interact with intelligent machines. You can use this asset if you attempt to hack or otherwise gain control of the intelligent machine (whether or not you know it is intelligent when you make the attempt), but never again for that machine regardless of whether the attempt succeeds. Enabler.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.2KjWK4DQiFgKIaxZ]{Coaxing Power} (2 Intellect)</h3><p>You boost the power or function of a machine so that it operates at one level higher than normal, lasting until you use a one-hour or longer recovery. Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.gcSKYqCt3Ms48jGI]{Locate Machine} (2 Intellect)</h3><p>You can track down a specific machine from miles away. Choose a machine, robot, or intelligent device you’ve identified, either finding identifying information about them through network research or because you’ve personally interacted with them. If you succeed on an Intellect attack, you can sense their general direction or distance as long as they are within 10 miles (16 km) of you if you spend an action concentrating, checking your device, or something similar. If they are beyond that distance, you can only sense their general direction. A machine that becomes aware of your trace attempts to remove it; you must succeed on a new Intellect attack roll every ten hours to maintain the trace.</p><p>Action to initiate; action to update directional and/or distance information.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.F8AH6TWqbvWyE2Jm]{Machine Control} (2+ Intellect)</h3><p>You use your knowledge of robot commands and controls against a robot, mechanized system, or intelligent machine within short range (or within short range of a device you can remotely transmit signals from). Choose whether you want to command one creature or deactivate multiple creatures, and make separate Intellect attack rolls against each target. If your roll is less than a 6, treat the roll as a 6. (This means you don’t get a GM intrusion if you roll a 1.)</p><p><em>Command:</em> Success means you take active control of your target until you use a ten-minute or longer recovery, commanding it to do simple tasks on your behalf while you concentrate.</p><p><em>Deactivate:</em> Success means you make affected targets unable to take actions for as long as you concentrate on them.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action to initiate.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 9.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xwgXRd155eGuY7Ab]{Disable Mechanism} (3+ Intellect)</h3><p>With a successful Intellect attack to hack a machine, robot, or device (intelligent or not) within immediate range, you disrupt it in one of the following ways:</p><ul><li>All the machine’s tasks are hindered until you use a ten-minute or longer recovery.</li><li>The machine’s speed is halved.</li><li>The machine can take no action for one round.</li><li>The severity of the machine’s attacks are reduced by one step (minimum of a minor wound) until you use a ten-minute or longer recovery.</li></ul><p>You must touch the machine, robot, or device to disrupt it (if you are making an attack, it inflicts no damage).</p><p><em>Effort:</em> Increase the range to as far as you can directly see (through your own eyes, not through a remote camera or other interface). Target a machine through a network interface you have unrestricted access to (this requires two levels of Effort).</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.yWBCZSyHB6wtAUql]{Quick Control} (4 Intellect)</h3><p>A successful Intellect attack allows you to command a machine (intelligent or not) within short range to take one action within its capabilities on its next turn, regardless of its normal programming or attitudes. If this action would cause the machine direct harm to itself or its allies, your Intellect attack against it is hindered. (If you use this ability to command an intelligent machine, it likely becomes hostile to you afterward.) Action.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.j61fFfMJ7WwcdLkV]{Compile Robotic Offense}</h3><p>Your attack against a robot or intelligent machine this round has an asset if you make it as a Last action instead of as an action or a First action. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.2tUs1xcgTcekq38b]{Machine Companion}</h3><p>You create, find, or otherwise acquire a level 3 intelligent machine companion follower that accompanies you and acts as you direct. If it’s destroyed, it can be restored using your resources if you spend a few days tinkering.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.MxdmC1d0JSqKmOuh]{Information Gathering} (5 Intellect)</h3><p>You speak wirelessly with any or all non-intelligent machines within 1 mile (1.6 km). You can ask one basic question about themselves or anything happening near them and receive a simple answer. For example, while in an area with many machines, you could ask about the location of a specific creature or individual, and if they are within range, one or more machines will probably provide the answer. Action.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.OJtAU5TluCgTUcoG]{Improved Machine Companion}</h3><p>You create, find, or otherwise acquire a level 5 intelligent machine companion follower that accompanies you and acts as you direct. If it’s destroyed, it can be restored using your resources after a few days of labor. If you already have a lower-level machine companion, you choose whether it is upgraded to level 5 or you retain the level 3 companion and gain a new level 5 companion.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.JKyXpUwKVmdUioFc]{Recompile Machine} (8+ Intellect)</h3><p>With a successful Intellect attack against a machine (intelligent or not) of level 4 or lower within long range, you connect directly into their core system. Choose one of the following effects.</p><ul><li>The machine ceases all function—it is “bricked.”</li><li>The machine reboots after a few rounds, then functions as an additional machine companion to you for about a day. After you finish a ten-hour recovery, you must reuse this ability on the machine to ensure it doesn’t reset back to its original programming (or sense of self, if an intelligent machine).</li><li>The machine explodes, inflicting 4 damage to all creatures in immediate range; make a separate Intellect attack roll against each.</li></ul><p><em>Effort:</em> Increase the maximum level of the machine you can affect by 1.</p><p>Last action.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "icon": "icons/commodities/tech/electronics-tech-interface-teal.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.XJGnqKBM4kjmV4oY"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gW93IiMakYxlaNTQ"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ynlG7YGTAUoNpPU5"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2KjWK4DQiFgKIaxZ"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gcSKYqCt3Ms48jGI"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.F8AH6TWqbvWyE2Jm"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xwgXRd155eGuY7Ab"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.yWBCZSyHB6wtAUql"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.j61fFfMJ7WwcdLkV"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2tUs1xcgTcekq38b"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MxdmC1d0JSqKmOuh"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OJtAU5TluCgTUcoG"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.JKyXpUwKVmdUioFc"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Control Electric Device",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.XJGnqKBM4kjmV4oY",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gcSKYqCt3Ms48jGI",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.F8AH6TWqbvWyE2Jm"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gW93IiMakYxlaNTQ"
+        },
+        {
+          "name": "Charm Machine",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gW93IiMakYxlaNTQ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ynlG7YGTAUoNpPU5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gcSKYqCt3Ms48jGI",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.F8AH6TWqbvWyE2Jm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2KjWK4DQiFgKIaxZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.XJGnqKBM4kjmV4oY"
+        },
+        {
+          "name": "Friend to Intelligent Machines",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.XJGnqKBM4kjmV4oY",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.F8AH6TWqbvWyE2Jm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2KjWK4DQiFgKIaxZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ynlG7YGTAUoNpPU5"
+        },
+        {
+          "name": "Locate Machine",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xwgXRd155eGuY7Ab"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gcSKYqCt3Ms48jGI"
+        },
+        {
+          "name": "Machine Control",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xwgXRd155eGuY7Ab",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.yWBCZSyHB6wtAUql"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.F8AH6TWqbvWyE2Jm"
+        },
+        {
+          "name": "Coaxing Power",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.yWBCZSyHB6wtAUql"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2KjWK4DQiFgKIaxZ"
+        },
+        {
+          "name": "Disable Mechanism",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2tUs1xcgTcekq38b",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.j61fFfMJ7WwcdLkV"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xwgXRd155eGuY7Ab"
+        },
+        {
+          "name": "Quick Control",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.j61fFfMJ7WwcdLkV"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.yWBCZSyHB6wtAUql"
+        },
+        {
+          "name": "Machine Companion",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MxdmC1d0JSqKmOuh"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2tUs1xcgTcekq38b"
+        },
+        {
+          "name": "Compile Robotic Offense",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MxdmC1d0JSqKmOuh"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.j61fFfMJ7WwcdLkV"
+        },
+        {
+          "name": "Information Gathering",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OJtAU5TluCgTUcoG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.JKyXpUwKVmdUioFc"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MxdmC1d0JSqKmOuh"
+        },
+        {
+          "name": "Improved Machine Companion",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OJtAU5TluCgTUcoG"
+        },
+        {
+          "name": "Recompile Machine",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.JKyXpUwKVmdUioFc"
+        }
+      ]
+    }
+  }
+}

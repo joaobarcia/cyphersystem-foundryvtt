@@ -1,0 +1,28 @@
+{
+  "_id": "0QFIMgwnMW6jGFMH",
+  "name": "Rigellian",
+  "content": "<p>As a rigellian, you are a 7-foot (2 m) tall humanoid covered in thick fur. Rigellians are renowned for their strength, loyalty, and roaring language. Most rigellians are peaceful and enjoy life on a technologically advanced homeworld orbiting a distant blue supergiant star. While you may share the sense of honor most of your kind possess, you’ve probably left home behind to pursue adventure in the wider galaxy.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>You don’t get a GM intrusion if you roll a 1 on an athletics task.</li><li>You are trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.lV1yM686cUVGkO9x]{systems operation}.</li><li>You inflict +1 damage with ranged projectile weapons.</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ],
+      "icon": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+      "changes": {
+        "other": [
+          "You don’t get a GM intrusion if you roll a 1 on an athletics task.",
+          "You inflict +1 damage with ranged projectile weapons."
+        ],
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.lV1yM686cUVGkO9x"
+            ],
+            "text": "You are trained in systems operation."
+          }
+        ]
+      }
+    }
+  }
+}

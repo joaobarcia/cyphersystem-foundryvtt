@@ -1,0 +1,23 @@
+{
+  "_id": "a0ilASAjcIwXIYKK",
+  "name": "Bag of heavy tools",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/smithing/hammer-sledge-steel-grey.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

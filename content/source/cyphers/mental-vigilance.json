@@ -1,0 +1,40 @@
+{
+  "_id": "U50Am4g4LXZZ7F9J",
+  "name": "Mental Vigilance",
+  "type": "cypher",
+  "img": "icons/magic/defensive/shield-hex-purple.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you gain two assets on Intellect defense tasks and reduce the severity of any mental wound you take by one step.</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Mental Vigilance",
+        "fantasy": "Crown of Iron Will",
+        "scienceFiction": "Cerebral Stimulator"
+      },
+      "icons": {
+        "standard": "icons/magic/defensive/shield-hex-purple.webp",
+        "fantasy": "icons/equipment/head/crown-gold-blue.webp",
+        "scienceFiction": "icons/commodities/tech/electronics-tech-sensor-steel.webp"
+      },
+      "power": "medium"
+    }
+  }
+}

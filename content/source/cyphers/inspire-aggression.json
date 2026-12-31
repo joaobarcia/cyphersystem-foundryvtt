@@ -1,0 +1,23 @@
+{
+  "_id": "TyMHsOziPcG15sDF",
+  "name": "Inspire Aggression",
+  "type": "cypher",
+  "img": "icons/creatures/abilities/cougar-roar-rush-orange.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> A foe of level 4 or less within short range uses their next turn to attack a creature of your choice within short range. The attacking creature inflicts damage equal to their level.</p><p><strong>Explanation:</strong> You convinced them the creature said or did something unforgivable. Your taunt confused them. They thought the creature they attacked was on your side.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "cypherKind": "nonstandard"
+    }
+  }
+}

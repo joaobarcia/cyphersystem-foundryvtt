@@ -1,0 +1,28 @@
+{
+  "_id": "P9niiUQGe17Aodkb",
+  "name": "Talons or Claws",
+  "type": "ability",
+  "img": "icons/creatures/claws/claw-talons-glowing-orange.webp",
+  "system": {
+    "description": "<p>You can make your fingertips grow sharp talons or claws (whichever matches your beast form) until you use a ten-minute or longer recovery, during which time your unarmed attacks deal an additional 1 damage. Action when in your normal form; enabler when using Beast Form.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Might"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

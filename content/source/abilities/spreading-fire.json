@@ -1,0 +1,27 @@
+{
+  "_id": "H9V7faSZeAywCp2E",
+  "name": "Spreading Fire",
+  "type": "ability",
+  "img": "icons/magic/fire/flame-burning-earth-orange.webp",
+  "system": {
+    "description": "<p>Once per turn if you take down a foe with an attack that inflicted fire damage, you can immediately make another fire‑based attack on that same turn against a new foe within short range as an extra action on your turn. Enabler.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

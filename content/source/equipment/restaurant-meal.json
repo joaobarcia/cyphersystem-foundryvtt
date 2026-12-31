@@ -1,0 +1,21 @@
+{
+  "_id": "3LD4PBiaT08gXiGN",
+  "name": "Restaurant meal",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/food/plate-pasta-noodles-white-red.webp",
+  "system": {
+    "description": "<p>Nutritious (if desired) sustenance for one person</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

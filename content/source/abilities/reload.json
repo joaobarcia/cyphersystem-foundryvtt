@@ -1,0 +1,28 @@
+{
+  "_id": "yXyFeIMq7LyD3WvQ",
+  "name": "Reload",
+  "type": "ability",
+  "img": "icons/weapons/ammunition/ammo-magazine-clip.webp",
+  "system": {
+    "description": "<p>You can reload a firearm as an extra action on your turn. Enabler.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

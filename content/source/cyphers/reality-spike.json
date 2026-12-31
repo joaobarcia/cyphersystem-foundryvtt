@@ -1,0 +1,40 @@
+{
+  "_id": "mnWmZysA15u3cTD6",
+  "name": "Reality Spike",
+  "type": "cypher",
+  "img": "icons/magic/control/debuff-chains-blue.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> The cypher physically locks itself in its current position forever (even if it is in midair). It can be dislodged with a successful level 6 Might action or by a creature of level 7 or higher, but this destroys the cypher and ends the effect.</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Reality Spike",
+        "fantasy": "Immovable Rod",
+        "scienceFiction": "Locational Mooring"
+      },
+      "icons": {
+        "standard": "icons/magic/control/debuff-chains-blue.webp",
+        "fantasy": "icons/weapons/staves/staff-simple-gold.webp",
+        "scienceFiction": "icons/commodities/tech/bearing-steel-green.webp"
+      },
+      "power": "medium"
+    }
+  }
+}

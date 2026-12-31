@@ -1,0 +1,28 @@
+{
+  "_id": "gxNySDFHV9Y2kTwg",
+  "name": "Mask",
+  "type": "ability",
+  "img": "icons/magic/symbols/mask-metal-silver-white.webp",
+  "system": {
+    "description": "<p><em>Magic</em></p><p>You transform your body to become someone else. You can change any physical characteristic you wish, including coloration, height, weight, gender, and distinguishing markings. You can also change the appearance of whatever you are wearing or carrying. Your stats, as well as the stats of your items, do not change. You remain in this form for up to a day or until you use an action to resume your normal appearance. If using this ability as a disguise that comes under direct scrutiny or challenge, your disguise task is eased by three steps. Action.</p>",
+    "basic": {
+      "cost": "5",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

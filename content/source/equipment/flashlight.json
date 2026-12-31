@@ -1,0 +1,23 @@
+{
+  "_id": "10MXr4JgrC9L0MsY",
+  "name": "Flashlight",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/lights/flash-light.webp",
+  "system": {
+    "description": "<p>Normal light out to short distance</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

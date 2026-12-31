@@ -1,0 +1,259 @@
+{
+  "_id": "BsoK1lGmzVPbiIdB",
+  "name": "Masters Weaponry",
+  "content": "<p>You are a master user of a particular type of weapon, be it a sword, whip, dagger, bow, gun, or something else.</p><ul><li><em>Genre themes:</em> fighter or paladin or ranger (fantasy), soldier or weapons master (historical, real world, science fiction, superhero)</li><li><em>GM intrusions:</em> Weapons break. Weapons can be stolen. Weapons can be dropped or forced out of your hand.</li><li><em>Additional equipment:</em> You have a weapon appropriate to your area of mastery.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.6wpKwKKcvjMmMOsd]{Battle Competence}</h3><p>You can freely use all weapons and all armor.</p><p>As an action, you learn the level of up to three creatures that you can see within short range. This ability can be foiled by disguises or shapechanging.</p><p>Enabler for weapon use; action for evaluating creatures.</p><blockquote><p>The weapon use aspect of Battle Competence is a “catch up” ability for characters whose type doesn’t give them the ability to use most weapons and armor, and they don’t want to be limited to just their chosen weapon. Most characters with this focus won’t need the catch-up aspect of Battle Competence at all.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Wrb1AeuZhR2HLrbS]{Display of Skill} (2 Intellect)</h3><p>Seeing you use your weapon in combat (or perform showy moves outside of combat) gives one ally confidence that equates to a free level of Effort they can use on an action of their choice before their (or your) next ten-minute or longer recovery. Conversely, one foe can be cowed by this display, giving you a free level of Effort on a subsequent intimidation task. Enabler; action if used outside of combat.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.lUHOL4rHUPUQszNW]{Weapon Master}</h3><p>You’re proficient in using one kind of weapon (such as medium blades, light bashing, or heavy ranged) that would otherwise be unfamiliar to you. You can freely use this kind of weapon and suffer no penalty when using one.</p><p>You inflict an additional 1 damage with this kind of weapon.</p><p>You are trained in crafting your chosen kind of weapon. (Crafting training allows you to easily craft and repair weapons of that type using your resources.)</p><p>You can gain this ability multiple times. Each time you do so, pick a new kind of weapon to master.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.m8nueE89NpIkr8Tl]{Careful Shot}</h3><p>You can use Speed Effort or Intellect Effort to increase your ranged weapon damage.</p><p>In addition, if you use an action to line up your shot, the attack on your next turn inflicts 2 additional damage per level of Effort applied to increase damage (5 damage total per level of Effort).</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.vve2ZVUlhUsUMjPh]{Perfect Attack} (2+ Might or Speed)</h3><p>Make an attack with your chosen weapon. If your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.)</p><p>If you succeed, the attack inflicts normal damage.</p><p>This ability doesn’t allow you to succeed at an attack that would be impossible, such as slashing a person a mile away or shooting an arrow at the moon.</p><p>This ability renews when you take a recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.gJNRQVt3Frg0JpjZ]{Throw Weapon} (1+ Speed)</h3><p>You throw your light or medium melee weapon at a foe within short range as if it were a medium thrown weapon. Whether the weapon hits or misses, it rebounds back to your grasp if you succeed on a difficulty 3 Speed task (or difficulty 4 if the weapon is edged).</p><p><em>Effort:</em> Throw a heavy weapon (instead of a light or medium weapon) as a Last action.</p><p>Action; Last action to throw heavy weapon.</p><blockquote><p>If you throw your weapon and fail to catch it after it rebounds, it most likely ends up a short distance from you.</p></blockquote><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.RZ8DgefL9PePtwfy]{Disarming Strike} (3 Speed)</h3><p>Make an attack against a foe with your chosen weapon. If you hit, you inflict 1 less damage than normal, but you disarm your foe, knocking their weapon to the ground 10 feet (3.5 m) away.</p><p>If your chosen weapon is a whip, you can instead choose to hinder your attack, and if it succeeds, the foe’s weapon lands in your other hand.</p><p>If your chosen weapon is a bow, you can instead choose to hinder your attack, and if it succeeds, the foe’s weapon is “nailed” to a nearby object or structure.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Xqde9ZYpMZsZlyin]{Rapid Attack} (3 Speed)</h3><p>You make an additional attack on your turn with your chosen weapon. You can use this ability only once per round. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.f36vzHr3zYlZawo8]{Spray} (2 Speed)</h3><p>If a weapon has the ability to fire rapid shots without reloading (usually called a rapid-fire weapon, such as a crank crossbow or submachine gun), you can spray multiple shots around your target to increase the chance of hitting, gaining an asset to the attack. This ability uses 1d6 + 1 attacks’ worth of ammunition or power (or all of the weapon’s stores, if it has less ammo or power than the number rolled). If the attack is successful, it deals 1 less damage than normal. You can also use this ability on multiple thrown weapons (such as stones, shuriken, daggers, and so on) if you’re carrying them on your person or they are all within reach. Action.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.dTsWFPgXcWNW246n]{Never Fumble}</h3><p>If you roll a natural 1 when attacking with your chosen weapon, you can ignore or countermand the GM intrusion for that roll.</p><p>You can never be disarmed of your chosen weapon, nor will you ever drop it accidentally.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.jVLcKTZNjxTjqbhT]{Rival Talent}</h3><p>You can tell a lot about someone by the weapon they wield. You ease all tasks (attacking, defending, influencing, tracking, and so on) against any foe using the same kind of weapon as your chosen weapon.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.qrE7cHRFTQhC62CZ]{Special Shot}</h3><p>When you hit a target with a firearm attack, you can choose to reduce the damage by 1 point but hit the target in a precise spot. Some of the possible effects include (but are not limited to) the following:</p><ul><li>Shoot an object out of someone’s hand.</li><li>Shoot the target’s leg, wing, or other limb they use to move, reducing their maximum movement speed to immediate for a few days or until they receive expert medical care.</li><li>Shoot a strap holding a backpack, armor, or a similarly strapped-on item so that it falls off.</li></ul><p>Enabler.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF]{Arc Spray} (3 Speed)</h3><p>If a weapon has the ability to fire rapid shots without reloading (usually called a rapid-fire weapon, such as a crank crossbow or submachine gun), you can fire your weapon at three targets (all next to one another) at once. Make a separate hindered attack roll against each target. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.hcYpysCbdkr8N5MU]{That Was a Feint} (5 Might or Speed)</h3><p>You immediately retry a failed attack roll with your chosen weapon, except this time you have an asset on the task. If this retry fails, you can’t use this ability to retry it again. Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO]{Lethal Strike} (6 Speed)</h3><p>With a swift and sudden melee or ranged weapon attack, you strike a foe in a vital spot. If you hit, you inflict an additional 7 damage. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.TID8Zeg30ydNvOTP]{Perfect Follow-Through} (8 Might or Speed)</h3><p>You can attack with your chosen weapon and take another action as an extra action on your turn. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.BBkg70GUSO0M1M9y]{Shot Collision} (4+ Speed)</h3><p>Once per round, if someone attacks you with a firearm, thrown weapon, or other physical projectile (such as an arrow, bullet, or crossbow bolt), instead of attempting a defense task, you can attempt to shoot the projectile out of the air. Make an attack against the projectile at the same difficulty as the defense task. If you hit, your shot deflects it, destroys it, or otherwise prevents it from hitting you.</p><p>If you wish, the successfully deflected object explosively shatters in an immediate radius you select between you and the attacker, dealing 2 damage to all creatures and objects in the area (roll a separate attack against each). If you apply Effort to increase the damage, you deal 2 additional damage per level of Effort (instead of 3); targets in the area take 1 damage even if you fail the attack roll.</p><p>Enabler.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "icon": "icons/skills/melee/strike-weapons-orange.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "other": [
+          "Additional equipment: You have a weapon appropriate to your area of mastery."
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6wpKwKKcvjMmMOsd"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Wrb1AeuZhR2HLrbS"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lUHOL4rHUPUQszNW"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.m8nueE89NpIkr8Tl"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.vve2ZVUlhUsUMjPh"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gJNRQVt3Frg0JpjZ"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.RZ8DgefL9PePtwfy"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Xqde9ZYpMZsZlyin"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.f36vzHr3zYlZawo8"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dTsWFPgXcWNW246n"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jVLcKTZNjxTjqbhT"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qrE7cHRFTQhC62CZ"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hcYpysCbdkr8N5MU"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.TID8Zeg30ydNvOTP"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BBkg70GUSO0M1M9y"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Weapon Master",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Wrb1AeuZhR2HLrbS",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.m8nueE89NpIkr8Tl"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lUHOL4rHUPUQszNW"
+        },
+        {
+          "name": "Display of Skill",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lUHOL4rHUPUQszNW",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6wpKwKKcvjMmMOsd",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gJNRQVt3Frg0JpjZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Wrb1AeuZhR2HLrbS"
+        },
+        {
+          "name": "Battle Competence",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Wrb1AeuZhR2HLrbS",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.vve2ZVUlhUsUMjPh"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6wpKwKKcvjMmMOsd"
+        },
+        {
+          "name": "Careful Shot",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.f36vzHr3zYlZawo8",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Xqde9ZYpMZsZlyin",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.RZ8DgefL9PePtwfy"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.m8nueE89NpIkr8Tl"
+        },
+        {
+          "name": "Throw Weapon",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Xqde9ZYpMZsZlyin",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.RZ8DgefL9PePtwfy"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gJNRQVt3Frg0JpjZ"
+        },
+        {
+          "name": "Perfect Attack",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Xqde9ZYpMZsZlyin",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.RZ8DgefL9PePtwfy"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.vve2ZVUlhUsUMjPh"
+        },
+        {
+          "name": "Spray",
+          "tier": 3,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qrE7cHRFTQhC62CZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.f36vzHr3zYlZawo8"
+        },
+        {
+          "name": "Rapid Attack",
+          "tier": 3,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qrE7cHRFTQhC62CZ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.jVLcKTZNjxTjqbhT"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Xqde9ZYpMZsZlyin"
+        },
+        {
+          "name": "Disarming Strike",
+          "tier": 3,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dTsWFPgXcWNW246n"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.RZ8DgefL9PePtwfy"
+        },
+        {
+          "name": "Special Shot",
+          "tier": 4,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qrE7cHRFTQhC62CZ"
+        },
+        {
+          "name": "Rival Talent",
+          "tier": 4,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hcYpysCbdkr8N5MU"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jVLcKTZNjxTjqbhT"
+        },
+        {
+          "name": "Never Fumble",
+          "tier": 4,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hcYpysCbdkr8N5MU"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dTsWFPgXcWNW246n"
+        },
+        {
+          "name": "Arc Spray",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BBkg70GUSO0M1M9y"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WByCO2Hr9WqnV7nF"
+        },
+        {
+          "name": "That Was a Feint",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BBkg70GUSO0M1M9y",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.TID8Zeg30ydNvOTP"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hcYpysCbdkr8N5MU"
+        },
+        {
+          "name": "Shot Collision",
+          "tier": 6,
+          "column": 0,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BBkg70GUSO0M1M9y"
+        },
+        {
+          "name": "Lethal Strike",
+          "tier": 6,
+          "column": 2,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+        },
+        {
+          "name": "Perfect Follow-Through",
+          "tier": 6,
+          "column": 4,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.TID8Zeg30ydNvOTP"
+        }
+      ]
+    }
+  }
+}

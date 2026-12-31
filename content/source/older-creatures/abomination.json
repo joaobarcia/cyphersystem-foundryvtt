@@ -1,0 +1,43 @@
+{
+  "_id": "988e13b5c4f427c3",
+  "name": "Abomination",
+  "type": "npc",
+  "img": "icons/creatures/abilities/mouth-teeth-misshapen-pink.webp",
+  "folder": "Post-Apocalyptic",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 22,
+        "max": 22
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>An abomination is a hideous bestial humanoid covered with thickened plates of scarlet flesh. Their eyes shine with the stagnant glow of toxic waste dumps. Standing at least 7 feet (2 m) tall, abominations are drawn to movement. Always famished, they consume living prey in great tearing bites.</p><p><strong>Motive:</strong> Hungers for flesh</p><p><strong>Environment:</strong> Almost anywhere, hunting alone or in pairs</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Might defense as level 6; sees through deception as level 3</p><p><strong>Combat:</strong> Abominations use scavenged weapons to attack prey at range, but probably switch to biting targets within immediate range. Targets damaged by a bite must also succeed on a Might defense task @NewCypher[or take an additional major wound]{or descend one step on the damage track} as the abomination tears off a big piece of flesh and gulps it down. Those who survive an attack must succeed on a Might defense task a day later when they come down with flu-like symptoms. Those who fail begin the process of transforming into a fresh abomination.</p><p>Abominations regain 2 points of health per round and have +5 Armor against damage inflicted by energy (radiation, X-rays, gamma rays, and so on).</p><p><strong>Interaction:</strong> Most abominations can speak and have vague memories of the people they were before transforming. However, those memories, motivations, and hopes are usually submerged in a hunger that can never be sated.</p><p><strong>Use:</strong> Abominations hunt ravaged wastelands and bombed-out spacecraft hulks, lurk in basements where mad scientists have conducted illicit experiments, and haunt the dreams of children who’ve gotten in over their heads.</p><p><strong>GM Intrusion:</strong> The abomination isn’t dead; it stands up on the following round at full health.</p><p><strong>Genres:</strong> Fairy Tale, Post-Apocalyptic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 315@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Abomination",
+    "texture": {
+      "src": "icons/creatures/abilities/mouth-teeth-misshapen-pink.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 315
+      }
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "_id": "a5kfe9WT6GmqPBW8",
+  "name": "Fuses Mind and Machine",
+  "content": "<p>Electronic aids implanted in your brain make you a mental powerhouse.</p><ul><li><em>Genre themes:</em> cyborg or living computer (science fiction, superhero)</li><li><em>GM intrusions:</em> Machines malfunction and shut down. Powerful machine intelligences can take control of lesser thinking machines. Some people don’t trust a person who isn’t fully organic.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.UKrq02r8yt7edtL0]{Data Processor} (1+ Intellect)</h3><p>Drawing upon stored information and the ability to process incoming data at amazing speeds, you temporarily become trained in a mental task. Each time you activate this ability, choose one Intellect skill, such as hacking, Intellect defense, a knowledge skill, or perception; you become trained in that skill until you use a ten-minute or longer recovery.</p><p>Normally you can use this ability to become trained in only one skill at a time; activating it again replaces the previous use with a new trained skill.</p><p><em>Effort:</em> Increase your maximum number of temporary trained skills by one.</p><p>Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Zt6VcuGSz12QKqkk]{Think Fast}</h3><p>Your mind is quick and elusive. You are trained in Intellect defense.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.0H9Xmvx5G4WYbbfz]{Wireless Interface} (1+ Intellect)</h3><p>You can mentally communicate with machines within short range. Communication is two-way, but the machine must be willing and able to communicate. You don’t have to see the target, but you must know that it’s within range. You can have more than one active contact at once, but you must establish contact with each machine individually.</p><p>Once you’ve established contact, tasks involving that machine take half the normal time, and tasks that are an action become a First action.</p><p>Each contact lasts until you use a ten-minute or longer recovery.</p><p><em>Effort:</em> Increase the duration so it lasts until you use a one-hour or longer recovery. Increase the range by a step (long, very long, 1 mile, 10 miles, or anywhere on the planet).</p><p>Action to establish contact.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.R9C5jJMp5cirLoFN]{Analytic Processor} (4 Intellect)</h3><p>Ask the GM a question you want answered. The GM sets a difficulty for the answer—the more obscure the answer, the more difficult the task. If you succeed at an Intellect task against this difficulty, you get a short answer to the question. If you fail, you take 4 Intellect damage from digital feedback. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.fCrysaHPZvc4thhH]{Machine Reading} (2 Intellect)</h3><p>You can read the surface “thoughts” of a machine within short range, even if it doesn’t want you to. You must be able to see it. Once you have established contact, you can read the machine’s thoughts until you use a ten-minute or longer recovery. Action to initiate.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.5XbZ7p2vznUzR17M]{Action Processor} (4 Intellect)</h3><p>Your Data Processor ability can now grant you training in physical skills as well, such as athletics, gymnastics, dodging or blocking, or attacks with a specific weapon. This does not change how many skills Data Processor can simultaneously give you training in. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.CMTgedO3NeNETAbb]{Awareness} (3 Intellect)</h3><p>You become hyperaware of your surroundings until you use a ten-minute or longer recovery. You are aware of all living things within long range (including their general position). By using an action to concentrate, you can choose one of them and attempt to learn their general health and power level. Action.</p><blockquote><p>When you use Awareness, you are also aware of thinking machines in long range.</p></blockquote><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.kOu9N6rboljT7Knj]{Expanded Wireless}</h3><p>The base range for Wireless Interface increases to anywhere on the planet.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.K55js0xmIhr9gzln]{Locked Skill}</h3><p>When you activate Data Processor, choose one of the skills it gives you training in; this is your “locked” skill. Your training in the locked skill lasts until you use a ten-hour recovery.</p><p>If you activate Data Processor again before you use this recovery, you can reset the duration of your locked skill or choose another skill to be your locked skill.</p><p>You can select this ability up to three times. Each time you select it, your maximum number of locked skills increases by one.</p><p>Enabler.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.FrXUoYJ0Hz3g6PaW]{Precognition} (6 Intellect)</h3><p>You dimly sense the future until you use a ten-minute or longer recovery. During this time, you gain the following benefits:</p><ul><li>You gain an asset on defense tasks.</li><li>You can predict the actions of those around you. You gain an asset to seeing through deceptions and attempts to betray you as well as avoiding traps and ambushes.</li><li>You know what people are probably thinking and what they will say before they say it. You gain an asset to all interaction tasks.</li></ul><p>Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.7A6E8bcIBuqn4PI3]{Machine Enhancement}</h3><p>Anytime you use Effort on an Intellect action, add your choice of the following options: a free level of Effort on the action or a minor effect on the action. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.YCDu1WXh2fMpGmFv]{Mind Surge}</h3><p>You have an extra one-action recovery each day that can only be used to replenish your Intellect Pool.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "icon": "icons/commodities/tech/electronics-tech-interface-crystal-yellow.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.UKrq02r8yt7edtL0"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Zt6VcuGSz12QKqkk"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0H9Xmvx5G4WYbbfz"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.R9C5jJMp5cirLoFN"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fCrysaHPZvc4thhH"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5XbZ7p2vznUzR17M"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.CMTgedO3NeNETAbb"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kOu9N6rboljT7Knj"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.K55js0xmIhr9gzln"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.FrXUoYJ0Hz3g6PaW"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7A6E8bcIBuqn4PI3"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YCDu1WXh2fMpGmFv"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Wireless Interface",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.UKrq02r8yt7edtL0",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fCrysaHPZvc4thhH",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.R9C5jJMp5cirLoFN"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0H9Xmvx5G4WYbbfz"
+        },
+        {
+          "name": "Data Processor",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0H9Xmvx5G4WYbbfz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Zt6VcuGSz12QKqkk"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.UKrq02r8yt7edtL0"
+        },
+        {
+          "name": "Think Fast",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.UKrq02r8yt7edtL0",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fCrysaHPZvc4thhH",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.R9C5jJMp5cirLoFN"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Zt6VcuGSz12QKqkk"
+        },
+        {
+          "name": "Machine Reading",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.CMTgedO3NeNETAbb",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5XbZ7p2vznUzR17M"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fCrysaHPZvc4thhH"
+        },
+        {
+          "name": "Analytic Processor",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5XbZ7p2vznUzR17M"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.R9C5jJMp5cirLoFN"
+        },
+        {
+          "name": "Awareness",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5XbZ7p2vznUzR17M",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kOu9N6rboljT7Knj"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.CMTgedO3NeNETAbb"
+        },
+        {
+          "name": "Action Processor",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.CMTgedO3NeNETAbb",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.K55js0xmIhr9gzln"
+          ],
+          "note": "Requires Data Processor",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5XbZ7p2vznUzR17M"
+        },
+        {
+          "name": "Expanded Wireless",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.FrXUoYJ0Hz3g6PaW"
+          ],
+          "note": "Requires Wireless Interface",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kOu9N6rboljT7Knj"
+        },
+        {
+          "name": "Locked Skill",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.FrXUoYJ0Hz3g6PaW"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.K55js0xmIhr9gzln"
+        },
+        {
+          "name": "Precognition",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7A6E8bcIBuqn4PI3",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YCDu1WXh2fMpGmFv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.FrXUoYJ0Hz3g6PaW"
+        },
+        {
+          "name": "Machine Enhancement",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7A6E8bcIBuqn4PI3"
+        },
+        {
+          "name": "Mind Surge",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YCDu1WXh2fMpGmFv"
+        }
+      ]
+    }
+  }
+}

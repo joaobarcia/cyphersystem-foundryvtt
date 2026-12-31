@@ -1,0 +1,20 @@
+{
+  "_id": "LxGKBkTwxPVJilX5",
+  "name": "Homemade costume",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/chest/shirt-simple-grey.webp",
+  "system": {
+    "description": "<p>Looks cheap, easily destroyed</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

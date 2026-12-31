@@ -1,0 +1,34 @@
+{
+  "_id": "C0EaaiYLhPRHesQy",
+  "name": "Vacuum assault rifle",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/guns/shotgun-tech-green-yellow.webp",
+  "system": {
+    "description": "<p>Heavy weapon, rapid-fire weapon, long range; can switch to medium weapon configuration as an action</p>",
+    "price": {
+      "category": "very expensive"
+    },
+    "basic": {
+      "type": "heavy weapon",
+      "damage": 6,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "long range",
+      "notes": "rapid-fire weapon, can switch to medium weapon configuration as an action"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "_id": "7wmA0Vk8yyhW7NnZ",
+  "name": "Preserved food (1 day)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/food/preserves-jam-jelly-jar-brown-red.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

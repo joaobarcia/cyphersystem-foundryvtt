@@ -1,0 +1,43 @@
+{
+  "_id": "f4ed84f9b8231d84",
+  "name": "Shoggoth",
+  "type": "npc",
+  "img": "icons/creatures/eyes/slime-stalks-yellow-purple.webp",
+  "folder": "Horror",
+  "system": {
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 35,
+        "max": 35
+      }
+    },
+    "combat": {
+      "damage": 10,
+      "damageSeverity": "major",
+      "armor": 10
+    },
+    "description": "<p>Shoggoths vary in size, but the smallest are usually at least 10 feet (3 m) across. They are the product of incredibly advanced bioengineering by some strange species in the distant past. They are angry, vicious predators feared by any who have ever heard of these rare creatures (or who have encountered them and somehow survived to tell the tale). They were created by the elder things but overthrew their masters and now roam the vast, ancient cities they have claimed for themselves.</p><p>Rumors abound of a few very rare, particularly intelligent shoggoths that intentionally reduce their own mass and learn to take on the forms of humans so they can integrate themselves into society (and prey upon humans at their leisure).</p><p><strong>Motive:</strong> Hungers for flesh</p><p><strong>Environment:</strong> Anywhere</p><p><strong>Armor:</strong> 10 against fire, cold, and electricity</p><p><strong>Movement:</strong> Long</p><p><strong>Modifications:</strong> Speed defense as level 6 due to size</p><p><strong>Combat:</strong> Shoggoths sprout tendrils and mouths and spread their wide, amorphous forms, allowing them to attack all foes within immediate range. Those struck by a shoggoth’s attack are grabbed and engulfed by the thing’s gelatinous body and suffer damage each round until they manage to pull themselves free (engulfed creatures can take no other physical actions while they are caught). Each round of entrapment, one object in the victim’s possession is destroyed by the foul juices of the amorphous horror.</p><p>Shoggoths regenerate 5 points of health each round. They have protection against fire, cold, and electricity.</p><p><strong>Interaction:</strong> A shoggoth can’t be reasoned with.</p><p><strong>Use:</strong> The PCs find an ancient structure of metal and stone. Wandering through it, they note that every surface is clear of dirt and debris. Soon they discover why—a shoggoth squirms through the halls, absorbing everything it comes upon (and it fills the passages it moves down, floor to ceiling, wall to wall).</p><p><strong>Loot:</strong> A shoggoth’s interior might contain a cypher.</p><p><strong>GM Intrusion:</strong> The character is engulfed in the shoggoth, their gear scattered throughout the thing’s undulating form, and their body turned upside down so that escape attempts are hindered.</p><p><strong>Genres:</strong> Horror</p><p><strong>Older edition:</strong> Stay Alive!, page 116</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Shoggoth",
+    "texture": {
+      "src": "icons/creatures/eyes/slime-stalks-yellow-purple.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Horror"
+      ],
+      "source": {
+        "book": "Stay Alive!",
+        "page": 116
+      }
+    }
+  }
+}

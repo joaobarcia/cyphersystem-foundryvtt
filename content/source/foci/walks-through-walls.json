@@ -1,0 +1,212 @@
+{
+  "_id": "ZdATLNMWmGXnlNJv",
+  "name": "Walks Through Walls",
+  "content": "<p>A bit translucent when you want to be, you can move through solid objects.</p><ul><li><em>Genre themes:</em> magical being (fantasy), science prodigy (science fiction), phase walker (superhero)</li><li><em>GM intrusions:</em> The character is sent phasing into an unexpected dimension. The character becomes lost in a large solid.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ggL4sDTXrHqQJyaP]{Light Step}</h3><p>You can reduce the weight of your footprints to about the weight of a piece of paper, which means you don’t trigger pressure plates or similar weight-based devices.</p><p>You also reduce your falling damage by one wound severity.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.TGbiP40MfJ97BxNS]{Soft Whisper} (1 Intellect)</h3><p>You can say something to a being within immediate range that no one else will hear. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.YlQ6H3J54zGWRUKB]{Walk Through Walls} (2+ Intellect)</h3><p>You can slowly pass through physical barriers of level 5 or lower at a rate of 1 foot (30 cm) per round (minimum of one Last action to pass through any barrier). You can perceive while phased within a barrier or object, which could allow you to peek through walls. You can’t use this ability to pass through energy barriers.</p><p><em>Effort:</em> Increase the maximum level of the barrier you can pass through by 1.</p><p>Last action.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.9MzmQwgLDKHslJpR]{Defensive Phasing} (2 Intellect or Speed)</h3><p>Until you use a ten-minute or longer recovery, you gain an asset to your dodge tasks as you selectively change your phase so that some attacks pass through you harmlessly. Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.EWalZX7BHjDe8SKy]{Phase Grasp} (3 Intellect)</h3><p>You phase an object within long range so it vanishes and reappears in your hands or within immediate range of you. You must be able to see the object and it must be something you could carry with two hands. If the object is held by a creature or behind a barrier, you must succeed on an Intellect attack against the creature or barrier to transport it. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.W5Hb1tXVnIhKxbk5]{Slip Into Shadow} (0+ Intellect)</h3><p>Even if in full view of a target, your successful stealth task allows you to slip away from that creature and hide from view in a nearby shadow, behind a tree or furnishing, or in the next room as your action.</p><p><em>Effort:</em> Increase the number of creatures you can hide from by one (attempt a separate stealth task against each).</p><p>Enabler.</p><p><em>At tier 3:</em> The base number of targets you can attempt to hide from increases to three.</p><blockquote><p>Slipping into shadow and other stealth-based tasks for someone who Walks Through Walls is partly enabled by their ability to phase into translucence.</p></blockquote><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.8Q02bUGdyFA1eD9S]{Faster Phase}</h3><p>When you use Walk Through Walls, you pass through physical barriers faster, increasing your base rate by an additional 3 feet (1 m) per round, and doing so is an action rather than a Last action (you can take your normal movement before or after you use your phasing action). Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.rhltiw2Z3T2fZSkl]{Phased Attack} (3 Intellect)</h3><p>Attacks you make this turn ignore your foe’s armor. Enabler.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.sA6pKcDcJvG6O0rw]{Phase Door} (4+ Intellect)</h3><p>You can phase into an adjacent solid object and then phase out of any other solid object within long range of the first, even if the two objects are not connected. There must be no intervening barriers between the two objects, and you must be aware of or able to see the destination object.</p><p><em>Effort:</em> Increase the traveling range by a long distance.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.04RTxeH8Dn8k8pNi]{Phase Friend} (4+ Intellect)</h3><p>When using a phasing ability, you bring along an ally within immediate range.</p><p><em>Effort:</em> Bring an additional ally.</p><p>Enabler.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.A9k1G4eZcvj8X7bi]{Quick Phase}</h3><p>When you use Walk Through Walls, you pass through physical barriers much more quickly, increasing your base rate by an additional 10 feet (3.5 m) per round.</p><p>Alternatively, you can phase up to 10 feet (3.5 m) as a First action.</p><p>Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.c9UXGEocKgBq1iWI]{Untouchable} (6 Intellect)</h3><p>You change your phase state so that you can’t affect or be affected by normal matter or energy. Only mental attacks and special transdimensional energies, devices, or abilities can affect you, but likewise you can’t physically attack, touch, or otherwise affect anything. This lasts until you use a ten-minute or longer recovery. Action to initiate.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Y08oLscb9f7Aa6Y3]{Phase Foe} (8+ Intellect)</h3><p>You gather disrupting energy in your fingertip and touch a creature. If your attack succeeds, they are phased as if you used Untouchable on them. However, unless they can figure out how to control their movement while phased, which most creatures have no experience with, they sink through the ground or other solid matter. If they can’t later gain control or end the effect, they might be gone for good because when they become solid again after a minute, they’re probably deep underground. You can only use this ability against a target of level 4 or lower.</p><p><em>Effort:</em> Increase the maximum level of the target you can affect by 1.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.6lrUKbkOvtJmadKU]{Selective Phase Attack}</h3><p>One attack each round you make using Phased Attack deals an additional 5 damage. Enabler.</p><blockquote><p>Phased Attack used against a PC means their block attempts fail.</p></blockquote>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera",
+        "superheroes"
+      ],
+      "icon": "icons/magic/control/sihouette-hold-beam-green.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ggL4sDTXrHqQJyaP"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.TGbiP40MfJ97BxNS"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YlQ6H3J54zGWRUKB"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9MzmQwgLDKHslJpR"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.EWalZX7BHjDe8SKy"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.W5Hb1tXVnIhKxbk5"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8Q02bUGdyFA1eD9S"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.rhltiw2Z3T2fZSkl"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sA6pKcDcJvG6O0rw"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.04RTxeH8Dn8k8pNi"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.A9k1G4eZcvj8X7bi"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.c9UXGEocKgBq1iWI"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Y08oLscb9f7Aa6Y3"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6lrUKbkOvtJmadKU"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Light Step",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YlQ6H3J54zGWRUKB"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ggL4sDTXrHqQJyaP"
+        },
+        {
+          "name": "Walk Through Walls",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ggL4sDTXrHqQJyaP",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.TGbiP40MfJ97BxNS",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9MzmQwgLDKHslJpR",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.EWalZX7BHjDe8SKy",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.W5Hb1tXVnIhKxbk5"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YlQ6H3J54zGWRUKB"
+        },
+        {
+          "name": "Soft Whisper",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YlQ6H3J54zGWRUKB"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.TGbiP40MfJ97BxNS"
+        },
+        {
+          "name": "Defensive Phasing",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8Q02bUGdyFA1eD9S"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9MzmQwgLDKHslJpR"
+        },
+        {
+          "name": "Phase Grasp",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8Q02bUGdyFA1eD9S",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.rhltiw2Z3T2fZSkl"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.EWalZX7BHjDe8SKy"
+        },
+        {
+          "name": "Slip Into Shadow",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.rhltiw2Z3T2fZSkl"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.W5Hb1tXVnIhKxbk5"
+        },
+        {
+          "name": "Faster Phase",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.04RTxeH8Dn8k8pNi",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sA6pKcDcJvG6O0rw"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8Q02bUGdyFA1eD9S"
+        },
+        {
+          "name": "Phased Attack",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.04RTxeH8Dn8k8pNi",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sA6pKcDcJvG6O0rw"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.rhltiw2Z3T2fZSkl"
+        },
+        {
+          "name": "Phase Friend",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.A9k1G4eZcvj8X7bi"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.04RTxeH8Dn8k8pNi"
+        },
+        {
+          "name": "Phase Door",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.c9UXGEocKgBq1iWI"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sA6pKcDcJvG6O0rw"
+        },
+        {
+          "name": "Quick Phase",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6lrUKbkOvtJmadKU",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Y08oLscb9f7Aa6Y3"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.A9k1G4eZcvj8X7bi"
+        },
+        {
+          "name": "Untouchable",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6lrUKbkOvtJmadKU",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Y08oLscb9f7Aa6Y3"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.c9UXGEocKgBq1iWI"
+        },
+        {
+          "name": "Selective Phase Attack",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "note": "Requires Phased Attack",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6lrUKbkOvtJmadKU"
+        },
+        {
+          "name": "Phase Foe",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Y08oLscb9f7Aa6Y3"
+        }
+      ]
+    }
+  }
+}

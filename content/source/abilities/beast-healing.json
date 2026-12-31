@@ -1,0 +1,28 @@
+{
+  "_id": "Cspu404YwUtWH3Tu",
+  "name": "Beast Healing",
+  "type": "ability",
+  "img": "icons/magic/nature/wolf-paw-glow-teal-blue.webp",
+  "system": {
+    "description": "<p>When you change into your beast form, you are immediately healed of one wound of any severity. This ability renews after you take a ten-hour recovery. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

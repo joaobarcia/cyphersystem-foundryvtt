@@ -1,0 +1,20 @@
+{
+  "_id": "5BvaeXgFiH9wJEZF",
+  "name": "Dramatic cape",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/back/cape-layered-red.webp",
+  "system": {
+    "description": "<p>Enhances dramatic entrances, risks getting snagged</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

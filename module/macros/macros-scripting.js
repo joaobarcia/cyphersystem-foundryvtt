@@ -1,4 +1,7 @@
-export function useAmmo(ammoUuid, quantity, rollData) {
+import {messageCard} from "../utilities/chat-cards.js";
+import {classicAdditionalPoolCost, classicMacro} from "../utilities/classic-chat.js";
+
+export async function useAmmo(ammoUuid, quantity, rollData) {
   if (rollData.reroll) return;
 
   // Get actor
@@ -25,9 +28,12 @@ export function useAmmo(ammoUuid, quantity, rollData) {
   }
 
   // Send chat message
-  let info = `<div class="roll-result-box">` + game.i18n.format("CYPHERSYSTEM.AmmoLeft", {name: ammo.name, quantity: ammoQuantity}) + `</div>`;
   ChatMessage.create({
-    content: "<div class='roll-flavor'><div class='roll-result-box'><b>" + macro.name + "</b></div><hr class='roll-result-hr'>" + info + "</div>",
+    content: await messageCard({
+      classic: classicMacro(macro.name, game.i18n.format("CYPHERSYSTEM.AmmoLeft", {name: ammo.name, quantity: ammoQuantity})),
+      title: macro.name,
+      numbers: [{label: game.i18n.format("CYPHERSYSTEM.ItemLeft", {name: ammo.name}), value: ammoQuantity, class: "main"}]
+    }),
     speaker: ChatMessage.getSpeaker({actor: actor})
   });
 
@@ -60,24 +66,17 @@ export async function payCostWithAdditionalPool(cost, useEdge, rollData) {
   await actor.update({"system.pools.additional.value": newValue});
 
   // Send chat message
-  let costTotalInfoString = (totalCost == 1) ?
-    game.i18n.format("CYPHERSYSTEM.CostTotalFourthPoolPoint", {totalCost: totalCost, label: fourthPoolLabel}) :
-    game.i18n.format("CYPHERSYSTEM.CostTotalFourthPoolPoints", {totalCost: totalCost, label: fourthPoolLabel});
-
-  let baseCostInfoString = (cost == 1) ?
-    game.i18n.format("CYPHERSYSTEM.FourthPoolBaseCostPoint", {baseCost: baseCost}) :
-    game.i18n.format("CYPHERSYSTEM.FourthPoolBaseCostPoints", {baseCost: baseCost});
-
-  let edgeString = (useEdge) ?
-    "<br>" + game.i18n.localize("CYPHERSYSTEM.Edge") + ": " + fourthPool.edge :
-    "";
-
-  let costDetailsInfo = `<div class="roll-result-cost-details" style="display: none">` + baseCostInfoString + edgeString + `</div>`;
-
-  let info = `<div class="roll-result-box"><b><a class="roll-result-cost">` + costTotalInfoString + `</a></b>` + costDetailsInfo + `</div>`;
+  const details = [{label: game.i18n.localize("CYPHERSYSTEM.BaseCost"), value: baseCost}];
+  if (useEdge) details.push({label: game.i18n.localize("CYPHERSYSTEM.Edge"), value: fourthPool.edge});
+  const label = (totalCost == 1) ? "CYPHERSYSTEM.PoolPoint" : "CYPHERSYSTEM.PoolPoints";
 
   ChatMessage.create({
-    content: "<div class='roll-flavor'><div class='roll-result-box'><b>" + macro.name + "</b></div><hr class='roll-result-hr'>" + info + "</div>",
+    content: await messageCard({
+      classic: classicMacro(macro.name, classicAdditionalPoolCost(totalCost, baseCost, (useEdge) ? fourthPool.edge : undefined, fourthPoolLabel)),
+      title: macro.name,
+      numbers: [{label: game.i18n.format(label, {pool: fourthPoolLabel}), value: totalCost, class: "main"}],
+      details: details
+    }),
     speaker: ChatMessage.getSpeaker({actor: actor})
   });
 }
@@ -109,9 +108,12 @@ export async function payXP(quantity, rollData) {
   await actor.update({"system.basic.xp": xp});
 
   // Send chat message
-  let info = `<div class="roll-result-box">` + game.i18n.format("CYPHERSYSTEM.XPLeft", {quantity: xp}) + `</div>`;
   ChatMessage.create({
-    content: "<div class='roll-flavor'><div class='roll-result-box'><b>" + macro.name + "</b></div><hr class='roll-result-hr'>" + info + "</div>",
+    content: await messageCard({
+      classic: classicMacro(macro.name, game.i18n.format("CYPHERSYSTEM.XPLeft", {quantity: xp})),
+      title: macro.name,
+      numbers: [{label: game.i18n.format("CYPHERSYSTEM.ItemLeft", {name: game.i18n.localize("CYPHERSYSTEM.XP")}), value: xp, class: "main"}]
+    }),
     speaker: ChatMessage.getSpeaker({actor: actor})
   });
 }

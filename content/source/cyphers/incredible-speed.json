@@ -1,0 +1,40 @@
+{
+  "_id": "8Zo8MK57EbiYtwac",
+  "name": "Incredible Speed",
+  "type": "cypher",
+  "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You can take one extra action on your turn (but no more than once per turn). For example, you can take all your normal actions on your turn, then take an extra action to move or attack. The cypher ends after you use this ability three times or if you use a one-hour or longer recovery.</p><p><strong>Power:</strong> Ultra</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Incredible Speed",
+        "fantasy": "Potion of Haste",
+        "scienceFiction": "Accelerative Harness"
+      },
+      "icons": {
+        "standard": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+        "fantasy": "icons/consumables/potions/bottle-conical-corked-yellow.webp",
+        "scienceFiction": "icons/commodities/tech/engine-tech-thrust-jet-teal.webp"
+      },
+      "power": "ultra"
+    }
+  }
+}

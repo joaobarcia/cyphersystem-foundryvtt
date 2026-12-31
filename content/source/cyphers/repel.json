@@ -1,0 +1,23 @@
+{
+  "_id": "wMmxgZ2WR5zrSNGs",
+  "name": "Repel",
+  "type": "cypher",
+  "img": "icons/magic/unholy/hand-light-pink.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Make an Intellect attack against a foe within short range. If you succeed, they decide to leave the area for some reason and stay away until you take a recovery. If they can’t get away, all their tasks against you are hindered by two steps until you take a recovery.</p><p><strong>Explanation:</strong> You scared them away. They have to use the bathroom. They remembered an important appointment.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "cypherKind": "nonstandard"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "S9exUpS9kwyQ9oXO",
+  "name": "Redline Maneuver",
+  "type": "ability",
+  "img": "icons/commodities/tech/engine-tech-thrust-yellow.webp",
+  "system": {
+    "description": "<p><em>1 Speed or Intellect</em></p><p>You attempt a risky maneuver piloting the starcraft, increasing the GM intrusion range by 2 on your task, and “redlining” the craft beyond its regular operating envelope.</p><p>If you succeed on a difficulty 2 (or potentially higher, depending on your GM’s assessment of the situation) task, you can accomplish something normally ill-advised when flying a starcraft. For instance, you could fire its weapons as you put the entire ship into an accelerating spiral, possibly directly into the swarm of fighters as opposed to fleeing, hoping to shatter their coordination and maybe cause a couple of crashes in the process. You could try to graze a star’s corona (or even chromosphere) to lose pursuing ships. You could jump the starcraft to FTL more quickly than is usually possible, or closer to a gravitational source than is normally thinkable. Or you could move much farther or faster through FTL than normally works out well for the craft.</p><p>Action.</p><blockquote><p><strong>Redline Maneuver GM intrusions:</strong> The FTL engines fail. The ship takes significant damage. Someone’s console within the ship explodes, inflicting a moderate wound.</p></blockquote>",
+    "basic": {
+      "cost": "1",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

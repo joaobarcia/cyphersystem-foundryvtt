@@ -1,0 +1,22 @@
+{
+  "_id": "QZ9v4seWeGC7sYQV",
+  "name": "Wound Recovery",
+  "type": "cypher",
+  "img": "icons/tools/medical/bandage-rough.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You heal two minor wounds, heal a moderate wound, or reduce a major wound to a moderate wound.</p><p><strong>Explanation:</strong> The hit wasn’t as bad as it looked. You can tough this one out. Your foe must have pulled their punch.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

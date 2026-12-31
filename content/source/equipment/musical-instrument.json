@@ -1,0 +1,22 @@
+{
+  "_id": "AZ11YflUGpaexe6h",
+  "name": "Musical instrument",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/instruments/lute-gold-brown.webp",
+  "system": {
+    "description": "<p>Guitar, harp, flute, hand drum, or something similar</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

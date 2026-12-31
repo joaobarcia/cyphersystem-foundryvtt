@@ -1,0 +1,23 @@
+{
+  "_id": "xARiYumIfw2YZgla",
+  "name": "Teach Trick",
+  "type": "cypher",
+  "img": "icons/creatures/abilities/paw-glowing-yellow.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> If you spend about ten minutes interacting with a beast (such as a dog, cat, bear, or other common animal), you can teach it one basic trick that it can physically perform (roll over, heel, spin, shake, go to an indicated place within long range, and so on). The beast’s knowledge of this trick doesn’t expire, but after a fewdays it probably needs a reminder about the trick in order to do it well.</p><p><strong>Explanation:</strong> You have a good connection to this beast. This animal is unusually smart. This might actually be an escaped pet.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "cypherKind": "nonstandard"
+    }
+  }
+}

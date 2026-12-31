@@ -1,0 +1,26 @@
+{
+  "_id": "SCINO0lBAO02rjBf",
+  "name": "Dwarven breastplate",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/chest/breastplate-layered-gold.webp",
+  "system": {
+    "description": "<p>Medium armor, eases block tasks by an additional step</p>",
+    "price": {
+      "category": "very expensive"
+    },
+    "basic": {
+      "type": "medium armor",
+      "notes": "eases block tasks by an additional step"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "DEVPoDxPdlbnBmVE",
+  "name": "Nutritabs, sleeve",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/medical/medication-pills.webp",
+  "system": {
+    "description": "<p>Reasonable one-day sustenance for two or three people</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

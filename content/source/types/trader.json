@@ -1,0 +1,62 @@
+{
+  "_id": "0HLjVHGSzU9TSRyp",
+  "name": "Trader",
+  "content": "<p>You know commerce, which means you know people. Your ability to both charm strangers and talk your way around unfortunate facts, combined with your knowledge of the best trade routes and berth rates, gives you a leg up when acquiring goods at a steep discount, only to sell them at a profit on some other moon or planet. You try to make your clients at least <em>feel</em> like they’ve just struck the deal of their life, even when nothing could be further from the truth.</p><p>You’re someone who can open doors to new opportunities for the whole team. Your talent applies both broadly speaking, when it comes to finding new jobs and maybe more chances for a payout, but also simply when it comes to negotiating with potential foes, talking your way out of trouble, or, if there’s nothing else for it, shooting your way out.</p><h2>Background Options</h2><ul><li>Colliding black holes destroyed your childhood star system. Now you’re always on the lookout for surviving relics of your obliterated past.</li><li>Last year, you survived a starship crash, but your uninsured trade cargo did not.</li><li>Your parents raised you to be a trader, and one day you hope to take over their business, or merge what you build in the meantime with theirs.</li><li>Two weeks ago a merchant undercut you on a deal that would have been highly profitable.</li><li>You are descended from a family of artists and your first trade was a treasured sculpture made by an ancestor. Devastated, your family disowned you, and now you’re always on the lookout for that damned sculpture so you can get it back and atone.</li><li>You parted ways with your trading partner of seven years a few months ago.</li><li>You safeguarded illicit cargo recently, hiding it from the officials, and your client is grateful.</li><li>You’re storing some trade cargo for later, no questions asked, but there’s something odd about it.</li></ul><h2>Trader Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +1 to Speed Pool</li><li>Add +3 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapons)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Nay4jPpOuWCEaMft]{Fast Talk} (1 Intellect)</h3><p>When speaking with an intelligent creature who can understand you and isn’t hostile, you convince them to take one reasonable action in the next round. A reasonable action must be agreed upon by your GM; it should not put the creature or its allies in obvious danger or be wildly out of character. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.jpc29nouvFSZAoZF]{A Smile and a Word}</h3><p>When you successfully interact with a creature by succeeding on a charm, deception, or intimidation task—even those having to do with calming animals or communicating with someone or something whose language you do not speak—you also learn one small useful or at least interesting bit of information. For instance, if you convince the guard to let you pass, you might also learn that their supervisor is due back in ten minutes. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.tr1Re4juFgMRIg8B]{Smooth Operator} (2+ Intellect)</h3><p>You purchase an expensive item for the cost of a moderately priced item. You can only use this ability in a location where services and items are routinely bought and sold.</p><p><em>Effort:</em> Purchase a very expensive item for the cost of an expensive item (this requires two levels of Effort). Purchase an exorbitant item for the cost of a very expensive item (this requires four levels of Effort).</p><p>This ability renews when you access a new market or when at least a month has elapsed at the same market where you last used this ability.</p><p>Enabler.</p><p><em>At tier 3:</em> You can use this ability twice before it must be renewed by going somewhere else or letting enough time pass.</p><h2>Trader Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A medium blaster and a weapon @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.0TRF0TpfuyuaeL5A]{energy pack} (50 shots), an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.XFDmfdYvum2h1xu3]{apex edge knife}, appropriate clothing, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.IoftRXoRRhoIXGLa]{armored bodysuit}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1]{smart device} (glasses, badge, ring, or the like), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA]{breather}, an environmental tent, a single-use @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk]{vacuum suit}, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv]{everlight}, two days of rations and water, a grooming and toiletry kit, and eyeshades. Your character also starts with currency equivalent to a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ],
+      "icon": "icons/tools/hand/scale-balances-merchant-brown.webp",
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "speed": 1,
+          "intellect": 3
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.0TRF0TpfuyuaeL5A",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.IoftRXoRRhoIXGLa",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.XFDmfdYvum2h1xu3",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Nay4jPpOuWCEaMft"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jpc29nouvFSZAoZF"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.tr1Re4juFgMRIg8B"
+          }
+        ]
+      }
+    }
+  }
+}

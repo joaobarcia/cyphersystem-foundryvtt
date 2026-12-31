@@ -1,0 +1,20 @@
+{
+  "_id": "xmmSavxouArAUK0j",
+  "name": "Spandex costume",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/chest/shirt-collared-yellow.webp",
+  "system": {
+    "description": "<p>Elastic, fairly durable</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

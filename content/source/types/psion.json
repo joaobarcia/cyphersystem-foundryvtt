@@ -1,0 +1,61 @@
+{
+  "_id": "3DstolYCVA4qTaBs",
+  "name": "Psion",
+  "content": "<p>Your latent psychic talents were coaxed forth via study, specialized training, and perhaps even genetic manipulation and/or cranial implants. Now you routinely tap into another fundamental force of the universe, possibly an extradimensional energy field that gives you a mental connection to both the physical world and the minds of other creatures. How you choose to use your somewhat rare abilities depends on your circumstances and ambitions.</p><p>With your ability to peer into the minds of others, you can help your team avoid conflict. Your allies benefit from letting you help mediate situations, since you might gain an insight into the secret hearts of the other negotiators. But should you fail to read their thoughts (or dislike what you find), you’re also a capable combatant, able to veil yourself in mental distortion while peppering foes with psychic violence.</p><h2>Background Options</h2><ul><li>Raised in the border worlds, you and your parents were always on the run because of some terrible secret related to your birth. Now that you’re older, you hope to learn the truth.</li><li>Recently, you were thrown out of the quasi‑governmental psychic police force that trained you.</li><li>Your sibling, also a psychic but more powerful than you, joined the military last year.</li><li>Your parents went into debt to buy an experimental drug to save your life. The drug worked (and maybe gave you your abilities), but the debt got them killed and you on a wanted list.</li><li>About six months ago, psychics from all around the system began turning up murdered.</li><li>You were raised in idyllic surroundings by a caring clade. Now that you’re grown, you want to bring similar peace to others with psi abilities that haven’t been so lucky.</li><li>You keep your psychic abilities hidden. Recently, you received a blackmail threat on the topic.</li><li>Roughly a year ago, you started having unsettling dreams about a man with no face.</li></ul><h2>Psion Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +4 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Cannot freely use armor</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.GEoNVvi0ml6cfo2d]{Mind Reading} (2 Intellect)</h3><p>You can read the surface thoughts of a creature you can see within short range. If the creature is unwilling, you must make an Intellect attack against them to read their thoughts. Once you have established contact, you can read the target’s thoughts until you use a ten-minute or longer recovery. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.0cSWzUu5dRO5Hxjy]{Onslaught} (1 Intellect)</h3><p>You attack a foe using energies that assail either their physical form or their mind. In either case, you must be able to see your target. If the attack is physical, you emit a short-range ray of force that inflicts 4 damage. If the attack is mental, you focus your mental energy to blast their thought processes with a mindslice that inflicts 2 Intellect damage (ignores armor). Some creatures without minds (such as robots) might be immune to your mindslice. Action.</p><p><em>At tier 3:</em> You deal 1 additional damage with Onslaught.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.sbN3JsDxi0HjigD0]{Psychic Veil} (1 Intellect)</h3><p>Your appearance is distorted as if viewed through the visual aura of a migraine until you take a ten-minute or longer recovery. The distortion doesn’t interfere with your actions, but your dodge and Intellect defense rolls are eased.</p><p>While active, the distortion protects you from mental attacks, reducing their wound severity by one step (major to moderate, moderate to minor, minor to none). For example, if you are hit by a psychic blast attack that causes a moderate wound, you instead take a minor wound.</p><p>Enabler.</p><h2>Psion Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.RsyIRJ8ECnT8M1lK]{carryall} pack, appropriate clothing, a dose of @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.oJRL0EPdv2G1zpjV]{space-fit serum} good for a month, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1]{smart device} (glasses, badge, ring, or the like), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA]{breather}, an environmental tent, a single-use @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk]{vacuum suit}, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv]{everlight}, two days of rations and water, a grooming and toiletry kit, and eyeshades. Your character also starts with currency equivalent to a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ],
+      "icon": "icons/magic/perception/third-eye-blue-red.webp",
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "intellect": 4
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon"
+        ],
+        "other": [
+          "Cannot freely use armor"
+        ],
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.oJRL0EPdv2G1zpjV",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.RsyIRJ8ECnT8M1lK"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.GEoNVvi0ml6cfo2d"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0cSWzUu5dRO5Hxjy"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sbN3JsDxi0HjigD0"
+          }
+        ]
+      }
+    }
+  }
+}

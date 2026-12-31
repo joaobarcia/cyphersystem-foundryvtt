@@ -1,0 +1,21 @@
+{
+  "_id": "uBQlIWsKl6QehaWp",
+  "name": "Interface module",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/electronics-chip-data.webp",
+  "system": {
+    "description": "<p>Electronic device that allows user to connect to a wide variety of different computer systems or computerized devices, usually for the purpose of hacking</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

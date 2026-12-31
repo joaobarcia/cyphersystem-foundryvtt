@@ -1,0 +1,26 @@
+{
+  "_id": "RNqbNds5tkGkvydc",
+  "name": "Outdoor survival",
+  "type": "skill",
+  "img": "icons/environment/wilderness/camp-improvised.webp",
+  "system": {
+    "description": "<p>You know the basics of hunting, trapping, fishing, and other ways to find (and prepare) game and vegetation for food, as well as locating drinkable water and shelter in wilderness areas.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Intellect"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

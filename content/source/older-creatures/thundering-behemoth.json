@@ -1,0 +1,43 @@
+{
+  "_id": "4ce014c6043d4ae8",
+  "name": "Thundering Behemoth",
+  "type": "npc",
+  "img": "icons/creatures/abilities/mouth-teeth-rows-red.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 35,
+        "max": 35
+      }
+    },
+    "combat": {
+      "damage": 9,
+      "damageSeverity": "major",
+      "armor": 2
+    },
+    "description": "<p>When life is found on other worlds, it’s sometimes large and dangerous, such as the aptly named thundering behemoth. A thundering behemoth might be found on any number of alien planets that feature forests and/or swamps. Towering to treelike heights, these fearless predators are powerful and dangerous hunters, even for those armed with advanced or fantastic weaponry. Behemoths use color-changing frills to help them appear like tall trees while they stand in wait for prey, as still as mighty hardwood trunks, until they break cover and spring an ambush. Behemoths can produce extraordinarily loud noises, sometimes simply roaring, but often replicating the stuttering scream of an attacking spacecraft. They use their strange “roars” to confuse, lead astray, and, if possible, stampede prey into killing grounds such as regions of soft sand, off cliff tops, or as often as not, into the waiting mouth of another behemoth.</p><p>In the sci-fi setting of Numenera, similar creatures are called rumbling dasipelts.</p><p><strong>Motive:</strong> Fresh meat</p><p><strong>Environment:</strong> Forests, alone or in a hunting group (known as a “crash”) of two or three</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Disguise (as trees) as level 8 when unmoving. Deception (sounding as if an attacking spacecraft) as level 8. Speed defense as level 3 due to size.</p><p><strong>Combat:</strong> A thundering behemoth can attack a group of creatures (within an immediate area of each other) with a single massive bite. Thanks to its long neck, it can make that attack up to 9 m (30 feet) away. One victim must further succeed on a Might defense task or be caught in the creature’s maw, @NewCypher[taking an additional major wound]{taking 9 additional points of damage} each round until it can escape.</p><p>A thundering behemoth’s ability to replicate threatening noises is often used deceptively at a distance, but the creature can use it to stun all targets within immediate range so they lose their next turn on a failed Might defense roll.</p><p><strong>Interaction:</strong> Behemoths have a complex communication system among themselves, using their color-changing frills and modulation of the thunder they produce. They think of humans and most other creatures as food.</p><p><strong>Use:</strong> The sound of fighting spacecraft has repeatedly spooked human colonists on an alien planet, though they have rarely seen destructive beams or actual spacecraft. Worried that that will soon change, the residents ask the PCs to investigate.</p><p><strong>GM Intrusion:</strong> The character avoids being bitten but is batted away by the behemoth’s attack, tumbling a short distance (and @NewCypher[taking a moderate wound]{taking 5 points of damage}).</p><p><strong>Genres:</strong> Science Fiction</p><p><strong>Older edition:</strong> The Stars are Fire, page 138@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Thundering Behemoth",
+    "texture": {
+      "src": "icons/creatures/abilities/mouth-teeth-rows-red.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Science Fiction"
+      ],
+      "source": {
+        "book": "The Stars are Fire",
+        "page": 138
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "_id": "FVTTWCaHGn1Fn2cO",
+  "name": "Electric lantern, solar",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/lights/lantern-iron-yellow.webp",
+  "system": {
+    "description": "<p>Normal light in an immediate area, dim light in a short area; three to four hours, recharges in eight hours of sunlight</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

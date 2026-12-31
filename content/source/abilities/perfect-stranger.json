@@ -1,0 +1,31 @@
+{
+  "_id": "LrXiT8ZQZOa8fxWw",
+  "name": "Perfect Stranger",
+  "type": "ability",
+  "img": "icons/equipment/head/hat-bowler.webp",
+  "system": {
+    "description": "<p>You completely throw yourself into a role, becoming almost unrecognizable until you use a one-hour or longer recovery. This often involves altering your voice, posture, accent, or clothing to “sell” this new guise.</p><p>All tasks to pretend to be someone other than yourself are eased. Three times while this ability is active, if you use Effort on an interaction or knowledge task related to this role, you gain a free level of Effort.</p><p>Action to initiate.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

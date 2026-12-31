@@ -1,0 +1,31 @@
+{
+  "_id": "3J6UKqpWiePJnNYm",
+  "name": "Retaliatory Swipe",
+  "type": "ability",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "description": "<p>If a melee attack hits you, you can immediately make a melee attack against your attacker. You can’t use this ability more than once per turn. Enabler.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

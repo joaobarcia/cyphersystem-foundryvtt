@@ -1,0 +1,26 @@
+{
+  "_id": "2UTmHS2NaCbnWA4x",
+  "name": "Hides and furs",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/back/cloak-heavy-fur-blue.webp",
+  "system": {
+    "description": "<p>Light armor</p>",
+    "price": {
+      "category": "moderate"
+    },
+    "basic": {
+      "type": "light armor",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

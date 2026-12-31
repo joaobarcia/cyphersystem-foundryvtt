@@ -1,0 +1,26 @@
+{
+  "_id": "YI6u3M3WU6vgTZeC",
+  "name": "Diamagnetism",
+  "type": "ability",
+  "img": "icons/magic/lightning/orb-ball-spiral-blue.webp",
+  "system": {
+    "description": "<p>You magnetize any nonmetallic object within short range so that it can be affected by your other magnetic powers, as if using Magnetize at range and on the fly (to permanently magnetize an object, you must spend Intellect as noted for Magnetize). Therefore, with Move Metal, you can move any object you can see. With Repel Metal, you have an asset to all block and dodge rolls, regardless of whether the incoming attack uses metal (even pure energy attacks bend slightly to your will). And so on.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

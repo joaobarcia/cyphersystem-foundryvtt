@@ -1,0 +1,27 @@
+{
+  "_id": "k9eLXi2X9Axl90ne",
+  "name": "Expert Automaton",
+  "type": "ability",
+  "img": "icons/commodities/tech/robotics-frame-steel-blue.webp",
+  "system": {
+    "description": "<p>You’ve built a level 3 automaton follower. It otherwise functions much like your level 2 automaton from Automaton Assistant.</p><p>Instead of gaining a new level 3 automaton, you can upgrade an existing level 2 or 3 automaton follower (increasing its level by 1) and gain a new level 2 automaton.</p><p>You can take this ability multiple times, each time gaining another automaton.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

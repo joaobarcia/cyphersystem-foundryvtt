@@ -1,0 +1,27 @@
+{
+  "_id": "90Q9mPopMpqSdGt1",
+  "name": "Use Senses of Others",
+  "type": "ability",
+  "img": "icons/commodities/biological/eye-blue-gold.webp",
+  "system": {
+    "description": "<p>You can see, hear, smell, touch, and taste through the senses of another creature within long range. You don’t need to see the creature, but you must know that they are within range, and if they are intelligent and unwilling, you must succeed on an Intellect attack to begin sensing through their senses. Your shared senses last until you use a ten-minute or longer recovery. Action to establish.</p>",
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

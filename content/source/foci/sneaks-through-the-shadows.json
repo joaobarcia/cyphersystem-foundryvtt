@@ -1,0 +1,207 @@
+{
+  "_id": "mFYG2uPgTKiBXxwm",
+  "name": "Sneaks Through the Shadows",
+  "content": "<p>You use shadows and darkness to make your way unseen, moving quickly and smoothly, and you never seem to be where danger is. Maybe you use these abilities to hunt treasures, or maybe just to steal.</p><ul><li><em>Genre themes:</em> burglar or thief or treasure hunter (fantasy), thief or spy (historical, real world, science fiction, superhero)</li><li><em>GM intrusions:</em> You get thrown in jail. Powerful enemies are made. You have a moment of clumsiness.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.dJu6OUaXgpKvtUwg]{Always Speedy}</h3><p>Every time you use a recovery, if your Speed Pool isn’t already full, you get 1 extra point to restore to your Speed Pool. You can select this ability up to three times.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.2SwdYz9KaXcCwRAM]{Eyes Adjusted}</h3><p>You can see in very dim light as though it were bright light. You can see in total darkness as if it were very dim light.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.IGupCPk2SIKibRAS]{Natural Sneak} (2+ Intellect)</h3><p>When you roll on a lockpicking, perception, pickpocketing, or stealth task and your roll is less than a 6, treat the roll as a 6. (This means you don’t get a GM intrusion if you roll a 1.)</p><p>This ability renews when you take a recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 9.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe]{Safe Fall}</h3><p>When you take a wound from a fall, reduce its severity by one step. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.alkRAAGaj0CnAlXh]{Underworld Contacts}</h3><p>You know many people in a variety of communities who engage in illegal activities. These people are not necessarily your friends and might not be trustworthy, but they recognize you as a peer. You and the GM should work out the details of your underworld contacts.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.0ZPUju8DdkbEpuig]{Nine Lives}</h3><p>You can use Might Effort or Speed Effort on block rolls.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.3J6UKqpWiePJnNYm]{Retaliatory Swipe} (3 Speed)</h3><p>If a melee attack hits you, you can immediately make a melee attack against your attacker. You can’t use this ability more than once per turn. Enabler.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.9ZbHWzgo3Kz6glAA]{Hard-Won Resilience}</h3><p>Due to your experiences, you’ve been exposed to all sorts of terrible things and are developing a general resistance. You can take one more moderate wound than normal.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.dkjrlvpkp7EikVeN]{Unbalancing Strike} (4 Speed)</h3><p>Make a melee attack to knock your foe off balance. This attack is eased by two steps. If you succeed, you inflict damage and all actions they attempt on their next turn are hindered. Action.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.npuYIHez38IvIC6N]{Dirty Fighter} (2 Speed)</h3><p>Make a Speed attack against a foe within long range who you want to distract, blind, annoy, hamper, or otherwise interfere with. If you succeed, you hinder their attacks and defenses until you use a ten-minute or longer recovery. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.aGWIb7Gib9SL3KlD]{Slippery Customer}</h3><p>You ignore all penalties from very dim light and darkness.</p><p>You ignore penalties for actions in cramped spaces.</p><p>You gain an asset on stealth tasks in dim light, very dim light, and darkness.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Zj4WXoXcfawtLu8k]{Again and Again} (6 Speed)</h3><p>You can take an extra action on your turn. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xSrj5mG94ZWdS6VI]{Alley Rat} (6 Intellect)</h3><p>While in a city, you attempt to find or create a significant shortcut, secret entrance, or emergency escape route where it looked like none existed. To do so, you must succeed at an Intellect task, with the difficulty set by the GM based on the situation. You and the GM should work out the details of your unexpected path, but it should let you move at least a short distance away from where you are now. Action.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "icon": "icons/magic/perception/silhouette-stealth-shadow.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dJu6OUaXgpKvtUwg"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2SwdYz9KaXcCwRAM"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.IGupCPk2SIKibRAS"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.alkRAAGaj0CnAlXh"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0ZPUju8DdkbEpuig"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3J6UKqpWiePJnNYm"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9ZbHWzgo3Kz6glAA"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dkjrlvpkp7EikVeN"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.npuYIHez38IvIC6N"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aGWIb7Gib9SL3KlD"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Zj4WXoXcfawtLu8k"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xSrj5mG94ZWdS6VI"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Always Speedy",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.IGupCPk2SIKibRAS",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.alkRAAGaj0CnAlXh"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dJu6OUaXgpKvtUwg"
+        },
+        {
+          "name": "Natural Sneak",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dJu6OUaXgpKvtUwg",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2SwdYz9KaXcCwRAM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.alkRAAGaj0CnAlXh",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.IGupCPk2SIKibRAS"
+        },
+        {
+          "name": "Eyes Adjusted",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.IGupCPk2SIKibRAS",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2SwdYz9KaXcCwRAM"
+        },
+        {
+          "name": "Underworld Contacts",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3J6UKqpWiePJnNYm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0ZPUju8DdkbEpuig"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.alkRAAGaj0CnAlXh"
+        },
+        {
+          "name": "Safe Fall",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3J6UKqpWiePJnNYm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0ZPUju8DdkbEpuig"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe"
+        },
+        {
+          "name": "Retaliatory Swipe",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.0ZPUju8DdkbEpuig",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dkjrlvpkp7EikVeN"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3J6UKqpWiePJnNYm"
+        },
+        {
+          "name": "Nine Lives",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3J6UKqpWiePJnNYm",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9ZbHWzgo3Kz6glAA"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.0ZPUju8DdkbEpuig"
+        },
+        {
+          "name": "Unbalancing Strike",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.npuYIHez38IvIC6N"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dkjrlvpkp7EikVeN"
+        },
+        {
+          "name": "Hard-Won Resilience",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.npuYIHez38IvIC6N",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.aGWIb7Gib9SL3KlD"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9ZbHWzgo3Kz6glAA"
+        },
+        {
+          "name": "Dirty Fighter",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Zj4WXoXcfawtLu8k",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xSrj5mG94ZWdS6VI"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.npuYIHez38IvIC6N"
+        },
+        {
+          "name": "Slippery Customer",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Zj4WXoXcfawtLu8k",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xSrj5mG94ZWdS6VI"
+          ],
+          "note": "Requires Eyes Adjusted",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aGWIb7Gib9SL3KlD"
+        },
+        {
+          "name": "Again and Again",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Zj4WXoXcfawtLu8k"
+        },
+        {
+          "name": "Alley Rat",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xSrj5mG94ZWdS6VI"
+        }
+      ]
+    }
+  }
+}

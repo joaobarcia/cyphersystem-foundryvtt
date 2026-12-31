@@ -1,0 +1,26 @@
+{
+  "_id": "rG07UrRajxIIwfaK",
+  "name": "Noble Bearing",
+  "type": "ability",
+  "img": "icons/equipment/head/crown-gold-blue.webp",
+  "system": {
+    "description": "<p>You are adept at claiming the rewards that a noble background can generate. When you use this ability, strangers who are not already attacking give you at least a round to have your say. Alternatively, you can secure a place to stay somewhere that provides accommodations (even if that means others are turned out), get into a restricted area, ignore rules (minor ones, anyway), get in to see and speak with an important person, or gain some similar benefit without needing to succeed on an interaction task (unless your GM determines special circumstances apply, in which case you gain an asset to the task). Enabler.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

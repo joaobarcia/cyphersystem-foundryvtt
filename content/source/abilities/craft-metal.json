@@ -1,0 +1,26 @@
+{
+  "_id": "YGuSO2HVqCvMsL37",
+  "name": "Craft Metal",
+  "type": "ability",
+  "img": "icons/skills/trades/smithing-anvil-silver-red.webp",
+  "system": {
+    "description": "<p>You can manipulate metal easily, allowing you to craft metal objects without heat. You also gain an asset to all tasks involving crafting metal.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

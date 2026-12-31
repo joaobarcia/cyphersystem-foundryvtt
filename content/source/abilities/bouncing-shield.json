@@ -1,0 +1,28 @@
+{
+  "_id": "IZzBgO6rBdVqRqn8",
+  "name": "Bouncing Shield",
+  "type": "ability",
+  "img": "icons/skills/melee/shield-block-gray-yellow.webp",
+  "system": {
+    "description": "<p>You throw your shield as a light weapon at a foe in short range. Whether the shield hits or misses, it rebounds to attack two additional targets (the third target can be the same as the first target). Make separate attacks against each target. At the end of these attacks, the shield bounces back to your grasp if you succeed on a difficulty 2 Speed task; otherwise it lands within immediate range of you.</p><p><em>Effort:</em> A successful hit with the shield hinders the target for one round.</p><p>Action.</p>",
+    "basic": {
+      "cost": "3+",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

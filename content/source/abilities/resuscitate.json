@@ -1,0 +1,31 @@
+{
+  "_id": "zm9sffXFFnMDjYCd",
+  "name": "Resuscitate",
+  "type": "ability",
+  "img": "icons/magic/life/ankh-gold-blue.webp",
+  "system": {
+    "description": "<p>You can resuscitate an injured PC you touch. The character is healed of their choice of one major wound, one moderate wound, or three minor wounds.</p><p>If the character is dead from wounds but is otherwise in one piece and less than a minute has passed since they died, you can resuscitate them as described above if you succeed at a level 6 healing task.</p><p>If you use this ability on a dead NPC who has no health but is otherwise in one piece and has been dead for less than a minute, you resuscitate them with 1 health.</p><p>Each time you use Resuscitate, the Intellect point cost increases by 3. The cost returns to its base value after you use a recovery.</p><p>Action.</p>",
+    "basic": {
+      "cost": "5+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

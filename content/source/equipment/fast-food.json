@@ -1,0 +1,21 @@
+{
+  "_id": "9ZMcdc3zhKYUWKR7",
+  "name": "Fast food",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/drinks/drink-can-red.webp",
+  "system": {
+    "description": "<p>One serving</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

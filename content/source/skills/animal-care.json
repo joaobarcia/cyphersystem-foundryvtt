@@ -1,0 +1,33 @@
+{
+  "_id": "xdK9GXCTRuw2AlPg",
+  "name": "Animal care",
+  "type": "skill",
+  "img": "icons/creatures/mammals/dog-husky-white-blue.webp",
+  "system": {
+    "description": "<p>Your experience with animals allows you to understand their needs and intentions, calm distressed animals, and attempt to influence them peacefully.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Intellect"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

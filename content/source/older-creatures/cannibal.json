@@ -1,0 +1,43 @@
+{
+  "_id": "39eb811e103748bb",
+  "name": "Cannibal",
+  "type": "npc",
+  "img": "icons/creatures/abilities/mouth-teeth-human.webp",
+  "folder": "Horror",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>A cannibal is someone who has decided that eating other people is not only necessary but desirable. Whether this decision was forced by circumstance or made out of some secret, maladaptive urge, cannibals are dangerous because they hide in plain sight, pretending friendship and aid for strangers until their prey lowers their guard. That’s when a cannibal strikes. Some cannibals like it raw; others delight in elaborate preparations.</p><p><strong>Motive:</strong> Hungers for human flesh</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Deception, persuasion, intimidation, and tasks related to friendly interaction as level 6</p><p><strong>Combat:</strong> Cannibals use whatever weapon is at hand. They usually don’t attack unless they can surprise their prey. When cannibals have surprise, they attack as level 5 creatures and @NewCypher[inflict a moderate wound]{inflict 2 additional points of damage}.</p><p><strong>Interaction:</strong> Cannibals seem friendly and charming until they decide you are for dinner.</p><p><strong>Use:</strong> Characters looking for a place to sleep, hide, or stay for the night are invited in by one or more cannibals—perhaps an entire family of them.</p><p><strong>Loot:</strong> A cannibal has currency equivalent to a very expensive item and possibly a cypher.</p><p><strong>GM Intrusion:</strong> The cannibal reveals a severed and gnawed- upon body part of a previous victim. The character must succeed on an Intellect defense task or be stunned and lose their next turn.</p><p><strong>Genres:</strong> Horror</p><p><strong>Older edition:</strong> Stay Alive!, page 118@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Cannibal",
+    "texture": {
+      "src": "icons/creatures/abilities/mouth-teeth-human.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Horror"
+      ],
+      "source": {
+        "book": "Stay Alive!",
+        "page": 118
+      }
+    }
+  }
+}

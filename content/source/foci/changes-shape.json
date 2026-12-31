@@ -1,0 +1,214 @@
+{
+  "_id": "N56dAOS9QaPw1ghW",
+  "name": "Changes Shape",
+  "content": "<p>You can transform into various animals, gaining their natural abilities as if you were born with them.</p><ul><li><em>Genre themes:</em> animal druid (fantasy), shapeshifter (science fiction, superhero)</li><li><em>GM intrusions:</em> Something triggers an involuntary transformation. An NPC is frightened by or aggressive toward the shapeshifter. The transformation takes longer than expected.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.AZcMeeTGNavAQaig]{Animal Shape} (3+ Intellect)</h3><p>You change into an animal as small as a rat or up to your own size (such as a large dog or small bear) until you use a recovery. Each time you transform, you can take a different animal shape. Your equipment becomes part of the transformation, rendering it unusable unless it has a passive effect, such as armor. In this form your stats remain the same as your normal form, but you can move and attack according to your animal shape (attacks from most human-sized animals inflict 4 damage; attacks from smaller animals inflict 2 damage) without penalty. Tasks requiring hands (such as using door handles or pushing buttons) are hindered when in animal form. You cannot speak but can still use abilities that don’t rely on human speech. You gain a minor ability associated with the creature you become (see the Animal Form Minor Abilities box). For example, if you transform into a bat, you can fly up to a long distance each round. If you transform into an octopus, you can breathe underwater.</p><p><em>Effort:</em> Gain an asset to one skill associated with the creature you become (see the Animal Form Minor Abilities box).</p><p><em>Effort:</em> Become a talking animal; this looks exactly like a normal animal, but you can still talk and use any abilities that rely on human speech.</p><p><em>Effort:</em> Take a hybrid shape; this is like your normal form but with animalistic features, even if that animal is something much smaller than you (such as a bat or rat). In hybrid form you can speak, use all of your abilities, make attacks like an animal, and perform tasks using hands without being hindered. Anyone who sees you clearly in hybrid form would never mistake you for a mere animal.</p><p>Action to change or revert.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.1Cg9GnClAyuDhC4U]{Keen Eye}</h3><p>You can see perfectly well half again as far as normal. You ignore attack and perception penalties for fog, smoke, mist, dim light, and very dim light.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.8qbpru5xBSflsoam]{Scent Transformation} (1 Intellect)</h3><p>You alter your scent so that you smell like an animal of your choosing until your next ten-minute or longer recovery. This can foil tracking attempts that are based on smell, and when attempting to interact with animals of your chosen type that rely heavily on smell, your tasks are eased by two steps. You can use this ability no matter what your shape is. Action to initiate.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ezwx86KVsurleaxa]{Beast Communication} (2 Intellect)</h3><p>You can convey a basic concept to a creature that normally can’t speak or understand speech. The creature can also give you a very basic answer to a simple question. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.958CulJVbvLMDZ0E]{Soothe the Savage} (2 Intellect)</h3><p>Make an Intellect attack roll to calm a nonhuman beast within short range that can see you. You must speak to them (although they don’t need to understand your words). They remain calm until you use a ten‑minute or longer recovery or for as long as you keep using your action to calm them. Action.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.c2IDyPD7Pckzx0x5]{Bigger Animal Shape}</h3><p>When you use Animal Shape, you can grow to about twice your normal size. Being so large, your animal shape gains the following additional benefits: you can ignore the first moderate wound you take, your unarmed attacks inflict an additional 4 damage, and you gain an asset on your unarmed attack rolls. However, your dodge tasks are hindered.</p><blockquote><p>While using Bigger Animal Shape, you also gain an asset to tasks that are easier for a larger creature to perform, like climbing, intimidating, wading rivers, and so on.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ib9wyLBPEVnkoAx9]{Shapechanger Healing}</h3><p>When you change into an animal form, you are healed of one wound of any severity. This ability renews after you take a ten-hour recovery. Enabler.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.7XZgexm0U80JyqHZ]{Animal Scrying} (4+ Intellect)</h3><p>If you know the general location of an animal that is friendly toward you and within 1 mile (1.6 km) of your location, you can sense through its senses until you use a ten-minute or longer recovery. You must be in animal form or a form similar to that animal to activate this ability.</p><p><em>Effort:</em> Activate this ability even if you are not in animal form or a form similar to that animal.</p><p>Action to establish.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.VXna2gaIkhaXqyv6]{Movement Adaptation} (4 Might)</h3><p>You can modify your animal shape, either growing wings so you can fly or becoming aquatic with fins and gills (for example, if you are in the form of a gorilla, you could become a winged gorilla or a fishlike gorilla). If you choose flight, you can fly a long distance each round. If you choose aquatic, you can breathe water and swim at your normal land speed. You can carry a creature of your size or smaller, or if affected by Bigger Animal Shape, three creatures of your regular size or smaller. If you use Animal Shape, you gain the benefit of this ability without having to spend an action to trigger it. Action; enabler when using Animal Shape.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.v2UeOwr7owPfum4H]{Enhanced Animal Shape}</h3><p>When you use Animal Shape, your animal form gains the following additional bonuses: +3 to your Might Pool, +2 to your Speed Pool, and you can ignore minor wounds from physical attacks. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.lJxT7EPZGfCQc2Lt]{Not Dead Yet}</h3><p>When you would normally be dead, you instead fall unconscious for one round and then awaken.</p><p>When you awaken this way, you immediately gain 1d6 + 6 points to restore your stat Pools, and you remove one moderate wound and one major wound.</p><p>Once you use this ability, your tasks are hindered until you use a ten-hour recovery.</p><p>If you die again before you use your ten-hour recovery, you are truly dead.</p><p>You can select this ability twice. The second time you select it, the healing increases to 1d6 + 12 and you remove double the number of wounds.</p><p>Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.JgYz7iXpO7QT5NWg]{Hard to See}</h3><p>When you move, you are a blur. It is impossible to make out your identity as you pass by someone at speed.</p><p>In addition, if you do nothing but move on your turn, your dodge and stealth tasks are eased by three steps until your next turn.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.qE3kWKMXxJji2Sf2]{Lend Animal Shape} (6+ Intellect)</h3><p>You change into an animal as if using Animal Shape, and one willing creature within immediate range also transforms into an animal of that type (bear, tiger, wolf, and so on) until you use a ten-minute or longer recovery, as if they were using your Animal Shape ability. All creatures transforming with you must be your size or smaller. A creature can revert to its normal form as an action, but it cannot then change back into the animal form. One creature (whether you or someone else) changing form does not affect any other creature affected by this ability.</p><p><em>Effort:</em> Affect an additional creature.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.M4chMdwntBfcpvJG]{Lethal Capability}</h3><p>You’ve mastered how to kill with a particular attack. You inflict an additional 5 damage with attacks of one specific type, such as a claw, a bite, a tail slap, or some other specific attack you prefer.</p><p>You can gain this ability more than once. Each time you do, choose a different specific attack.</p><h2>Animal Form Minor Abilities</h2><blockquote><p>“Animals” and “beasts” are intentionally not rigorously defined, because it depends on the setting. The terms are, in fact, interchangeable synonyms. In an Earth-like setting, badgers, wolves, and eagles are animals and beasts. In a very different fantasy world, in a very different time period, or on a science fiction planet, a warg, a triceratops, and a rigellian stinkpig are beasts and animals, while a basilisk, a robot dog, and a Saturnian silicon spider probably are not. Basically, if it’s more or less an animal, it is one. If it’s supernatural or has some kind of special powers, it is not.</p></blockquote><p>Use the following as examples or suggestions of what a character gains when in the shape of an animal. If an animal shape lists two skills, the character chooses which one they want to have an asset in each time they take that shape.</p><table><tr><th><strong>Animal</strong></th><th><strong>Minor Ability</strong></th><th><strong>Skill Asset</strong></th></tr><tr><td>Ape</td><td>Hands</td><td>Climbing</td></tr><tr><td>Badger</td><td>Scent</td><td>Climbing</td></tr><tr><td>Bat</td><td>Flying</td><td>Perception</td></tr><tr><td>Bear</td><td>Scent</td><td>Climbing</td></tr><tr><td>Bird</td><td>Flying</td><td>Perception</td></tr><tr><td>Boar</td><td>Scent</td><td>Might defense</td></tr><tr><td>Cat</td><td>Small</td><td>Climbing or stealth</td></tr><tr><td>Constrictor snake</td><td>Constrict</td><td>Climbing</td></tr><tr><td>Crocodile</td><td>Constrict</td><td>Stealth or swimming</td></tr><tr><td>Deinonychus</td><td>Fast</td><td>Perception</td></tr><tr><td>Dolphin</td><td>Fast</td><td>Perception</td></tr><tr><td>Fish</td><td>Aquatic</td><td>Stealth or swimming</td></tr><tr><td>Frog</td><td>Aquatic</td><td>Jumping or stealth</td></tr><tr><td>Horse</td><td>Fast</td><td>Perception</td></tr><tr><td>Leopard</td><td>Fast</td><td>Climbing or stealth</td></tr><tr><td>Lizard</td><td>Small</td><td>Climbing or stealth</td></tr><tr><td>Octopus</td><td>Aquatic</td><td>Stealth</td></tr><tr><td>Shark</td><td>Aquatic</td><td>Swimming</td></tr><tr><td>Turtle</td><td>Armor</td><td>Might defense</td></tr><tr><td>Venomous snake</td><td>Venom</td><td>Climbing</td></tr><tr><td>Wolf</td><td>Scent</td><td>Perception</td></tr></table><p>The GM can mix up the combinations of skills and other abilities for these animal shapes to create other Earth animals, or create animals in the campaign setting that don’t exist on Earth.</p><blockquote><p><em>Aquatic:</em> The animal either breathes water instead of air or is able to breathe water in addition to breathing air.</p><p><em>Armor:</em> The animal has a thick hide or shell that functions like light armor (but never hinders the character’s tasks).</p><p><em>Constrict:</em> The animal can grip its opponent fast after making a melee attack (usually with a bite or claw), easing attack rolls against that foe on later turns until the animal releases the foe.</p><p><em>Fast:</em> The animal can move a long distance on its turn instead of a short distance.</p><p><em>Flying:</em> The animal can fly, which (depending on the type of animal) may be up to a short or long distance on its turn.</p><p><em>Hands:</em> The animal has paws or hands that are nearly as agile as those of a human. Unlike with most animal shapes, tasks that require hands are not hindered (although the GM may decide that some tasks requiring human agility, such as playing a flute, are still hindered).</p><p><em>Scent:</em> The animal has a strong sense of smell, gaining an asset on tracking and dealing with darkness or blindness.</p><p><em>Small:</em> The animal is considerably smaller than a human, easing its dodge tasks but hindering tasks to move heavy things.</p><p><em>Venom:</em> The animal is venomous (usually through a bite), inflicting an additional 1 poison damage</p></blockquote>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera",
+        "superheroes"
+      ],
+      "icon": "icons/magic/control/silhouette-hold-change-green.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.AZcMeeTGNavAQaig"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.1Cg9GnClAyuDhC4U"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8qbpru5xBSflsoam"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ezwx86KVsurleaxa"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.958CulJVbvLMDZ0E"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.c2IDyPD7Pckzx0x5"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ib9wyLBPEVnkoAx9"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7XZgexm0U80JyqHZ"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VXna2gaIkhaXqyv6"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.v2UeOwr7owPfum4H"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lJxT7EPZGfCQc2Lt"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.JgYz7iXpO7QT5NWg"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qE3kWKMXxJji2Sf2"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.M4chMdwntBfcpvJG"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Keen Eye",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.AZcMeeTGNavAQaig"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.1Cg9GnClAyuDhC4U"
+        },
+        {
+          "name": "Animal Shape",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.1Cg9GnClAyuDhC4U",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8qbpru5xBSflsoam",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ezwx86KVsurleaxa",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.958CulJVbvLMDZ0E"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.AZcMeeTGNavAQaig"
+        },
+        {
+          "name": "Scent Transformation",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.AZcMeeTGNavAQaig"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8qbpru5xBSflsoam"
+        },
+        {
+          "name": "Beast Communication",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.c2IDyPD7Pckzx0x5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ib9wyLBPEVnkoAx9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ezwx86KVsurleaxa"
+        },
+        {
+          "name": "Soothe the Savage",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.c2IDyPD7Pckzx0x5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ib9wyLBPEVnkoAx9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.958CulJVbvLMDZ0E"
+        },
+        {
+          "name": "Bigger Animal Shape",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VXna2gaIkhaXqyv6",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7XZgexm0U80JyqHZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.c2IDyPD7Pckzx0x5"
+        },
+        {
+          "name": "Shapechanger Healing",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7XZgexm0U80JyqHZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ib9wyLBPEVnkoAx9"
+        },
+        {
+          "name": "Movement Adaptation",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7XZgexm0U80JyqHZ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.v2UeOwr7owPfum4H",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lJxT7EPZGfCQc2Lt"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VXna2gaIkhaXqyv6"
+        },
+        {
+          "name": "Animal Scrying",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VXna2gaIkhaXqyv6",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lJxT7EPZGfCQc2Lt"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7XZgexm0U80JyqHZ"
+        },
+        {
+          "name": "Enhanced Animal Shape",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lJxT7EPZGfCQc2Lt",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qE3kWKMXxJji2Sf2",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.M4chMdwntBfcpvJG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.JgYz7iXpO7QT5NWg"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.v2UeOwr7owPfum4H"
+        },
+        {
+          "name": "Not Dead Yet",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.v2UeOwr7owPfum4H",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.M4chMdwntBfcpvJG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.JgYz7iXpO7QT5NWg"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lJxT7EPZGfCQc2Lt"
+        },
+        {
+          "name": "Lend Animal Shape",
+          "tier": 6,
+          "column": 0,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qE3kWKMXxJji2Sf2"
+        },
+        {
+          "name": "Lethal Capability",
+          "tier": 6,
+          "column": 2,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.M4chMdwntBfcpvJG"
+        },
+        {
+          "name": "Hard to See",
+          "tier": 6,
+          "column": 4,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.JgYz7iXpO7QT5NWg"
+        }
+      ]
+    }
+  }
+}

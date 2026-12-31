@@ -1,0 +1,27 @@
+{
+  "_id": "iZ4z8MKJ9cSBSUPZ",
+  "name": "Improved Ice Armor",
+  "type": "ability",
+  "img": "icons/magic/water/barrier-ice-crystal-wall-faceted-blue.webp",
+  "system": {
+    "description": "<p>Your Ice Armor eases your Might defense rolls to block attacks by an additional step.</p><p>The damage from your Ice Armor’s cold touch, Frost Bolt, and Winter’s Grip increases by 1.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

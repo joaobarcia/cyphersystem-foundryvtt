@@ -1,0 +1,27 @@
+{
+  "_id": "d3gm5dLQTmeA6vYJ",
+  "name": "Blood Sorcery",
+  "type": "ability",
+  "img": "icons/magic/unholy/projectile-helix-blood-red.webp",
+  "system": {
+    "description": "<p>You draw upon your own blood, spirit, or life energy to power your abilities. You take a moderate wound and add +1 Edge to the Pool of your choice while you retain that wound. Enabler.</p><blockquote><p>Only one +1 Edge can be gained at a time using Blood Sorcery.</p></blockquote>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

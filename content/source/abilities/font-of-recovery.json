@@ -1,0 +1,31 @@
+{
+  "_id": "gqG2reZXh8MXyHqk",
+  "name": "Font of Recovery",
+  "type": "ability",
+  "img": "icons/magic/holy/chalice-glowing-gold-water.webp",
+  "system": {
+    "description": "<p>You have restorative power within you that others can access with a touch. If an ally uses their action to touch you and they spend 1 Intellect, they choose whether they regain 1d6 Might points or regain 1d6 Speed points. Once the ally uses this ability, they can’t do so again until after they use a ten-hour recovery. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

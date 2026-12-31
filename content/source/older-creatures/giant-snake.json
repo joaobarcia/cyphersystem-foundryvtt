@@ -1,0 +1,41 @@
+{
+  "_id": "182fe114538a854d",
+  "name": "Giant Snake",
+  "type": "npc",
+  "img": "icons/creatures/reptiles/snake-fangs-bite-green.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>Those about to stumble into the presence of a giant snake at least 50 feet (15 m) long are warned by the skin it shed and discarded and by the cracked, slippery bones of digested victims.</p><p><strong>Motive:</strong> Hungers for flesh</p><p><strong>Environment:</strong> Anywhere a giant snake can lurk, including jungles, sewers, caves, and spacecraft access tubes</p><p><strong>Damage Inflicted:</strong> @NewCypher[Moderate or major; see Combat]{5 points or more; see Combat}</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Perception and stealth as level 6; Speed defense as level 3 due to size</p><p><strong>Combat:</strong> A giant snake bites foes, preferably from ambush, hindering the target’s Speed defense by two steps. If it succeeds, the snake’s bite @NewCypher[inflicts a major wound]{deals 8 points of damage} for that attack. On a failed Might defense roll, a bite also inflicts 3 points of Speed damage (ignores Armor). A giant snake may coil around a sleeping, stunned, or debilitated victim. Caught victims automatically @NewCypher[take a moderate wound]{take 5 points of crushing damage} each round until they break free.</p><p>Giant snakes lose their perception and stealth modifications in cold climates and when attacked with abilities that reduce the temperature. Thus, the creatures retreat from cold.</p><p><strong>Interaction:</strong> A giant snake is a predator that regards other creatures as food, though it ignores them when it is already busy digesting a meal.</p><p><strong>Use:</strong> Characters note something amiss as they glimpse lambent eyes peering from the darkness, glaring as if seeking to pin victims in place with cold terror.</p><p><strong>Loot:</strong> A giant snake’s droppings or gullet might hold a few cyphers and possibly an artifact that the creature could not digest.</p><p><strong>GM Intrusion:</strong> The snake’s venom affects the character more strongly. Instead of merely inflicting Speed damage, it also paralyzes the character for one minute, though after a couple of rounds, the victim can make another Might defense roll to throw off the effects of the poison early.</p><p><strong>Genres:</strong> Fantasy</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 334@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Giant Snake",
+    "texture": {
+      "src": "icons/creatures/reptiles/snake-fangs-bite-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 334
+      }
+    }
+  }
+}

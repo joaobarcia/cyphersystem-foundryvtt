@@ -1,0 +1,40 @@
+{
+  "_id": "NVMJteQ2RUNNmVMC",
+  "name": "Stamina Enhancer",
+  "type": "cypher",
+  "img": "icons/magic/defensive/armor-stone-skin.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, the number of moderate wounds you can take increases by one.</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Stamina Enhancer",
+        "fantasy": "Amulet of Constitution",
+        "scienceFiction": "Dermal Enhancer"
+      },
+      "icons": {
+        "standard": "icons/magic/defensive/armor-stone-skin.webp",
+        "fantasy": "icons/equipment/neck/amulet-round-gold-red.webp",
+        "scienceFiction": "icons/commodities/tech/battery-arcane-crystal-green.webp"
+      },
+      "power": "medium"
+    }
+  }
+}

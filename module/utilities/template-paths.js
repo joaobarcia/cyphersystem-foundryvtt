@@ -1,14 +1,84 @@
+import {isNewUI} from "./ui-style.js";
+
+// Templates that have a different version in templates/classic
+const CLASSIC_TEMPLATES = [
+  "actor-sheets/pc-sheet.html",
+  "forms/gmi-range-sheet.html",
+  "forms/roll-difficulty-sheet.html",
+  "forms/roll-engine-dialog-sheet.html",
+  "forms/sheet-customization.html",
+  "headers/pc-base-info.html",
+  "headers/pc-stats.html",
+  "item-lists/abilities-list-01.html",
+  "item-lists/abilities-list-02.html",
+  "item-lists/abilities-list-03.html",
+  "item-lists/abilities-list-04.html",
+  "item-lists/abilities-list-teen.html",
+  "item-lists/ammo-list.html",
+  "item-lists/armor-list-teen.html",
+  "item-lists/armor-list.html",
+  "item-lists/artifacts-list.html",
+  "item-lists/attacks-list-teen.html",
+  "item-lists/attacks-list.html",
+  "item-lists/cyphers-list.html",
+  "item-lists/equipment-list-01.html",
+  "item-lists/equipment-list-02.html",
+  "item-lists/equipment-list-03.html",
+  "item-lists/equipment-list-04.html",
+  "item-lists/lasting-damage-list-teen.html",
+  "item-lists/lasting-damage-list.html",
+  "item-lists/materials-list.html",
+  "item-lists/oddities-list.html",
+  "item-lists/power-shifts-list.html",
+  "item-lists/recursions-list.html",
+  "item-lists/skills-list-01.html",
+  "item-lists/skills-list-02.html",
+  "item-lists/skills-list-03.html",
+  "item-lists/skills-list-04.html",
+  "item-lists/skills-list-teen.html",
+  "item-lists/spells-list.html",
+  "item-lists/tags-list-01.html",
+  "item-lists/tags-list-02.html",
+  "item-lists/tags-list-03.html",
+  "item-lists/tags-list-04.html",
+  "tabs/abilities-tab/abilities.html",
+  "tabs/abilities-tab/spells.html",
+  "tabs/combat-tab/armor.html",
+  "tabs/combat-tab/attacks.html",
+  "tabs/combat-tab/damage-track.html",
+  "tabs/equipment-tab/currency.html",
+  "tabs/equipment-tab/equipment.html",
+  "tabs/settings-tab/settings-pc.html",
+  "tabs/skills-tab/skills.html"
+];
+
+// Sheets that have their own template in templates/classic. The New UI has one for all actors except characters, and one for all items.
+const SHARED_TEMPLATES = [
+  ...["community", "companion", "marker", "npc", "vehicle"].map((type) => `actor-sheets/${type}-sheet.html`),
+  ...["ability", "ammo", "armor", "artifact", "attack", "cypher", "equipment", "lasting-damage", "material", "oddity", "power-shift", "recursion", "skill", "tag"]
+    .map((type) => `item-sheets/${type}-sheet.html`)
+];
+
 export async function preloadTemplates() {
   const templatePaths = [
     "templates/generic/tab-navigation.hbs",
     "systems/cyphersystem/templates/headers/pc-base-info.html",
     "systems/cyphersystem/templates/headers/pc-stats.html",
+    "systems/cyphersystem/templates/headers/npc-damage-armor.html",
     "systems/cyphersystem/templates/item-lists/abilities-list-01.html",
     "systems/cyphersystem/templates/item-lists/abilities-list-02.html",
     "systems/cyphersystem/templates/item-lists/abilities-list-03.html",
     "systems/cyphersystem/templates/item-lists/abilities-list-04.html",
     "systems/cyphersystem/templates/item-lists/abilities-list-teen.html",
     "systems/cyphersystem/templates/item-lists/ammo-list.html",
+    "systems/cyphersystem/templates/item-lists/item-buttons.html",
+    "systems/cyphersystem/templates/item-lists/item-icon.html",
+    "systems/cyphersystem/templates/journal/content-page-ability.html",
+    "systems/cyphersystem/templates/journal/content-page-article.html",
+    "systems/cyphersystem/templates/forms/character-advancement-skills.html",
+    "systems/cyphersystem/templates/forms/character-builder-left.html",
+    "systems/cyphersystem/templates/forms/character-builder-number.html",
+    "systems/cyphersystem/templates/forms/character-builder-skill.html",
     "systems/cyphersystem/templates/item-lists/armor-list-teen.html",
     "systems/cyphersystem/templates/item-lists/armor-list-total.html",
     "systems/cyphersystem/templates/item-lists/armor-list.html",
@@ -42,6 +112,9 @@ export async function preloadTemplates() {
     "systems/cyphersystem/templates/item-lists/tags-items-list-03.html",
     "systems/cyphersystem/templates/item-lists/tags-items-list-04.html",
     "systems/cyphersystem/templates/tabs/abilities-tab/abilities.html",
+    "systems/cyphersystem/templates/tabs/advancement-tab/advancement.html",
+    "systems/cyphersystem/templates/tabs/combat-tab/defense.html",
+    "systems/cyphersystem/templates/tabs/healing-tab/healing.html",
     "systems/cyphersystem/templates/tabs/abilities-tab/spells.html",
     "systems/cyphersystem/templates/tabs/combat-tab/ammo.html",
     "systems/cyphersystem/templates/tabs/combat-tab/armor.html",
@@ -60,7 +133,9 @@ export async function preloadTemplates() {
     "systems/cyphersystem/templates/tabs/settings-tab/settings-equipment.html",
     "systems/cyphersystem/templates/tabs/settings-tab/settings-item.html",
     "systems/cyphersystem/templates/tabs/settings-tab/settings-pc.html",
+    "systems/cyphersystem/templates/tabs/settings-tab/settings-sections.html",
     "systems/cyphersystem/templates/tabs/settings-tab/settings-tag.html",
+    "systems/cyphersystem/templates/tabs/settings-tab/settings-wound-extra.html",
     "systems/cyphersystem/templates/tabs/skills-tab/power-shifts.html",
     "systems/cyphersystem/templates/tabs/skills-tab/skills.html",
     "systems/cyphersystem/templates/tabs/tags-tab/recursions.html",
@@ -69,5 +144,14 @@ export async function preloadTemplates() {
     "systems/cyphersystem/templates/tabs/tags-tab/tags-items.html",
     "systems/cyphersystem/templates/tabs/settings-tab/settings-price.html"
   ];
-  return foundry.applications.handlebars.loadTemplates(templatePaths);
+
+  // In the Classic UI, the original templates are used in place of the redesigned ones
+  const root = "systems/cyphersystem/templates/";
+  const templates = Object.fromEntries(templatePaths.map((path) => [path, path]));
+  if (!isNewUI()) {
+    for (const path of [...CLASSIC_TEMPLATES, ...SHARED_TEMPLATES]) templates[root + path] = `${root}classic/${path}`;
+  } else {
+    for (const path of SHARED_TEMPLATES) templates[root + path] = `${root}${path.split("/")[0]}/shared-sheet.html`;
+  }
+  return foundry.applications.handlebars.loadTemplates(templates);
 }

@@ -1,8 +1,40 @@
+import {restoreStandardCypher, styledCypher} from "../utilities/cypher-style.js";
+import {attackSteps, isNewCypher, skillLevel, weaponDefaults} from "../utilities/rules-edition.js";
+
 /**
 * Extend the base Actor entity by defining a custom roll data structure which is ideal for the Cypher system.
 * @extends {Actor}
 */
 export class CypherItem extends Item {
+  /** @override */
+  async _preCreate(data, options, user) {
+    if (await super._preCreate(data, options, user) === false) return false;
+
+    // Fill in the standard values of new weapons
+    if (this.type == "attack" && isNewCypher()) {
+      const defaults = weaponDefaults({...this.system.basic, type: ""}, this.system.basic.type);
+      for (const key of Object.keys(defaults)) {
+        if (data.system?.basic?.[key] !== undefined) delete defaults[key];
+      }
+      this.updateSource({system: {basic: defaults}});
+    }
+  }
+
+  /** @override */
+  async _preUpdate(changes, options, user) {
+    if (await super._preUpdate(changes, options, user) === false) return false;
+    if (this.type == "cypher") restoreStandardCypher(this.flags, changes);
+
+    // Fill in the standard values if the type of a weapon changes
+    const basic = changes.system?.basic;
+    if (this.type == "attack" && isNewCypher() && basic?.type && basic.type != this.system.basic.type) {
+      const defaults = weaponDefaults(this.system.basic, basic.type);
+      for (const [key, value] of Object.entries(defaults)) {
+        if (basic[key] === undefined || basic[key] == this.system.basic[key]) basic[key] = value;
+      }
+    }
+  }
+
   /** @override */
   prepareData() {
     super.prepareData();
@@ -21,6 +53,7 @@ export class CypherItem extends Item {
     // Make separate methods for each Item type (character, npc, etc.) to keep
     // things organized.
     this._prepareAttackData(itemData);
+    if (this.type == "cypher") Object.assign(this, styledCypher(this._source));
   }
 
   _prepareAttackData(itemData) {
@@ -29,19 +62,8 @@ export class CypherItem extends Item {
     // Make modifications to data here.
     const systemData = itemData.system;
 
-    let skillRating = 0;
-    // parseInt to correct old error
-    let modifiedBy = parseInt(systemData.basic.steps);
-    let totalModifier = 0;
+    const totalModifier = skillLevel(systemData.basic.skillRating) + attackSteps(itemData);
     let totalModified = "";
-
-    if (systemData.basic.skillRating == "Inability") skillRating = -1;
-    if (systemData.basic.skillRating == "Trained") skillRating = 1;
-    if (systemData.basic.skillRating == "Specialized") skillRating = 2;
-
-    if (systemData.basic.modifier == "hindered") modifiedBy = modifiedBy * -1;
-
-    totalModifier = skillRating + modifiedBy;
 
     if (totalModifier == 1) totalModified = game.i18n.localize("CYPHERSYSTEM.eased");
     if (totalModifier >= 2) totalModified = game.i18n.format("CYPHERSYSTEM.easedBySteps", {amount: totalModifier});
@@ -79,7 +101,7 @@ export class CypherItem extends Item {
             case "Speed": poolCost = " (" + poolCost + " " + ((parseInt(this.system.basic.cost) > 1) ? game.i18n.localize("CYPHERSYSTEM.SpeedPoints") : game.i18n.localize("CYPHERSYSTEM.SpeedPoint")) + ")"; break;
             case "Intellect": poolCost = " (" + poolCost + " " + ((parseInt(this.system.basic.cost) > 1) ? game.i18n.localize("CYPHERSYSTEM.IntellectPoints") : game.i18n.localize("CYPHERSYSTEM.IntellectPoint")) + ")"; break;
             case "Pool": poolCost = " (" + poolCost + " " + ((parseInt(this.system.basic.cost) > 1) ? game.i18n.localize("CYPHERSYSTEM.AnyPoolPoints") : game.i18n.localize("CYPHERSYSTEM.AnyPoolPoint")) + ")"; break;
-            case "XP": poolCost = " (" + poolCost + " " + game.i18n.localize("CYPHERSYSTEM.XPPoints") + ")"; break;
+            case "XP": poolCost = " (" + poolCost + " " + game.i18n.localize("CYPHERSYSTEM.XP") + ")"; break;
           }
         }
       }

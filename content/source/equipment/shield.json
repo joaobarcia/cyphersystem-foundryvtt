@@ -1,0 +1,29 @@
+{
+  "_id": "gstvztKF1QwXBXTH",
+  "name": "Shield",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/shield/heater-steel-grey.webp",
+  "system": {
+    "description": "<p>Can block wounds</p>",
+    "price": {
+      "category": "moderate"
+    },
+    "basic": {
+      "type": "shield",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

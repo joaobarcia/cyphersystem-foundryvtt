@@ -1,0 +1,40 @@
+{
+  "_id": "d0Wn0IJHOWvhfhgO",
+  "name": "Tracer",
+  "type": "cypher",
+  "img": "icons/creatures/abilities/paw-print-orange.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Choose a target within short range. Until you take a ten-hour recovery, you know the direction and distance to that target, as long as it is within 100 miles (160 km) of you.</p><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Tracer",
+        "fantasy": "Crystal Spider Dart",
+        "scienceFiction": "Microtracker"
+      },
+      "icons": {
+        "standard": "icons/creatures/abilities/paw-print-orange.webp",
+        "fantasy": "icons/weapons/thrown/dart-feathered.webp",
+        "scienceFiction": "icons/commodities/tech/electronics-tech-sensor-orange.webp"
+      },
+      "power": "low"
+    }
+  }
+}

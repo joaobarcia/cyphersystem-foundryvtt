@@ -1,0 +1,22 @@
+{
+  "_id": "S4AUxyX8AtFFdRzD",
+  "name": "Mental Concentration",
+  "type": "cypher",
+  "img": "icons/magic/perception/hand-eye-pink.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You have three assets on your Intellect defense task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p>If you fail your Intellect defense task, the attack inflicts 4 less Intellect damage (or, if you are out of Intellect and the attack would inflict wounds, it reduces the severity of the wound by one step).</p><p><strong>Explanation:</strong> Eye of the tiger. Keep your eye on the ball. Your friends are counting on you.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "oTNXrFbWlKchr3tz",
+  "name": "Winter’s Grip",
+  "type": "ability",
+  "img": "icons/magic/water/heart-ice-freeze.webp",
+  "system": {
+    "description": "<p>Make an Intellect attack against a foe within short range. Success means they are restrained by a layer of ice until you use a ten-minute or longer recovery or until they use an action to break free. The foe can’t move from their current position, and their physical tasks (including attacks and defense) are hindered.</p><p>If Ice Armor is active and you instead touch the foe, the Intellect attack is eased and you add the 2 damage from your cold touch.</p><p><em>Effort:</em> Inflict 3 damage from cold on the round the foe is first held.</p><p>Action.</p>",
+    "basic": {
+      "cost": "3+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

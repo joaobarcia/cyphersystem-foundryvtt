@@ -1,0 +1,20 @@
+{
+  "_id": "FdgX29i5g53Iy2uc",
+  "name": "Crank flashlight",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/lights/lantern-battery-steel.webp",
+  "system": {
+    "description": "<p>Normal light out to short distance; recharges with built‑in crank</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

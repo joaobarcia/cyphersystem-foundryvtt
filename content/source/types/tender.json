@@ -1,0 +1,61 @@
+{
+  "_id": "Z9ybkZEpSqRkeffW",
+  "name": "Tender",
+  "content": "<p>Even under the worst possible circumstances, you usually feel that your life—whatever remains of it—is best lived in service to others. Depending on how you tend to others’ needs, they might know you as a Sage, Doctor, Responder, or Minister. But names don’t matter. You just want to help others survive, heal their hurts, and, if nothing else can be done for them, see that their ends are humane and painless.</p><p>Everyone probably welcomes your presence, or at least your skills, especially those in your group. Without your care and knowledge, their lives could come to a brutal, painful end. If conflict kicks off, you can handle a weapon, but you prefer trying to counteract the threat so you and your allies aren’t hurt in the first place.</p><h2>Background Options</h2><ul><li>You watched your family succumb to radiation sickness. You now scavenge relentlessly for before-times knowledge, determined that no one else should suffer a similar fate if you can help it.</li><li>You saved a family from a virulent sickness a few months ago, and they still regularly thank you.</li><li>You relied on a rare medicine to tend to many of your patients; a few weeks ago you used it up.</li><li>A medical student before the apocalypse, you were ill-prepared to care for others when the bombs fell—you had to abandon countless dying strangers. You’ve found that icy dispassion hard to break free of and still rarely help those you don’t know or trust.</li><li>You were part of a survivor community until it was destroyed by advancing radiation a year ago.</li><li>According to dealers that wander through occasionally, a working hospital operates nearby.</li><li>In the immediate aftermath of the catastrophe, you were nursed back to health by a nameless wanderer who vanished afterward. You now feel obligated to pay that kindness forward, healing others as you were helped.</li><li>Bad luck and a bad reaction caused a friend you were treating to die a few months ago.</li></ul><h2>Tender Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +1 to Might Pool</li><li>Add +1 to Speed Pool</li><li>Add +2 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapon)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.6KVIzVGXvanCkY4q]{Foil Danger} (2 Intellect)</h3><p>If you are aware of a danger within immediate distance and succeed on an Intellect roll against its level, you negate that danger for one round. For instance, the danger could be a feature of the landscape like a mud or acid pit, a trap triggered by a wire, or a creature’s natural ability (like a snake’s venom or a radiation blast from a glowing roach). It could even be a foe’s mundane attack or action (such as a weapon attack or their attempt to flip a switch), in which case this ability means they can’t take that action on their next turn. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.MH1pJIhrLHbB9W2H]{Inspiring Suggestion} (2 Intellect)</h3><p>When you make a helpful suggestion to an ally, they have a better chance of succeeding at what they’re doing. Choose an ally who can see and understand you, then suggest a specific action for them to take, such as “attack the leader” or “climb the wall.” If the ally chooses to take that exact action, they gain two assets on that task. First action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.p03js1KuDpusHdBD]{Wasteland Healer} (2 Intellect)</h3><p>With access to a scavenged doctor’s bag (or similar equipment), you can use treatment in half the normal amount of time or treat twice as many wounds for one character in the normal time. Enabler.</p><h2>Tender Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A light handgun (with 10 @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.OROyHkBuE6TFKEyk]{bullets}), appropriate clothing, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.O4wq9cantEFq84hj]{scavenged doctor’s bag}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.z1hbTrFNQapWeMeX]{sleeping bag}, a medical “how to” book, a bottle of aspirin (depletion of 1 in 1d20), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.Uw5loy1cSZnADAyD]{water filter straw}, a water kettle, a book of matches, three candles, and a rusted @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.XWU4HqOfHTTerPbb]{knife}. Your character also starts with currency or barter equivalent to a moderately priced item.</p><blockquote><p>A scavenged doctor’s bag is a collection of bandages, stitches, medicines, and similar supplies you’ve scavenged from the wasteland. It has a depletion of 1 in 1d10. If the bag is depleted, a Tender can restock it after spending at least an hour picking through ruins where people once lived and spending 1 resource point.</p></blockquote>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ],
+      "icon": "icons/magic/nature/plant-sprout-hand-flower-pink.webp",
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "might": 1,
+          "speed": 1,
+          "intellect": 2
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.O4wq9cantEFq84hj",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.Uw5loy1cSZnADAyD",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.XWU4HqOfHTTerPbb",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.OROyHkBuE6TFKEyk",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.z1hbTrFNQapWeMeX",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6KVIzVGXvanCkY4q"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MH1pJIhrLHbB9W2H"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.p03js1KuDpusHdBD"
+          }
+        ]
+      }
+    }
+  }
+}

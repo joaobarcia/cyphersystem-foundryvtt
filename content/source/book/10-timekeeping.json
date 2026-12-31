@@ -1,0 +1,9 @@
+{
+  "_id": "x76f1KyiYA3iSrRd",
+  "book": "Cypher Reference Document",
+  "bookId": "wmrYNVmHdr9AqCZB",
+  "name": "Timekeeping",
+  "chapter": "Rules of the Game",
+  "level": 1,
+  "content": "<p>Time in the game passes in minutes, hours, days, and weeks. Thus, if you walk overland for 15 miles (24 km), that takes about eight hours of time in the game world, even if it only takes a few seconds at the game table.</p><p>Like distances, precision timekeeping is rarely important. Most of the time, saying things like “That takes about an hour” works fine. Almost all time-limited things in Cypher, such as cypher effects and character abilities, are written so they last until you use a @UUID[Compendium.cyphersystem.new-cypher-book.JournalEntry.wmrYNVmHdr9AqCZB.JournalEntryPage.IN2pCo6aa6Cu9H9D]{recovery}, which is your character having a rest in order to restore Pool points. For example, a flying spell or potion doesn’t have a specific duration like five minutes—it lasts until you use a ten-minute or longer recovery.</p><p>This puts control over these durations in your hands. You never have to ask the GM how much time has passed. Things last until something you do triggers the thing’s ending. This also means you may have some interesting tactical options, like deciding to push on without resting even though your Pools are low because you want to keep one of your abilities active for a while longer without having to spend Pool points to restart it.</p><blockquote><p>Using @UUID[Compendium.cyphersystem.new-cypher-book.JournalEntry.wmrYNVmHdr9AqCZB.JournalEntryPage.VBcACK4KtQ4iqjep]{resource points} usually has a timekeeping component—for instance, it might take you a few hours or a few days to use resource points to fix an engine.</p></blockquote>"
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "ZbZq5pZBG8LDnBC6",
+  "name": "Evil Eye",
+  "type": "ability",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "system": {
+    "description": "<p>You make the sign of the evil eye, targeting a creature within short range with your Intellect attack. On a success, they are afflicted by a spirit of misfortune until you use a one-hour recovery. During this period, the GM afflicts them by introducing (or intruding, if against a PC) inconvenient events such as tripping, losing an item, missing an appointment, and so on.</p><p><em>Effort:</em> Increase the misfortune duration so it lasts until you use a ten-hour recovery. Inflict 2 Intellect damage per level of Effort on a successful attack (in addition to the misfortune aspect of the ability).</p><p>Last action.</p><p><em>At tier 3:</em> You can use two levels of Effort to make the misfortune permanent; it is a level 4 curse for the purpose of abilities that remove afflictions.</p>",
+    "basic": {
+      "cost": "1+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "swords-and-sorcery"
+      ]
+    }
+  }
+}

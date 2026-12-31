@@ -1,0 +1,20 @@
+{
+  "_id": "DAaTyR6qN7Kvepib",
+  "name": "Advanced synthetic costume",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/chest/tech-blue.webp",
+  "system": {
+    "description": "<p>Elastic, durable, adapts to unusual superpowers (like stretching and invisibility)</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

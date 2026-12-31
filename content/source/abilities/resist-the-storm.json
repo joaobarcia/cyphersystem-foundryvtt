@@ -1,0 +1,27 @@
+{
+  "_id": "mWGxFuiL6lysWkiv",
+  "name": "Resist the Storm",
+  "type": "ability",
+  "img": "icons/magic/air/weather-wind-gust.webp",
+  "system": {
+    "description": "<p>You’re resistant to the natural hazards of storms. Choose either electricity or sonic energy. If attacked with this kind of energy, reduce the severity of the wound by one step (major to moderate, moderate to minor, minor to none).</p><p>You can take this ability twice, each time selecting a different kind of energy.</p><p>Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

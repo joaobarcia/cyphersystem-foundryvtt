@@ -1,0 +1,31 @@
+{
+  "_id": "zQeQHm41jB6Brqlb",
+  "name": "Horde Fighting",
+  "type": "ability",
+  "img": "icons/skills/melee/strikes-sword-triple-gray.webp",
+  "system": {
+    "description": "<p>When two or more foes attack you at once in melee, you can use them against each other. Each round, choose whether you gain an asset to block and dodge rolls against them or to attack rolls against them. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

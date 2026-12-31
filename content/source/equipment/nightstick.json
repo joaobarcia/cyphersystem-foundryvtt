@@ -1,0 +1,29 @@
+{
+  "_id": "EN8RoAE7g8ClKBe0",
+  "name": "Nightstick",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/clubs/club-baton-blue.webp",
+  "system": {
+    "description": "<p>Light weapon</p>",
+    "price": {
+      "category": "moderate"
+    },
+    "basic": {
+      "type": "light weapon",
+      "damage": 2,
+      "modifier": "eased",
+      "steps": 1,
+      "range": "",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "Shz3Pw6sITfvaJVr",
+  "name": "Power Cypher Use",
+  "type": "ability",
+  "img": "icons/magic/light/orb-shadow-blue.webp",
+  "system": {
+    "description": "<p>You can bear one additional cypher or power boost cypher at a time.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

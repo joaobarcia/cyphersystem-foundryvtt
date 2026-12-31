@@ -1,0 +1,22 @@
+{
+  "_id": "HIAAk9JLaFO01lPN",
+  "name": "Counterattack",
+  "type": "cypher",
+  "img": "icons/skills/melee/shield-block-bash-blue.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> In response to being hit with an attack, you immediately make an eased attack against that foe with an attack of your own, even though it is not your turn. Your attack must be of the same kind (melee or ranged) as the attack that hit you.</p><p><strong>Explanation:</strong> You have an itchy trigger finger. You allowed yourself to get hit to set up a counterattack. They were at the perfect angle for you to respond.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "3d0xM56j2uiTJPlz",
+  "name": "Nightvision goggles (Science Fiction)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/head/goggles-welding.webp",
+  "system": {
+    "description": "<p>Reasonably accurate vision in darkness up to long range</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

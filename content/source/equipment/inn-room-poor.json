@@ -1,0 +1,22 @@
+{
+  "_id": "ZkqXBo45r6dgdthU",
+  "name": "Inn room, poor",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/environment/settlement/hut.webp",
+  "system": {
+    "description": "<p>One week sharing a cheap room or sleeping on the common floor</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

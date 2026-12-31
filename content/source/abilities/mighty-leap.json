@@ -1,0 +1,25 @@
+{
+  "_id": "xtuuJaKICwoQltVx",
+  "name": "Mighty Leap",
+  "type": "ability",
+  "img": "icons/skills/movement/feet-spurred-boots-brown.webp",
+  "system": {
+    "description": "<p>When you are larger than normal and jump, you move twice as far as normal, either horizontally or vertically. Enabler.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Might"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

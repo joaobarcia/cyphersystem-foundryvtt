@@ -1,0 +1,40 @@
+{
+  "_id": "ZBIylIf8zLsp3qF1",
+  "name": "Ultimate Enhancement",
+  "type": "cypher",
+  "img": "icons/magic/symbols/star-solid-gold.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a recovery, all your tasks are eased by two steps.</p><p><strong>Power:</strong> Ultra</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Ultimate Enhancement",
+        "fantasy": "Potion of Superheroism",
+        "scienceFiction": "Improbability Adjuster"
+      },
+      "icons": {
+        "standard": "icons/magic/symbols/star-solid-gold.webp",
+        "fantasy": "icons/consumables/potions/potion-bottle-corked-fancy-blue.webp",
+        "scienceFiction": "icons/commodities/tech/battery-fuel-cell-teal.webp"
+      },
+      "power": "ultra"
+    }
+  }
+}

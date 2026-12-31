@@ -1,0 +1,31 @@
+{
+  "_id": "9ZbHWzgo3Kz6glAA",
+  "name": "Hard-Won Resilience",
+  "type": "ability",
+  "img": "icons/magic/life/heart-red-blue.webp",
+  "system": {
+    "description": "<p>Due to your experiences, you’ve been exposed to all sorts of terrible things and are developing a general resistance. You can take one more moderate wound than normal.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

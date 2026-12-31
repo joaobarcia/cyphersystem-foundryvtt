@@ -1,0 +1,65 @@
+{
+  "_id": "glzCyr6lL2gtvd23",
+  "name": "Soldier",
+  "content": "<p>You’ve seen things civilians wouldn’t believe: attack ships shattering Mars domes with mini-nukes; fellow soldiers disintegrated by stray linear accelerator fire, floating ashes their only grave marker; gravity-dropping through the silent void, praying your lidar warns you quickly enough to pop your brake rockets before you slam into the unlit enemy asteroid. The adrenaline kick of a firefight is like nothing else, but better yet is the fizzy exhilaration of another mission survived.</p><p>Made for combat, you’re probably among the first on your team to confront armed foes. Your allies with other specialties are probably happy to let you; not everyone can rely on combat enhancements when adversaries begin firing kinetic weapons.</p><h2>Background Options</h2><ul><li>You came of age in a megalopolis slum, doing what was necessary to survive. You left it all behind, but sometimes you still wish you’d taken a couple of your friends with you.</li><li>You witnessed a peace accord almost being signed two weeks ago, but an envoy vanished.</li><li>You grew up in a farming collective that was ultimately killed by the climate cataclysm. You’ll take corporate gigs, but you keep an eye out for the sorts of execs that put profit ahead of normal people’s lives.</li><li>A comrade in arms sent you a note to look them up a few months ago because they had “news.”</li><li>You and your sister were raised by pirates operating in the belt. You got out but she didn’t. You always wonder what happened to her but are afraid to find out.</li><li>You mustered out of service about a year ago, and you’ve mostly spent through your payout.</li><li>Last week you were offered a job training an ACI (artificial combat intelligence) from your brain.</li><li>You completed a job serving as a diplomat’s bodyguard six months ago, but now they’re dead.</li></ul><h2>Soldier Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take three more minor wounds and one more moderate wound</li><li>Add +2 to Might Pool</li><li>Add +2 to Speed Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use all weapons</li><li>Freely use all armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapon)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.5MoNl7RZXQHXP1Lc]{Combat Enhancement} (2+ Speed or Intellect)</h3><p>Your military combat enhancement—likely some kind of nerve implant, subdermal hardware, or genetic modification—lowers your reaction time in response to unexpected threats so that you’re rarely surprised. Roll initiative as normal, but if your roll is less than a 15, treat the roll as a 15. (This means you don’t get a GM intrusion if you roll a 1.)</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 18.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.5QYUusQ5cISf2QWo]{Expert Combatant}</h3><p>You are trained in a specific weapon attack of your choice, such as swords, axes, or bows; or in a broader category of attacks such as light bashing weapons, light bladed weapons, light ranged weapons, medium bashing weapons, medium bladed weapons, medium ranged weapons, and so on.</p><p><em>At tier 2:</em> You can choose to become specialized in the same attack method you chose at tier 1, but you must gain the skill normally (such as from a character advancement).</p><p><em>At tier 6:</em> You can become an expert in a specific attack method (either the one you chose at tier 1 or another weapon skill you’re already specialized in), but you must gain the skill normally.</p><blockquote><p>For a Soldier, Expert Combatant means choosing training in weapons appropriate to the genre, such as laser pistols or rail guns (if available), or firing specific spacecraft weapons, such as point defense cannons, torpedo tubes, plasma casters, or something similar.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.aO3HkfqZqSo5Ivkb]{Push Implant}</h3><p>After attacking, you can activate a combat implant to make an additional attack as an extra action on your turn. Doing this inflicts a moderate wound on yourself. Enabler.</p><blockquote><p>If you want a combat-capable character but don’t want implants like those described under Combat Enhancement, you might prefer to use the Fighter type from the dungeon fantasy genre as the basis for your character, translating between the genres but otherwise using those abilities instead of the Soldier’s.</p></blockquote><h2>Soldier Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A vacuum rifle and a weapon @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.0TRF0TpfuyuaeL5A]{energy pack} (50 shots), appropriate clothing, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.IoftRXoRRhoIXGLa]{armored bodysuit}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1]{smart device} (glasses, badge, ring, or the like), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA]{breather}, an environmental tent, a single-use @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk]{vacuum suit}, a restraint (binds subject’s wrists together), an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv]{everlight}, two days of rations and water, a grooming and toiletry kit, and eyeshades. Your character also starts with currency equivalent to a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ],
+      "icon": "icons/weapons/guns/rifle-assault-carbine.webp",
+      "changes": {
+        "wounds": {
+          "minor": 3,
+          "moderate": 1
+        },
+        "pools": {
+          "might": 2,
+          "speed": 2
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "heavyWeapon",
+          "lightArmor",
+          "mediumArmor",
+          "heavyArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.0TRF0TpfuyuaeL5A",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.IoftRXoRRhoIXGLa",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5MoNl7RZXQHXP1Lc"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5QYUusQ5cISf2QWo"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aO3HkfqZqSo5Ivkb"
+          }
+        ]
+      }
+    }
+  }
+}

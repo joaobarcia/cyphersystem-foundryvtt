@@ -1,0 +1,186 @@
+{
+  "_id": "T9rF3hy8uynNY28I",
+  "name": "Masters Telekinesis",
+  "content": "<p>You can telekinetically move objects with your mind without physically touching them.</p><ul><li><em>Genre themes:</em> mind witch (fantasy), telekinetic (real world, science fiction, superhero)</li><li><em>GM intrusions:</em> One mental slip, and moving objects drop or fragile objects break. Sometimes the wrong item moves, falls, or breaks.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.8uRis3GjI5FZP6vc]{Push} (2 Intellect)</h3><p>You telekinetically push a target within short range an immediate distance in any direction. You must be able to see the target, it must be your size or smaller, and it must not be affixed to anything. The push is quick, and the force is about as direct and crude as a kick or punch. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.hsA1DtTrcxKQ01mD]{Steady Hand} (1 Intellect)</h3><p>Using your telekinesis to stabilize yourself or improve your grip, you gain a free level of Effort to use on one physical noncombat task. You can’t use this ability again until after you take a recovery action. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.KgRbVvoBcPwz0ka1]{Telekinesis} (2 Intellect)</h3><p>You telekinetically affect an object you can see within long range that is not too heavy for you to physically affect if you were standing next to it and could use your hands normally. Options include closing or opening a door, writing a simple symbol or a few words with a writing instrument, transferring an object a short distance, wresting an object from another creature’s grasp (on a successful Intellect roll versus their level), pushing a creature an immediate distance (with a successful attack roll), or even hindering a creature’s attack or defense by applying restraining pressure to a leg or arm (with a successful attack roll). In all cases, the effect must occur over the course of one round. Action.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.z2L2vyT385xRn2Q2]{Deflect Attacks} (4 Intellect)</h3><p>You automatically block, deflect, or dodge any ranged projectile attacks (no roll required). However, on your next turn after you’re attacked with ranged projectiles, all your other actions are hindered. This ability lasts until you use a ten-minute or longer recovery. Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.aCk8B6pTBPDtu9gL]{Energize Object} (2 Intellect)</h3><p>You channel energy into an object (like a melee or ranged weapon). Until you use a one-hour or longer recovery, any attack you make with the energized object inflicts an additional 1 damage from energy (if the weapon fires projectiles, such as bullets from a rifle, this damage applies to the projectiles). The energy drains out if you stop holding or carrying the object, but as an extra action on your turn, you can energize a different object. Action.</p><blockquote><p>When you energize an object, you use psychokinetic energy, which tends to give affected weapons a subtle purple glimmer.</p></blockquote><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.5hv7AON0PKCdqnE5]{Armoring Debris} (5 Intellect)</h3><p>You use nearby small objects from the environment (rocks, broken items, clumps of dirt, and so on) to intercept incoming attacks until you use a ten-minute or longer recovery. This allows you to attempt to better block wounds (block tasks are eased by one additional step; dodge tasks are unaffected). Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.OSMcJ9rFlf1Uagbp]{Enhance Strength} (3+ Intellect)</h3><p>Until you use a ten-minute or longer recovery, you use your telekinesis to augment your physical actions. When you roll on a task using brute force, such as moving a heavy object or smashing down a door, and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.)</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action to initiate.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.DkV42jNanZQADMGI]{Apportation} (4 Intellect)</h3><p>You pull a physical object to you across almost any distance. You can choose any piece of normal equipment on the equipment list for your genre, or (once between each ten-hour recovery) you can let the GM randomly determine what object appears. You can’t use this ability to take an item held by another creature. The object appears next to you. Action.</p><blockquote><p><strong>Random Object</strong></p><p><strong>d20 Results</strong></p><p>1–10 Standard equipment</p><p>11–12 Manifest cypher</p><p>13–20 Worthless junk</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.fP7zZCOeL3lQOevY]{Mind for Speed}</h3><p>When performing a task that would normally require spending points from your Intellect Pool, you can spend points from your Speed Pool instead, and vice versa.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.BiyFCdkfWInRtji4]{Psychokinetic Attack} (5 Intellect)</h3><p>You can use this ability in one of two ways.</p><p><em>Heavy Throw:</em> You telekinetically grab an object within short range and hurl it at a target within short range. (To throw a creature instead of an object, you first have to telekinetically grab them with a successful Intellect attack.) Make an Intellect attack against your target. If you succeed, your target and whatever you throw take 6 damage.</p><p><em>Shattering Burst:</em> You unleash your power directly against an object up to half your size within short range. Make an Intellect attack (this is eased by three steps compared to using physical strength to attack the object). If you succeed, you instantly destroy the object.</p><p>Action.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.RmoS2LkgqpYJ4vZD]{Improved Apportation} (6 Intellect)</h3><p>You pull a creature of level 3 or lower to you across almost any distance. You can choose a kind of creature that you’ve already encountered, or (once between each ten-hour recovery) you can let the GM randomly determine what creature appears. The creature appears next to you. They have no memory of anything before being called by you, but they have the general knowledge of a typical creature of their type. The creature is open to communicating and helping you. Action.</p><blockquote><p><strong>Random Creature</strong></p><p><strong>d20 Results</strong></p><p>1–16 Level 3</p><p>17–18 Level 4</p><p>19–20 Level 5</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.orO1gI3A9nezYCHS]{Reshape} (5 Intellect)</h3><p>You reshape matter within short range in an area no larger than a 5-foot (1.5 m) cube. If you use only one action on this ability, the changes you make are crude at best. If you spend at least ten minutes and succeed at an appropriate hindered crafting task, you can make complex changes to the material. You can’t change the nature of the material, only its shape. For example, you can make a hole in a wall or floor, seal up a hole, create a sword from a piece of iron, or break or repair a chain. Using this ability multiple times lets you make larger changes, such as building a wall, bridge, or similar structure. Action.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ],
+      "icon": "icons/magic/unholy/orb-hands-pink.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8uRis3GjI5FZP6vc"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hsA1DtTrcxKQ01mD"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KgRbVvoBcPwz0ka1"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.z2L2vyT385xRn2Q2"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aCk8B6pTBPDtu9gL"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5hv7AON0PKCdqnE5"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OSMcJ9rFlf1Uagbp"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DkV42jNanZQADMGI"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fP7zZCOeL3lQOevY"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BiyFCdkfWInRtji4"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.RmoS2LkgqpYJ4vZD"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.orO1gI3A9nezYCHS"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Push",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KgRbVvoBcPwz0ka1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.z2L2vyT385xRn2Q2"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8uRis3GjI5FZP6vc"
+        },
+        {
+          "name": "Telekinesis",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8uRis3GjI5FZP6vc",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hsA1DtTrcxKQ01mD",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.z2L2vyT385xRn2Q2",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.aCk8B6pTBPDtu9gL"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.KgRbVvoBcPwz0ka1"
+        },
+        {
+          "name": "Steady Hand",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.KgRbVvoBcPwz0ka1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.aCk8B6pTBPDtu9gL"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hsA1DtTrcxKQ01mD"
+        },
+        {
+          "name": "Deflect Attacks",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OSMcJ9rFlf1Uagbp"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.z2L2vyT385xRn2Q2"
+        },
+        {
+          "name": "Energize Object",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.5hv7AON0PKCdqnE5"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aCk8B6pTBPDtu9gL"
+        },
+        {
+          "name": "Enhance Strength",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DkV42jNanZQADMGI",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fP7zZCOeL3lQOevY"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OSMcJ9rFlf1Uagbp"
+        },
+        {
+          "name": "Armoring Debris",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DkV42jNanZQADMGI",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fP7zZCOeL3lQOevY"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.5hv7AON0PKCdqnE5"
+        },
+        {
+          "name": "Apportation",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BiyFCdkfWInRtji4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DkV42jNanZQADMGI"
+        },
+        {
+          "name": "Mind for Speed",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BiyFCdkfWInRtji4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fP7zZCOeL3lQOevY"
+        },
+        {
+          "name": "Psychokinetic Attack",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.RmoS2LkgqpYJ4vZD",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.orO1gI3A9nezYCHS"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BiyFCdkfWInRtji4"
+        },
+        {
+          "name": "Improved Apportation",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "note": "Requires Apportation",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.RmoS2LkgqpYJ4vZD"
+        },
+        {
+          "name": "Reshape",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.orO1gI3A9nezYCHS"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "8nKTvTK1jXu5WAZ8",
+  "name": "Needler",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/guns/pistol-tech-auto-snub-steel.webp",
+  "system": {
+    "description": "<p>Light weapon, long range</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "light weapon",
+      "damage": 2,
+      "modifier": "eased",
+      "steps": 1,
+      "range": "long range",
+      "notes": ""
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

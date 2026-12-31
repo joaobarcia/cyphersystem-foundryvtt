@@ -1,0 +1,21 @@
+{
+  "_id": "dWSvX4UyEpvcFIpW",
+  "name": "Environment tent",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/environment/settlement/tent.webp",
+  "system": {
+    "description": "<p>Wounds from extreme temperature environments are reduced by two steps</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

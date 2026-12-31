@@ -1,0 +1,27 @@
+{
+  "_id": "uq3N3L08HUFz9yrt",
+  "name": "Mechanical",
+  "content": "<p>You have a special talent with machines of all kinds, and you’re adept at understanding and, if need be, repairing them. Perhaps you’re a bit of an inventor, creating new machines from time to time. You get called “techie,” “tech,” “mech,” “gearhead,” “motorhead,” or any of a number of other nicknames. Mechanics usually wear practical work clothes and carry around a lot of tools.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.r287Y1G6GiZxxMgA]{engineering}, @UUID[Compendium.cyphersystem.new-cypher-skills.Item.Zqjs5qiP6C3yytS2]{heavy equipment operation}, or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.lV1yM686cUVGkO9x]{systems operation}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "icon": "icons/commodities/tech/cog-steel.webp",
+      "changes": {
+        "pools": {
+          "intellect": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.r287Y1G6GiZxxMgA",
+              "Compendium.cyphersystem.new-cypher-skills.Item.Zqjs5qiP6C3yytS2",
+              "Compendium.cyphersystem.new-cypher-skills.Item.lV1yM686cUVGkO9x"
+            ],
+            "text": "Trained in engineering, heavy equipment operation, or systems operation"
+          }
+        ]
+      }
+    }
+  }
+}

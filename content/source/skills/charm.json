@@ -1,0 +1,26 @@
+{
+  "_id": "tX7wu4KZsVwaGCz9",
+  "name": "Charm",
+  "type": "skill",
+  "img": "icons/skills/social/diplomacy-handshake-yellow.webp",
+  "system": {
+    "description": "<p>You know how to interact with people to get them to react to you positively. In a disagreement, you’re adept at getting them to agree with your position.</p><blockquote><p>Any truthful positive social interaction is covered by charm.</p></blockquote>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Intellect"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

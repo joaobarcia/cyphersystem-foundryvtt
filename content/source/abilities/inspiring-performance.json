@@ -1,0 +1,25 @@
+{
+  "_id": "HzjzaKj9wgkS8KWH",
+  "name": "Inspiring Performance",
+  "type": "ability",
+  "img": "icons/tools/instruments/lute-gold-brown.webp",
+  "system": {
+    "description": "<p>With a rousing speech or inspiring music, you lift the spirits of and inspire three allies who can hear and see you. While you continue to speak or perform each round as your action, affected allies gain an asset in a task you choose (combat or noncombat) related to your performance.</p><p>Even after the effect ends, affected allies are so inspired that they add +1 to their next recovery.</p><p><em>Effort:</em> Affect three additional allies.</p><p>Action.</p><p><em>At tier 3:</em> Affected allies add +2 to their next recovery.</p>",
+    "basic": {
+      "cost": "2+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy"
+      ]
+    }
+  }
+}

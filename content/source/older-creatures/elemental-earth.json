@@ -1,0 +1,43 @@
+{
+  "_id": "a6184c1128773952",
+  "name": "Earth Elemental",
+  "type": "npc",
+  "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 3
+    },
+    "description": "<p>An excavation, a meteor fall, a still-shuddering earthquake—all these events can summon an earth elemental to take shape and expand the destruction further.</p><p><strong>Motive:</strong> Crumble and break, reduce things to earth</p><p><strong>Environment:</strong> Anywhere solid or earthen</p><p><strong>Movement:</strong> Immediate; short when burrowing</p><p><strong>Combat:</strong> Earth elementals batter foes with heavy fists. They can also create earthquakes (no more than once every other round) that affect the ground within short range. Creatures standing in the area fall to the ground and @NewCypher[take a moderate wound]{take 5 points of damage} on a failed Might defense roll.</p><p>An earth elemental is vulnerable to water. Any damage it takes while standing in or being doused in water ignores its Armor.</p><p><strong>Interaction:</strong> Although brooding and slow to respond if encountered as immobile stone, earth elementals are intelligent. The ones that are summoned with a spell have about a 5% chance of breaking the geas and turning on their summoner.</p><p><strong>Use:</strong> Oddly articulated monoliths were discovered high in the mountains around a shrine containing an ancient treasure. A merchant wants someone to investigate the monoliths in case they represent a trap. In fact, the monoliths are inactive earth elementals.</p><p><strong>GM Intrusion:</strong> A character within range of the earth elemental’s earthquake attack must succeed on a Speed defense roll or be covered in an avalanche from a collapsing structure or cliff face.</p><p><strong>Genres:</strong> Fantasy, Modern Magic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 327@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Earth Elemental",
+    "texture": {
+      "src": "icons/creatures/magical/construct-stone-earth-gray.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 327
+      }
+    }
+  }
+}

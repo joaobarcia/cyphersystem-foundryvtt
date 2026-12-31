@@ -1,0 +1,31 @@
+{
+  "_id": "aldG4ZmXaMcMa2X5",
+  "name": "Body as a Tool",
+  "type": "ability",
+  "img": "icons/commodities/tech/claw-mechanical.webp",
+  "system": {
+    "description": "<p>In addition to making your body a weapon, you can use it as a tool. You gain an asset to athletics and gymnastics tasks.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

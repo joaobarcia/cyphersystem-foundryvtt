@@ -1,0 +1,186 @@
+{
+  "_id": "PCUqs4x3mBMqQZtz",
+  "name": "Solves Mysteries",
+  "content": "<p>You’re a master of deduction, using evidence to find the answer.</p><ul><li><em>Genre themes:</em> truthfinder (fantasy), detective (real world, science fiction, superhero)</li><li><em>GM intrusions:</em> Evidence disappears, red herrings confuse, and witnesses lie. Initial research can be faulty.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.SSWLXp4Gk4B7TK14]{Investigative Knack} (2+ Intellect)</h3><p>You have a keen eye for detail and can pick up subtle cues that indicate someone is lying or withholding information.</p><p>When you study an area for clues or converse with (or interrogate) someone for information, if you roll a 9 or less on your perception, interaction, or recognizing motive task, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) This ability lasts until you use a ten-minute or longer recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action to initiate.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.IdZ2Q3mxigQtVBPj]{Sense Weakness} (2 Intellect)</h3><p>After observing a creature for one round, you know of any special weaknesses they may have and your attacks inflict an additional 1 damage against them. Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.LH5lmSkwic7lM67A]{Sleuthing} (3 Intellect)</h3><p>When you’re tracking a target of interest, looking for anything out of the ordinary (such as a clue or a single piece of evidence) at the scene of interest, or otherwise attempting to learn something about a mystery, you can ask the GM one question about the task and get a very short helpful answer that might be obvious to the character, but not to the player who doesn’t have their character’s experience. Action.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.QEwE0fWiY0xEWNC8]{Master of Disguise} (2+ Intellect)</h3><p>You can create a disguise as a Last action instead of the minute or more typically required.</p><p>When you roll on a disguise task and your roll is less than a 6, treat the roll as a 6. (This means you don’t get a GM intrusion if you roll a 1.) This ability renews when you take a recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 9.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.LY3ySxsFjREjAcqM]{Out of Harm’s Way} (2 Speed)</h3><p>When you succeed on a dodge task, you can immediately move an immediate distance even though it’s not your turn. Enabler.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.VnmYm1zDkQ3a1RVI]{Combat Prowess}</h3><p>You add +1 damage to one type of weapon attack of your choice: melee weapon attacks or ranged weapon attacks.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.qB2IOSmdHpox4FqF]{Ditch Assumption} (4 Intellect)</h3><p>After careful observation and investigation (questioning one or more NPCs on a topic, searching an area or a file, reassessing your prior beliefs, or similar activity), you gain clarity on a topic—the GM identifies one false assumption you have regarding your current investigation. For instance, if you have come to mistakenly believe a fact, the GM lets you know. Alternatively, if you have several possible suspects for a crime, the GM eliminates one. However, if you’re not operating with false information or running down a red herring, and you don’t have incorrect suspects to eliminate, you learn nothing. This ability renews after you take a ten-hour recovery.</p><p>Ten minutes to initiate.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.mC2aWXAE63nhs0mx]{Defend and Respond} (3 Might or Speed)</h3><p>If you block or dodge a melee attack, you can immediately make a melee attack against your attacker. You can’t use this ability more than once per turn. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ZdXbxWrwwoHayQDt]{Lead by Inquiry}</h3><p>When you and any number of allies spend a ten-hour recovery together (yours or theirs), the allies are treated as if trained in perception and recognizing motive. This benefit remains while you remain within a long distance of them. The benefit is suspended at greater distances, but resumes automatically if you get within range. The benefit ends if you use a ten-hour recovery while away from the allies. Enabler.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.dKrtzlZbRevO4MB9]{Defuse Situation} (4 Intellect)</h3><p>During the course of an investigation, your questions sometimes elicit an angry or even violent response. Through dissembling, verbal distraction, or similar evasion, you prevent a living foe from attacking anyone or anything for one round if you succeed on a charm, deception, intimidation, or other interaction task. Action.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.UT9WAoPyF2JJTPoS]{Infer Thoughts} (4+ Intellect)</h3><p>If you interact with or study a target of level 4 or less for at least a round, you gain so much insight into its surface thoughts that you’re essentially reading its mind (no roll required), even if the subject doesn’t want you to. You must be able to see the target. Once you have gained a sense of what it’s thinking—through its body language, its speech, and what it does and doesn’t say—you can continue to infer the target’s surface thoughts until you use a ten-minute or longer recovery as long as you can still see and hear the target.</p><p><em>Effort:</em> Increase the maximum level of a target you can affect by 1.</p><p>Action to prepare; action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.gZz35Wi0GZhRa8sq]{Knowing the Unknown} (6 Intellect)</h3><p>By accessing the resources appropriate to your character, you can ask the GM one question and get a general answer. The GM assigns a level to the question, so the more obscure the answer, the more difficult the task. Generally, knowledge that you could find by looking somewhere other than your current location is level 1, and obscure knowledge of the past is level 7. Gaining knowledge of the future is impossible. Action.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "icon": "icons/tools/scribal/magnifying-glass.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SSWLXp4Gk4B7TK14"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.IdZ2Q3mxigQtVBPj"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LH5lmSkwic7lM67A"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QEwE0fWiY0xEWNC8"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LY3ySxsFjREjAcqM"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VnmYm1zDkQ3a1RVI"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qB2IOSmdHpox4FqF"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.mC2aWXAE63nhs0mx"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZdXbxWrwwoHayQDt"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dKrtzlZbRevO4MB9"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.UT9WAoPyF2JJTPoS"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gZz35Wi0GZhRa8sq"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Sleuthing",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.IdZ2Q3mxigQtVBPj",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LY3ySxsFjREjAcqM"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LH5lmSkwic7lM67A"
+        },
+        {
+          "name": "Sense Weakness",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LH5lmSkwic7lM67A",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.SSWLXp4Gk4B7TK14",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LY3ySxsFjREjAcqM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.QEwE0fWiY0xEWNC8"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.IdZ2Q3mxigQtVBPj"
+        },
+        {
+          "name": "Investigative Knack",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.IdZ2Q3mxigQtVBPj",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.QEwE0fWiY0xEWNC8"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.SSWLXp4Gk4B7TK14"
+        },
+        {
+          "name": "Out of Harm’s Way",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VnmYm1zDkQ3a1RVI",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qB2IOSmdHpox4FqF"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LY3ySxsFjREjAcqM"
+        },
+        {
+          "name": "Master of Disguise",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VnmYm1zDkQ3a1RVI",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qB2IOSmdHpox4FqF"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QEwE0fWiY0xEWNC8"
+        },
+        {
+          "name": "Combat Prowess",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.mC2aWXAE63nhs0mx"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VnmYm1zDkQ3a1RVI"
+        },
+        {
+          "name": "Ditch Assumption",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZdXbxWrwwoHayQDt"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qB2IOSmdHpox4FqF"
+        },
+        {
+          "name": "Defend and Respond",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dKrtzlZbRevO4MB9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.mC2aWXAE63nhs0mx"
+        },
+        {
+          "name": "Lead by Inquiry",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dKrtzlZbRevO4MB9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZdXbxWrwwoHayQDt"
+        },
+        {
+          "name": "Defuse Situation",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.UT9WAoPyF2JJTPoS",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gZz35Wi0GZhRa8sq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dKrtzlZbRevO4MB9"
+        },
+        {
+          "name": "Infer Thoughts",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.UT9WAoPyF2JJTPoS"
+        },
+        {
+          "name": "Knowing the Unknown",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gZz35Wi0GZhRa8sq"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "gREfLSsBXmuebScB",
+  "name": "Band of Followers",
+  "type": "ability",
+  "img": "icons/environment/people/group.webp",
+  "system": {
+    "description": "<p>You gain four level 3 followers, each with three level 4 modifications of your choice.</p><p>Instead of gaining four new level 3 followers, you can advance four existing level 2 followers to level 3 and gain a new level 2 follower in place of each of them.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "jfJaJnW3N8fsQHPF",
+  "name": "Lethal Capability (Howls at the Moon)",
+  "type": "ability",
+  "img": "icons/creatures/abilities/fangs-teeth-bite.webp",
+  "system": {
+    "description": "<p>You’ve mastered how to kill with a particular attack. You inflict an additional 5 damage with your claws, your bite, or some other specific attack you prefer.</p><p>You can gain this ability more than once. Each time you do, choose a different specific attack.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

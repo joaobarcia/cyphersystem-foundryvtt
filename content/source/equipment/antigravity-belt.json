@@ -1,0 +1,20 @@
+{
+  "_id": "TudkgjO7q9Y856iq",
+  "name": "Antigravity belt",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/waist/buckle-tech-tan.webp",
+  "system": {
+    "description": "<p>Provides flight at walking speed for an hour; several hours to recharge; fantastic-level technology</p>",
+    "price": {
+      "category": "very expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

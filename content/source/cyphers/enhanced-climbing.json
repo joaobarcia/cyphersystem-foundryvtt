@@ -1,0 +1,40 @@
+{
+  "_id": "ToHLwRs51s7iSClf",
+  "name": "Enhanced Climbing",
+  "type": "cypher",
+  "img": "icons/magic/control/orb-web-hold.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you can climb or walk on walls and ceilings as easily as walking on floors, moving at your normal ground movement speed. You must keep at least two extremities (hands or feet) in contact with the surface to climb it.</p><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Enhanced Climbing",
+        "fantasy": "Potion of Spider Climbing",
+        "scienceFiction": "Nanotube Grips"
+      },
+      "icons": {
+        "standard": "icons/magic/control/orb-web-hold.webp",
+        "fantasy": "icons/consumables/potions/potion-flask-corked-teal.webp",
+        "scienceFiction": "icons/equipment/hand/tech-gauntlet-green.webp"
+      },
+      "power": "low"
+    }
+  }
+}

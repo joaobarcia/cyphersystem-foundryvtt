@@ -1,0 +1,20 @@
+{
+  "_id": "6Bfto37he8gJxAAa",
+  "name": "Simple cape",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/back/cape-layered-simple-brown.webp",
+  "system": {
+    "description": "<p>Mostly cosmetic, easily destroyed</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

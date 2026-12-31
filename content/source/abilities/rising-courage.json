@@ -1,0 +1,31 @@
+{
+  "_id": "rTvTspoO0HyFDPIy",
+  "name": "Rising Courage",
+  "type": "ability",
+  "img": "icons/magic/air/weather-sunlight-sky.webp",
+  "system": {
+    "description": "<p>A target you choose within immediate range has an asset to their next Intellect defense task and next initiative task. Enabler.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

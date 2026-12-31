@@ -1,0 +1,44 @@
+{
+  "_id": "9d11f261005fcec3",
+  "name": "Chimera",
+  "type": "npc",
+  "img": "icons/creatures/mammals/goat-horned-blue.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 21,
+        "max": 21
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Chimeras are unsettling hybrids that combine the features of many different animals, often arranged in odd formations. The fusion of animal forms is the only thing that unifies these creatures—otherwise, different chimeras often look very different from each other. They include combinations of goat and lion, lizard and bat, dragon and spider, dinosaur and giant insect. A few even display human features, such as an improbably located face or hands instead of claws. Some chimeras can fly. Others slither across the ground.</p><p>A chimera typically has a dominant form to which other animal parts are grafted. The base form must be large enough to support the weight of the extra heads, so lions, bears, and horses are popular as the base form.</p><p>Chimeras kill even when not hungry and throw their victims’ remains around a wide area in a wild rage. When not feeding or tormenting prey, a chimera that can fly takes to the air, beating its enormous leather wings to scour the landscape for new prey.</p><p><strong>Motive:</strong> Hungers for human flesh</p><p><strong>Environment:</strong> Anywhere, usually alone</p><p><strong>Movement:</strong> Short while on the ground; long while flying (if it can fly)</p><p><strong>Modifications:</strong> Speed defense rolls as level 5 due to size</p><p><strong>Combat:</strong> All chimeras have a number of ways to kill. The exact methods vary, but most can bite, sting, and gore (three attacks) as a single action, either attacking the same opponent or attacking different foes within immediate range of each other. A chimera’s sting carries a powerful toxin, and a stung target must succeed on a Might defense roll @NewCypher[or take a major wound instead]{or take 4 additional points of damage}. Chimeras with spikes can project them at up to three targets within long range as a single action.</p><p><strong>Interaction:</strong> Chimeras are a lot like wild animals with rabies. They’re confused and violent, and they behave erratically. Savage, ferocious beasts, they hate all other creatures and seize any opportunity to kill.</p><p><strong>Use:</strong> While exploring an island, the PCs find carcasses that have been torn apart, the pieces scattered in all directions. A chimera lairs nearby, and if the characters draw attention to themselves, it hunts them down, too.</p><p><strong>GM Intrusion:</strong> The chimera grabs a character it bites and flies off with the victim</p><p><strong>Genres:</strong> Fairy Tale, Fantasy, Modern Magic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 316@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Chimera",
+    "texture": {
+      "src": "icons/creatures/mammals/goat-horned-blue.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale",
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 316
+      }
+    }
+  }
+}

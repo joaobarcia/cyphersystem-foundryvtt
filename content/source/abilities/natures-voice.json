@@ -1,0 +1,27 @@
+{
+  "_id": "NxS3RKG1qOrRmk3v",
+  "name": "Nature’s Voice",
+  "type": "ability",
+  "img": "icons/magic/nature/root-vines-face-glow-green.webp",
+  "system": {
+    "description": "<p>Make an Intellect attack roll to calm a nonhuman beast within long range that can see you. You must speak to them (although they don’t need to understand your words). They remain calm until you use a ten-minute or longer recovery or for as long as you keep using your action to calm them.</p><p><em>Effort:</em> Affect an additional beast (2 Intellect).</p><p>Action.</p><blockquote><p>The GM has final say over what counts as a nonhuman beast. Unless some kind of deception is at work, you should know whether you can affect a creature before you attempt to use Nature’s Voice on them. Aliens, extradimensional entities, very intelligent creatures, and robots never count.</p></blockquote>",
+    "basic": {
+      "cost": "3+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "9jC3uJ7ZHKzTABwn",
+  "name": "Ranged Healer",
+  "type": "ability",
+  "img": "icons/magic/life/cross-explosion-burst-green.webp",
+  "system": {
+    "description": "<p>All of your short-range focus abilities work at long range. All of your touch and immediate range focus abilities work at short range.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

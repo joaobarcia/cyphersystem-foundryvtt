@@ -8,6 +8,7 @@ export class PCData extends BaseActorData {
       ...super.defineSchema(),
       basic: new fields.SchemaField({
         descriptor: new fields.StringField({ initial: "", textSearch: true}),
+        species: new fields.StringField({ initial: "", textSearch: true }),  // new Cypher
         type:  new fields.StringField({ initial: "", textSearch: true }),
         focus: new fields.StringField({ initial: "", textSearch: true }),
         additionalSentence: new fields.StringField({ initial: "" }),
@@ -49,6 +50,7 @@ export class PCData extends BaseActorData {
       combat: new fields.SchemaField({
         recoveries: new fields.SchemaField({
           roll: new fields.StringField({ initial: "1d6+1" }),
+          bonus: new fields.NumberField({ integer: true, initial: 0 }),  // new Cypher: added to 1d6 + tier
           oneAction: new fields.BooleanField({ initial: false }),
           oneAction2: new fields.BooleanField({ initial: false }),
           oneAction3: new fields.BooleanField({ initial: false }),
@@ -66,6 +68,25 @@ export class PCData extends BaseActorData {
           applyImpaired: new fields.BooleanField({ initial: true }),
           applyDebilitated: new fields.BooleanField({ initial: true })
         }),
+        wounds: new fields.SchemaField({
+          minor: new fields.SchemaField({
+            value: new fields.NumberField({integer: true,  initial: 0, min: 0, max: 6}),
+            max:   new fields.NumberField({integer: true,  initial: 3, min: 3, max: 6}),
+            extra: new fields.NumberField({integer: true, initial: 0, min: 0, max: 3}),
+          }),
+          moderate: new fields.SchemaField({
+            value: new fields.NumberField({integer: true,  initial: 0, min: 0, max: 6}),
+            max:   new fields.NumberField({integer: true,  initial: 3, min: 3, max: 6}),
+            extra: new fields.NumberField({integer: true, initial: 0, min: 0, max: 3}),
+          }),
+          major: new fields.SchemaField({
+            value: new fields.NumberField({integer: true,  initial: 0, min: 0, max: 6}),
+            max:   new fields.NumberField({integer: true,  initial: 3, min: 3, max: 6 }),
+            extra: new fields.NumberField({integer: true, initial: 0, min: 0, max: 3}),
+          }),
+          hindered: new fields.NumberField({integer: true, initial: 0, min: 0, max: 7}),
+          dead: new fields.BooleanField({initial: false})
+        }),
         stress: new fields.SchemaField({
           quantity: new fields.NumberField({integer: true,  initial: 0 }),
           levels: new fields.NumberField({integer: true,  initial: 0 }),
@@ -80,7 +101,8 @@ export class PCData extends BaseActorData {
         preparedSpells: new fields.NumberField({integer: true,  initial: 0 })
       }),
       equipment: new fields.SchemaField({
-        cypherLimit: new fields.NumberField({integer: true,  initial: 2 })
+        cypherLimit: new fields.NumberField({integer: true,  initial: 2 }),
+        resourcePoints: new fields.NumberField({integer: true, initial: 0 })  // new Cypher
       }),
       notes: new fields.HTMLField({ initial: "", textSearch: true  }),
       gmNotes: new fields.HTMLField({ initial: "", textSearch: true  }),
@@ -89,6 +111,7 @@ export class PCData extends BaseActorData {
         general: new fields.SchemaField({
           gameMode: new fields.StringField({ initial: "Cypher" }),
           rollTwoD20: new fields.BooleanField({ initial: false }),
+          hasFocus: new fields.BooleanField({ initial: true }),  // new Cypher
           additionalSentence: new fields.SchemaField({
             active: new fields.BooleanField({ initial: false }),
             label: new fields.StringField({ initial: "" })
@@ -98,7 +121,7 @@ export class PCData extends BaseActorData {
             label: new fields.StringField({ initial: "" }),
             hasEdge: new fields.BooleanField({ initial: false })
           }),
-          showPrice: new fields.BooleanField({ initial: false }),
+          showPrice: new fields.StringField({ initial: "none" }),
           tags: new fields.SchemaField({
             active: new fields.BooleanField({ initial: false }),
             labelCategory1: new fields.StringField({ initial: "" }),
@@ -109,6 +132,7 @@ export class PCData extends BaseActorData {
           hideArchive: new fields.BooleanField({ initial: false }),
           hideEmptyCategories: new fields.BooleanField({ initial: false }),
           hideFavoriteButton: new fields.BooleanField({ initial: false }),
+          itemButtons: new fields.StringField({ initial: "menu" }),
           customSheetDesign: new fields.BooleanField({ initial: false }),
           background: new fields.SchemaField({
             image: new fields.StringField({ initial: "foundry" }),
@@ -157,6 +181,13 @@ export class PCData extends BaseActorData {
           armor: new fields.SchemaField({
             active: new fields.BooleanField({ initial: true }),
           }),
+          freelyUse: new fields.SchemaField({  // new Cypher
+            mediumWeapon: new fields.BooleanField({ initial: false }),
+            heavyWeapon: new fields.BooleanField({ initial: false }),
+            lightArmor: new fields.BooleanField({ initial: false }),
+            mediumArmor: new fields.BooleanField({ initial: false }),
+            heavyArmor: new fields.BooleanField({ initial: false })
+          })
         }),
         abilities: new fields.SchemaField({
           labelCategory1: new fields.StringField({ initial: "" }),
@@ -236,6 +267,25 @@ export class PCData extends BaseActorData {
           })
         }),
         combat: new fields.SchemaField({
+          wounds: new fields.SchemaField({
+            minor: new fields.SchemaField({
+              value: new fields.NumberField({integer: true,  initial: 0, min: 0, max: 6}),
+              max:   new fields.NumberField({integer: true,  initial: 3, min: 3, max: 6}),
+              extra: new fields.NumberField({integer: true, initial: 0, min: 0, max: 3}),
+            }),
+            moderate: new fields.SchemaField({
+              value: new fields.NumberField({integer: true,  initial: 0, min: 0, max: 6}),
+              max:   new fields.NumberField({integer: true,  initial: 3, min: 3, max: 6}),
+              extra: new fields.NumberField({integer: true, initial: 0, min: 0, max: 3}),
+            }),
+            major: new fields.SchemaField({
+              value: new fields.NumberField({integer: true,  initial: 0, min: 0, max: 6}),
+              max:   new fields.NumberField({integer: true,  initial: 3, min: 3, max: 6 }),
+              extra: new fields.NumberField({integer: true, initial: 0, min: 0, max: 3}),
+            }),
+            hindered: new fields.NumberField({integer: true, initial: 0, min: 0, max: 7}),
+            dead: new fields.BooleanField({initial: false})
+          }),
           damageTrack: new fields.SchemaField({
             state: new fields.StringField({ initial: "Hale" }),
             applyImpaired:    new fields.BooleanField({ initial: true }),

@@ -1,0 +1,27 @@
+{
+  "_id": "zUkfL6ohptVL1SGB",
+  "name": "High-Speed Interface",
+  "type": "ability",
+  "img": "icons/commodities/tech/usb-thumb-drive.webp",
+  "system": {
+    "description": "<p>By directly plugging into a machine or device within immediate range, you ease tasks to identify and operate it.</p><p>The interface allows you to interact with the device as fast as it can process information, which is usually faster than a regular person could manipulate the device (such as through a keyboard or voice interface).</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

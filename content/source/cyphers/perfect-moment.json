@@ -1,0 +1,22 @@
+{
+  "_id": "ELx7l8q40Gph1kAu",
+  "name": "Perfect Moment",
+  "type": "cypher",
+  "img": "icons/magic/light/explosion-star-glow-yellow.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You treat your next action as if you had rolled a natural 20.</p><p><strong>Explanation:</strong> Your trainer wouldn’t let you stop until you got this move right. You dreamed about this and now it’s happening exactly as you dreamed it. That shot was one in a million, kid.</p><blockquote><p>Because rolling a natural 20 means you get back any points you used to apply Effort on the task, there’s no reason not to apply as much Effort as you can afford on this task, since you’ll immediately get the points back.</p></blockquote>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

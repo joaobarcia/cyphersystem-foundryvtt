@@ -1,0 +1,27 @@
+{
+  "_id": "QqNCFJG0JzqB9DNv",
+  "name": "Tribulation (Quells Evil)",
+  "type": "ability",
+  "img": "icons/magic/light/beam-strike-village-yellow.webp",
+  "system": {
+    "description": "<p>You conjure pure spiritual energy to blast up to five undead, demons, and creatures of similar ilk of level 2 or less within short range. If you succeed on a separate Intellect attack against each foe, you choose whether they spend their next turn fleeing or lose their next turn.</p><p><em>Effort:</em> Increase the maximum level of the foe you can affect by 1. Specify some other action for the creatures to perform for one round, such as attacking a foe of your choice.</p><p>Last action.</p><blockquote><p>“Creatures of similar ilk” could include additional categories of ineffably evil entities, depending on the campaign. Work with your GM to determine the details if there are any questions. For instance, other hellish creatures, fallen angels, Lovecraftian creatures, creatures from the “Crawling Deeps,” or creatures born of “the Strange” might be just as anathematic as undead and demons.</p></blockquote>",
+    "basic": {
+      "cost": "1+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "DwzQVTI0E7qhBOrp",
+  "name": "Captivate or Inspire (Leads)",
+  "type": "ability",
+  "img": "icons/skills/trades/music-singing-voice-blue.webp",
+  "system": {
+    "description": "<p>You can use this ability in one of two ways.</p><p><em>Captivate:</em> Your words keep the attention of all NPCs that hear them for as long as you speak.</p><p><em>Inspire:</em> Your words inspire all NPCs that hear them, allowing them to perform tasks as if one level higher until you use a one-hour or longer recovery.</p><p>In either case, you choose which NPCs are affected. If anyone in the crowd is attacked while you’re trying to speak to them, you lose the crowd’s attention.</p><p>Action to initiate.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

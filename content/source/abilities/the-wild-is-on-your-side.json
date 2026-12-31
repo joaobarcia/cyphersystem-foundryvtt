@@ -1,0 +1,31 @@
+{
+  "_id": "osoOOSDRBbs4uPZ0",
+  "name": "The Wild Is on Your Side",
+  "type": "ability",
+  "img": "icons/magic/nature/tree-animated-smile.webp",
+  "system": {
+    "description": "<p>Nature itself intervenes against your foes within short range. Until you use a ten-minute or longer recovery, rocks trip them, vines entangle them, insects bite them, small animals distract or confuse them, and so on, hindering all their tasks. You can only use this ability when in a wilderness environment. Enabler.</p>",
+    "basic": {
+      "cost": "5",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

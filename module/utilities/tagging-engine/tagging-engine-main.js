@@ -1,3 +1,4 @@
+import {isNewUI} from "../ui-style.js";
 import {applyRecursion, changeTagStats, archiveItems} from "./tagging-engine-computation.js";
 
 export async function taggingEngineMain(actor, taggingData) {
@@ -16,6 +17,7 @@ export async function taggingEngineMain(actor, taggingData) {
       itemActive: false
     },
   }, taggingData);
+  taggingData.alt = !(taggingData.ignoreAlt && isNewUI()) && game.keyboard.isModifierActive("Alt");
 
   // Check for PC
   if (!actor || actor.type != "pc") return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.MacroOnlyAppliesToPC"));
@@ -43,11 +45,11 @@ export async function taggingEngineMain(actor, taggingData) {
 
   // Apply recursion
   if (taggingData.item.type == "recursion") {
-    applyRecursion(actor, taggingData.item);
+    applyRecursion(actor, taggingData.item, taggingData.alt);
   }
 
   // Update stats
-  if (!game.keyboard.isModifierActive("Alt")) {
+  if (!taggingData.alt) {
     if (taggingData.disableItem) {
       let disableItem = taggingData.disableItem.system.settings.statModifiers;
       await changeTagStats(actor, {

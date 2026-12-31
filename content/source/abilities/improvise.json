@@ -1,0 +1,31 @@
+{
+  "_id": "WWgeDN5iW2LSDVPL",
+  "name": "Improvise",
+  "type": "ability",
+  "img": "icons/weapons/thrown/throwing-brick.webp",
+  "system": {
+    "description": "<p>(3 Intellect):</strong> If you aren’t trained in a task, you can improvise to gain an asset on that task—a tool you cobble together, sudden insight, or just dumb luck. The asset lasts until you use a ten-minute or longer recovery. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

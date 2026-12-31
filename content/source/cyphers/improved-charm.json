@@ -1,0 +1,22 @@
+{
+  "_id": "CT9JLR0T4xMMm0Pk",
+  "name": "Improved Charm",
+  "type": "cypher",
+  "img": "icons/magic/life/heart-pink.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You have three assets on your charm task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> Something about your tone is comforting to them. You remind them of someone they like and respect. You happened to say just the right thing to put them in an agreeable mood.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

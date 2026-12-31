@@ -1,0 +1,25 @@
+{
+  "_id": "Y3E2GJ4zFfTZmGnT",
+  "name": "Efficacy Boost",
+  "type": "cypher",
+  "img": "icons/magic/symbols/cog-orange-red.webp",
+  "folder": "Power Boost Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You get two assets on an ability that requires a skill roll. You can use this cypher before or after you roll.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        0,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ],
+      "cypherKind": "powerBoost"
+    }
+  }
+}

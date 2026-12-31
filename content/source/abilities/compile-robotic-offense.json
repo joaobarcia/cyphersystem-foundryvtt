@@ -1,0 +1,28 @@
+{
+  "_id": "j61fFfMJ7WwcdLkV",
+  "name": "Compile Robotic Offense",
+  "type": "ability",
+  "img": "icons/commodities/tech/robotics-steel-jaw.webp",
+  "system": {
+    "description": "<p>Your attack against a robot or intelligent machine this round has an asset if you make it as a Last action instead of as an action or a First action. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "YbFylyGgUjaB3Aje",
+  "name": "Strong-Willed",
+  "content": "<p>You’re tough-minded, willful, and independent. No one can talk you into anything or change your mind when you don’t want it changed. This quality doesn’t necessarily make you smart, but it does make you a bastion of willpower and resolve. You likely dress and act with unique style and flair, not caring what others think.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.tX7wu4KZsVwaGCz9]{charm} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.LzzbyaXQWWbcsI37]{intimidation}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "icon": "icons/magic/fire/flame-burning-fist-strike.webp",
+      "changes": {
+        "pools": {
+          "intellect": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.tX7wu4KZsVwaGCz9",
+              "Compendium.cyphersystem.new-cypher-skills.Item.LzzbyaXQWWbcsI37"
+            ],
+            "text": "Trained in charm or intimidation"
+          }
+        ]
+      }
+    }
+  }
+}

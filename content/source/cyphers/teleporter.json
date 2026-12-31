@@ -1,0 +1,39 @@
+{
+  "_id": "z8uin6tGsY8IEAXJ",
+  "name": "Teleporter",
+  "type": "cypher",
+  "img": "icons/skills/movement/portal-silhouette-pink.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You teleport to a location within range, arriving safely. The teleportation includes your equipment but cannot bring other creatures with you. If you can’t fit in the chosen destination, you appear in the closest open space to it. Roll to determine what kind of teleportation the cypher can perform.</p><table><tr><th><strong>d00</strong></th><th><strong>Type</strong></th><th><strong>Power Level</strong></th></tr><tr><td>01–50</td><td>Bounder</td><td>Medium</td></tr><tr><td>51–80</td><td>Traveler</td><td>Advanced</td></tr><tr><td>81–95</td><td>Planetary</td><td>High</td></tr><tr><td>96–00</td><td>Interstellar</td><td>Ultra</td></tr></table><blockquote><p><em>Bounder:</em> A location within 500 feet (150 m) that you can see, or up to 500 feet in the direction and distance you specify (such as “200 feet west and 20 feet upward”).</p><p><em>Traveler:</em> A location within 500 miles (800 km) that you can see or have previously visited or seen.</p><p><em>Planetary:</em> A location on the same planet that you can see or have previously visited or seen.</p><p><em>Interstellar:</em> A location in the same galaxy that you can see or have previously visited or seen.</p></blockquote>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Teleporter",
+        "fantasy": "Scroll of Teleportation",
+        "scienceFiction": "Portal Gun"
+      },
+      "icons": {
+        "standard": "icons/skills/movement/portal-silhouette-pink.webp",
+        "fantasy": "icons/sundries/scrolls/scroll-bound-sealed-blue.webp",
+        "scienceFiction": "icons/weapons/guns/pistol-sci-fi.webp"
+      }
+    }
+  }
+}

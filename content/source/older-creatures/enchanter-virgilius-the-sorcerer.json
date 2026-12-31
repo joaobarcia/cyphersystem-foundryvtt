@@ -1,0 +1,43 @@
+{
+  "_id": "83710d8a08166660",
+  "name": "Virgilius the Sorcerer",
+  "type": "npc",
+  "img": "icons/skills/trades/academics-book-study-runes.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 21,
+        "max": 21
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>The most renowned of all the poet-sorcerers, Virgilius studies and uses the power of the written word to enhance his magical abilities. He keeps a black book, which is the source of his spells, and creates copper creatures to protect and defend him. He has a love of challenges, such as magician’s battles, and seeks them out.</p><p><strong>Combat:</strong> Can use the following abilities: <em>animate</em>, <em>blood to stone</em>, <em>enchant</em>, <em>endless passage</em>.</p><p><strong>Interaction:</strong> Virgilius is quick thinking, wily, and full of interesting schemes. Those who entertain him for longer than a moment might find him a very useful ally. However, he is also driven toward revenge, particularly on those who attempt to publicly humiliate or shame him.</p><p><strong>Use:</strong> The characters enter into a battle of wits or wills, only to discover they’re competing with Virgilius.</p><p><strong>Loot:</strong> Carries a black book</p><p><strong>Black book (artifact)</strong></p><p>level 6; allows the user to cast animate, blood to stone, enchant, or endless passage. Casting a spell from the black book costs 2 Intellect points and is an action. Depletion: 1 in 1d6</p><p><strong>Descriptions of the abilities:</strong> @UUID[Compendium.cyphersystem.older-creatures.Actor.9c93ac59da5aaf47]{Enchanter}</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 120</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Virgilius the Sorcerer",
+    "texture": {
+      "src": "icons/skills/trades/academics-book-study-runes.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 120
+      }
+    }
+  }
+}

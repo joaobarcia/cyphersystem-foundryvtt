@@ -3,8 +3,14 @@
 * @extends {ItemSheet}
 */
 
+import {setCypherKind} from "../utilities/cypher-types.js";
+import {openSections} from "../utilities/sheet-settings.js";
+import {itemHeader} from "../utilities/sheet-headers.js";
+import {itemSettings} from "../utilities/other-settings.js";
 import { getBackgroundIcon, getBackgroundIconOpacity, getBackgroundIconPath, getBackgroundImage, getBackgroundImageOverlayOpacity, getBackgroundImagePath } from "../forms/sheet-customization.js";
 import { byNameAscending } from "../utilities/sorting.js";
+import { isNewCypher } from "../utilities/rules-edition.js";
+import { isNewUI } from "../utilities/ui-style.js";
 import { archiveItems } from "../utilities/tagging-engine/tagging-engine-computation.js";
 
 export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicationMixin(foundry.applications.sheets.ItemSheetV2) {
@@ -19,7 +25,8 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
   }
 
   static DEFAULT_OPTIONS = {
-    classes: ["cyphersystem", "item-sheet"],
+    // The sheet backgrounds are light, so the text has to be dark even if Foundry's interface is dark
+    classes: ["cyphersystem", "cypher-sheet", "item-sheet", "themed", "theme-light"],
     position: {
       width: 575,
       height: 675,
@@ -42,20 +49,20 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
   }
 
   static PARTS = {
-    ability: { template: "systems/cyphersystem/templates/item-sheets/ability-sheet.html", scrollable: [".scrollable"] },
-    ammo: { template: "systems/cyphersystem/templates/item-sheets/ammo-sheet.html", scrollable: [".scrollable"] },
-    armor: { template: "systems/cyphersystem/templates/item-sheets/armor-sheet.html", scrollable: [".scrollable"] },
-    artifact: { template: "systems/cyphersystem/templates/item-sheets/artifact-sheet.html", scrollable: [".scrollable"] },
-    attack: { template: "systems/cyphersystem/templates/item-sheets/attack-sheet.html", scrollable: [".scrollable"] },
-    cypher: { template: "systems/cyphersystem/templates/item-sheets/cypher-sheet.html", scrollable: [".scrollable"] },
-    equipment: { template: "systems/cyphersystem/templates/item-sheets/equipment-sheet.html", scrollable: [".scrollable"] },
-    "lasting-damage": { template: "systems/cyphersystem/templates/item-sheets/lasting-damage-sheet.html", scrollable: [".scrollable"] },
-    material: { template: "systems/cyphersystem/templates/item-sheets/material-sheet.html", scrollable: [".scrollable"] },
-    oddity: { template: "systems/cyphersystem/templates/item-sheets/oddity-sheet.html", scrollable: [".scrollable"] },
-    "power-shift": { template: "systems/cyphersystem/templates/item-sheets/power-shift-sheet.html", scrollable: [".scrollable"] },
-    recursion: { template: "systems/cyphersystem/templates/item-sheets/recursion-sheet.html", scrollable: [".scrollable"] },
-    skill: { template: "systems/cyphersystem/templates/item-sheets/skill-sheet.html", scrollable: [".scrollable"] },
-    tag: { template: "systems/cyphersystem/templates/item-sheets/tag-sheet.html", scrollable: [".scrollable"] },
+    ability: { template: "systems/cyphersystem/templates/item-sheets/ability-sheet.html", scrollable: [".scrollable.active"] },
+    ammo: { template: "systems/cyphersystem/templates/item-sheets/ammo-sheet.html", scrollable: [".scrollable.active"] },
+    armor: { template: "systems/cyphersystem/templates/item-sheets/armor-sheet.html", scrollable: [".scrollable.active"] },
+    artifact: { template: "systems/cyphersystem/templates/item-sheets/artifact-sheet.html", scrollable: [".scrollable.active"] },
+    attack: { template: "systems/cyphersystem/templates/item-sheets/attack-sheet.html", scrollable: [".scrollable.active"] },
+    cypher: { template: "systems/cyphersystem/templates/item-sheets/cypher-sheet.html", scrollable: [".scrollable.active"] },
+    equipment: { template: "systems/cyphersystem/templates/item-sheets/equipment-sheet.html", scrollable: [".scrollable.active"] },
+    "lasting-damage": { template: "systems/cyphersystem/templates/item-sheets/lasting-damage-sheet.html", scrollable: [".scrollable.active"] },
+    material: { template: "systems/cyphersystem/templates/item-sheets/material-sheet.html", scrollable: [".scrollable.active"] },
+    oddity: { template: "systems/cyphersystem/templates/item-sheets/oddity-sheet.html", scrollable: [".scrollable.active"] },
+    "power-shift": { template: "systems/cyphersystem/templates/item-sheets/power-shift-sheet.html", scrollable: [".scrollable.active"] },
+    recursion: { template: "systems/cyphersystem/templates/item-sheets/recursion-sheet.html", scrollable: [".scrollable.active"] },
+    skill: { template: "systems/cyphersystem/templates/item-sheets/skill-sheet.html", scrollable: [".scrollable.active"] },
+    tag: { template: "systems/cyphersystem/templates/item-sheets/tag-sheet.html", scrollable: [".scrollable.active"] },
   }
 
   static TABS = {
@@ -113,7 +120,7 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
       if (context.actor?.system.settings.general.gameMode === "Strange") {
         context.tabs.tags.tooltip = "CYPHERSYSTEM.Recursions";
         context.tabs.tags.icon = "fa-item fa-solid fa-at";
-      } else if (!context.actor?.system.settings.general.tags.active || this.item.system?.settings?.general?.unmaskedForm === "Teen")
+      } else if (!context.actor?.system?.settings?.general?.tags?.active || this.item.system?.settings?.general?.unmaskedForm === "Teen")
         delete context.tabs.tags;
     }
 
@@ -151,6 +158,7 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
     // Sheet settings
     context.sheetSettings = {};
     context.sheetSettings.isGM = game.user.isGM;
+    context.sheetSettings.c2Damage = isNewCypher();
     context.sheetSettings.isObserver = !this.isEditable;
     context.sheetSettings.rollButtons = game.settings.get("cyphersystem", "rollButtons");
     context.sheetSettings.useAllInOne = game.settings.get("cyphersystem", "itemMacrosUseAllInOne");
@@ -191,6 +199,7 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
       } else if (this.item.system.basic.type[0] == 2 && this.item.system.basic.type[1] == 1) {
         title = game.i18n.localize("CYPHERSYSTEM.ManifestFantasticCypher");
       }
+
 
       if (this.item.system.basic.type[0] == 0) {
         // No type
@@ -325,12 +334,17 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
       "light armor": "CYPHERSYSTEM.LightArmor",
       "medium armor": "CYPHERSYSTEM.MediumArmor",
       "heavy armor": "CYPHERSYSTEM.HeavyArmor",
+      ...(isNewCypher() || this.item.system.basic?.type == "shield" ? { "shield": "CYPHERSYSTEM.Shield" } : {}),
       "artifact": "CYPHERSYSTEM.Artifact",
       "special ability": "CYPHERSYSTEM.SpecialAbility",
       "n/a": "CYPHERSYSTEM.n/a"
     };
 
+    // Keep showing Expert on items that already use it, so the rating isn't lost when changing the rules edition
+    const ratings = [this.item.system.basic?.rating, this.item.system.basic?.skillRating, this.item.system.settings?.rollButton?.skill];
+    const showExpert = isNewCypher() || ratings.includes("Expert");
     context.skillRatingChoices = {
+      ...(showExpert ? { "Expert": "CYPHERSYSTEM.Expert" } : {}),
       "Specialized": "CYPHERSYSTEM.Specialized",
       "Trained": "CYPHERSYSTEM.Trained",
       "Practiced": "CYPHERSYSTEM.Practiced",
@@ -370,7 +384,28 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
     context.numberAssetChoices = {
       "0": 0,
       "1": 1,
-      "2": 2
+      "2": 2,
+      ...(isNewCypher() ? { "3": 3 } : {})
+    };
+
+    context.abilityActionChoices = {
+      "": "CYPHERSYSTEM.NormalAction",
+      "first": "CYPHERSYSTEM.FirstAction",
+      "last": "CYPHERSYSTEM.LastAction"
+    };
+
+    context.attackActionChoices = {
+      "": "CYPHERSYSTEM.ActionByWeaponType",
+      "action": "CYPHERSYSTEM.NormalAction",
+      "first": "CYPHERSYSTEM.FirstAction",
+      "last": "CYPHERSYSTEM.LastAction"
+    };
+
+    context.defenseChoices = {
+      "": "CYPHERSYSTEM.None",
+      "block": "CYPHERSYSTEM.Block",
+      "dodge": "CYPHERSYSTEM.Dodge",
+      "treatment": "CYPHERSYSTEM.Treatment"
     };
 
     context.effortLevelChoices = {
@@ -440,7 +475,23 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
       if (labelTagsCategory4) context.tagsCategoryChoices["TagFour"] = labelTagsCategory4;
     }
 
+    if (isNewUI()) {
+      context.header = itemHeader(this.item, context);
+      context.settingsSections = itemSettings(this.item, context);
+      if (context.settingsSections.length == 0) delete context.tabs.settings;
+    }
+
     return context;
+  }
+
+  _onChangeForm(formConfig, event) {
+    if (event.target.classList.contains("cypher-kind")) return setCypherKind(this.item, event.target.value);
+    return super._onChangeForm(formConfig, event);
+  }
+
+  _syncPartState(partId, newElement, priorElement, state) {
+    openSections(newElement, state.details);
+    super._syncPartState(partId, newElement, priorElement, state);
   }
 
   static async #onIdentifyItem(event, target) {
@@ -481,7 +532,7 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
       "system.description": item.system.description,
       "system.basic.rating": item.system.settings.rollButton.skill,
       "system.settings.rollButton.pool": item.system.basic.pool,
-      "system.settings.rollButton.additionalCost": item.system.basic.cost
+      "system.settings.rollButton.additionalCost": parseInt(item.system.basic.cost) || 0  // the cost can also be "3+"
     };
 
     await foundry.documents.Item.implementation.createDocuments([itemData], {parent: actor});
@@ -507,7 +558,7 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
       "system.basic.steps": item.system.settings.rollButton.additionalSteps,
       "system.basic.skillRating": item.system.settings.rollButton.skill,
       "system.settings.rollButton.pool": item.system.basic.pool,
-      "system.settings.rollButton.additionalCost": item.system.basic.cost
+      "system.settings.rollButton.additionalCost": parseInt(item.system.basic.cost) || 0  // the cost can also be "3+"
     };
 
     await foundry.documents.Item.implementation.createDocuments([itemData], {parent: actor});
@@ -575,6 +626,7 @@ export class CypherItemSheet extends foundry.applications.api.HandlebarsApplicat
       });
     }
     this.render(true);
+
 
     async function addOrRemoveFromArray(array) {
       if (array.includes(tag._id)) {

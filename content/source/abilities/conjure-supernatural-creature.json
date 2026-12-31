@@ -1,0 +1,27 @@
+{
+  "_id": "97VxvsfteVP00azP",
+  "name": "Conjure Supernatural Creature",
+  "type": "ability",
+  "img": "icons/magic/fire/elemental-creature-horse.webp",
+  "system": {
+    "description": "<p>A supernatural creature from another dimension such as an angel, demon, or elemental manifests in a physical form within immediate range. The creature acts according to its nature, usually by attacking a nearby foe that is opposed to its own ethos (an angel would attack a demon or necromancer, a demon would attack an innocent or a holy priest, and an elemental would attack a creature of the opposing element). The creature remains until you use a ten-minute or longer recovery, then fades away (although a demon or elemental might remain for a while to cause trouble).</p><p><em>Effort:</em> Make the supernatural creature understand you and obey your verbal instructions.</p><p>Action to initiate.</p><blockquote><p><strong>Angel:</strong> level 5; health 15; physical, magical, or energy attack inflicts 6 damage; flies a short distance each round</p><p><strong>Demon:</strong> level 5; health 25; physical, magical, or energy attack inflicts 6 damage; flies a short distance each round</p><p><strong>Elemental:</strong> level 5; health 25; physical or energy attack inflicts 5 damage; amorphous form can pass through spaces as small as 1 foot (30 cm); air elemental flies a long distance each round; earth elemental has Armor 3; fire elemental has Armor 10 against fire; water elemental swims a long distance each round</p></blockquote>",
+    "basic": {
+      "cost": "7+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "5wmKn3cuoGChRUdi",
+  "name": "Agile Wit",
+  "type": "ability",
+  "img": "icons/skills/social/peace-luck-insult.webp",
+  "system": {
+    "description": "<p>When attempting a Speed task, you can spend points from your Intellect Pool instead of your Speed Pool, and vice versa. Use the Edge stat for the Pool you’re spending points from.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

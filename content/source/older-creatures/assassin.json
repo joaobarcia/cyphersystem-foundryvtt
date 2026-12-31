@@ -1,0 +1,43 @@
+{
+  "_id": "90d95d05a91d1a6b",
+  "name": "Assassin",
+  "type": "npc",
+  "img": "icons/skills/melee/strike-dagger-poison-dripping-green.webp",
+  "folder": "General",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>An assassin kills with poison, with high-velocity bullets from a distance, or by arranging for an unfortunate accident. Assassins accept contracts from governments, corporations, crime bosses, and aggrieved former partners, though some assassins pay themselves by tracking criminals anywhere to collect on “dead or alive” bounties.</p><p><strong>Motive:</strong> Murder (usually for hire)</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Stealth and deception tasks as level 8; when attacking from hiding, melee and ranged attacks as level 7</p><p><strong>Combat:</strong> An assortment of small weapons are hidden about an assassin’s body. They can also coat their weapons or ammo with a level 6 poison @NewCypher[that inflicts an additional major wound on victims who fail a Might defense roll]{that moves victims who fail a Might defense roll one step down the damage track}.</p><p><strong>Interaction:</strong> Some assassins have a sort of integrity about their work and can’t be dissuaded from completing their contracts with bribes.</p><p><strong>Use:</strong> An assassin is greatly feared by anyone with powerful, wealthy enemies.</p><p><strong>Loot:</strong> Aside from their weapons and poisons, most assassins have currency equivalent to a very expensive item and maybe one or two cyphers.</p><p><strong>GM Intrusion:</strong> The character loses their next turn, stunned, after recognizing the assassin to be the same murderer who killed someone important to them in the past.</p><p><strong>Genres:</strong> Post-Apocalyptic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 373@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Assassin",
+    "texture": {
+      "src": "icons/skills/melee/strike-dagger-poison-dripping-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Post-Apocalyptic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 373
+      }
+    }
+  }
+}

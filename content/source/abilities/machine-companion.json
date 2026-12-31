@@ -1,0 +1,28 @@
+{
+  "_id": "2tUs1xcgTcekq38b",
+  "name": "Machine Companion",
+  "type": "ability",
+  "img": "icons/commodities/tech/robotics-steel-jaw.webp",
+  "system": {
+    "description": "<p>You create, find, or otherwise acquire a level 3 intelligent machine companion follower that accompanies you and acts as you direct. If it’s destroyed, it can be restored using your resources if you spend a few days tinkering.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "hgBGEAuXL4QIxHNb",
+  "name": "Cold weather camping gear",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/survival/bedroll-worn-blue.webp",
+  "system": {
+    "description": "<p>Wounds from cold temperature environments are reduced by two steps</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

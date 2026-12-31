@@ -1,0 +1,29 @@
+{
+  "_id": "NAAkHjmR3ZBGG062",
+  "name": "Monomolecular blade",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/daggers/dagger-glowing-white.webp",
+  "system": {
+    "description": "<p>Light weapon, ignores 1 point of physical armor, cuts through physical materials up to level 6</p>",
+    "price": {
+      "category": "very expensive"
+    },
+    "basic": {
+      "type": "light weapon",
+      "damage": 2,
+      "modifier": "eased",
+      "steps": 1,
+      "range": "",
+      "notes": "ignores 1 point of physical armor, cuts through physical materials up to level 6"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

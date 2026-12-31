@@ -1,0 +1,27 @@
+{
+  "_id": "NWquXiVZmdkknAMM",
+  "name": "Flash Across the Miles",
+  "type": "ability",
+  "img": "icons/magic/lightning/bolt-strike-streak-yellow.webp",
+  "system": {
+    "description": "<p>You move as a bolt of lightning almost instantaneously to a location you’re familiar with on the same planet. The location must be outdoors or open to the sky.</p><p><em>Effort:</em> Travel to an indoor location if a lightning bolt could find an open route to that spot from the outside (such as through a window or doorway).</p><p>Action.</p>",
+    "basic": {
+      "cost": "6+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

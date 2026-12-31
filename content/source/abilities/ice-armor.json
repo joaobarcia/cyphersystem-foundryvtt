@@ -1,0 +1,27 @@
+{
+  "_id": "yTpTs0vIPgmVPtMu",
+  "name": "Ice Armor",
+  "type": "ability",
+  "img": "icons/magic/water/barrier-ice-shield.webp",
+  "system": {
+    "description": "<p>You cover your body in a sheen of ice until you use a ten-minute or longer recovery, easing your Might defense rolls to block attacks.</p><p>In addition, reduce the severity of wounds from cold and ice effects used against you by one step (major to moderate, moderate to minor, minor to none). For example, if you are hit by a blast of cold that causes a moderate wound, you instead take a minor wound.</p><p>You can make a “cold touch” light unarmed attack against a foe, inflicting 2 cold damage from the ice armor if your attack succeeds.</p><p>Enabler.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

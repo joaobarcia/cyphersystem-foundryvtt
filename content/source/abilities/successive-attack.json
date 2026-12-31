@@ -1,0 +1,26 @@
+{
+  "_id": "8NhAG6f3DHLUZjGB",
+  "name": "Successive Attack",
+  "type": "ability",
+  "img": "icons/skills/melee/strikes-sword-scimitar.webp",
+  "system": {
+    "description": "<p><em>2 Speed or Might</em></p><p>Once per turn if you take down a foe, you can immediately make another attack on that same turn against a new foe within your reach as an extra action on your turn. You can use this ability with melee attacks and ranged attacks. Enabler.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

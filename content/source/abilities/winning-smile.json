@@ -1,0 +1,28 @@
+{
+  "_id": "d06HVw3NAarfOqdI",
+  "name": "Winning Smile",
+  "type": "ability",
+  "img": "icons/creatures/abilities/mouth-teeth-human.webp",
+  "system": {
+    "description": "<p>When you roll to charm or influence someone and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) Your increased influence persists until your next ten-minute or longer recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action.</p>",
+    "basic": {
+      "cost": "2+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

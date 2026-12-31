@@ -1,0 +1,31 @@
+{
+  "_id": "BZbuk9GZCz6hPW6E",
+  "name": "Fast Kill",
+  "type": "ability",
+  "img": "icons/skills/melee/strike-slashes-red.webp",
+  "system": {
+    "description": "<p><em>2 Might or Speed</em></p><p>When you hit with a melee or ranged attack, you deal an additional 4 damage. You can’t use this ability in two consecutive rounds. Enabler.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

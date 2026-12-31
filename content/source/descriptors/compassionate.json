@@ -1,0 +1,26 @@
+{
+  "_id": "5uiqeBCnzZkV7bTz",
+  "name": "Compassionate",
+  "content": "<p>Helping others is your calling. It’s why you’re here. Others delight in your outgoing and charitable nature, and you delight in their happiness. You’re at your best when you’re aiding others, whether by treating their injuries, helping them with a task, or putting the best face on a bad situation for the sake of morale.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.xdK9GXCTRuw2AlPg]{animal care} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.FhLm5TFm58Fzu2Q0]{healing}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "icon": "icons/magic/life/heart-hand-gold-green.webp",
+      "changes": {
+        "pools": {
+          "intellect": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.xdK9GXCTRuw2AlPg",
+              "Compendium.cyphersystem.new-cypher-skills.Item.FhLm5TFm58Fzu2Q0"
+            ],
+            "text": "Trained in animal care or healing"
+          }
+        ]
+      }
+    }
+  }
+}

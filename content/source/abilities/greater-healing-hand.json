@@ -1,0 +1,31 @@
+{
+  "_id": "9N6ghrrZBvTM6Xre",
+  "name": "Greater Healing Hand",
+  "type": "ability",
+  "img": "icons/magic/life/heart-cross-strong-flame-green.webp",
+  "system": {
+    "description": "<p>You remove all of a touched character’s minor wounds, reduce two moderate wounds to minor wounds, or reduce two major wounds to moderate wounds.</p><p>Each time you use Greater Healing Hand, the Intellect point cost increases by 2. The cost returns to its base value after you use a recovery.</p><p>Enabler.</p>",
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_id": "1j22Rsyqv0e9uqUP",
+  "name": "Book of lore",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/books/book-embossed-gold-red.webp",
+  "system": {
+    "description": "<p>Asset on one type of knowledge tasks</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

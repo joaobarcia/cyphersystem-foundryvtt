@@ -2,6 +2,8 @@ import {renderGMIForm} from "../forms/gmi-range-sheet.js";
 import {updateRollDifficultyForm} from "../forms/roll-difficulty-sheet.js";
 import {executeMacroAsGM} from "../macros/macros-scripting.js";
 import {deleteChatMessage, giveAdditionalXP} from "./actor-utilities.js";
+import {moveItem, showGivenItem} from "./give-items.js";
+import {claimItem, showClaimedItem} from "./offered-items.js";
 import {resetDifficulty} from "./roll-engine/roll-engine-main.js";
 import {notifyAboutGMI} from "../macros/macros.js";
 
@@ -13,6 +15,10 @@ export function gameSockets() {
     if (data.operation === "notifyAboutGMI") notifyAboutGMI(data.actorId, data.notification);
     if (data.operation === "updateRollDifficultyForm") updateRollDifficultyForm();
     if (data.operation === "resetDifficulty") resetDifficulty();
+    if (data.operation === "claimItem") claimItem(data);
+    if (data.operation === "showClaimedItem") showClaimedItem(data);
+    if (data.operation === "moveItem") moveItem(data);
+    if (data.operation === "showGivenItem") showGivenItem(data);
     if (data.operation === "executeMacroAsGM") executeMacroAsGM(data.macroUuid, data.rollData);
   });
 }

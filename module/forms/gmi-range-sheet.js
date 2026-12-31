@@ -2,6 +2,8 @@
 * Extend the basic ActorSheet with some very simple modifications
 * @extends {ApplicationV2}
 */
+import {getDialogBackground, styleWindow} from "./sheet-customization.js";
+
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api
 
 export class GMIRangeSheet extends HandlebarsApplicationMixin(ApplicationV2) {
@@ -37,6 +39,10 @@ export class GMIRangeSheet extends HandlebarsApplicationMixin(ApplicationV2) {
     }
   }
 
+  _initializeApplicationOptions(options) {
+    return styleWindow(super._initializeApplicationOptions(options), 440);
+  }
+
   async _prepareContext(options) {
     // Basic data
     const context = await super._prepareContext(options)
@@ -51,8 +57,23 @@ export class GMIRangeSheet extends HandlebarsApplicationMixin(ApplicationV2) {
       }
     }
 
+    context.sheetSettings = getDialogBackground();
+    context.ranges = this.#ranges(context);
+
     // Return data
     return context;
+  }
+
+  // New UI: either one row for everyone, or a row for each character and one that changes all
+  #ranges({actors, isGM, useGlobalGMIRange, globalGMIRange}) {
+    const text = (range) => (range == 1) ? "1" : `1–${range}`;
+    const all = { name: game.i18n.localize("CYPHERSYSTEM.AllPCs"), img: "systems/cyphersystem/icons/actors/group.svg", canEdit: isGM };
+    if (useGlobalGMIRange) return [{ ...all, id: "global", text: text(globalGMIRange) }];
+    const rows = actors.map((actor) => ({
+      id: actor.id, name: actor.name, img: actor.img, canEdit: actor.isOwner, text: text(actor.system.basic.gmiRange)
+    }));
+    if (isGM && rows.length > 1) rows.push({ ...all, id: "allActors", text: "" });
+    return rows;
   }
 
   /**

@@ -1,0 +1,25 @@
+{
+  "_id": "zHl9ppKnwV79RlZ3",
+  "name": "Area Boost",
+  "type": "cypher",
+  "img": "icons/magic/fire/explosion-fireball-large-blue.webp",
+  "folder": "Power Boost Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Your ability affects a larger area. If it normally affects one creature, it also affects the immediate area around that creature. Abilities that already affect an area increase to the next larger area size (immediate to short, short to long, long to very long, very long to 1,000 feet [300 m] across).</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        0,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ],
+      "cypherKind": "powerBoost"
+    }
+  }
+}

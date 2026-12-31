@@ -1,0 +1,63 @@
+{
+  "_id": "WJMQZs0YrH5UVNXo",
+  "name": "Pilot",
+  "content": "<p>You’re sensitive to the slightest vibration and yaw of ion, nuclear, and chemical rocket-propelled spacecraft, honed during many hundreds of hours of test flights, combat missions, and your personal zeal for piloting interplanetary craft between moons and planets. Your job combines sophisticated course plotting, long periods of gradual acceleration and deceleration, and, sometimes, intense moments of action where your reaction times make the difference between arriving at your destination and your spacecraft becoming one more drifting hulk in a decaying orbit.</p><p>If the team’s mission requires an interplanetary trip, it’s your job to get everyone there. Should enemy craft threaten the trip, your superior piloting skills help keep everyone alive, up to and including the Soldiers who, scary as they may be, probably couldn’t last ten seconds piloting through an interplanetary naval engagement.</p><h2>Background Options</h2><ul><li>You grew up in a floating city above Venus, until a crack in the dome required evacuation. Fancy shuttle piloting saved you, but most people died. Ever since, you’ve tried to improve your own piloting skills.</li><li>After mustering out of service three years ago, you’ve been taking odd jobs piloting cargo craft.</li><li>Raised in an experimental AI creche later deemed unethical and illegal, you’ve taken pains to hide your past, but secretly feel that persecution of artificial people is unjust.</li><li>Your niece recently contacted you, asking you to teach her how to pilot spacecraft.</li><li>You and your family were selected to be part of the first crew in a generation ship, but rebels seized it, killing almost everyone. You still harbor thoughts of vengeance.</li><li>Crashing an experimental warcraft four months ago ended your test pilot career.</li><li>Not long ago you returned from a years-long outer-planet survey; only you survived.</li><li>Due at least in part to your long absences, your marriage fractured last month.</li></ul><h2>Pilot Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +1 to Speed Pool</li><li>Add +3 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapon)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.U50GykOHwbYzFbaD]{Born to Pilot} (2+ Intellect)</h3><p>When you roll to pilot a spacecraft and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) Spacecraft piloting tasks include specific maneuvers like safely docking the craft, turning or accelerating the ship gradually enough to avoid dangerously high gravity for sustained periods, noticing something unusual come up on the sensors, and so on.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>This ability renews when you take a recovery.</p><p>Action.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.lrSasr29EHQM8DUe]{Expert Space Pilot}</h3><p>You are trained in piloting spacecraft.</p><p><em>At tier 6:</em> You can become an expert in piloting spacecraft if you are already specialized, but you must gain the skill normally (such as from a character advancement).</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xmSqOy55TbHtm3t8]{Piloting Flourish}</h3><p>When you handle a spacecraft, your impressive piloting chops, your diverting quips, and/or a certain something in the way you accomplish a maneuver entertains or impresses others. One creature you choose on or near the spacecraft who can see you or is otherwise aware of your maneuver gains an asset to their next task if taken within a round or two.</p><p><em>At tier 3:</em> You can impress up to three chosen creatures simultaneously.</p><p>Enabler.</p><h2>Pilot Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.0outE4IZZvHQPcR4]{vacuum pistol} and a weapon @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.0TRF0TpfuyuaeL5A]{energy pack} (50 shots), appropriate clothing, @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.kcO57FpXgew5Zbvt]{spray-on impact armor} (ten uses), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1]{smart device} (glasses, badge, ring, or the like), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA]{breather}, an environmental tent, a single-use @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk]{vacuum suit}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.UYvRbvElbHR5m1vB]{first aid kit}, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv]{everlight}, two days of rations and water, a grooming and toiletry kit, and eyeshades. Your character also starts with currency equivalent to a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction"
+      ],
+      "icon": "icons/equipment/head/hat-flight-goggles.webp",
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "speed": 1,
+          "intellect": 3
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.kcO57FpXgew5Zbvt",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.0TRF0TpfuyuaeL5A",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.UYvRbvElbHR5m1vB",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.0outE4IZZvHQPcR4",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.U50GykOHwbYzFbaD"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lrSasr29EHQM8DUe"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xmSqOy55TbHtm3t8"
+          }
+        ]
+      }
+    }
+  }
+}

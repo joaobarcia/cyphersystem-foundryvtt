@@ -1,0 +1,43 @@
+{
+  "_id": "12c49934da9ac724",
+  "name": "Mad Scientist",
+  "type": "npc",
+  "img": "icons/consumables/potions/bottle-conical-fumes-green.webp",
+  "folder": "Horror",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>A mad scientist is someone who delves into areas of science best left unexamined, abandoning ethics and pushing for what can be created without asking if it should be.</p><p><strong>Motive:</strong> Understanding and exploiting reality</p><p><strong>Environment:</strong> Usually in a lab</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Defends as level 6 due to a gadget (or cypher); knowledge of advanced science as level 7</p><p><strong>Combat:</strong> Mad scientists are usually accompanied by security guards, robots, zombies, or some other appropriate creature. A mad scientist can attempt to take command of an enemy’s technological device (armor, a weapon, a cypher, a robot, and so on) within short range for up to one minute using a handheld device.</p><p>Mad scientists usually have access to a long-range energy or high-velocity weapon that @NewCypher[inflicts a moderate wound]{inflicts 7 points of damage}. They often carry manifest cyphers that increase Armor, confuse opponents’ senses, or transform themselves into a form that eases all their actions by two steps.</p><p><strong>Interaction:</strong> Mad scientists are narcissistic and love to monologue about their work. They negotiate but usually are sociopathic and don’t care about other people. Some are filled with self-loathing but too far gone to feel they can change.</p><p><strong>Use:</strong> Blackouts and strange noises have been traced to a location found to hold a secret lab where a scientist is creating something amazing and monstrous.</p><p><strong>Loot:</strong> Mad scientists have a few manifest cyphers and possibly an artifact.</p><p><strong>GM Intrusion:</strong> The mad scientist produces a gadget or cypher that proves to be the perfect answer to a dilemma at hand.</p><p><strong>Genres:</strong> Horror</p><p><strong>Older edition:</strong> Stay Alive!, page 118@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Mad Scientist",
+    "texture": {
+      "src": "icons/consumables/potions/bottle-conical-fumes-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Horror"
+      ],
+      "source": {
+        "book": "Stay Alive!",
+        "page": 118
+      }
+    }
+  }
+}

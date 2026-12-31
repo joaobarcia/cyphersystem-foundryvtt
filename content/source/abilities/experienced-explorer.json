@@ -1,0 +1,31 @@
+{
+  "_id": "0ATfsfE0sNBz8Py1",
+  "name": "Experienced Explorer",
+  "type": "ability",
+  "img": "icons/tools/navigation/compass-brass-blue-red.webp",
+  "system": {
+    "description": "<p>Your experience with creatures, plants, and substances in various regions gives you some additional protection against them. Your defense rolls against poison are eased and you reduce wounds from poison by one step (major to moderate, moderate to minor, minor to none). For example, if you are bitten by a snake whose poison inflicts a moderate wound, you take only a minor wound from the poison.</p><p>You are immune to natural diseases.</p><p>When in the wild, natural effects such as tall grass, thick brush, rugged terrain, landslides, and bad weather do not hinder you or slow your movement, and any wounds from them are reduced by one step.</p><p>Finally, you can find edible food and potable water in the wilderness, enough to feed yourself and a few other people, if given an hour or so to explore.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "_id": "rRkQNj0BmlBdhHzG",
+  "name": "Hunts",
+  "content": "<p>You are a stalking hunter who excels at bringing down your selected quarry, whether person or beast.</p><ul><li><em>Genre themes:</em> assassin or ranger (fantasy), bounty hunter (real world, science fiction, superhero)</li><li><em>GM intrusions:</em> Your target notices you. The target isn’t as vulnerable as it seemed. Someone reacts poorly to knowing you hunt.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.mu0kkx25wpQ9L1gz]{Hunter’s Determination}</h3><p>When you attack a foe and miss, you gain an asset on your attacks and defenses against that foe. If you miss them again, you gain a second asset against them. You lose these assets if you change targets or the combat ends. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.LmZ6TmgSBjuCKVsp]{Knowledge of Nature}</h3><p>While in the wilderness, you can always find edible food of some kind and potable water if it exists. Likewise, you can find medicinal herbs or natural remedies that grant you an asset on treatments to heal wounds, disease, or poison.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w]{Sneak Attack} (1 Speed)</h3><p>If you attack a foe under one of the following conditions, your light melee or light ranged weapon attack inflicts an additional 5 damage on a successful hit. (This ability doesn’t work with medium or heavy weapons.)</p><ul><li>You attack with surprise.</li><li>An ally uses their action to ease your attack.</li><li>Your foe’s defenses are hindered due to some other ongoing direct distraction.</li><li>Your foe is unable to take their next turn due to some disabling attack or situation.</li></ul><p>First action.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E]{Fast Kill} (2 Might or Speed)</h3><p>When you hit with a melee or ranged attack, you deal an additional 4 damage. You can’t use this ability in two consecutive rounds. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.MMmEVVPOugQIKZQu]{Quarry} (2 Intellect)</h3><p>You pick a creature and focus your intention on pursuing them. Choose one creature you can see to become your quarry. You gain an asset on all tasks involving following, understanding, interacting with, attacking, or defending against your quarry. This asset includes hunting-related tasks, if appropriate, such as skinning, dressing, the best way to prepare and preserve any resulting game meat, and so on. You can have only one quarry at a time. Action to initiate.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.BdtJtgYnXjzJvUIW]{Awareness} (3 Intellect)</h3><p>You become hyperaware of your surroundings until you use a ten-minute or longer recovery. You are aware of all living things within long range (including their general position). By using an action to concentrate, you can choose one of them and attempt to learn their general health and power level. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.zQeQHm41jB6Brqlb]{Horde Fighting}</h3><p>When two or more foes attack you at once in melee, you can use them against each other. Each round, choose whether you gain an asset to block and dodge rolls against them or to attack rolls against them. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.dMT25CpNFXkHNn4g]{Poison Crafter}</h3><p>If you have about an hour, you can use your resources to craft one dose of poison you can use as a contact poison on a weapon. A weapon coated with the poison (requiring a Last action to carefully apply) inflicts an additional 2 damage until you use a one-hour or longer recovery.</p><p>Your experience with poison gives you some additional related benefits. You gain an asset on detecting, identifying, and resisting poison. Your defense rolls against poison are eased, and you take 2 less Speed damage from poison (if the poison inflicts Speed damage) or reduce wounds from poison by one step (major to moderate, moderate to minor, minor to none). For example, if you are hit by an attack that adds a moderate wound from poison, you only take a minor wound from the poison.</p><blockquote><p>Poison crafting uses resource points—in this case, use Craft Cypher and the weapon augmentation cypher to create a poison you can apply to your weapon. The poison, a manifest cypher, applies toward your cypher limit.</p></blockquote><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.sr28NSO0B1A31xgv]{Better Sneak Attack}</h3><p>When using Sneak Attack, you gain an asset on the attack. On your next turn, your target takes an additional 5 damage (ignores armor). The target can prevent this additional damage by taking a recovery, using any ability that heals it, or using its action to attend to the injury. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.lRU0sjPPJw4feUww]{Sprint and Grab} (2 Speed)</h3><p>You move a short distance and make a melee attack to grab a foe of your size or smaller. (Unlike a normal situation of taking an action and moving a short distance, this doesn’t hinder your tasks.) A successful attack means you grab the foe and bring it to a halt if it was moving (this can be treated as a tackle, if appropriate). Action.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.HETrnfy4EMkATeRQ]{Damage Dealer}</h3><p>You’ve become better at killing with one kind of weapon. Choose one melee or ranged weapon. You inflict an additional 3 damage with this weapon. You can select this ability up to two times for any particular weapon (for a total of 6 damage).</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.lDiItDH8smt1b5uG]{Hunter’s Drive} (5 Intellect)</h3><p>You gain greater prowess in the hunt. If your quarry is within 10 miles (16 km) of you, your movement rate is doubled if you are trying to reach them.</p><p>You gain an additional asset on tasks related to your quarry.</p><p>This ability lasts until you use a ten-minute or longer recovery.</p><p>Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.XJT2A5g0a2MtNbY7]{Escape Plan}</h3><p>When you kill a foe, you can attempt a stealth task as an extra action on your turn to hide from anyone around, assuming that a suitable hiding place is nearby. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO]{Lethal Strike} (6 Speed)</h3><p>With a swift and sudden melee or ranged weapon attack, you strike a foe in a vital spot. If you hit, you inflict an additional 7 damage. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.WXtlMrUWsT00LBcN]{Multiple Quarries}</h3><p>When you activate Quarry, you can select four creatures you can see to be your quarry instead of just one. Each additional quarry you select adds 2 Intellect to the cost of Quarry. Enabler.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "icon": "icons/skills/ranged/target-bullseye-archer-orange.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.mu0kkx25wpQ9L1gz"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LmZ6TmgSBjuCKVsp"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MMmEVVPOugQIKZQu"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BdtJtgYnXjzJvUIW"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zQeQHm41jB6Brqlb"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dMT25CpNFXkHNn4g"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sr28NSO0B1A31xgv"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lRU0sjPPJw4feUww"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HETrnfy4EMkATeRQ"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lDiItDH8smt1b5uG"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.XJT2A5g0a2MtNbY7"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WXtlMrUWsT00LBcN"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Hunter’s Determination",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LmZ6TmgSBjuCKVsp",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MMmEVVPOugQIKZQu",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.mu0kkx25wpQ9L1gz"
+        },
+        {
+          "name": "Knowledge of Nature",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.mu0kkx25wpQ9L1gz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LmZ6TmgSBjuCKVsp"
+        },
+        {
+          "name": "Sneak Attack",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LmZ6TmgSBjuCKVsp",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MMmEVVPOugQIKZQu",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w"
+        },
+        {
+          "name": "Quarry",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.dMT25CpNFXkHNn4g",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.zQeQHm41jB6Brqlb"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MMmEVVPOugQIKZQu"
+        },
+        {
+          "name": "Fast Kill",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.zQeQHm41jB6Brqlb",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BdtJtgYnXjzJvUIW"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+        },
+        {
+          "name": "Poison Crafter",
+          "tier": 3,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lRU0sjPPJw4feUww"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.dMT25CpNFXkHNn4g"
+        },
+        {
+          "name": "Horde Fighting",
+          "tier": 3,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lRU0sjPPJw4feUww",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sr28NSO0B1A31xgv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.zQeQHm41jB6Brqlb"
+        },
+        {
+          "name": "Awareness",
+          "tier": 3,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sr28NSO0B1A31xgv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BdtJtgYnXjzJvUIW"
+        },
+        {
+          "name": "Sprint and Grab",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sr28NSO0B1A31xgv",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lDiItDH8smt1b5uG",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.HETrnfy4EMkATeRQ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lRU0sjPPJw4feUww"
+        },
+        {
+          "name": "Better Sneak Attack",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.lRU0sjPPJw4feUww",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.HETrnfy4EMkATeRQ"
+          ],
+          "note": "Requires Sneak Attack",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sr28NSO0B1A31xgv"
+        },
+        {
+          "name": "Hunter’s Drive",
+          "tier": 5,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WXtlMrUWsT00LBcN",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.XJT2A5g0a2MtNbY7"
+          ],
+          "note": "Requires Quarry",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lDiItDH8smt1b5uG"
+        },
+        {
+          "name": "Damage Dealer",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.XJT2A5g0a2MtNbY7"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HETrnfy4EMkATeRQ"
+        },
+        {
+          "name": "Multiple Quarries",
+          "tier": 6,
+          "column": 0,
+          "to": [],
+          "note": "Requires Quarry",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WXtlMrUWsT00LBcN"
+        },
+        {
+          "name": "Lethal Strike",
+          "tier": 6,
+          "column": 2,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+        },
+        {
+          "name": "Escape Plan",
+          "tier": 6,
+          "column": 4,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.XJT2A5g0a2MtNbY7"
+        }
+      ]
+    }
+  }
+}

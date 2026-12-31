@@ -1,0 +1,23 @@
+{
+  "_id": "Fl2JUvcDyZPcwRy8",
+  "name": "Improvised Shelter",
+  "type": "cypher",
+  "img": "icons/magic/nature/barrier-shield-wood-vines.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You find something in the area that is large enough to cover you, providing shelter from the weather or concealment from a pursuer. It might even block one attack before breaking or collapsing.</p><p><strong>Explanation:</strong> This thick tangle of branches is unexpectedly sturdy. This old tarp blends in pretty well with the dirt. This heavy cardboard box is much bigger than you thought.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "cypherKind": "nonstandard"
+    }
+  }
+}

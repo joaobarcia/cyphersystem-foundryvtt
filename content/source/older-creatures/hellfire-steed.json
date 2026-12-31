@@ -1,0 +1,43 @@
+{
+  "_id": "27de397800e6d466",
+  "name": "Hellfire Steed",
+  "type": "npc",
+  "img": "icons/creatures/mammals/beast-horned-scaled-glowing-orange.webp",
+  "folder": "Weird West",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 21,
+        "max": 21
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>Intermittently ridden straight out of Hell by demons wearing borrowed flesh, the Damned, and others seeking to escape the accursed underworld, hellfire steeds are demonic, fire-dripping destriers. Their manes are boiling napalm, their glowing red hooves leave prints that burn and smolder for days, and a single demonic horn curls from their brows. Once free of Hell, these steeds typically buck their riders and race off across the prairielands, setting blazes as they go, apparently seeking to wreak as much havoc as they can before they’re reclaimed by Hell.</p><p><strong>Motive:</strong> Havoc and suffering</p><p><strong>Environment:</strong> Almost anywhere; sometimes ridden as a mount by the powerful or foolish</p><p><strong>Armor:</strong> 1 (10 against fire)</p><p><strong>Combat:</strong> Hellfire steeds attack twice each round with their horn.</p><p>Hellfire steeds also have one or more of the following traits.</p><ul><li><em>Fires of the Underworld.</em> Anyone not chosen as a rider by the hellfire steed that ends a turn within immediate range of the creature @NewCypher[takes a minor wound from]{takes 2 points of damage from} hellish heat.</li><li><em>Lifedraining Horn.</em> The hellfire steed deals an additional 5 points of Speed damage (ignores Armor) with its horn attack once every few minutes, gaining that drained life as health.</li><li><em>Render Immune to Fire.</em> If the hellfire steed is compelled or agrees to serve as a mount, the steed’s rider takes no damage from the steed’s Fires of the Underworld and gains +2 Armor against fire from other sources while riding.</li><li><em>From Hell.</em> Once per year, a hellfire steed can emerge from or enter Hell through a transitory portal, bearing riders if it chooses.</li><li><em>Death Gallop.</em> If killed, a hellfire steed’s body animates one last time, galloping a long distance before turning to ash. Everyone along its final route @NewCypher[takes a moderate wound]{takes 5 points of fire damage} on a failed Speed defense roll.</li></ul><p><strong>Interaction:</strong> Though usually driven by demonic desire, hellfire steeds are fully sapient and can speak all languages. They may negotiate with someone seeking to use them as a mount, but only in return for a promise of committing atrocities.</p><p><strong>Use:</strong> Stuck in Hell or a similarly hellish place, characters may have to ask a hellfire steed for a ride out.</p><p><strong>Loot:</strong> A hellfire steed’s horn is a sought after alchemists ingredient; a full horn is a very expensive item.</p><p><strong>GM Intrusion:</strong> The steed decides it no longer wants the character as a rider and takes back their immunity to fire.</p><p><strong>Genres:</strong> Weird West</p><p><strong>Older edition:</strong> High Noon at Midnight, page 82@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Hellfire Steed",
+    "texture": {
+      "src": "icons/creatures/mammals/beast-horned-scaled-glowing-orange.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Weird West"
+      ],
+      "source": {
+        "book": "High Noon at Midnight",
+        "page": 82
+      }
+    }
+  }
+}

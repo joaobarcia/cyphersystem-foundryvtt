@@ -1,0 +1,25 @@
+{
+  "_id": "ZJJgBAkjjvPE0HgF",
+  "name": "Amazing Tools",
+  "type": "ability",
+  "img": "icons/tools/hand/wrench-mechanical-heal-blue.webp",
+  "system": {
+    "description": "<p>You have a utility belt, supersuit, or other device that provides you with a useful effect when you need it. Pick a low-power manifest cypher accessed through this device. You can activate the device as an action, costing 2 Intellect. The chosen ability does not count toward your cypher limit. Unlike when using a cypher, you do not lose this ability after activating it.</p><p>Whenever you take a ten-hour recovery, you can change which cypher you’ve incorporated into this device.</p><p>If you lose your device, you can (depending on your skill) craft a replacement or arrange for one to be made for you, requiring 1d6 days of concerted effort.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -76,7 +76,10 @@ If the Cypher System for Foundry VTT makes your games more accessible and fun, I
 ## Licenses
 
 - Cypher System game terms and rules are licensed under the Cypher System Open License.
-- Images present under the `icons/` directory are distributed under the CC BY 3.0 license.
+- The creatures of the older edition in `content/source/older-creatures/` and `packs/older-creatures` are licensed under the Cypher System Open License. See `content/LICENSE.md`.
+- The other content, of the new Cypher (2026), in `content/source/` and `packs/new-cypher-*` is licensed under the Cypher Open License. See `content/LICENSE.md`.
+- Images present under the `icons/` directory are distributed under the CC BY 3.0 license, except for the “Compatible with Cypher” logos (`icons/background/compatible-cypher-*`), which belong to Monte Cook Games, LLC.
+- The fonts in `assets/fonts/` are licensed under the SIL Open Font License, except for Special Elite, which is licensed under the Apache License 2.0. See the license files next to them.
 - The software component of this system is distributed under the MIT license.
 
 ## Cypher System Open License
@@ -84,6 +87,14 @@ If the Cypher System for Foundry VTT makes your games more accessible and fun, I
 This product is an independent production and is not affiliated with Monte Cook Games, LLC. It is published under the Cypher System Open License, found at [http://csol.montecookgames.com](http://csol.montecookgames.com).
 
 CYPHER SYSTEM and its logo are trademarks of Monte Cook Games, LLC in the U.S.A. and other countries. All Monte Cook Games characters and character names, and the distinctive likenesses thereof, are trademarks of Monte Cook Games, LLC. 
+
+## Cypher Open License
+
+The parts for the new Cypher (2026) are compatible with Cypher.
+
+This product is an independent production and is not affiliated with Monte Cook Games, LLC. It is published under the Cypher Open License, found at [https://col.montecookgames.com](https://col.montecookgames.com).
+
+CYPHER and its logo are trademarks of Monte Cook Games, LLC in the U.S.A. and other countries. All Monte Cook Games characters and character names, and the distinctive likenesses thereof, are trademarks of Monte Cook Games, LLC.
 
 ## Credits
 

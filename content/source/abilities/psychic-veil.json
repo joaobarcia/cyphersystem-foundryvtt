@@ -1,0 +1,25 @@
+{
+  "_id": "sbN3JsDxi0HjigD0",
+  "name": "Psychic Veil",
+  "type": "ability",
+  "img": "icons/magic/air/fog-gas-smoke-dense-pink.webp",
+  "system": {
+    "description": "<p>Your appearance is distorted as if viewed through the visual aura of a migraine until you take a ten-minute or longer recovery. The distortion doesn’t interfere with your actions, but your dodge and Intellect defense rolls are eased.</p><p>While active, the distortion protects you from mental attacks, reducing their wound severity by one step (major to moderate, moderate to minor, minor to none). For example, if you are hit by a psychic blast attack that causes a moderate wound, you instead take a minor wound.</p><p>Enabler.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

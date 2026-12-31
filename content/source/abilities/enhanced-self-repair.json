@@ -1,0 +1,27 @@
+{
+  "_id": "oDPHfiwNJryhqU0V",
+  "name": "Enhanced Self-Repair",
+  "type": "ability",
+  "img": "icons/commodities/tech/motor-rotating.webp",
+  "system": {
+    "description": "<p>You reduce the Might cost of rallying to remove wounds by 2.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

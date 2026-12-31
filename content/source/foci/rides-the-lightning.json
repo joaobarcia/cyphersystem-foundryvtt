@@ -1,0 +1,213 @@
+{
+  "_id": "2Yo7G0z8IuiNcjup",
+  "name": "Rides the Lightning",
+  "content": "<p>You emit and manipulate lightning and thunder.</p><ul><li><em>Genre themes:</em> wizard, nature cleric (fantasy), alien (science fiction), lightning wielder (superhero)</li><li><em>GM intrusions:</em> Targets other than those intended are shocked. Objects explode. Loud noises attract attention.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.gW93IiMakYxlaNTQ]{Control Electric Device} (2+ Intellect)</h3><p>You can attempt to control or disrupt an electric device (in other words, a non-intelligent device or machine that is powered by electricity) at long range. Make an Intellect attack against the device. If your roll is less than a 12, treat the roll as a 12. (This means you don’t get a GM intrusion if you roll a 1.)</p><p>If you succeed, you can control the device as if you were next to it, even if normally you would have to touch it, read a screen, or manually operate it. If the machine is protected against casual access via some kind of security protocol, your tasks to hack or otherwise bypass that security are hindered unless you are within immediate range. If it is held by another creature, you must succeed against the creature’s level or the device’s level, whichever is higher.</p><p>If attempting to disrupt the device, success means it shorts out and, if you wish, also explodes in an immediate radius, dealing 1 damage to all creatures in the area (make separate Intellect attack rolls against each creature).</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 15.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Srur84fJetwdxKO5]{Lightning Hand} (1 Intellect)</h3><p>Your hands crackle with electricity, allowing you to make either one touch attack or one long-range lightning blast attack, inflicting 4 damage.</p><p>Alternatively, if you wield a weapon, it crackles with electricity and inflicts an additional 1 damage. This version of the ability lasts until you use a ten-minute or longer recovery.</p><p>Action for touch; enabler for weapon.</p><blockquote><p>Touch attacks are effectively light unarmed attacks, and therefore are eased.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Gzx0pgTvws9dAZiV]{Thunder Crash} (2 Intellect)</h3><p>You affect a target in long range with overwhelming thunder. With a successful Speed attack, you inflict 2 damage and induce a tremor in their body. Each round after this initial attack, as an extra action on your turn you can make another attack roll for the destructive tremor to inflict an additional 1 damage on the target. If you fail this roll, the tremor ends.</p><p>Action to initiate.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Oaw03HkKyuPKz2Bx]{Bolt Rider} (4 Intellect)</h3><p>You can move a long distance from one location to another almost instantaneously, carried by a bolt of lightning. You must be able to see the new location, and there must be no intervening barriers. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ATeb5CpACgybmj0a]{Radiohead}</h3><p>You can transmit and receive radio transmissions across a broad range of frequencies. You can keep your radio communications entirely private, or relay them audibly as if you were a standard radio. If attempting to access an encrypted digital radio signal, you must succeed on an Intellect task against the encryption’s level. Communicating this way is as natural for you as verbal speech, which means sometimes you may overhear something interesting over the radio even when not searching for it. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.mWGxFuiL6lysWkiv]{Resist the Storm}</h3><p>You’re resistant to the natural hazards of storms. Choose either electricity or sonic energy. If attacked with this kind of energy, reduce the severity of the wound by one step (major to moderate, moderate to minor, minor to none).</p><p>You can take this ability twice, each time selecting a different kind of energy.</p><p>Enabler.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.4BpFCHKPLXwzUEE6]{Deafening Bolt} (3 Intellect)</h3><p>You unleash a bolt of lightning at a target within long range. If your attack succeeds, the target takes 5 damage and is deafened until you use a ten-minute or longer recovery, during which time they can’t hear anything and their defense tasks are hindered. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.9VDw7PI0XgXBghE8]{Electric Armor} (3 Intellect)</h3><p>Lightning crackles across your body until you use a ten-minute or longer recovery. The electricity doesn’t harm you, but it automatically inflicts 3 damage on anyone who tries to touch you or strike you with a melee attack (no roll required).</p><p>While this ability is active, you ignore moderate and minor wounds from electricity.</p><p>While this ability is active, you can make a touch attack that inflicts 2 damage from electricity.</p><p>Enabler.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.pLfZNHazhiM4Z0Xa]{Bolts of Power} (5 Intellect)</h3><p>You simultaneously unleash four lightning bolts, dealing 4 damage to up to four targets in short range; roll separately against each target. Even on a miss, your target still takes 1 damage. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.kXXP6EN6aNybtXT6]{Subsonic Rumble} (5 Intellect)</h3><p>You emit an unnerving subsonic rumble that most living creatures can’t hear but that affects them all the same. For creatures within short range, attempts to charm them, intimidate them, or frighten them are eased by two steps. You continue to emit this rumble until you use a ten-minute or longer recovery. Action to initiate.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xSezO1ZkuNzMVO8l]{Discharge} (5+ Intellect)</h3><p>You take on a visible shine, tone, or crackling energy discharge. This is harmless unless you choose to direct it outward. While this ability is active, as an action you can strike up to three targets in short range (make separate Intellect attack rolls). Success means you inflict 4 damage.</p><p>This ability lasts until you use a ten-minute or longer recovery.</p><p><em>Effort:</em> Increase the effect on a target so that in addition to taking damage, they lose their next turn.</p><p>Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.rd0aTE8LuACmLlLe]{Electric Flight} (0+ Intellect)</h3><p>While Electric Armor is active, you can fly. You can move a short distance and take an action, or move a long distance as your action. (Unlike a normal situation of taking an action and moving a short distance, this doesn’t hinder your tasks.) You can carry one creature of your size or smaller with you. They aren’t harmed by your Electric Armor.</p><p><em>Effort:</em> Cover and protect a passenger with Electric Armor as if they were you.</p><p>Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.NWquXiVZmdkknAMM]{Flash Across the Miles} (6+ Intellect)</h3><p>You move as a bolt of lightning almost instantaneously to a location you’re familiar with on the same planet. The location must be outdoors or open to the sky.</p><p><em>Effort:</em> Travel to an indoor location if a lightning bolt could find an open route to that spot from the outside (such as through a window or doorway).</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.sQx06S5qx2rPGSiq]{Wall of Lightning} (8 Intellect)</h3><p>You create a barrier of crackling electricity composed of six 10-foot by 10-foot (3.5 m by 3.5 m) squares, each 1 inch (2.5 cm) thick, arranged as you wish. The wall is a level 7 barrier. One or both sides crackle with excess electricity; anyone within immediate distance of an energized side takes 10 damage (no rolls required), or double that if they pass through. The wall lasts until you use a ten-minute or longer recovery. Action to create.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ],
+      "icon": "icons/magic/lightning/bolt-strike-streak-yellow.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gW93IiMakYxlaNTQ"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Srur84fJetwdxKO5"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Gzx0pgTvws9dAZiV"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Oaw03HkKyuPKz2Bx"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ATeb5CpACgybmj0a"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.mWGxFuiL6lysWkiv"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.4BpFCHKPLXwzUEE6"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9VDw7PI0XgXBghE8"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.pLfZNHazhiM4Z0Xa"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kXXP6EN6aNybtXT6"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xSezO1ZkuNzMVO8l"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.rd0aTE8LuACmLlLe"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NWquXiVZmdkknAMM"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sQx06S5qx2rPGSiq"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Thunder Crash",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Srur84fJetwdxKO5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.mWGxFuiL6lysWkiv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Gzx0pgTvws9dAZiV"
+        },
+        {
+          "name": "Lightning Hand",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Gzx0pgTvws9dAZiV",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.gW93IiMakYxlaNTQ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.mWGxFuiL6lysWkiv",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Oaw03HkKyuPKz2Bx",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ATeb5CpACgybmj0a"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Srur84fJetwdxKO5"
+        },
+        {
+          "name": "Control Electric Device",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Srur84fJetwdxKO5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ATeb5CpACgybmj0a"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.gW93IiMakYxlaNTQ"
+        },
+        {
+          "name": "Resist the Storm",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.4BpFCHKPLXwzUEE6"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.mWGxFuiL6lysWkiv"
+        },
+        {
+          "name": "Bolt Rider",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.4BpFCHKPLXwzUEE6",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9VDw7PI0XgXBghE8"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Oaw03HkKyuPKz2Bx"
+        },
+        {
+          "name": "Radiohead",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9VDw7PI0XgXBghE8"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ATeb5CpACgybmj0a"
+        },
+        {
+          "name": "Deafening Bolt",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.pLfZNHazhiM4Z0Xa"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.4BpFCHKPLXwzUEE6"
+        },
+        {
+          "name": "Electric Armor",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kXXP6EN6aNybtXT6"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9VDw7PI0XgXBghE8"
+        },
+        {
+          "name": "Bolts of Power",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xSezO1ZkuNzMVO8l"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.pLfZNHazhiM4Z0Xa"
+        },
+        {
+          "name": "Subsonic Rumble",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xSezO1ZkuNzMVO8l",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.rd0aTE8LuACmLlLe"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kXXP6EN6aNybtXT6"
+        },
+        {
+          "name": "Discharge",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NWquXiVZmdkknAMM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sQx06S5qx2rPGSiq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xSezO1ZkuNzMVO8l"
+        },
+        {
+          "name": "Electric Flight",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.NWquXiVZmdkknAMM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.sQx06S5qx2rPGSiq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.rd0aTE8LuACmLlLe"
+        },
+        {
+          "name": "Flash Across the Miles",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.NWquXiVZmdkknAMM"
+        },
+        {
+          "name": "Wall of Lightning",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.sQx06S5qx2rPGSiq"
+        }
+      ]
+    }
+  }
+}

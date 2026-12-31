@@ -1,0 +1,27 @@
+{
+  "_id": "XBK0KTimlxLpVWhh",
+  "name": "Heavy Hands",
+  "type": "ability",
+  "img": "icons/weapons/fist/fist-knuckles-stone.webp",
+  "system": {
+    "description": "<p>Your unarmed attacks deal an additional 2 damage.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

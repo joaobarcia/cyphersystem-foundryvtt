@@ -1,0 +1,40 @@
+{
+  "_id": "pHTXU8kQoo1BpvQl",
+  "name": "Eagleseye",
+  "type": "cypher",
+  "img": "icons/magic/perception/eye-ringed-green.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you can see ten times as far as normal as if using powerful binoculars, without interfering with your ability to see things up close.</p><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Eagleseye",
+        "fantasy": "Potion of Farsight",
+        "scienceFiction": "Nanobinocs"
+      },
+      "icons": {
+        "standard": "icons/magic/perception/eye-ringed-green.webp",
+        "fantasy": "icons/consumables/potions/potion-flask-corked-green.webp",
+        "scienceFiction": "icons/tools/navigation/spyglass-telescope-brass-blue.webp"
+      },
+      "power": "low"
+    }
+  }
+}

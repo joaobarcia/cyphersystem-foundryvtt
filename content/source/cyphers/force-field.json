@@ -1,0 +1,40 @@
+{
+  "_id": "pC4f1Ixg0BeMwQ1P",
+  "name": "Force Field",
+  "type": "cypher",
+  "img": "icons/magic/defensive/shield-barrier-blue.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You create a level 6 force field up to a short distance away. Choose whether the force field is a cube, sphere, wall, or path. A force cube or sphere is about an immediate distance across. A wall is an immediate distance high and a short distance wide (or vice versa). A path is like a wall, but horizontal instead of vertical. The force field otherwise conforms to the space available (stopping at solid obstacles but not exerting pressure on them). The force field lasts until you make a one-hour or longer recovery. You can use a force cube or sphere to trap foes within its area; make Intellect attacks against each foe to contain them. Gas can’t permeate the force field, but the volume inside a cube or sphere is enough that anyone inside probably won’t suffocate.</p><p><em>Individual force fields may be invisible, transparent, translucent, or opaque.</em></p><p><strong>Power:</strong> Advanced</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Force Field",
+        "fantasy": "Cube of Force",
+        "scienceFiction": "Force Field Generator"
+      },
+      "icons": {
+        "standard": "icons/magic/defensive/shield-barrier-blue.webp",
+        "fantasy": "icons/commodities/treasure/glass-cube-teal.webp",
+        "scienceFiction": "icons/commodities/tech/bulb-dome.webp"
+      },
+      "power": "advanced"
+    }
+  }
+}

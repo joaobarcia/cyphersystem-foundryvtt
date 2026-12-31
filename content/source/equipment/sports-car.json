@@ -1,0 +1,21 @@
+{
+  "_id": "w9SmAnNUcBUY8q0O",
+  "name": "Sports car",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/misc/key-flat-steel.webp",
+  "system": {
+    "description": "<p>Fast and flashy, seats two or three</p>",
+    "price": {
+      "category": "exorbitant"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

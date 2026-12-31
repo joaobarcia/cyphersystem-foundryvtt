@@ -1,0 +1,25 @@
+{
+  "_id": "0rTsoxVyJNsh9CV2",
+  "name": "Military body armor",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/head/tech-heavy-green.webp",
+  "system": {
+    "description": "<p>Heavy armor</p>",
+    "price": {
+      "category": "very expensive"
+    },
+    "basic": {
+      "type": "heavy armor",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

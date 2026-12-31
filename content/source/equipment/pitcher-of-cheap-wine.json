@@ -1,0 +1,22 @@
+{
+  "_id": "jhYRkol3QDRNsBE6",
+  "name": "Pitcher of cheap wine",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/containers/kitchenware/jug-clay-brown.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

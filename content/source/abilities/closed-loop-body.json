@@ -1,0 +1,27 @@
+{
+  "_id": "uy4wZLI3e0EYvTV5",
+  "name": "Closed Loop Body",
+  "type": "ability",
+  "img": "icons/commodities/tech/battery-fuel-cell-teal.webp",
+  "system": {
+    "description": "<p>You don’t need to eat or breathe, and you suffer no ill effects from vacuum or extreme temperatures (though fire, cold, and other attacks are suffered normally).</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

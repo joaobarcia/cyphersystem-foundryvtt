@@ -1,0 +1,226 @@
+{
+  "_id": "AzPs9jCC1CDH8qBW",
+  "name": "Abides in Stone",
+  "content": "<p>Your flesh is made of hard mineral, making you a hulking, difficult-to-harm humanoid.</p><ul><li><em>Genre themes:</em> golem (fantasy), crystal alien (science fiction), rock monster (superhero)</li><li><em>GM intrusions:</em> Creatures of stone sometimes forget their own strength or weight. A walking statue can terrify common folk.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.4JL1mKPPQdUVj8DP]{Intimidating Presence}</h3><p>Because of your stony presence, you gain an asset on all attempts to intimidate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Y7TcKTvp9RcPWIQd]{Stone Body}</h3><p>Your body is made of a hard substance like stone or crystal. Work with your GM to decide your exact form, though it is likely about the shape and size of a humanoid. You do not need to eat, drink, or breathe (though you do need rest and sleep).</p><p>As a being of mineral, you can take two more minor wounds than normal and ease block rolls, and your unarmed attacks deal an additional 2 damage.</p><p>Due to your relative mineral inflexibility, you have an inability in dodge tasks.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.MyBfUXGce4rr5psE]{Stoneknowing} (1 Intellect)</h3><p>You are trained in working any kind of stone.</p><p>In addition, if you touch a crystal or stone object or structure and concentrate, you learn its level and perhaps some relevant facts about its materials and structure. For example, you could learn that a brick wall is level 3 and conceals a hidden space behind it or that a boulder is level 5 and contains iron ore. Your GM may require an Intellect task for you to learn something especially subtle or secret. Last action.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.fDotstAW8w5AictR]{Field of Stones}</h3><p>You can attempt to hide in natural terrain, appearing as a natural rock formation. If the terrain is rocky and your stealth roll is a 15 or less, you can treat the roll as a 15. (This means you don’t get a GM intrusion if you roll a 1.) In other terrain, your stealth task to blend in as rocks is eased by two steps.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 18.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Te2M59QuyHbm4IRZ]{Golem Grip} (3 Might)</h3><p>You can easily grab foes with your stone fists. Make an eased attack against a foe. If you succeed, you restrict their movement, preventing them from moving away and hindering their physical attacks and attempts to break free.</p><p>If the target attempts to break free as their action, you must make a Might roll to continue holding them.</p><p>If you are holding a target, you can squeeze them automatically on your turn (no roll required), inflicting 4 damage.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.If5H7Qgji6LscHcs]{Stone Bash}</h3><p>Your unarmed attack this round inflicts an additional 2 damage if you make it as a Last action.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.HjUK3cn9eMaKTEMT]{Golem Stomp} (4 Might)</h3><p>You stomp on the ground with all of your strength, creating a shock wave. Make separate attacks against three creatures in immediate range. Each creature you hit takes 3 damage and you choose if they are pushed out of immediate range or are knocked prone. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.D8zPD9nqkWi9JgUt]{Improved Stone Body}</h3><p>You can take one more moderate wound than normal.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr]{Deep Reserves}</h3><p>When others are exhausted, you can push through. You can transfer up to 6 points among your Pools in any combination, at a rate of 1 point per round. For example, you could transfer 3 points of Speed to Might and 3 points of Intellect to Might, which would take a total of six rounds. This ability renews when you take a ten‑hour recovery. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.XBK0KTimlxLpVWhh]{Heavy Hands}</h3><p>Your unarmed attacks deal an additional 2 damage.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.86wfjtOivRtUYGC5]{Rolling Stone} (5 Might)</h3><p>You can dive forward and contract your limbs, becoming a careening boulder moving up to a long distance. During this movement you can attack three foes by colliding with them. Make separate attack rolls for each; success means you inflict 6 damage. Last action.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.wQUw9XCsgzTkR7u8]{Still As a Statue} (5 Might)</h3><p>You freeze in place, burying your essence deep in your stone core. During this time, you lose all mobility as well as the ability to take physical actions. You cannot sense what’s happening around you, and no time seems to pass for you. While using this ability, any wounds you take are reduced in severity by two steps. You rouse to normal wakefulness and mobility 24 hours later, removing three wounds of any severity. If an ally shakes you hard enough (with a minimum cost of 2 Might on their part), you rouse earlier, but no wounds (if you have any) are removed. Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.b3rAji4hKdU0du76]{Structural Brace} (5+ Might)</h3><p>You serve as a structural brace, additional pillar, or other support buttress for a structure in danger of collapsing. If you need to roll to prevent the structure from collapsing and your roll is 18 or less, treat the roll as an 18. (This means you don’t get a GM intrusion if you roll a 1.) While serving as a brace, you cannot move from where you are and you automatically fail dodge tasks. You can take an extra action on your turn to end the effect early; otherwise it ends when you take a ten-hour recovery.</p><p>Alternatively, you can simply hold up a mighty weight of up to 50 tons (45 tonnes) or use this ability to hold a door or gate shut (treating a roll of 18 or less as an 18, or higher with Effort).</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3. Increase the weight you can hold by 10 tons (9 tonnes).</p><p>Action to initiate.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.QGTbGjnix5rU4TTv]{Earthshake} (7 Might or Intellect)</h3><p>You trigger a violent earth movement in a short area within very long range. Buildings and terrain features are damaged, reducing their levels by 1 to 3, shedding debris and rubble. Creatures in the area take 6 damage from shaking and/or falling debris (roll a separate attack roll against each). Even on a failed attack, creatures in the area still take 3 damage. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.igLmFcYLG4YkdjTw]{Mineralization}</h3><p>You can take one more major wound than normal.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ],
+      "icon": "icons/magic/earth/construct-stone.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.4JL1mKPPQdUVj8DP"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Y7TcKTvp9RcPWIQd"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MyBfUXGce4rr5psE"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fDotstAW8w5AictR"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Te2M59QuyHbm4IRZ"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.If5H7Qgji6LscHcs"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HjUK3cn9eMaKTEMT"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.D8zPD9nqkWi9JgUt"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.XBK0KTimlxLpVWhh"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.86wfjtOivRtUYGC5"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.wQUw9XCsgzTkR7u8"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.b3rAji4hKdU0du76"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QGTbGjnix5rU4TTv"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.igLmFcYLG4YkdjTw"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Intimidating Presence",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Y7TcKTvp9RcPWIQd",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.If5H7Qgji6LscHcs"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.4JL1mKPPQdUVj8DP"
+        },
+        {
+          "name": "Stone Body",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.4JL1mKPPQdUVj8DP",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MyBfUXGce4rr5psE",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.If5H7Qgji6LscHcs",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Te2M59QuyHbm4IRZ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fDotstAW8w5AictR"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Y7TcKTvp9RcPWIQd"
+        },
+        {
+          "name": "Stoneknowing",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Y7TcKTvp9RcPWIQd",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fDotstAW8w5AictR"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MyBfUXGce4rr5psE"
+        },
+        {
+          "name": "Stone Bash",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.D8zPD9nqkWi9JgUt"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.If5H7Qgji6LscHcs"
+        },
+        {
+          "name": "Golem Grip",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.D8zPD9nqkWi9JgUt",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.HjUK3cn9eMaKTEMT"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Te2M59QuyHbm4IRZ"
+        },
+        {
+          "name": "Field of Stones",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.HjUK3cn9eMaKTEMT"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fDotstAW8w5AictR"
+        },
+        {
+          "name": "Improved Stone Body",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.XBK0KTimlxLpVWhh",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.D8zPD9nqkWi9JgUt"
+        },
+        {
+          "name": "Golem Stomp",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.86wfjtOivRtUYGC5"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HjUK3cn9eMaKTEMT"
+        },
+        {
+          "name": "Heavy Hands",
+          "tier": 4,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.wQUw9XCsgzTkR7u8"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.XBK0KTimlxLpVWhh"
+        },
+        {
+          "name": "Deep Reserves",
+          "tier": 4,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.wQUw9XCsgzTkR7u8",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.b3rAji4hKdU0du76"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8gPdI16a527Bp6Zr"
+        },
+        {
+          "name": "Rolling Stone",
+          "tier": 4,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.b3rAji4hKdU0du76"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.86wfjtOivRtUYGC5"
+        },
+        {
+          "name": "Still As a Statue",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.igLmFcYLG4YkdjTw"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.wQUw9XCsgzTkR7u8"
+        },
+        {
+          "name": "Structural Brace",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.QGTbGjnix5rU4TTv"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.b3rAji4hKdU0du76"
+        },
+        {
+          "name": "Mineralization",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.igLmFcYLG4YkdjTw"
+        },
+        {
+          "name": "Earthshake",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QGTbGjnix5rU4TTv"
+        }
+      ]
+    }
+  }
+}

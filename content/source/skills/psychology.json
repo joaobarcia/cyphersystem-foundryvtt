@@ -1,0 +1,32 @@
+{
+  "_id": "s90AGmxzc0upyWxX",
+  "name": "Psychology",
+  "type": "skill",
+  "img": "icons/commodities/biological/organ-brain-pink.webp",
+  "system": {
+    "description": "<p>You’re conversant with the study of behavior and therapies developed to address mental health.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Intellect"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

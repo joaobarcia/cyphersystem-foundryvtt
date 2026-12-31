@@ -1,0 +1,22 @@
+{
+  "_id": "Jjd0yglgybQEN5Ci",
+  "name": "Noncombat Enhancer",
+  "type": "cypher",
+  "img": "icons/skills/trades/academics-merchant-scribe.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You get two assets on a noncombat task. You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> Wow, you’re really good at this! Fake it until you make it. Your horoscope said this would happen today.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

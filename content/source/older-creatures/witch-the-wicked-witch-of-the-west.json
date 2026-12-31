@@ -1,0 +1,43 @@
+{
+  "_id": "3ec46a95bca71b89",
+  "name": "The Wicked Witch of the West",
+  "type": "npc",
+  "img": "icons/creatures/birds/corvid-call-sound-glowing.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>With her three pigtails and diminutive stature, it would be easy to write off the Wicked Witch of the West as a nobody—and many have—but her power lies in the creatures that work for her and in her vast and growing collection of magical footwear.</p><p>She can see up to 2 miles (3 km) away with her single eye, and wears galoshes that give her +2 Armor against water and liquid of all kinds.</p><p><strong>Modifications:</strong> Tasks involving water and the dark as level 3</p><p><strong>Combat:</strong> She carries an umbrella that acts as a heavy weapon, and she can use the following abilities: <em>familiar</em> (pack of wolves, swarm of bees, flock of crows, and an army of flying monkeys), <em>hexbolt</em>, <em>imprison</em>, <em>protect</em>, and <em>shrivel</em>.</p><p><strong>Interaction:</strong> She is volatile in nature and quick to anger. However, she can also be a bit cowardly, and will likely back down in a confrontation (only to send her hordes of magical animals out afterward to do her dirty work).</p><p><strong>Use:</strong> The characters need to find galoshes of fortune and decide to steal a pair from the Wicked Witch of the West. Perhaps they need to make it through the land she presides over and must find a way to get her approval.</p><p><strong>Loot:</strong> Whatever shoes she’s wearing (which are very likely an artifact).</p><p><strong>Descriptions of the abilities:</strong> @UUID[Compendium.cyphersystem.older-creatures.Actor.29446e72e8e5aa90]{Witch}</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 135</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "The Wicked Witch of the West",
+    "texture": {
+      "src": "icons/creatures/birds/corvid-call-sound-glowing.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 135
+      }
+    }
+  }
+}

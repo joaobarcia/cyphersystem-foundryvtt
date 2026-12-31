@@ -1,0 +1,27 @@
+{
+  "_id": "h52JP6aLMGCrOWxk",
+  "name": "Hover (Casts Spells)",
+  "type": "ability",
+  "img": "icons/magic/control/debuff-energy-hold-levitate-pink.webp",
+  "system": {
+    "description": "<p>You float slowly into the air. If you concentrate, you can control your movement to remain motionless in the air or float up to a short distance as your action; otherwise, you drift with the wind or with any momentum you have gained. This effect lasts until you use a ten‑minute or longer recovery. Action to initiate.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

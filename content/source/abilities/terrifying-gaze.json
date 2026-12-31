@@ -1,0 +1,27 @@
+{
+  "_id": "ZQY8BLHNqilt2xsM",
+  "name": "Terrifying Gaze",
+  "type": "ability",
+  "img": "icons/creatures/eyes/slime-single-red.webp",
+  "system": {
+    "description": "<p>You project a fearsome gaze at up to five living creatures within short range who can see you. Make a separate Intellect attack roll for each creature. Success means that the creature is frozen in fear, not moving or taking actions until you use a ten‑minute or longer recovery, they are attacked, or you leave their field of view. Some creatures without minds (such as slime monsters or animated statues) might be immune to Terrifying Gaze. Action.</p>",
+    "basic": {
+      "cost": "6",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

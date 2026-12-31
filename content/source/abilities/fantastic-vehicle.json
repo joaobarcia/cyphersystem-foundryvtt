@@ -1,0 +1,25 @@
+{
+  "_id": "YuvsAeBCSlcd8i40",
+  "name": "Fantastic Vehicle",
+  "type": "ability",
+  "img": "icons/environment/vehicles/car-automobile-classic.webp",
+  "system": {
+    "description": "<p>You have a vehicle, either mystical or technological in nature, that you can freely use. Work with your GM to determine whether it’s a flying vehicle, a burrowing vehicle, a land vehicle, a watercraft, or something else.</p><p>Your vehicle can comfortably carry you and up to six other creatures of your size.</p><p>Your vehicle also has one power of its own. Choose an ability from the Low‑Power or Medium‑Power Manifest Cyphers table. You can use that power as your action, costing 3 Intellect if it’s a low-power ability or 5 Intellect if it’s a medium‑power ability.</p><p>If you lose your vehicle, you can (depending on your skill) craft a replacement or arrange for one to be made for you, requiring 1d6 days of concerted effort.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

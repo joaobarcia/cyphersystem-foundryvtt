@@ -1,0 +1,32 @@
+{
+  "_id": "DGzmDJPy73ttHZ8l",
+  "name": "Piloting",
+  "type": "skill",
+  "img": "icons/environment/vehicles/plane.webp",
+  "system": {
+    "description": "<p>You’re adept at piloting planes, boats, submersibles, or craft appropriate to your game’s setting.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "exJGrtiIsJqS5axz",
+  "name": "Prepare Spell (Casts Spells)",
+  "type": "ability",
+  "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+  "system": {
+    "description": "<p>Each day you can pick a different magical effect and cast it as a spell. Choose a low-power manifest cypher. You gain that cypher’s effect as a spell (a character special ability) after spending ten minutes preparing. You can cast that spell as an action, costing 2 Intellect. This spell does not count toward your cypher limit. Unlike when using a cypher, you do not lose this spell after casting it.</p><p>Whenever you take a ten-hour recovery, you can change which cypher you’ve taken as a spell. Changing which cypher you have prepared as a spell ends all of your durations of the previous prepared spell.</p><p>You can select this ability up to three times, allowing you to choose one, two, or three cyphers each day as spells.</p><p>Ten minutes to complete preparing a cypher as a spell; action to cast a cypher as a spell.</p><p><em>At tier 3:</em> You can use this ability to choose a low- or medium-power cypher as a spell. You can cast a medium-power cypher spell as an action, costing 4 Intellect.</p><p><em>At tier 6:</em> You can use this ability to choose a low-, medium-, or advanced-power cypher as a spell. You can cast an advanced-power cypher spell as an action, costing 6 Intellect.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

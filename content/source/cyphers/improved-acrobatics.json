@@ -1,0 +1,22 @@
+{
+  "_id": "wmDP7jtYxHd606VM",
+  "name": "Improved Acrobatics",
+  "type": "cypher",
+  "img": "icons/skills/movement/feet-winged-sandals-tan.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You have three assets on your acrobatics or balance task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> Your ears popped and that slight vertigo finally went away. You gave your back a good crack to limber up. You practiced these exact moves when you were in school.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

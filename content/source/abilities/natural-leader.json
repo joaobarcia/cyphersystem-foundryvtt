@@ -1,0 +1,31 @@
+{
+  "_id": "NLGAVnXWhVRBHYzv",
+  "name": "Natural Leader",
+  "type": "ability",
+  "img": "icons/sundries/flags/banner-flag-white.webp",
+  "system": {
+    "description": "<p>When you roll to bargain, bluff, charm, interrogate, or intimidate a character and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.)</p><p>This ability renews when you take a recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><blockquote><p>A person manipulated by Natural Leader becomes more difficult to work with; the GM should treat them as one level higher for later uses of the ability.</p></blockquote>",
+    "basic": {
+      "cost": "3+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

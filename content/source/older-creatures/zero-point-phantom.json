@@ -1,0 +1,43 @@
+{
+  "_id": "14c84e11a3ba2a38",
+  "name": "Zero-Point Phantom",
+  "type": "npc",
+  "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Temporary violations of conservation of energy mean that “virtual particles” constantly and seemingly randomly pop out of nothing, briefly interact with normal matter, then disappear. Zero-point phantoms are collections of such particles, taking the form of a very large, almost spider-like entity of many legs, stalks, and arms. What they’re doing when they’re not manifest is unknown; are they entombed in nearby solids, phased into another dimension, or do they simply not exist until they are called into being by some random cosmic event? Whatever the case, zero-point phantoms seem to prefer unlit or dimly lit areas in spacecraft and stations far from any planet, when they seem to struggle out of solid surfaces, raising a cloud of shadow.</p><p><strong>Motive:</strong> Hungers for flesh</p><p><strong>Environment:</strong> Anywhere dark</p><p><strong>Movement:</strong> Short; short when climbing</p><p><strong>Modifications:</strong> Speed defense as level 4 due to a cloud of shadows surrounding a zero-point phantom</p><p><strong>Combat:</strong> A zero-point phantom attacks with needlelike leg and tentacle tips. A victim that takes damage must succeed on a Might defense task, or become poisoned, the effect of which is @NewCypher[a major wound]{to drop them one step on the damage track}. The victim must keep fighting off the poison @NewCypher[until they succeed or have three major wounds; however, those who take the third one from]{until they succeed or drop three steps on the damage track; however, those who fall to the third step on the damage track from} a phantom’s poison are not dead. They are paralyzed and can’t move for about a minute. If a phantom isn’t otherwise occupied, it can grab a paralyzed victim and phase back into non-existence. Most victims phased away in this fashion are never seen again.</p><p>Zero-point phantoms can stutter in and out of existence on their turn once every few minutes. When they do, they return with full health.</p><p><strong>Interaction:</strong> Zero-point phantoms are about as intelligent as predators like wolves.</p><p><strong>Use:</strong> The abandoned spacecraft is weirdly empty of any bodies whatsoever. It’s as if everyone just disappeared. There are signs of a struggle, though with what isn’t clear,</p><p><strong>GM (Group) Intrusion:</strong> Nearby light sources fail. Attacks and defenses against the zero-point phantoms are hindered by two steps for characters unable to see in the dark.</p><p><strong>Genres:</strong> Science Fiction</p><p><strong>Older edition:</strong> The Stars are Fire, page 142@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Zero-Point Phantom",
+    "texture": {
+      "src": "icons/creatures/magical/spirit-undead-ghost-purple.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Science Fiction"
+      ],
+      "source": {
+        "book": "The Stars are Fire",
+        "page": 142
+      }
+    }
+  }
+}

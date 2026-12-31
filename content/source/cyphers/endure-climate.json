@@ -1,0 +1,40 @@
+{
+  "_id": "x79oeES33TemEFSE",
+  "name": "Endure Climate",
+  "type": "cypher",
+  "img": "icons/magic/water/snowflake-ice-blue.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> For one day, you’re resistant to hot or cold temperatures, as if you were wearing appropriate clothing. For example, you could walk through the Sahara Desert without getting heatstroke or a sunburn, or go out in the snow without risking frostbite or hypothermia.</p><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Endure Climate",
+        "fantasy": "Ring of Comfort",
+        "scienceFiction": "Environmental Regulator"
+      },
+      "icons": {
+        "standard": "icons/magic/water/snowflake-ice-blue.webp",
+        "fantasy": "icons/equipment/finger/ring-cabochon-copper-red.webp",
+        "scienceFiction": "icons/commodities/tech/dial-meter-gauge-blue.webp"
+      },
+      "power": "low"
+    }
+  }
+}

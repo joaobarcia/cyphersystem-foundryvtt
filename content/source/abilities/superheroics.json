@@ -1,0 +1,25 @@
+{
+  "_id": "cpOjU8hxBL8wGQcK",
+  "name": "Superheroics",
+  "type": "ability",
+  "img": "icons/magic/symbols/star-rising-purple.webp",
+  "system": {
+    "description": "<p>Choose one Pool: Might, Speed, or Intellect. For tasks using your chosen Pool, add your rank to the amount of Effort you can apply, allowing you to apply additional levels of Effort to tasks in that Pool.</p><p>In addition, you can choose to push yourself so hard that you take a moderate wound in exchange for two free levels of Effort you can apply to tasks in your chosen Pool (as long as this doesn’t push you past your Effort limit for that Pool).</p><p>Finally, add your rank as a bonus to your recovery, with those points going only into the Pool you have chosen.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_id": "W9F8F7lUICV5yZAh",
+  "name": "Hand mirror",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/survival/mirror-plain.webp",
+  "system": {
+    "description": "<p>Useful for signaling or seeing around corners</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

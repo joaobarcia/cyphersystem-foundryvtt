@@ -1,0 +1,34 @@
+{
+  "_id": "xCwXq1TvW62aDwa7",
+  "name": "Pulse laser pistol",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/guns/pistol-tech-energy-red-brass.webp",
+  "system": {
+    "description": "<p>Medium weapon, rapid-fire weapon, long range</p>",
+    "price": {
+      "category": "very expensive"
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "long range",
+      "notes": "rapid-fire weapon"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

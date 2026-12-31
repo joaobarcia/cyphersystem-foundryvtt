@@ -1,0 +1,25 @@
+{
+  "_id": "qWtBoQz0E6hTjUfU",
+  "name": "Battlesuit",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/chest/tech-red.webp",
+  "system": {
+    "description": "<p>Heavy armor; 24 hours of breathable air; wounds from extreme temperatures are reduced by two steps</p>",
+    "price": {
+      "category": "very expensive"
+    },
+    "basic": {
+      "type": "heavy armor",
+      "notes": "24 hours of breathable air, wounds from extreme temperatures are reduced by two steps"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

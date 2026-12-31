@@ -1,0 +1,26 @@
+{
+  "_id": "6lrUKbkOvtJmadKU",
+  "name": "Selective Phase Attack",
+  "type": "ability",
+  "img": "icons/skills/melee/sword-engraved-glow-purple.webp",
+  "system": {
+    "description": "<p>One attack each round you make using Phased Attack deals an additional 5 damage. Enabler.</p><blockquote><p>Phased Attack used against a PC means their block attempts fail.</p></blockquote>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

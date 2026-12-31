@@ -1,0 +1,43 @@
+{
+  "_id": "d57b750a3a784159",
+  "name": "The Snow Queen",
+  "type": "npc",
+  "img": "icons/magic/water/snowflake-ice-blue-white.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>The Snow Queen rules over the “snow bees”—snowflakes that look like bees. She keeps an ornate palace surrounded by gardens in the lands of permafrost, but she can be seen elsewhere in the world where snowflakes cluster. Most say she is cold, and they would be right. She has been part of the snow for so long that it’s possible she no longer remembers warmth or kindness or love.</p><p><strong>Environment:</strong> Anywhere there is snow, ice, or winter</p><p><strong>Armor:</strong> 2 (from personal ice walls)</p><p><strong>Combat:</strong> Creates a snowstorm that blinds all foes in long range for three rounds; ice shards rain down upon all foes in long range, @NewCypher[inflicting a minor wound]{inflicting 2 points of damage}; reindeer familiar @NewCypher[inflicts a moderate wound]{inflicts 5 points of damage} with her horns.</p><p><strong>Interaction:</strong> The Snow Queen is not evil—she just has forgotten what it means to be human, with human needs and human hearts (not that she was ever truly human, but that’s a story for another time). She is willing to bargain if she understands what she gets out of it.</p><p><strong>Use:</strong> The Snow Queen guards the entrance to a place the characters need to enter.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 126@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "The Snow Queen",
+    "texture": {
+      "src": "icons/magic/water/snowflake-ice-blue-white.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 126
+      }
+    }
+  }
+}

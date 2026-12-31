@@ -1,0 +1,23 @@
+{
+  "_id": "lOIuF8D3GCMiNdys",
+  "name": "Electric lantern",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/lights/lamp-tech-blue.webp",
+  "system": {
+    "description": "<p>Normal light in an immediate area, dim light in a short area; three to four hours</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

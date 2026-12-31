@@ -4,6 +4,89 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+### Added
+- Setting to choose the rules edition: Cypher (2026) or the Classic Cypher System (2015–2025).
+- The window to change the rules edition explains what changes. After switching to the new Cypher, a checklist shows what to check in each character, and can set the wounds caused by NPCs from their old damage.
+- New Cypher: block and dodge rolls, armor that eases block rolls and hinders dodge rolls, the expert skill level, a third asset, rallying, treatment, shields, and recoveries that can be used in any order and remove wounds.
+- New Cypher: weapons with standard damage and easement, settings for the weapons and armor a character can freely use, First and Last action labels, starting Pools of 8, resource points, and species.
+- New Cypher: button in the list of actors to import a character from the Cypher Character Builder (the export “MCG Character”). Afterwards, a window shows what to check.
+- New Cypher: initiative button on the Combat tab. Rolling a PC’s initiative in the combat tracker makes the same Speed roll, including their initiative skill.
+- New Cypher: during encounters, a bar on the character sheet shows the round and whose turn it is, and players choose First and Last actions there. A lock keeps the choice for the next rounds.
+- New Cypher: buttons for GMs and sections for First and Last actions in the combat tracker, with tooltips that say what fits. The tracker also stops at the Follow-up actions of everyone who took a First action. They change the order for the current round only.
+- New Cypher: compendiums with the types, foci, descriptors, species, abilities, skills, cyphers, and equipment from the Cypher Reference Document. They aren’t listed with the classic rules. Every entry has a picture.
+- New Cypher: “Build Character” on the sheet of a new character opens a window with a step for the type, descriptor, species, focus, Pools, skills, and equipment. It shows what is still open, and only changes the character at the end. What the sheet can’t do by itself is added to the notes.
+- New Cypher: “Advance” on the Advancement tab opens a window for the next advancement. It shows what the rules allow at the current tier, subtracts the XP, and adds the resource points. With the fourth advancement, the character reaches the next tier, and a second page is for choosing a new ability in the flowchart of the focus, and a genre ability at tiers 3 and 6.
+- New Cypher: compendium with the rules from the Cypher Reference Document, as a book with chapters and a search. Types, foci, abilities, cyphers, equipment, and other rules are links, and game terms explain themselves when the mouse is over them. Titles on the character sheet open the matching page, and the random tables have a button to roll on them.
+- New Cypher: the combat tracker shows the health of NPCs, and the Pools and wounds of characters, to everyone who can open their sheets. The buttons appear with the mouse over a combatant, who can also be dragged to the First or Last actions.
+- New Cypher: the marker of the current turn on the map fits the interface style, and marks everyone who can act at the Follow-up actions. Pointing at a combatant, in the tracker or on the map, lights up its token with a ring around it, and its row in the tracker, only for you.
+- Compendium with 227 creatures and NPCs from the older Cypher System Reference Document, in folders for each genre. With the new Cypher, their descriptions have wounds instead of damage. The classic rules keep the original text. Players with limited permission only see the introduction.
+- Compendiums show the level of creatures, and their health, damage, and armor in a tooltip. A button next to the search sorts them by level, ascending or descending.
+- New Cypher: settings for a standard, fantasy, or science fiction style. One is for the fonts, colors, and backgrounds of the interface, and one for the names and pictures of manifest cyphers.
+  - The GM can choose the genres of the world. The compendiums then only show entries that fit, and the GM can show all of them with a button. The setting offers all genres that the compendiums have, also those of modules.
+  - The lists of genre abilities aren’t in the list of compendiums. The types link to them.
+  - Types, foci, descriptors, species, and the lists of genre abilities have designed pages, with their numbers in a panel and a card for each ability. They open without the list of contents at the side.
+  - The pages of foci show the flowchart of their abilities. Its description is in a tooltip, and clicking an ability goes to it.
+- New Cypher: The standard interface style is black and red, with the red logo. If you already chose a logo, it stays.
+- New Cypher: The science fiction interface style is dark, with neon blue.
+- Support for Item Piles 3.4, which needs settings from the system.
+- New Cypher: Dice So Nice has dice for each interface style, with the logo of the sheets instead of the 20. Players can still choose their own.
+- New Cypher: Health Estimate and Party Overview show wounds instead of the damage track.
+- The settings for the new Cypher have their own group at the top of the system’s settings, which is only shown if the new Cypher is chosen.
+
+### Changed
+- The description is the first tab of NPCs. The sheet still opens with the notes if there is no description.
+- New Cypher: redesigned interface with its own font. The classic rules keep the original interface.
+  - The name, sentence, Pools, and wounds of the character sheet are always in view. Abilities and skills share a tab, and the defense rolls are in one row above the attacks. Healing and advancements have their own tabs, the latter with Effort, Resources, and the recovery bonus. Items show their picture. The lists of attacks and armor have a column for the type, the list of attacks also one for notes (those of armor are in its description), and the list of abilities one for the cost, instead of text in parentheses. A click on a row of the wounds adds one. In all lists, a click on the name shows the description, and a click anywhere else on the row rolls or uses the item. Using a cypher archives it, and using equipment, ammo, or materials subtracts one. Rows also have buttons to delete an item or send it to the chat. Archived items are faded and crossed out. A click on armor equips or unequips it, and equipped armor is at the top with a small shield next to its name.
+  - The sheets of items, NPCs, companions, communities, vehicles, and markers have the same design as the character sheet. The windows for damage to a Pool, the GM intrusion range, the difficulty, and the logo do as well.
+  - The GM has a panel above the list of players, which can be closed. It has loot, proposing intrusions, a target difficulty for all rolls, and Horror Mode.
+  - Loot is a list of random cyphers, weapons, armor, and other equipment that fit the genres of the world. The GM can give it to a character, or offer it in the chat. Players then claim them for their characters, each item once. The sheet opens and shows the new item. There is also a button that offers a random cypher right away.
+  - The button for proposing intrusions opens a menu with the portraits of the characters.
+  - The genres in the settings are in groups, in the order of the rules.
+  - The checklist also opens if characters have tags or recursions.
+  - The same menu opens when a player accepts an intrusion, for the character who gets the additional XP.
+  - Players can give items to other characters with the menu of an item, or by dropping it on a sheet that they can see. A GM has to be online, and sees a private message about it.
+  - Players don’t see the settings for the logo and the GM tools, which are only for GMs.
+  - Pools can’t have less than 0 points.
+  - In Horror Mode, GM intrusions happen on a roll of 1–2. The range increases with each intrusion from a roll, or with each round in combat, and everyone sees it.
+  - The window for damage to a Pool shows what will happen before the damage is applied.
+  - Cyphers are standard, nonstandard, manifest, or power boosts, which is shown in a column. Manifest cyphers also have a power level. Subtle cyphers and those without a type count as standard, and keep their type for the classic rules.
+  - Tables in descriptions, such as the one of the Image Projector, have a button in the chat that rolls on them.
+  - If the item style gives a cypher another name, its chat message has the standard name at the end of the details.
+  - Cyphers don’t show their level, because it only depends on their type and rarely matters.
+  - The notes and descriptions of characters have a title.
+  - Showing the description of an item no longer scrolls to the top.
+  - The settings of a character are in sections that open and close, and all options have a description. All sheets have the design of the interface style, so the options for custom backgrounds are only for the classic rules.
+  - The option to show prices in item descriptions works.
+  - Dropping an item on a character opens its tab, scrolls to it, and lets it glow for a moment.
+  - The portrait is bigger and fades into the character sheet. The default portrait is faint.
+  - A click on a wound box also fills the boxes before it.
+  - Currencies are a small line above the equipment.
+  - Using an artifact rolls for its depletion. A depleted artifact is archived.
+  - Buttons on the sheets appear when the mouse is over them, except for the buttons to add items. Tooltips appear without delay everywhere in the system’s interface.
+  - A click anywhere in the notes or a description edits the text, and it’s saved while typing. A click elsewhere on the sheet closes the editor.
+  - The Alt key no longer changes what buttons on the actor sheets do. Right-click an item to edit, pin, archive, or delete it, and more. The settings of a character can show buttons instead, either always or when the mouse is over the item.
+  - All chat messages have the fonts and backgrounds of the interface style.
+  - Chat messages of rolls show what was rolled, the die, the difficulty beaten including everything that eases or hinders the task, and the damage. Attacks also show the type and notes of the weapon. The description of the skill, ability, or attack and everything else are under “Description” and “Details”. The other chat messages have the same style.
+  - The All-in-One Roll window is now called Roll. It is smaller and opens by default. It shows the options needed for most rolls, why a task is eased or hindered (such as armor or a light weapon), and what the roll costs. The window has the picture of the skill, ability, or attack. The other options are under “More options”, including several rolls for one action. Alt-click an item macro for a quick roll.
+  - When rolling a skill or an attack, the Roll window shows its Pool, and you can choose another. Light weapons use Speed by default, and other weapons Might.
+  - The windows for recovery rolls and treatments have the same style, and show which wounds the recovery removes, or the difficulty and time of the treatment. The window for blocked attacks has it too, and shows what happens to you or your shield.
+  - The “Compatible with Cypher” logo.
+- New Cypher: GM intrusions can’t be refused, and the damage track and the Speed cost of armor no longer apply.
+
+### Fixed
+- Fixed changing values in the All-in-One Roll dialog, and cancelling it.
+- Fixed copying an ability as a skill or an attack if its cost isn’t a plain number, such as “3+”.
+- Fixed rolls for teen characters.
+- Fixed the missing button to equip armor for teen characters.
+- Fixed choosing a portrait for teen characters.
+- Fixed the tooltip of the Recursions tab, which was called Tags.
+- Fixed initiative rolls not adding characters to the combat tracker.
+- Fixed the initiative bonus of NPCs, companions, and communities being ignored when rolling in the combat tracker.
+- Fixed accepting and refusing GM intrusions, and the notification for players without an assigned character.
+- Fixed items not loading in old worlds if their level is a word instead of a number.
+- Fixed errors when updating old worlds with vehicles, markers, or items without a description.
+
 ## [3.5.2] - 2026-05-24
 ### Fixed
 - Fixed the combat tab not updating properly.

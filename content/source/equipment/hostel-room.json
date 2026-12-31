@@ -1,0 +1,21 @@
+{
+  "_id": "HVYadssjsEZ3Aigb",
+  "name": "Hostel room",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/environment/settlement/house-two-stories-small.webp",
+  "system": {
+    "description": "<p>One night in a shared room; traveler provides own bedding</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

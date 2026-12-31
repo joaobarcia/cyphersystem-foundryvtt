@@ -1,0 +1,27 @@
+{
+  "_id": "Zt6VcuGSz12QKqkk",
+  "name": "Think Fast",
+  "type": "ability",
+  "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+  "system": {
+    "description": "<p>Your mind is quick and elusive. You are trained in Intellect defense.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

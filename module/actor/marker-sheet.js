@@ -11,7 +11,7 @@ export class CypherActorSheetMarker extends CypherActorSheet {
   }
 
   static PARTS = {
-    marker: { template: "systems/cyphersystem/templates/actor-sheets/marker-sheet.html", scrollable: [".scrollable"] },
+    marker: { template: "systems/cyphersystem/templates/actor-sheets/marker-sheet.html", scrollable: [".scrollable.active"] },
   }
 
   static TABS = {
@@ -38,7 +38,7 @@ export class CypherActorSheetMarker extends CypherActorSheet {
     const context = await super._prepareContext(options);
     if (context.actor.system.settings.general.hideNotes) delete context.tabs.notes;
     if (context.actor.system.settings.general.hideDescription) delete context.tabs.description;
-    if (context.actor.system.settings.general.hideEquipment) delete context.tabs.equipment;
+    if (context.actor.system.settings.general.hideEquipment) delete context.tabs.items;
     return context;
   }
 }

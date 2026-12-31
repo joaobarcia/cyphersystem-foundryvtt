@@ -1,0 +1,27 @@
+{
+  "_id": "B46NicaKSKj6Z9A7",
+  "name": "Wraith Cloak",
+  "type": "ability",
+  "img": "icons/creatures/magical/spirit-undead-winged-ghost.webp",
+  "system": {
+    "description": "<p>At your command, a nearby undead spirit wraps itself around you until you use a ten-minute or longer recovery. The spirit is empowered during this period, automatically inflicting 4 damage (no roll required) to anyone who tries to touch you or strike you with a melee attack. While the wraith cloak is active, all your stealth tasks are eased. Enabler.</p>",
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

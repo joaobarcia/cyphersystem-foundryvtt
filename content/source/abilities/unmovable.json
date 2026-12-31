@@ -1,0 +1,28 @@
+{
+  "_id": "2Dv4jYgcSsacep5e",
+  "name": "Unmovable",
+  "type": "ability",
+  "img": "icons/magic/earth/barrier-stone-pillar-purple.webp",
+  "system": {
+    "description": "<p>You avoid being knocked down, pushed back, or moved against your will as long as you are upright and able to take actions. Enabler.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Might"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

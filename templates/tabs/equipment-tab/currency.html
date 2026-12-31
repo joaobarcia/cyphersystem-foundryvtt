@@ -1,7 +1,10 @@
-{{#if actor.system.settings.equipment.currency.active}}
-  {{#if (or (gte actor.system.settings.equipment.currency.numberCategories 4) actor.system.settings.equipment.currency.hideLabels)}}
-    {{> systems/cyphersystem/templates/tabs/equipment-tab/currenciesUpToSix.html}}
-  {{else}}
-    {{> systems/cyphersystem/templates/tabs/equipment-tab/currenciesUpToThree.html}}
-  {{/if}}
+{{#if currencies.length}}
+  <div class="pc-currencies">
+    {{#each currencies as |currency|}}
+      <label title="{{currency.label}}">
+        {{#unless @root.actor.system.settings.equipment.currency.hideLabels}}<span>{{currency.label}}</span>{{/unless}}
+        <input type="number" name="system.settings.equipment.currency.quantity{{currency.number}}" value="{{currency.quantity}}" aria-label="{{currency.label}}" />
+      </label>
+    {{/each}}
+  </div>
 {{/if}}

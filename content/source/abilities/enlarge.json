@@ -1,0 +1,25 @@
+{
+  "_id": "pE5AqsyXvcRJN0fn",
+  "name": "Enlarge",
+  "type": "ability",
+  "img": "icons/magic/control/silhouette-grow-shrink-blue.webp",
+  "system": {
+    "description": "<p>You grow to a height of 9 feet (3 m) until you use a recovery. Your equipment increases size with you. While enlarged, you add +1 to your Might Edge, you can ignore the first moderate wound you take, and your unarmed attacks inflict 4 damage. While enlarged, your dodge tasks are hindered.</p><p>Each time you use Enlarge, the Might cost increases by 1. The cost resets after you take a recovery.</p><p>Last action; enabler to use again to remain enlarged.</p><blockquote><p>If you have multiple abilities that let you grow to a larger size, their effects don’t add together—you just get the benefits from the biggest one.</p></blockquote>",
+    "basic": {
+      "cost": "1+",
+      "pool": "Might"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

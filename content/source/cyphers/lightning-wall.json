@@ -1,0 +1,40 @@
+{
+  "_id": "2LynzzjPBjFphrt0",
+  "name": "Lightning Wall",
+  "type": "cypher",
+  "img": "icons/magic/lightning/bolts-forked-large-blue.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You create a wall of arcing electricity up to a short distance away, lasting until you use a ten-minute or longer recovery. The wall is up to 30 feet by 30 feet by 1 foot (9 m by 9 m by 30 cm) and it conforms to the space available. Anything passing through it takes 3 damage.</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Lightning Wall",
+        "fantasy": "Lightning Topaz",
+        "scienceFiction": "Electroplane Module"
+      },
+      "icons": {
+        "standard": "icons/magic/lightning/bolts-forked-large-blue.webp",
+        "fantasy": "icons/commodities/gems/gem-faceted-rough-yellow.webp",
+        "scienceFiction": "icons/commodities/tech/coil-tesla-large.webp"
+      },
+      "power": "medium"
+    }
+  }
+}

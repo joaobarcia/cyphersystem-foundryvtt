@@ -1,0 +1,23 @@
+{
+  "_id": "SwwnJrxgLFpUZj7J",
+  "name": "Portable hidden microphone",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/sensor-brown.webp",
+  "system": {
+    "description": "<p>Transmits at long range</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

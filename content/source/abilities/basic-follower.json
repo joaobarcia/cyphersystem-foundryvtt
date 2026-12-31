@@ -1,0 +1,31 @@
+{
+  "_id": "O1vIvPe50Ve8Fvsj",
+  "name": "Basic Follower",
+  "type": "ability",
+  "img": "icons/environment/people/commoner.webp",
+  "system": {
+    "description": "<p>You gain a level 2 follower who has two level 3 modifications (one of which is charm).</p><p>You can take this ability multiple times, each time gaining another follower.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

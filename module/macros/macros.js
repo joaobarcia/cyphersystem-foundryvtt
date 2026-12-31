@@ -1,10 +1,14 @@
 import { spendEffortString, calculateAttackDifficultyString } from "./macro-strings.js";
-import { chatCardProposeIntrusion, chatCardAskForIntrusion } from "../utilities/chat-cards.js";
+import { chatCardProposeIntrusion, chatCardAskForIntrusion, diceDetails, diceIcon, messageCard } from "../utilities/chat-cards.js";
+import { classicAttackDifficulty, classicDiceRoll, classicSelectedTokenRoll } from "../utilities/classic-chat.js";
+import { isNewUI, rollIcon } from "../utilities/ui-style.js";
 import { useRecoveries, payPoolPoints } from "../utilities/actor-utilities.js";
 import { barBrawlData } from "../utilities/token-utilities.js";
 import { rollEngineMain, useEffectiveDifficulty } from "../utilities/roll-engine/roll-engine-main.js";
 import { taggingEngineMain } from "../utilities/tagging-engine/tagging-engine-main.js";
 import { updateRollDifficultyForm } from "../forms/roll-difficulty-sheet.js";
+import { attackModifiers, attackPool, attackSteps, isImpaired, isNewCypher, recoveryFormula, speedEffortCost } from "../utilities/rules-edition.js";
+import { recoveryCard, recoveryDialog } from "../utilities/new-cypher-actions.js";
 
 /* -------------------------------------------- */
 /*  Roll Macros                                 */
@@ -28,6 +32,7 @@ export function easedRollMacro() {
 
   // Open dialog
   let d = new foundry.applications.api.DialogV2({
+    classes: ["cypher-dialog"],
     window: { title: game.i18n.localize("CYPHERSYSTEM.EasedStatRoll") },
     content: `<div align="center"><label style="display: inline-block; text-align: right"><b>${game.i18n.localize("CYPHERSYSTEM.EasedBy")}: </b></label>
     <input style="width: 50px; margin-left: 5px; margin-bottom: 5px;text-align: center" type="number" value=1 /></div>`,
@@ -35,7 +40,7 @@ export function easedRollMacro() {
       {
         action: 'roll',
         default: true,
-        icon: "fa-item fas fa-dice-d20",
+        icon: rollIcon(),
         label: game.i18n.localize("CYPHERSYSTEM.Roll"),
         callback: (event, target, dialog) =>
           rollEngineMain({
@@ -63,6 +68,7 @@ export function hinderedRollMacro() {
 
   // Open dialog
   let d = new foundry.applications.api.DialogV2({
+    classes: ["cypher-dialog"],
     window: { title: game.i18n.localize("CYPHERSYSTEM.HinderedStatRoll") },
     content: `
     <div align="center">
@@ -74,7 +80,7 @@ export function hinderedRollMacro() {
       {
         action: 'roll',
         default: true,
-        icon: "fa-item fas fa-dice-d20",
+        icon: rollIcon(),
         label: game.i18n.localize("CYPHERSYSTEM.Roll"),
         callback: (event, target, dialog) =>
           rollEngineMain({
@@ -109,6 +115,7 @@ export async function selectedTokenRollMacro(actor, title) {
     : !game.settings.get("cyphersystem", "itemMacrosUseAllInOne");
 
   let d = new foundry.applications.api.DialogV2({
+    classes: ["cypher-dialog"],
     window: { title: game.i18n.localize("CYPHERSYSTEM.StatRoll") },
     content: `
     <div align="center">
@@ -144,7 +151,7 @@ export async function selectedTokenRollMacro(actor, title) {
       {
         action: 'roll',
         default: true,
-        icon: "fa-item fas fa-dice-d20",
+        icon: rollIcon(),
         label: game.i18n.localize("CYPHERSYSTEM.Roll"),
         callback: (event, target, dialog) =>
           rollDice({
@@ -186,103 +193,39 @@ export async function selectedTokenRollMacro(actor, title) {
         ? parseInt(data.difficultyModifier * -1)
         : parseInt(data.difficultyModifier);
 
-    let modifiedBy = "";
-    if (data.difficultyModifier != 0) {
-      if (data.difficultyModifier > 1) {
-        modifiedBy = game.i18n.format("CYPHERSYSTEM.EasedBySteps", {
-          amount: data.difficultyModifier
-        });
-      } else if (data.difficultyModifier == 1) {
-        modifiedBy = game.i18n.localize("CYPHERSYSTEM.Eased");
-      } else if (data.difficultyModifier == -1) {
-        modifiedBy = game.i18n.localize("CYPHERSYSTEM.Hindered");
-      } else if (data.difficultyModifier < -1) {
-        modifiedBy = game.i18n.format("CYPHERSYSTEM.HinderedBySteps", {
-          amount: Math.abs(data.difficultyModifier)
-        });
-      }
-    }
-
-    let easedOrHinderedInfo = "";
-    let finalDifficulty = data.baseDifficulty - data.difficultyModifier;
-    let taskDifficulty = !useEffectiveDifficulty(data.baseDifficulty)
-      ? "<br>" +
-      game.i18n.localize("CYPHERSYSTEM.FinalDifficulty") +
-      ": " +
-      finalDifficulty +
-      " (" +
-      Math.max(0, finalDifficulty * 3) +
-      ")"
-      : "";
-    if (modifiedBy) {
-      easedOrHinderedInfo = modifiedBy + taskDifficulty + "<hr class='hr-chat'>";
-    }
-
-    // Create difficulty info
-    let baseDifficultyInfo =
-      data.baseDifficulty >= 0
-        ? "<br>" +
-        game.i18n.localize("CYPHERSYSTEM.BaseDifficulty") +
-        ": " +
-        data.baseDifficulty +
-        " (" +
-        Math.max(0, data.baseDifficulty * 3) +
-        ")"
-        : "";
-
-    // Create beatenDifficulty info
-    let beatenDifficulty = roll.total < 0 ? Math.ceil(roll.total / 3) : Math.floor(roll.total / 3);
-
-    if (useEffectiveDifficulty(data.baseDifficulty)) {
-      let operator = data.difficultyModifier < 0 ? "-" : "+";
-      let effectiveDifficulty = beatenDifficulty + data.difficultyModifier;
-      if (effectiveDifficulty < 0) effectiveDifficulty = 0;
-      var difficultyResult =
-        effectiveDifficulty +
-        " [" +
-        beatenDifficulty +
-        operator +
-        Math.abs(data.difficultyModifier) +
-        "]";
-    } else {
-      if (beatenDifficulty < 0) beatenDifficulty = 0;
-      var difficultyResult = beatenDifficulty + " (" + beatenDifficulty * 3 + ")";
-    }
-
-    let beatenDifficultyInfo =
-      "<span class='roll-difficulty'>" +
-      game.i18n.localize("CYPHERSYSTEM.RollBeatDifficulty") +
-      " " +
-      difficultyResult +
-      "</span>";
-
-    // Create success info
-    let successInfo = "";
+    const difficulty = Math.max(0, Math.floor(roll.total / 3));
+    const modifier = data.difficultyModifier;
+    const includeModifier = isNewCypher() || useEffectiveDifficulty(data.baseDifficulty);
+    const results = [];
+    const details = [];
     if (data.baseDifficulty >= 0) {
-      let difficultyBeaten = difficulty;
-      successInfo =
-        difficultyBeaten >= finalDifficulty
-          ? "<br><span class='roll-effect effect1920'>" +
-          game.i18n.localize("CYPHERSYSTEM.Success") +
-          "</span>"
-          : "<br><span class='roll-effect intrusion'>" +
-          game.i18n.localize("CYPHERSYSTEM.Failure") +
-          "</span>";
+      const success = difficulty >= data.baseDifficulty - modifier;
+      results.push({
+        text: game.i18n.localize(success ? "CYPHERSYSTEM.Success" : "CYPHERSYSTEM.Failure"),
+        class: success ? "effect1920" : "intrusion"
+      });
+      details.push({ label: game.i18n.localize("CYPHERSYSTEM.BaseDifficulty"), value: data.baseDifficulty });
     }
-
-    let flavor =
-      "<div class='roll-flavor'>" +
-      title +
-      baseDifficultyInfo +
-      "<hr class='hr-chat'>" +
-      easedOrHinderedInfo +
-      beatenDifficultyInfo +
-      successInfo +
-      "</div>";
+    if (modifier) {
+      details.push({ label: game.i18n.localize("CYPHERSYSTEM.DifficultyModifier"), value: modifier > 0 ? `+${modifier}` : `−${-modifier}` });
+    }
 
     roll.toMessage({
       speaker: ChatMessage.getSpeaker({ actor: actor }),
-      flavor: flavor,
+      flavor: await messageCard({
+        classic: classicSelectedTokenRoll(title, data, roll),
+        title: data.title,
+        numbers: [
+          { label: "CYPHERSYSTEM.Rolled", value: roll.total },
+          {
+            label: "CYPHERSYSTEM.RollBeatDifficulty",
+            value: Math.max(0, includeModifier ? difficulty + modifier : difficulty),
+            class: "main"
+          }
+        ],
+        results: results,
+        details: details
+      }),
       flags: {
         "itemID": data.itemID,
         "data": data
@@ -298,20 +241,19 @@ export async function diceRollMacro(dice, actor) {
   // Roll dice
   const roll = await new Roll(dice).evaluate();
 
-  // Add reroll button
-  let reRollButton = `<div class="chat-card-buttons"><a class="reroll-dice-roll" title="${game.i18n.localize("CYPHERSYSTEM.Reroll")}" data-dice="${dice}" data-user="${game.user.id}"><i class="fa-item fas fa-dice-d20"></a></div>`;
-
   // Send chat message
   roll.toMessage({
     speaker: ChatMessage.getSpeaker({ actor: actor }),
-    flavor:
-      "<div class='roll-flavor'><b>" +
-      dice +
-      " " +
-      game.i18n.localize("CYPHERSYSTEM.Roll") +
-      "</b>" +
-      reRollButton +
-      "</div>"
+    flavor: await messageCard({
+      classic: classicDiceRoll(dice),
+      icon: diceIcon(roll),
+      title: dice + " " + game.i18n.localize("CYPHERSYSTEM.Roll"),
+      numbers: [{ label: "CYPHERSYSTEM.Rolled", value: roll.total, class: "main" }],
+      // A single die is the same as the total
+      details: (String(roll.total) == diceDetails(roll, dice)[0].value) ? [] : diceDetails(roll, dice),
+      reroll: "reroll-dice-roll",
+      dice: dice
+    })
   });
 }
 
@@ -400,7 +342,8 @@ export async function itemRollMacro(
   noRoll,
   bonus,
   macroUuid,
-  freeEffort
+  freeEffort,
+  ignoreAlt = false
 ) {
   // Find actor based on item ID
   const owner = game.actors.find((actor) => actor.items.get(itemID));
@@ -461,10 +404,15 @@ export async function itemRollMacro(
       additionalCost = item.system.settings.rollButton.additionalCost;
     }
   }
+  let itemModifiers = [];
   if (!stepModifier && !additionalSteps) {
-    if (item.type == "attack") {
-      additionalSteps = item.system.basic.steps;
-      stepModifier = item.system.basic.modifier;
+    if (item.type == "attack" && isNewCypher()) {
+      itemModifiers = attackModifiers(item);
+      additionalSteps = 0;
+      stepModifier = "eased";
+    } else if (item.type == "attack") {
+      additionalSteps = attackSteps(item);
+      stepModifier = (additionalSteps < 0) ? "hindered" : "eased";
     } else {
       additionalSteps = item.system.settings.rollButton.additionalSteps;
       stepModifier = item.system.settings.rollButton.stepModifier;
@@ -486,6 +434,8 @@ export async function itemRollMacro(
   if (!pool) {
     if (item.type == "ability") {
       pool = item.system.basic.pool;
+    } else if (item.type == "attack") {
+      pool = attackPool(item);
     } else {
       pool = item.system.settings.rollButton.pool;
     }
@@ -512,6 +462,7 @@ export async function itemRollMacro(
     actorUuid: actor.uuid,
     itemID: itemID,
     macroUuid: macroUuid,
+    ignoreAlt: ignoreAlt,
     teen: teen,
     skipRoll: noRoll,
     initiative: initiativeRoll,
@@ -526,6 +477,7 @@ export async function itemRollMacro(
     damagePerLOE: parseInt(damagePerLOE),
     difficultyModifier: parseInt(Math.abs(additionalSteps)),
     easedOrHindered: stepModifier,
+    itemModifiers: itemModifiers,
     bonus: parseInt(bonus),
     poolPointCost: parseInt(additionalCost),
     freeEffort: parseInt(freeEffort)
@@ -536,7 +488,7 @@ export async function itemRollMacro(
 /*  Utility Macros                              */
 /* -------------------------------------------- */
 
-export async function recoveryRollMacro(actor, dice, useRecovery) {
+export async function recoveryRollMacro(actor, dice, useRecovery, ignoreAlt = false) {
   // Check for dice
   if (!dice) {
     // Check for PC actor
@@ -544,15 +496,18 @@ export async function recoveryRollMacro(actor, dice, useRecovery) {
       return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.MacroOnlyAppliesToPC"));
 
     // Define dice
-    dice = actor.system.combat.recoveries.roll;
+    dice = recoveryFormula(actor);
   }
 
   // Check if recovery should be used
   if (!useRecovery) useRecovery = false;
 
-  if (game.keyboard.isModifierActive("Alt")) {
+  if (!(ignoreAlt && isNewUI()) && game.keyboard.isModifierActive("Alt")) {
     useRecovery = useRecovery ? false : true;
   }
+
+  // In the new Cypher, choose which recovery to use
+  if (useRecovery && isNewCypher()) return recoveryDialog(actor);
 
   // Check for recovery used
   let recoveryUsed = useRecovery ? useRecoveries(actor, false) : "";
@@ -561,17 +516,10 @@ export async function recoveryRollMacro(actor, dice, useRecovery) {
   // Roll recovery roll
   let roll = await new Roll(dice).evaluate();
 
-  // Add reroll button
-  let reRollButton = `<div style="text-align: right"><a class="reroll-recovery" data-dice="${dice}" data-user="${game.user.id}" data-actor-uuid="${actor.uuid}"><i class="fa-item fas fa-dice-d20"></i></a></div>`;
-
   // Send chat message
   roll.toMessage({
     speaker: ChatMessage.getSpeaker({ actor: actor }),
-    flavor:
-      game.i18n.format("CYPHERSYSTEM.UseARecoveryRoll", {
-        name: actor.name,
-        recoveryUsed: recoveryUsed
-      }) + reRollButton,
+    flavor: await recoveryCard(actor, roll, dice, recoveryUsed),
     flags: { "itemID": "recovery-roll" }
   });
 }
@@ -583,6 +531,7 @@ export function spendEffortMacro(actor) {
 
   // Create dialog
   let d = new foundry.applications.api.DialogV2({
+    classes: ["cypher-dialog"],
     window: { title: game.i18n.localize("CYPHERSYSTEM.SpendEffort") },
     content: spendEffortString(),
     buttons: [
@@ -607,39 +556,17 @@ export function spendEffortMacro(actor) {
   // Apply points to pools
   function applyToPool(pool, level) {
     // -- Determine impaired & debilitated status
-    let impairedStatus = false;
-    if (actor.system.basic.unmaskedForm == "Teen") {
-      if (
-        actor.system.teen.combat.damageTrack.state == "Impaired" &&
-        actor.system.teen.combat.damage.applyImpaired
-      )
-        impairedStatus = true;
-      if (
-        actor.system.teen.combat.damageTrack.state == "Debilitated" &&
-        actor.system.teen.combat.damage.applyDebilitated
-      )
-        impairedStatus = true;
-    } else if (actor.system.basic.unmaskedForm == "Mask") {
-      if (
-        actor.system.combat.damageTrack.state == "Impaired" &&
-        actor.system.combat.damageTrack.applyImpaired
-      )
-        impairedStatus = true;
-      if (
-        actor.system.combat.damageTrack.state == "Debilitated" &&
-        actor.system.combat.damageTrack.applyDebilitated
-      )
-        impairedStatus = true;
-    }
+    const teen = actor.system.basic.unmaskedForm == "Teen";
+    const impairedStatus = isImpaired(actor, teen);
 
     // Set penalty when impaired
-    let penalty = impairedStatus ? level : 0;
+    let penalty = impairedStatus ? Number(level) : 0;
 
     // Determine point cost including penalty due to armor
     let firstLOECosts2Points = game.settings.get("cyphersystem", "FirstLOECosts2Points") ? 0 : 1;
     let cost =
       pool == "Speed"
-        ? level * 2 + firstLOECosts2Points + level * actor.system.combat.armor.costTotal + penalty
+        ? level * 2 + firstLOECosts2Points + level * speedEffortCost(actor, teen) + penalty
         : level * 2 + firstLOECosts2Points + penalty;
 
     // Pay pool points
@@ -787,7 +714,7 @@ export async function proposeIntrusion(actor, notification) {
   }
 
   // Check for selected token
-  if (!actor && canvas.tokens.controlled[0]?.actor) {
+  if (!actor && canvas.tokens?.controlled[0]?.actor) {
     let token = canvas.tokens.controlled[0].actor;
     if (token?.type == "pc" && token?.hasPlayerOwner) {
       actor = token;
@@ -827,6 +754,7 @@ export async function proposeIntrusion(actor, notification) {
 
     // Create dialog
     let d = new foundry.applications.api.DialogV2({
+      classes: ["cypher-dialog"],
       window: { title: game.i18n.localize("CYPHERSYSTEM.ProposeIntrusion") },
       content: chatCardProposeIntrusion(selectOptions),
       buttons: [
@@ -853,7 +781,7 @@ export async function proposeIntrusion(actor, notification) {
   }
 
   // Create chat message
-  function askForIntrusion(actorId) {
+  async function askForIntrusion(actorId) {
     let actor = game.actors.get(actorId);
 
     game.socket.emit("system.cyphersystem", {
@@ -863,13 +791,16 @@ export async function proposeIntrusion(actor, notification) {
     });
 
     ChatMessage.create({
-      content: chatCardAskForIntrusion(actor, actorId)
+      content: await chatCardAskForIntrusion(actor, actorId)
     });
   }
 }
 
 export function notifyAboutGMI(actorId, notification) {
-  if (game.user.character.id === actorId) {
+  // Players without an assigned character are notified about every character they own
+  const character = game.user.character;
+  const isRecipient = (character) ? character.id === actorId : !game.user.isGM && game.actors.get(actorId)?.isOwner;
+  if (isRecipient) {
     ui.notifications.info(notification);
   }
 }
@@ -978,6 +909,7 @@ export async function calculateAttackDifficulty(
 
   // Create All-in-One dialog
   let d = new foundry.applications.api.DialogV2({
+    classes: ["cypher-dialog"],
     window: {
       title: game.i18n.localize("CYPHERSYSTEM.CalculateAttackDifficulty"),
       contentClasses: ["calculateDifficulty"]
@@ -1158,7 +1090,6 @@ export async function calculateAttackDifficulty(
     let movementInfo = "";
     let gravityInfo = "";
     let additionalInfo = "";
-    let resultInfo = "";
     let chatMessageText = "";
     let chatMessageVagueText = "";
     let signEased = pcRole == 0 ? "-" : "+";
@@ -1173,8 +1104,6 @@ export async function calculateAttackDifficulty(
     }
 
     basicInfo =
-      game.i18n.localize("CYPHERSYSTEM.TaskDifficulty") +
-      '<hr class="hr-chat">' +
       game.i18n.localize("CYPHERSYSTEM.BaseDifficulty") +
       ": " +
       difficulty +
@@ -1527,24 +1456,13 @@ export async function calculateAttackDifficulty(
 
     if (finalDifficulty < 0) finalDifficulty = 0;
 
-    let difficultyResult = finalDifficulty + " (" + finalDifficulty * 3 + ")";
-
-    resultInfo =
-      "<hr class='hr-chat'><div class='difficulty-result'>" +
-      game.i18n.format("CYPHERSYSTEM.ThisIsADifficultyTask", { difficulty: difficultyResult }) +
-      "</div>";
-
     let noteForRollDialog = "";
-
     if (game.settings.get("cyphersystem", "persistentRollDifficulty") === 0) {
-      noteForRollDialog =
-        "<div class='note-roll-dialog'>" +
-        game.i18n.localize("CYPHERSYSTEM.AppliesToNextRoll") +
-        "</div>";
+      noteForRollDialog = game.i18n.localize("CYPHERSYSTEM.AppliesToNextRoll");
     }
 
-    chatMessageText =
-      basicInfo +
+    // One detail for each reason
+    const reasons = basicInfo +
       coverInfo +
       positionInfo +
       surpriseInfo +
@@ -1554,14 +1472,20 @@ export async function calculateAttackDifficulty(
       waterInfo +
       movementInfo +
       gravityInfo +
-      additionalInfo +
-      resultInfo +
-      noteForRollDialog;
+      additionalInfo;
+    const details = reasons.split(/<hr[^>]*>|<br>/).filter(Boolean).map((reason) => ({ label: reason }));
+
+    chatMessageText = await messageCard({
+      classic: classicAttackDifficulty(reasons, finalDifficulty, noteForRollDialog),
+      title: game.i18n.localize("CYPHERSYSTEM.TaskDifficulty"),
+      note: noteForRollDialog,
+      numbers: [{ label: "CYPHERSYSTEM.Difficulty", value: finalDifficulty, class: "main" }],
+      details: details
+    });
 
     let rng = Math.floor(Math.random() * 2);
 
-    chatMessageVagueText =
-      "<b>" + game.i18n.localize("CYPHERSYSTEM.TaskDifficulty") + '</b><hr class="hr-chat">';
+    chatMessageVagueText = "";
 
     if (!description1) description1 = game.i18n.localize("CYPHERSYSTEM.VagueDifficultyRoutine");
     if (!description2) description2 = game.i18n.localize("CYPHERSYSTEM.VagueDifficultyTypical");
@@ -1611,7 +1535,11 @@ export async function calculateAttackDifficulty(
         whisper: ChatMessage.getWhisperRecipients("GM")
       });
       ChatMessage.create({
-        content: chatMessageVagueText
+        content: await messageCard({
+          classic: "<b>" + game.i18n.localize("CYPHERSYSTEM.TaskDifficulty") + '</b><hr class="hr-chat">' + chatMessageVagueText,
+          title: game.i18n.localize("CYPHERSYSTEM.TaskDifficulty"),
+          texts: [chatMessageVagueText]
+        })
       });
       await game.settings.set("cyphersystem", "rollDifficulty", -1);
     }

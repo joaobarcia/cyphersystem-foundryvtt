@@ -1,0 +1,22 @@
+{
+  "_id": "ahXRdAYPcDbOtNIc",
+  "name": "Nightvision goggles",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/head/goggles-welding.webp",
+  "system": {
+    "description": "<p>Reasonably accurate vision in darkness up to long range</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

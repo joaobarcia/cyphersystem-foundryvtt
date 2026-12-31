@@ -1,0 +1,26 @@
+{
+  "_id": "Ern9Usgvr0rLRbLj",
+  "name": "Resilient",
+  "content": "<p>You’re tougher than most, which means you can take some punishment and come back for more. But if events do overtake you, you don’t panic—you just concentrate on getting out of whatever’s constraining you. Being resilient is at least partly about knowing how to get out of a bad situation.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Might Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.JDMVaLCM7ft0a9OR]{athletics} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.Jw1jpAI2IOOCbkYe]{escaping}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "icon": "icons/magic/defensive/armor-shield-barrier-steel.webp",
+      "changes": {
+        "pools": {
+          "might": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.JDMVaLCM7ft0a9OR",
+              "Compendium.cyphersystem.new-cypher-skills.Item.Jw1jpAI2IOOCbkYe"
+            ],
+            "text": "Trained in athletics or escaping"
+          }
+        ]
+      }
+    }
+  }
+}

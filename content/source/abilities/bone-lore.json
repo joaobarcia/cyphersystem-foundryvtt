@@ -1,0 +1,27 @@
+{
+  "_id": "md0FoZAM4cZvjv64",
+  "name": "Bone Lore",
+  "type": "ability",
+  "img": "icons/skills/trades/academics-study-archaeology-bones.webp",
+  "system": {
+    "description": "<p>With a touch, you ascertain the cause of death of a corpse, how long since its death, and its species when it was alive. Last action.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "S7aObhtoho0q3rpE",
+  "name": "Escape (Burglar)",
+  "type": "ability",
+  "img": "icons/equipment/feet/boots-leather-black.webp",
+  "system": {
+    "description": "<p>When you roll to escape (such as slipping your restraints, squeezing through the bars, breaking the grip of a creature holding you, or pulling free from sucking quicksand) and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) Action.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p>",
+    "basic": {
+      "cost": "2+",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "epic-fantasy"
+      ]
+    }
+  }
+}

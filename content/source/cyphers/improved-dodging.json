@@ -1,0 +1,22 @@
+{
+  "_id": "gnf2SHUD2vNF19Ua",
+  "name": "Improved Dodging",
+  "type": "cypher",
+  "img": "icons/magic/air/wind-swirl-gray-blue.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You have three assets on your dodge task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> Your foe’s attacks are slow and clumsy. You have the high ground. You’ve practiced against the foe’s combat style.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

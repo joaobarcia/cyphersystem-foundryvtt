@@ -1,0 +1,28 @@
+{
+  "_id": "8RX2xxf2x1ElRoFj",
+  "name": "Controlled Change",
+  "type": "ability",
+  "img": "icons/magic/control/silhouette-hold-change-green.webp",
+  "system": {
+    "description": "<p>You can try to use your Beast Form ability to change into your beast form on any night (a difficulty 4 Intellect task). Any transformations you make using this power are in addition to the five nights per month that you change involuntarily. Action to change.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

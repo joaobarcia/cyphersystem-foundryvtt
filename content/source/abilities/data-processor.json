@@ -1,0 +1,27 @@
+{
+  "_id": "UKrq02r8yt7edtL0",
+  "name": "Data Processor",
+  "type": "ability",
+  "img": "icons/commodities/tech/console-steel.webp",
+  "system": {
+    "description": "<p>Drawing upon stored information and the ability to process incoming data at amazing speeds, you temporarily become trained in a mental task. Each time you activate this ability, choose one Intellect skill, such as hacking, Intellect defense, a knowledge skill, or perception; you become trained in that skill until you use a ten-minute or longer recovery.</p><p>Normally you can use this ability to become trained in only one skill at a time; activating it again replaces the previous use with a new trained skill.</p><p><em>Effort:</em> Increase your maximum number of temporary trained skills by one.</p><p>Action to initiate.</p>",
+    "basic": {
+      "cost": "1+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

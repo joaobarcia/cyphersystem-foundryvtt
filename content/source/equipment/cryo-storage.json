@@ -1,0 +1,21 @@
+{
+  "_id": "Z9Rfl4sbGWjzVpVY",
+  "name": "Cryo storage",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/containers/chest/chest-tech-heavy-blue.webp",
+  "system": {
+    "description": "<p>One month (or more . . . ) in an unused deep freeze locker</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

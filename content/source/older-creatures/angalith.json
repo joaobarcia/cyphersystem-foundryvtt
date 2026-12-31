@@ -1,0 +1,43 @@
+{
+  "_id": "d3eee7661c0430cc",
+  "name": "Angalith",
+  "type": "npc",
+  "img": "icons/magic/holy/saint-glass-portrait-halo.webp",
+  "folder": "Weird West",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 27,
+        "max": 27
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "damageSeverity": "moderate",
+      "armor": 3
+    },
+    "description": "<p>An angalith—a forgeborn fabricated from prismatic stained glass windows taken from cathedrals and churches—is a 15-foot (4.5 m) tall figure.</p><p><strong>Motive:</strong> Follow the will of their creator (but actually, break the control of their creator or whoever has control over them; see Temperamental)</p><p><strong>Environment:</strong> Almost anywhere</p><p><strong>Movement:</strong> Short; long when flying</p><p><strong>Modifications:</strong> Intellect defense as level 2; Speed defense as level 4 due to size</p><p><strong>Combat:</strong> Angaliths slice foes with jagged edges of their stained glass wings.</p><p>Angaliths have the following additional abilities and traits.</p><ul><li><p><em>Prismatic Blaze.</em> Six prismatic shafts of light shine from the angalith’s core as their action, illuminating the sins of all creatures within short range (no more than once each minute). A given target is subject to only one shaft of light, which they must make an Intellect defense roll to resist. Choose or roll for which sin is brought to light for each target.</p><ul><li>1<em>Red (Wrath).</em> Target attacks an ally on their next turn.</li><li>2<em>Orange (Envy).</em> Target throws mud/dung/etc. in the face of an ally on their next turn.</li><li>3<em>Yellow (Apathy).</em> Target sits down and stares into space on their next turn.</li><li>4<em>Green (Greed).</em> Target attempts to steal something from an ally on their next turn.</li><li>5<em>Blue (Gluttony).</em> Target chows down nearest food—or goes looking for some—on their next turn.</li><li>6<em>Indigo (Pride).</em> Target sniffs disdainfully and walks away from the combat on their next turn.</li></ul></li><li><em>Forgeborn Traits.</em> Angaliths are Dim, Temperamental, Resistant, and Quiet.</li></ul><p><strong>Interaction:</strong> Angaliths resonate with the worship and faith their component parts once witnessed. Often, that faith was preaching about the welfare of other beings, so they may stop to help those in need. But if they see someone act against the common good, in an angalith’s estimation, that someone is due only hellfire.</p><p><strong>Use:</strong> Angaliths—like most forgeborn—are tough encounters even for those who are tooled up for a fight. However, they can be assuaged with promises of saintly acts or demonstrations of good works, which could turn an angry angalith found in a demolished church into a temporary ally.</p><p><strong>GM Intrusion:</strong> The character sliced by the jagged edge of a stained glass wing begins bleeding @NewCypher[for a minor wound (armor doesn’t help)]{for 1 ambient damage} each round until someone succeeds on a difficulty 3 healing task to stop the flow.</p><p><strong>Genres:</strong> Weird West</p><p><strong>Older edition:</strong> High Noon at Midnight, page 85@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Angalith",
+    "texture": {
+      "src": "icons/magic/holy/saint-glass-portrait-halo.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Weird West"
+      ],
+      "source": {
+        "book": "High Noon at Midnight",
+        "page": 85
+      }
+    }
+  }
+}

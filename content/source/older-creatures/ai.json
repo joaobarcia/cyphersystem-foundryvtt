@@ -1,0 +1,43 @@
+{
+  "_id": "8a3cadea5fbb8647",
+  "name": "Artificial Intelligence (AI)",
+  "type": "npc",
+  "img": "icons/commodities/tech/electronics-chip-data.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 8
+    },
+    "pools": {
+      "health": {
+        "value": 33,
+        "max": 33
+      }
+    },
+    "combat": {
+      "damage": 10,
+      "damageSeverity": "major",
+      "armor": 2
+    },
+    "description": "<p>If a supercomputer can think independently, it’s a strong AI (an artificial intelligence). Though not as advanced as godminds, AIs can develop inscrutable goals.</p><p>AIs take many forms. Some are distributed across a vast network. Others are encoded into a singular “computer core.” A few are machines with organic parts. All are entities of extreme intelligence able to adapt to new situations, and most act on some kind of plan, whether long-acting, or newly concocted to fit the situation at hand.</p><p><strong>Motive:</strong> Varies</p><p><strong>Environment:</strong> Almost anywhere</p><p><strong>Movement:</strong> Immediate</p><p><strong>Modifications:</strong> Speed defense as level 2, knowledge tasks as level 9</p><p><strong>Combat:</strong> An electrical discharge—or in some cases precisely pulsed sequences of lights, each designed for a specific creature to see—can affect all targets within short range of the AI (or the AI’s local terminal), @NewCypher[inflicting a major wound from]{inflicting 10 points of damage from} electricity (or 10 points of Intellect damage, which ignores Armor).</p><p>Some AIs can take an action to absorb matter around them (such as walls, floor, equipment, unresisting living creatures, and so on), regaining 5 points of health.</p><p>An AI is likely able to deploy cyphers and artifacts in combat and also relies on guardians (such as synthetic people made to its own design) to aid it. Unless a particular AI uses a computer core, damage to an AI may just be damage done to a “terminal,” so even if an AI is seemingly destroyed, it might exist as another instance somewhere else.</p><p><strong>Interaction:</strong> Some AIs enjoy negotiation. Others simply ignore humans as unworthy of their time and attention. An AI’s voice often sounds surprisingly human.</p><p><strong>Use:</strong> The characters are contacted by an AI sympathetic to biological beings. It wants them to accomplish a task on a moon of Jupiter: assassinate a security officer who the AI calculates as being a nexus of future disaster if he isn’t removed from the equation.</p><p><strong>Loot:</strong> An AI might have access to 1d6 cyphers and possibly an artifact or two.</p><p><strong>GM Intrusion:</strong> The AI knows a phrase and series of images to flash at a particular PC to stun them for around as it attempts to upload an instance of itself into their mind.</p><p><strong>Genres:</strong> Science Fiction</p><p><strong>Older edition:</strong> The Stars are Fire, page 115@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Artificial Intelligence (AI)",
+    "texture": {
+      "src": "icons/commodities/tech/electronics-chip-data.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Science Fiction"
+      ],
+      "source": {
+        "book": "The Stars are Fire",
+        "page": 115
+      }
+    }
+  }
+}

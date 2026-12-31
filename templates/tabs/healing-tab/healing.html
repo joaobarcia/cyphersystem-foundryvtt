@@ -1,0 +1,54 @@
+{{!-- Recovery --}}
+<div class="pc-actions stat-block">
+  <div class="pc-actions-title">
+    <b>{{rulesLink 'CYPHERSYSTEM.Recovery' 'Recoveries'}}</b>
+    <a class="hover-button {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ResetRecovery'}}" data-action="resetRecoveryRolls"><i class="fas fa-sync-alt"></i></a>
+    <small>{{localize 'CYPHERSYSTEM.RecoveryHelp'}}</small>
+  </div>
+  <a class="pc-action {{disabled sheetSettings.isObserver}}" data-action="recoveryRoll">
+    <span class="pc-action-icon"><i class="fas fa-heart"></i><i class="cypher-die"></i></span>
+    {{localize 'CYPHERSYSTEM.RecoveryRoll'}} <span>({{recoveryFormula}})</span>
+  </a>
+</div>
+<div class="pc-recoveries">
+  {{#each recoveries as |recovery|}}
+    <label class="pc-recovery" for="{{@root.actor.id}}-{{recovery.next}}">
+      <div>
+        {{#each recovery.boxes as |box|}}
+          <input type="checkbox" id="{{@root.actor.id}}-{{box.name}}" name="system.combat.recoveries.{{box.name}}" {{checked box.used}} />
+        {{/each}}
+        {{localize recovery.label}}
+      </div>
+      <small>{{localize recovery.hint}}</small>
+    </label>
+  {{/each}}
+</div>
+
+{{!-- Treatment --}}
+<div class="pc-actions">
+  <div class="pc-actions-title">
+    <b>{{rulesLink 'CYPHERSYSTEM.Treatment' 'Healing Wounds' 'treatment'}}</b>
+    <small>{{localize 'CYPHERSYSTEM.TreatmentHelp'}}</small>
+    <small>{{localize 'CYPHERSYSTEM.TreatmentHelpTime'}}</small>
+  </div>
+  <a class="pc-action {{disabled sheetSettings.isObserver}}" title="{{treatment.hint}}" data-action="treatment">
+    <span class="pc-action-icon"><i class="fas fa-kit-medical"></i><i class="cypher-die"></i></span>
+    {{localize 'CYPHERSYSTEM.TreatWound'}}
+    {{#if treatment.steps}}<span>({{treatment.steps}})</span>{{/if}}
+  </a>
+</div>
+
+{{!-- Rally --}}
+<div class="pc-actions">
+  <div class="pc-actions-title">
+    <b>{{rulesLink 'CYPHERSYSTEM.RallyTitle' 'Healing Wounds' 'rallying'}}</b>
+    <small>{{localize 'CYPHERSYSTEM.RallyHelp'}}</small>
+    <small>{{localize 'CYPHERSYSTEM.RallyHelpTime'}}</small>
+  </div>
+  {{#each rallies as |rally|}}
+    <a class="pc-action {{disabled @root.sheetSettings.isObserver}} {{#if rally.unavailable}}unavailable{{/if}}" title="{{rally.hint}}" data-severity="{{rally.severity}}" {{#if rally.unavailable}}aria-disabled="true"{{else}}data-action="rally"{{/if}}>
+      <span class="pc-action-icon"><i class="fas fa-hand-fist"></i></span>
+      {{localize rally.label}} <span>({{rally.cost}})</span>
+    </a>
+  {{/each}}
+</div>

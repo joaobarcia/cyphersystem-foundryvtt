@@ -1,6 +1,7 @@
 import {updateRollDifficultyForm} from "../../forms/roll-difficulty-sheet.js";
 import {rollEngineComputation} from "./roll-engine-computation.js";
 import {rollEngineForm} from "./roll-engine-form.js";
+import {isNewUI} from "../ui-style.js";
 
 export async function rollEngineMain(data) {
   data = Object.assign(
@@ -12,6 +13,7 @@ export async function rollEngineMain(data) {
       teen: undefined,
       skipDialog: !game.settings.get("cyphersystem", "itemMacrosUseAllInOne"),
       ultimateDamage: game.settings.get("cyphersystem", "ultimateDamage"),
+      ignoreAlt: false,
       skipRoll: false,
       initiativeRoll: false,
       reroll: false,
@@ -29,6 +31,7 @@ export async function rollEngineMain(data) {
       damagePerLOE: 3,
       freeEffort: 0,
       difficultyModifier: 0,
+      itemModifiers: [],
       easedOrHindered: "eased",
       bonus: 0,
       poolPointCost: 0
@@ -47,12 +50,16 @@ export async function rollEngineMain(data) {
   if (!actor || actor.type != "pc")
     return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.MacroOnlyAppliesToPC"));
 
+  // In the Classic UI, the Alt key also works on the sheets
+  if (!isNewUI()) data.ignoreAlt = false;
+
   // Skip dialog?
-  if (game.keyboard.isModifierActive("Alt")) data.skipDialog = !data.skipDialog;
+  if (!data.ignoreAlt && game.keyboard.isModifierActive("Alt")) data.skipDialog = !data.skipDialog;
   if (actor.getFlag("cyphersystem", "multiRoll.active")) data.skipDialog = false;
   if (data.reroll) data.skipDialog = true;
 
-  // Check whether pool == XP
+  // The All-in-One Roll can't use XP, so the sheet goes on without it
+  if (data.pool == "XP" && data.ignoreAlt) data.skipDialog = true;
   if (data.pool == "XP" && !data.skipDialog)
     return ui.notifications.warn(
       game.i18n.localize("CYPHERSYSTEM.CantUseAIOMacroWithAbilitiesUsingXP")
@@ -67,7 +74,7 @@ export async function rollEngineMain(data) {
     data.teen = actor.system.basic.unmaskedForm == "Teen" ? true : false;
   }
 
-  data.initiativeRoll = item ? item.system.settings.general.initiative : false;
+  if (item) data.initiativeRoll = item.system.settings.general.initiative;
 
   // Fallback for empty data
   if (!data.poolPointCost) {
@@ -96,6 +103,7 @@ export async function rollEngineMain(data) {
   }
 
   // Set default basic modifiers
+  if (data.skillLevel == "Expert") data.skillLevel = 3;
   if (data.skillLevel == "Specialized") data.skillLevel = 2;
   if (data.skillLevel == "Trained") data.skillLevel = 1;
   if (data.skillLevel == "Practiced") data.skillLevel = 0;

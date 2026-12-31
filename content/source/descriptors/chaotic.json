@@ -1,0 +1,26 @@
+{
+  "_id": "FiiU977FdB0xAXZS",
+  "name": "Chaotic",
+  "content": "<p>Danger doesn’t mean much to you, mainly because you don’t think much about repercussions. In fact, you enjoy sowing surprises, just to see what will happen. The more unexpected the result, the happier you are. Sometimes you are particularly manic, and for the sake of your companions, you restrain yourself from taking actions that you know will lead to disaster.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Speed Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.eFpbsEVC0fjE5DGU]{initiative} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.JTZ3jdBHeMFcxeVR]{performance}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "icon": "icons/magic/air/wind-vortex-swirl-purple.webp",
+      "changes": {
+        "pools": {
+          "speed": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.eFpbsEVC0fjE5DGU",
+              "Compendium.cyphersystem.new-cypher-skills.Item.JTZ3jdBHeMFcxeVR"
+            ],
+            "text": "Trained in initiative or performance"
+          }
+        ]
+      }
+    }
+  }
+}

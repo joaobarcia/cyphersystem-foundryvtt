@@ -1,0 +1,23 @@
+{
+  "_id": "chrObSoDSF1XmyZe",
+  "name": "Hamper Foe",
+  "type": "cypher",
+  "img": "icons/magic/control/debuff-chains-shackles-movement-purple.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Choose a foe you can see. Their attacks and defenses against you are hindered by four steps until your next turn.</p><p><strong>Explanation:</strong> You’re familiar with their combat style. You practiced at the same military academy. They just got a cramp.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "cypherKind": "nonstandard"
+    }
+  }
+}

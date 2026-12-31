@@ -1,0 +1,5 @@
+2026/12/27-12:45:46.805332 73c369ff96c0 Delete type=3 #1
+2026/12/27-12:45:46.806044 73c368ff76c0 Level-0 table #5: started
+2026/12/27-12:45:46.806843 73c368ff76c0 Level-0 table #5: 23353 bytes OK
+2026/12/27-12:45:46.807565 73c368ff76c0 Delete type=0 #3
+2026/12/27-12:45:46.807607 73c368ff76c0 Manual compaction at level-0 from '\x00' @ 72057594037927935 : 1 .. '\xc3\xbf' @ 0 : 0; will stop at (end)

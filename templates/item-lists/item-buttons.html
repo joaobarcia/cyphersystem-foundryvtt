@@ -1,0 +1,10 @@
+<a class="item-control {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.Delete'}}" data-action="itemRemove">
+  <i class="fa-solid fa-trash"></i>
+</a>
+<a class="item-control" title="{{localize 'CYPHERSYSTEM.SendToChat'}}" data-action="itemToChat">
+  <i class="fa-solid fa-comment"></i>
+</a>
+{{!-- The star of a favorite is always visible, unless the settings of the character hide it --}}
+<a class="item-favorite {{#if (and item.system.favorite (eq @root.actor.system.settings.general.hideFavoriteButton false))}}starred{{/if}} {{disabled @root.sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ItemFavorite'}}" data-action="itemFavorite">
+  <i class="fa-item {{ifThen item.system.favorite 'fa-solid' 'fa-regular'}} fa-star"></i>
+</a>

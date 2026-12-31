@@ -1,0 +1,31 @@
+{
+  "_id": "ntCDSMsF0ijPSo62",
+  "name": "Ignore the Pain",
+  "type": "ability",
+  "img": "icons/skills/wounds/injury-pain-body-orange.webp",
+  "system": {
+    "description": "<p>You ignore one step of hindrance from one major wound or from having taken all your moderate wounds.</p><p>You can choose this ability up to three times. Each time you choose it, it allows you to ignore another step of hindrance caused by wounds.</p><p>Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

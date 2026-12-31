@@ -1,0 +1,22 @@
+{
+  "_id": "BBzwPC6CupgVlB8L",
+  "name": "Inn room, good",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/environment/settlement/house-manor.webp",
+  "system": {
+    "description": "<p>One night in a nice, clean room</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

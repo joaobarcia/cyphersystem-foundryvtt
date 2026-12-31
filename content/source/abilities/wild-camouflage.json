@@ -1,0 +1,31 @@
+{
+  "_id": "LYa2WIV1PbMkXOtx",
+  "name": "Wild Camouflage",
+  "type": "ability",
+  "img": "icons/magic/nature/leaf-glow-maple-green.webp",
+  "system": {
+    "description": "<p>By adjusting your clothing, using various disguise tricks, and drawing upon your deep knowledge of your surroundings, you are hard to make out in the wilderness until you use a ten-minute or longer recovery. While you are camouflaged, you gain two assets to dodge and stealth. This effect ends early if you do something to reveal your presence or position—attacking, using a special ability with an obvious effect, moving a large object, and so on. Action.</p>",
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

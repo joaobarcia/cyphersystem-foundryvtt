@@ -1,0 +1,21 @@
+{
+  "_id": "0TRF0TpfuyuaeL5A",
+  "name": "Energy pack (50)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/weapons/ammunition/ammo-magazine-clip-energy.webp",
+  "system": {
+    "description": "<p>Ammunition for blaster weapons</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

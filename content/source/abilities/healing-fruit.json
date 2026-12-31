@@ -1,0 +1,27 @@
+{
+  "_id": "zuE58bPNa6bkphdQ",
+  "name": "Healing Fruit",
+  "type": "ability",
+  "img": "icons/magic/nature/tree-fruit-green.webp",
+  "system": {
+    "description": "<p>You infuse one fruit or seed with healing magic. A creature that eats it regains 1d6 to a stat Pool of their choice or recovers a minor wound. A creature cannot gain this benefit again until they take a ten-minute or longer recovery. An uneaten fruit automatically loses its healing magic when you use a ten-minute or longer recovery. Action.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

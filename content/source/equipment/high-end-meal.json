@@ -1,0 +1,23 @@
+{
+  "_id": "nTEgJSNuSlmXDTNM",
+  "name": "High-end meal",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/food/plate-fish-grilled-brown.webp",
+  "system": {
+    "description": "<p>Hearty and extravagant meal for two or three at a high-end restaurant</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "70ddc635e42d2c52",
+  "name": "Bargainer Fiend",
+  "type": "npc",
+  "img": "icons/creatures/unholy/demon-horned-winged-laughing.webp",
+  "folder": "Modern Magic",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>Bargainer fiends are natives of “hell dimensions” whose job is to come to the mortal world and convince people to barter or trade their souls. Their natural shape is usually a lanky humanoid with horns, claws, vestigial bat wings, and a forked tail, with a faint smell of brimstone, but they can partially or completely disguise themselves as humans to tempt and advise mortals.</p><p>Typical devils are warriors and torturers, and demons are mortal souls reforged into entities of pure spite and hate, whereas bargainer fiends see themselves as classier beings with loftier goals. However, bargainers are aware that they are weaker than their counterparts, and they make sure they don’t do any front-line fighting if they can help it.</p><p><strong>Motive:</strong> Bargain for souls</p><p><strong>Environment:</strong> Anywhere humans can be found</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Deception as level 5</p><p><strong>Combat:</strong> A bargainer fiend attacks with a punch or a firearm. If they aren’t trying to hide their inhuman nature, they throw short-range bolts of painful hellfire, @NewCypher[inflicting a moderate wound]{inflicting 4 points of damage} and stunning the target for one round.</p><p>The heart of a bargainer fiend’s power is its ability to arrange for rewards for a mortal client in exchange for the client’s soul. Typical rewards are training in a skill, learning a new type or focus ability, wealth equivalent to one exorbitant item, an artifact, or anything else that can be acquired by spending 4 XP. The price is always the client’s mortal soul, usually after a specific time period. Bigger demands by the client require the fiend to get approval from their superiors, and the price is higher, but usually still manageable.</p><p>A bargainer fiend can use an action to transform themself into a human or near-human form (such as a human with devil horns) or return to their natural form. They can assume the guise of a specific human (such as a person their client knows) only if that human is dead or has an agreement with a bargainer fiend.</p><p><strong>Interaction:</strong> Bargainer fiends serve at the pleasure of their infernal masters, and they know their lives are forfeit if they ever fail. This colors their interactions with clients; they will say anything to accomplish their mission, and their only true loyalty is to the fiend who created and controls them.</p><p><strong>Use:</strong> A motivational speaker offers to teach clients confidence and charm, with great results. An old sorcerer knows some rare magic for those willing to pay a steep price. A mysterious person has been seen visiting people in the terminal ward of various hospitals.</p><p><strong>Loot:</strong> A bargainer fiend may have a cypher relating to their duties or as a gift or payment for a client, but most of their material riches are hell-crafted and not safe to carry for long.</p><p><strong>Genres:</strong> Modern Magic</p><p><strong>Older edition:</strong> It’s Only Magic, page 98@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Bargainer Fiend",
+    "texture": {
+      "src": "icons/creatures/unholy/demon-horned-winged-laughing.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "It's Only Magic",
+        "page": 98
+      }
+    }
+  }
+}

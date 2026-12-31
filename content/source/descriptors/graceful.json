@@ -1,0 +1,26 @@
+{
+  "_id": "xBAVsNbgSKQIZUBN",
+  "name": "Graceful",
+  "content": "<p>You have a perfect sense of balance, moving and speaking with grace and beauty. You’re quick, lithe, flexible, and dexterous. Your body is perfectly suited to dance, and you use that advantage in combat to dodge blows. You might wear garments that enhance your agile movement and sense of style.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Speed Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.DpHpPaQ8vjVLKCnM]{gymnastics} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.eFpbsEVC0fjE5DGU]{initiative}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "icon": "icons/creatures/birds/dove-pigeon-flying-white.webp",
+      "changes": {
+        "pools": {
+          "speed": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.DpHpPaQ8vjVLKCnM",
+              "Compendium.cyphersystem.new-cypher-skills.Item.eFpbsEVC0fjE5DGU"
+            ],
+            "text": "Trained in gymnastics or initiative"
+          }
+        ]
+      }
+    }
+  }
+}

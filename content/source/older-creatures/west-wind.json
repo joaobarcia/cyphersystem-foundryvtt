@@ -1,0 +1,43 @@
+{
+  "_id": "8494923bcef5cce9",
+  "name": "The West Wind",
+  "type": "npc",
+  "img": "icons/magic/air/weather-wind-gust.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 9
+    },
+    "pools": {
+      "health": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>The West Wind has no master, no shackles, no chains. She goes where she will, and woe to those who try to capture or hold her. When she’s not blowing through the sky, she takes the shape of a human woman dressed in a sparkling blue tuxedo, her short silver hair pushed back from her face.</p><p>Not all winds are living creatures. Sometimes the wind is just the wind. But you won’t know which is which until you try to talk with it.</p><p><strong>Motive:</strong> To stave off boredom by playing tricks, traveling, stirring up trouble, and helping others</p><p><strong>Environment:</strong> Anywhere she wants to be</p><p><strong>Movement:</strong> Very long</p><p><strong>Modifications:</strong> Speed defense as level 10; sees through and resists trickery, lies, deceit, and intimidation as level 10</p><p><strong>Combat:</strong> Inflicts @NewCypher[a moderate wound on]{6 points of damage to} every creature and object she chooses within a very long distance, and knocks them prone.</p><p><strong>Interaction:</strong> Some say the West Wind is cold, but she’s really just an introvert and prefers to spend most of her time traveling alone. However, she’s actually very warm hearted and is likely to help those in need. She does not respond well to trickery, traps, or attempts to force her hand (unless they’re terribly clever or smart, and then she admits grudging respect for the perpetrators).</p><p><strong>Use:</strong> The characters need the West Wind’s help to travel somewhere, knock something down, or retrieve something from a hidden place. Someone needs an elegant date to a royal ball or a fairy festival.</p><p><strong>Loot:</strong> Sometimes the West Wind picks up interesting things on her travels. She may gift allies these items, including cyphers, artifacts, and even creatures.</p><p><strong>GM Intrusion:</strong> The West Wind lifts a character high in the air and threatens to let them fall.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 131@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "The West Wind",
+    "texture": {
+      "src": "icons/magic/air/weather-wind-gust.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 131
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "JMaeD17NGYkD7sq1",
+  "name": "Pry Open Defense",
+  "type": "ability",
+  "img": "icons/tools/hand/pry-bar-steel.webp",
+  "system": {
+    "description": "<p><em>Magic</em></p><p>With a successful Intellect attack, you tear apart the defenses of a creature within long range. Any magic-based defenses they have (such as a warding spell) are negated. If the creature has no magical defenses, its armor is reduced by 2. If it has no magic-based defenses or armor, its defense tasks are hindered. This lasts until you use a ten-minute or longer recovery. Action.</p>",
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

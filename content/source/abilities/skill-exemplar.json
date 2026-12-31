@@ -1,0 +1,25 @@
+{
+  "_id": "K3K6TnYZgTpL3u00",
+  "name": "Skill Exemplar",
+  "type": "ability",
+  "img": "icons/magic/symbols/star-solid-gold.webp",
+  "system": {
+    "description": "<p>You are among the best of the best when it comes to your area of expertise. Choose one skill that you are trained or specialized in (other than an attack skill or defense skill), such as healing, athletics, stealth, physics, pickpocketing, hacking, gymnastics, and so on. When you roll for this skill and your roll is less than a 15, treat the roll as a 15. (This means you don’t get a GM intrusion if you roll a 1.)</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 18.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

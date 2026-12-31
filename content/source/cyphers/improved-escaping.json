@@ -1,0 +1,22 @@
+{
+  "_id": "2ayZVfpYC7cJsIZ1",
+  "name": "Improved Escaping",
+  "type": "cypher",
+  "img": "icons/sundries/survival/rope-noose-brown.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You have three assets on your escaping task (from ropes, handcuffs, tight spaces, and so on). (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> This type of handcuffs has a design flaw. The ropes weren’t as tight as planned. The cage bars were loose.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

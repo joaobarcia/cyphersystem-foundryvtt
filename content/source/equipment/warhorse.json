@@ -1,0 +1,22 @@
+{
+  "_id": "5437wEtJy1WFKU9S",
+  "name": "Warhorse",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/environment/creatures/horse-brown.webp",
+  "system": {
+    "description": "<p>level 4; moves a long distance each round</p>",
+    "price": {
+      "category": "very expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

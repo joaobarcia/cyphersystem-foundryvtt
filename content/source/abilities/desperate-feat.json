@@ -1,0 +1,31 @@
+{
+  "_id": "c0I3UGi6CKIBWJFH",
+  "name": "Desperate Feat",
+  "type": "ability",
+  "img": "icons/magic/light/explosion-star-orange-purple.webp",
+  "system": {
+    "description": "<p>While you have at least one moderate or major wound, you add +1 Edge to the Pool of your choice. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

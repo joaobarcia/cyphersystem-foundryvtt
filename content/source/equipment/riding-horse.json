@@ -1,0 +1,22 @@
+{
+  "_id": "j43teqLVMvGudM6f",
+  "name": "Riding horse",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/environment/creatures/horse-tan.webp",
+  "system": {
+    "description": "<p>level 3; moves a long distance each round</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

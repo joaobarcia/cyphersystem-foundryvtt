@@ -1,0 +1,22 @@
+{
+  "_id": "xyVTosghsOMec94u",
+  "name": "Torch (3)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/lights/torch-brown-lit.webp",
+  "system": {
+    "description": "<p>Normal light in an immediate area, dim light in a short area; one hour</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

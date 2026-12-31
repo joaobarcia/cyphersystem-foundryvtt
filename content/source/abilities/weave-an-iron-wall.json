@@ -1,0 +1,28 @@
+{
+  "_id": "5A4IYSOmyL1aqN3q",
+  "name": "Weave an Iron Wall",
+  "type": "ability",
+  "img": "icons/skills/melee/swords-triple-orange.webp",
+  "system": {
+    "description": "<p><em>5 Might or Speed</em></p><p>You slash and weave your weapons so quickly, they almost resemble a wall. This barrier is large enough to block access through an immediate area. You must use your action every round to maintain the barrier. Any creature that attempts to cross through your barrier takes 10 damage (no roll needed); as an extra action you can attempt a melee attack against them, pushing them back if you succeed. Action to initiate.</p>",
+    "basic": {
+      "cost": "5",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

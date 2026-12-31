@@ -1,0 +1,26 @@
+{
+  "_id": "dH5YTMJgZ8BOzyV5",
+  "name": "Brigandine",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/chest/breastplate-layered-leather-studded-brown.webp",
+  "system": {
+    "description": "<p>Medium armor</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "medium armor",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

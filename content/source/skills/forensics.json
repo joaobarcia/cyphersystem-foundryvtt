@@ -1,0 +1,32 @@
+{
+  "_id": "xQm12BE3KQh5DDXc",
+  "name": "Forensics",
+  "type": "skill",
+  "img": "icons/tools/scribal/magnifying-glass.webp",
+  "system": {
+    "description": "<p>You know how to interpret physical evidence to figure out what happened at a location, such as at a crime scene, or what may have led to an object’s current condition, such as the cause of death for a body.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Intellect"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

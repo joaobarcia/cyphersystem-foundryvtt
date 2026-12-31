@@ -1,0 +1,43 @@
+{
+  "_id": "c57220e99d947f1e",
+  "name": "Inkubus",
+  "type": "npc",
+  "img": "icons/creatures/unholy/demon-female-succubus-orange.webp",
+  "folder": "Weird West",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 21,
+        "max": 21
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>An inkubus enjoys two different states of being. One is as an alchemically marked up page, whether that’s a sheet in a book or newspaper, a letter, a broadsheet, or a wanted poster. There’s little to distinguish this inkubus “seed” from regular paper without a concerted search for magical influence. Each seed has a trigger, set by the alchemists who created it. The trigger could be when the page is read, when a certain amount of time is expired, when a specified individual sees the page, or something else.</p><p>A triggered inkubus takes on substance either immediately, as nearby paper swirls in and accretes around the seed, or gradually, if the inkubus is meant to remain unobtrusive (as often happens when the seed is a wanted poster whose target just wandered by).</p><p>When fully embodied, an inkubus appears as a human sized dragonfly like paper sculpture covered in constantly scrolling words.</p><p><strong>Motive:</strong> As determined when seeded (but actually, break the control of their creator or whoever has control over them; see Temperamental)</p><p><strong>Environment:</strong> Almost anywhere</p><p><strong>Movement:</strong> Short; long when flying</p><p><strong>Modifications:</strong> Stealth as level 8 (when not fully manifest)</p><p><strong>Combat:</strong> Inkubuses slice targets with knife sharp paper cuts as their attack.</p><p>Inkubuses may have one or more of the following additional traits, depending on their purpose.</p><ul><li><p><em>Word of Power.</em> An inkubus contains a “word of power” that it can display as an action once per day. A target in short range who sees it and fails an Intellect defense roll is affected as indicated for one minute (or longer for Forget):</p><ul><li><em>Stunned.</em> Target takes no action.</li><li><em>Confess.</em> Target starts with their most egregious crimes/secrets, one per turn.</li><li><em>Betray.</em> Target attacks nearby allies.</li><li><em>Forget.</em> Target goes back to whatever they were doing and doesn’t remember meeting the inkubus unless or until they meet again.</li></ul></li><li><em>Words on the Floor.</em> The inkubus can send written words to their creator (or anyone), such as a warning, an update on their status, or some other predetermined signal. Words appear on a surface near the creator.</li><li><em>Forgeborn Traits.</em> Inkubuses are Resistant and Temperamental.</li></ul><p><strong>Interaction:</strong> The inkubus is more self aware than most other forgeborn, and may interact with characters by using its Words on the Floor ability.</p><p><strong>Use:</strong> The PCs receive a letter from a famous alchemists, which becomes an inkubus that relays the alchemist’s message (an invitation, a warning, a threat, or something else).</p><p><strong>GM Intrusion:</strong> Important documents or other papers the character carries flap away and become part of the inkubus.</p><p><strong>Genres:</strong> Weird West</p><p><strong>Older edition:</strong> High Noon at Midnight, page 86</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Inkubus",
+    "texture": {
+      "src": "icons/creatures/unholy/demon-female-succubus-orange.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Weird West"
+      ],
+      "source": {
+        "book": "High Noon at Midnight",
+        "page": 86
+      }
+    }
+  }
+}

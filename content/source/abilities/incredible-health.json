@@ -1,0 +1,28 @@
+{
+  "_id": "HYhkVmg3plb6O0WE",
+  "name": "Incredible Health",
+  "type": "ability",
+  "img": "icons/magic/life/heart-cross-green.webp",
+  "system": {
+    "description": "<p>Due to some unusual circumstances—alien physiology, injection of nanobots, exposure to strange radiation, your natural immune system coming into its own, or something else—you are now immune to diseases (and, if youwish, mutations) of any kind.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

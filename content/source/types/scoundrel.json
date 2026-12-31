@@ -1,0 +1,62 @@
+{
+  "_id": "XAZ0ZTRaXsrGCLzA",
+  "name": "Scoundrel",
+  "content": "<p>You find that shading the truth, more often than not, benefits your endeavors. You’ve even pulled off one or more lucrative confidence games during your career, bilking the gullible of their resources for your own benefit. This kind of behavior tends to catch up with a person, so you probably move around a lot, hoping to stay ahead of unfortunate realizations and subsequent reprisal.</p><p>Your group might lean on you when it comes to breaking into places without proper authorization or for distracting guards, officials, or foes with your capacity to make almost anything sound plausible even if it’s a complete web of lies. If you’re forced into armed conflict, you’ll fight, but you’re also remarkably good at seeing to your own welfare first.</p><h2>Background Options</h2><ul><li>A happy childhood ended when a world ship collided with your planet. Since then you’ve grown up as best you could, but you’ve never stopped looking into who or what was responsible.</li><li>You were the lieutenant of a crime boss until they were killed last year in a violent hit.</li><li>Born into a well-to-do merchant family, you embezzled, were found out, and were banished. Now you’re trying to figure out how to make it up and apologize.</li><li>You recently finished blowing through the funds from your last successful con job.</li><li>You hired a pilot to haul illegal cargo a few weeks ago, but they dumped it to avoid authorities.</li><li>Your parents were traders, but you always wanted to do something else. To please them, you took up the trade but have never been very good at it. Maybe it’s time to find a different life.</li><li>Your sibling entered the government. After years of no contact, they want to talk.</li><li>About three months ago, you finally kicked a serious drug habit.</li></ul><h2>Scoundrel Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +2 to Speed Pool</li><li>Add +2 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapon)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.jP0rfSOIe6UeaT6F]{Desperate Defense}</h3><p>While you have at least one moderate or one major wound, you can choose to enter a state of heightened awareness against threats. While in this state, you can’t use points from your Intellect Pool, but you add +1 to your Speed Edge and gain two assets to block and dodge tasks. If you choose to end the heightened state while you remain wounded, you can’t resume it again until after you use a recovery. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Nay4jPpOuWCEaMft]{Fast Talk} (1 Intellect)</h3><p>When speaking with an intelligent creature who can understand you and isn’t hostile, you convince them to take one reasonable action in the next round. A reasonable action must be agreed upon by your GM; it should not put the creature or its allies in obvious danger or be wildly out of character. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.eB4JLuph2JfeCTGy]{Hand to Eye} (2 Speed or Intellect)</h3><p>When you roll to accomplish a task involving manual dexterity or mental agility—pickpocketing, lockpicking, games involving agility, and so on—and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.)</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h2>Scoundrel Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A medium blaster and a weapon @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.0TRF0TpfuyuaeL5A]{energy pack} (50 shots), appropriate clothing, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.fdnxBYgnACgCYbUb]{false ID}, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.uBQlIWsKl6QehaWp]{interface module}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1]{smart device} (glasses, badge, ring, or the like), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA]{breather}, an environmental tent, a single-use @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk]{vacuum suit}, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv]{everlight}, two days of rations and water, a grooming and toiletry kit, and eyeshades. Your character also starts with currency equivalent to a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ],
+      "icon": "icons/sundries/gaming/playing-cards-brown.webp",
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "speed": 2,
+          "intellect": 2
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.0TRF0TpfuyuaeL5A",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.uBQlIWsKl6QehaWp",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.fdnxBYgnACgCYbUb"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jP0rfSOIe6UeaT6F"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Nay4jPpOuWCEaMft"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.eB4JLuph2JfeCTGy"
+          }
+        ]
+      }
+    }
+  }
+}

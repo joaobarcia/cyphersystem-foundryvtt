@@ -1,0 +1,28 @@
+{
+  "_id": "NW8F4cyUIyzxvDhp",
+  "name": "Magic Portal",
+  "type": "ability",
+  "img": "icons/environment/wilderness/portal.webp",
+  "system": {
+    "description": "<p><em>Magic</em></p><p>You create a tunnel through space that allows transportation to a location within long range. You must be able to see this location or know that it exists (such as beyond a closed door or an open space underground beneath you). This hole in reality is large enough to accommodate you and creatures of your size or smaller. Anything moving into the hole immediately emerges from the other side. The hole remains open until you use a ten-minute or longer recovery. Action.</p>",
+    "basic": {
+      "cost": "6",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

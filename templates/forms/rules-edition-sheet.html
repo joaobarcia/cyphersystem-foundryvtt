@@ -1,0 +1,44 @@
+<div class="edition-body">
+  <div class="edition-content">
+    {{#if toNewCypher}}
+      <h2>{{localize "CYPHERSYSTEM.EditionToNew"}}</h2>
+      <p>{{localize "CYPHERSYSTEM.EditionReversible"}}</p>
+      <p class="edition-warning"><i class="fa-solid fa-triangle-exclamation"></i> {{localize "CYPHERSYSTEM.EditionBackup"}}</p>
+
+      <h3>{{localize "CYPHERSYSTEM.EditionChanges"}}</h3>
+      <ul>
+        {{#each changes as |change|}}<li>{{localize change}}</li>{{/each}}
+      </ul>
+
+      <h3>{{localize "CYPHERSYSTEM.EditionStyle"}}</h3>
+      <p>{{localize "CYPHERSYSTEM.EditionStyleHint"}}</p>
+      <div class="edition-list edition-styles">
+        {{#each styles as |style|}}
+          <label for="edition-{{style.key}}">{{localize style.name}}</label>
+          <select id="edition-{{style.key}}" name="{{style.key}}">
+            {{selectOptions style.choices selected=style.selected localize=true}}
+          </select>
+        {{/each}}
+        <p>{{localize "CYPHERSYSTEM.EditionItemStyle"}}</p>
+      </div>
+
+      {{#if toCheck.length}}
+        <h3>{{localize "CYPHERSYSTEM.EditionByHand"}}</h3>
+        <p>{{localize "CYPHERSYSTEM.EditionCharacters"}}</p>
+        <dl class="edition-list">
+          {{#each toCheck as |entry|}}
+            <dt>{{entry.name}}</dt>
+            <dd>{{entry.findings}}</dd>
+          {{/each}}
+        </dl>
+      {{/if}}
+    {{else}}
+      <h2>{{localize "CYPHERSYSTEM.EditionToClassic"}}</h2>
+      <p>{{localize "CYPHERSYSTEM.EditionToClassicHint"}}</p>
+    {{/if}}
+  </div>
+
+  <footer class="edition-footer">
+    <button type="submit" class="edition-button">{{localize "CYPHERSYSTEM.EditionSwitch"}}</button>
+  </footer>
+</div>

@@ -1,0 +1,27 @@
+{
+  "_id": "cNxccU7NbNhZgO7e",
+  "name": "Earthshake (Speaks for the Land)",
+  "type": "ability",
+  "img": "icons/magic/earth/barrier-stone-explosion-red.webp",
+  "system": {
+    "description": "<p><em>8 Might or Intellect</em></p><p>You trigger a violent earth movement in a short area within very long range. Buildings and terrain features are damaged, reducing their levels by 1 to 3, shedding debris and rubble. All creatures in the area take 7 damage from shaking or 13 damage if in or adjacent to an affected building or terrain feature (no roll required). Last action.</p>",
+    "basic": {
+      "cost": "8",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

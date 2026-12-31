@@ -1,0 +1,43 @@
+{
+  "_id": "e139e9c616c01c54",
+  "name": "Changeling",
+  "type": "npc",
+  "img": "icons/magic/symbols/mask-metal-silver-white.webp",
+  "folder": "Modern Magic",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "damageSeverity": "minor",
+      "armor": 0
+    },
+    "description": "<p>Fey creatures sometimes kidnap a human child and leave a changeling in its place, tricking the human parents into raising an inhuman creature as their own offspring. The changeling has a foot in two worlds, living as a spy or sleeper agent for the fey, but thoroughly enjoying their life among humans.</p><p><strong>Motive:</strong> Serving the fey; finding their place in the world</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Might defense as level 2; deception, disguise, and stealth as level 4</p><p><strong>Combat:</strong> Changelings use human weapons.</p><p>A changeling can use an action to alter their appearance for a minute or so to match that of someone they’ve seen. This is a reasonable likeness, although they may not know their target’s mannerisms, accent, and other nonphysical qualities.</p><p>Some changelings are vulnerable to iron, taking an extra 1 point of damage from any iron or steel weapon.</p><p><strong>Interaction:</strong> Changelings aren’t inherently untruthful or untrustworthy, but sometimes they can’t help but embellish a fact or take advantage of a situation. They otherwise act like regular people, but spending enough time with them usually reveals an odd quirk or attitude.</p><p><strong>Use:</strong> An acquaintance is having trouble at home (because their family realized they’re a changeling). Someone suspects a family member is actually a changeling.</p><p><strong>Loot:</strong> Changelings have the same kinds of personal items that humans do, but they often have a token or other treasured thing that doesn’t quite belong (and might secretly be a cypher or artifact).</p><p><strong>Genres:</strong> Modern Magic</p><p><strong>Older edition:</strong> It’s Only Magic, page 111</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Changeling",
+    "texture": {
+      "src": "icons/magic/symbols/mask-metal-silver-white.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "It's Only Magic",
+        "page": 111
+      }
+    }
+  }
+}

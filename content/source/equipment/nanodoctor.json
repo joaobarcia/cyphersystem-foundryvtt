@@ -1,0 +1,20 @@
+{
+  "_id": "ZZeONs8OKBGHdn7r",
+  "name": "Nanodoctor",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/medical/medkit-pills-blue.webp",
+  "system": {
+    "description": "<p>Palm-sized device; reduces treatment time by 90%; fantastic-level technology</p>",
+    "price": {
+      "category": "very expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

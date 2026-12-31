@@ -1,0 +1,29 @@
+{
+  "_id": "lSNuz5vHjQcC5qVG",
+  "name": "Speedy Threat",
+  "type": "ability",
+  "img": "icons/skills/melee/strike-dagger-skull-white.webp",
+  "system": {
+    "description": "<p>You spin and move such that your attacks are aided by your quick motion. If you move at least an immediate distance on your turn, your melee attack that turn gains an asset. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

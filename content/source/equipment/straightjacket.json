@@ -1,0 +1,21 @@
+{
+  "_id": "Bo58rTLiHSQroIJh",
+  "name": "Straightjacket",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/chest/shirt-simple-white.webp",
+  "system": {
+    "description": "<p>Level 4 restraint, hand tasks hindered by two steps</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

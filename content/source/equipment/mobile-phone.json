@@ -1,0 +1,21 @@
+{
+  "_id": "6RRWDM0k24E4oiQv",
+  "name": "Mobile phone",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/phone-smart-tablet.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

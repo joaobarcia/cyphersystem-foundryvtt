@@ -1,0 +1,21 @@
+{
+  "_id": "FKuGvQfp2w1lSxAA",
+  "name": "Wrist computer",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/electronics-tech-interface-crystal-yellow.webp",
+  "system": {
+    "description": "<p>Asset for most knowledge-based tasks</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

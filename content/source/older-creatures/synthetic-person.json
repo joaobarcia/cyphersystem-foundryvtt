@@ -1,0 +1,43 @@
+{
+  "_id": "ad9d566d4003e93f",
+  "name": "Synthetic Person",
+  "type": "npc",
+  "img": "icons/equipment/head/tech-silver.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>Synthetic people have been called many things, including simply synths, androids, robot mimics, and, depending on how they act, killer robots. Their origins are varied. In some cases, they’re the result of corporate research into “products” that would serve humanity as assistants and companions, but later gained sentience. In other cases, synthetic people are the result of a state-sponsored program to develop war machines or automated assassins that looked like regular people. Another origin for synthetic people is through the design of awakened (and inimical) AIs as part of an effort to kill off all regular biological people. Now they roam their environment looking like anyone else. Some synths try to fit into whatever kind of society they can find. Some may not even know that they are not human. Others are bitter, homicidal, or still retain their programming to kill. Some of these may have even shed some or all of their synthetic skins to reveal the alloyed mechanisms beneath.</p><p><strong>Motive:</strong> Varies</p><p><strong>Environment:</strong> Nearly anywhere, out in plain sight or disguised as a human alone, or in gangs of three to four</p><p><strong>Movement:</strong> Long</p><p><strong>Modifications:</strong> Disguise and one knowledge task as level 6</p><p><strong>Combat:</strong> A punch from a synthetic person can break bones. In addition, some synths (especially of the killer variety) can generate a red-hot plasma sphere once every other round and throw it at a target within long range. The target and all other creatures within immediate range of the target must succeed on a Speed defense task or @NewCypher[take a moderate wound]{take 7 points of damage}.</p><p>A synth can take a repair action and regain 10 points of health. A synthetic person at 0 health can’t repair itself thusly, but unless the creature is completely dismembered, one may spontaneously reanimate 1d10 hours later with 4 points of health.</p><p><strong>Interaction:</strong> Synthetic people that pretend to be (or think that they are) human interact like normal people. But an enraged one or one that’s been programmed to kill is unreasoning and fights to the end.</p><p><strong>Use:</strong> A group of refugees who need help turn out to include (or be entirely made up of) synthetic people. Whether or not any of them harbor programs that require that they kill humans is entirely up to the GM.</p><p><strong>Loot:</strong> One or two manifest cyphers could be salvaged from a synth’s inactive form.</p><p><strong>GM Intrusion:</strong> The character is blinded for one or two rounds after being struck by the synth’s searing plasma ball.</p><p><strong>Genres:</strong> Science Fiction</p><p><strong>Older edition:</strong> The Stars are Fire, page 137@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Synthetic Person",
+    "texture": {
+      "src": "icons/equipment/head/tech-silver.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Science Fiction"
+      ],
+      "source": {
+        "book": "The Stars are Fire",
+        "page": 137
+      }
+    }
+  }
+}

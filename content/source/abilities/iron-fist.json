@@ -1,0 +1,31 @@
+{
+  "_id": "Md1W1Rb6hiQ7S6ri",
+  "name": "Iron Fist",
+  "type": "ability",
+  "img": "icons/equipment/hand/gauntlet-armored-steel-grey.webp",
+  "system": {
+    "description": "<p>You inflict an additional 3 damage with unarmed attacks.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

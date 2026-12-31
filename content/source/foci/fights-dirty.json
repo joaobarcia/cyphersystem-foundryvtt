@@ -1,0 +1,216 @@
+{
+  "_id": "9J3KBz0ZWQ1lGIDn",
+  "name": "Fights Dirty",
+  "content": "<p>You’ll do anything to win a fight: bite, scratch, kick, trick, and worse.</p><ul><li><em>Genre themes:</em> troublemaker, loner (any genre)</li><li><em>GM intrusions:</em> People look poorly upon those who cheat or fight without honor. Sometimes a dirty trick backfires.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.kh6DiddiGDrXUIJY]{Dirty Trick} (1 Intellect)</h3><p>You attempt to distract your foe (by getting them to look elsewhere, making a clumsy feint to set up your real strike, and so on) so you can follow up with an attack. Make an Intellect attack to deceive your foe; success means their defense against your melee attack this round is hindered. Because your foes catch on that you’re tricky, each time after the first that you use this ability in a combat encounter, the Intellect attack is hindered by one step.</p><p>Instead of following up with an attack, you can follow up with some other action, and if you succeed at an eased bluffing task against them, they don’t realize what you did. For example, you could distract a foe and then press the button that opens all of the lion cages, throw an incriminating object into a trash can, or even attempt to pickpocket them.</p><p>Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.oRjOCqiPqQ9OVq4i]{Go for the Eyes} (2 Speed)</h3><p>You attempt to injure your foe’s eye, such as by gouging it or throwing dirt in their face. Make a hindered melee attack; success means their vision is impaired until you use a ten-minute or longer recovery, hindering their tasks that rely on sight (which is most tasks). Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Z6Zplr09KL3mXk7L]{Scratching and Kicking} (1 Speed)</h3><p>Your melee attack deals an additional 1 damage due to it including some combination of scratching, kicking, and/or biting. Enabler.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.N6Izemd4pbRp5TTG]{Despite My Wounds}</h3><p>While you have two or more moderate wounds or one major wound, you get a free reroll on one action each round (as if you had spent 1 XP). Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w]{Sneak Attack} (1 Speed)</h3><p>If you attack a foe under one of the following conditions, your light melee or light ranged weapon attack inflicts an additional 5 damage on a successful hit. (This ability doesn’t work with medium or heavy weapons.)</p><ul><li>You attack with surprise.</li><li>An ally uses their action to ease your attack.</li><li>Your foe’s defenses are hindered due to some other ongoing direct distraction.</li><li>Your foe is unable to take their next turn due to some disabling attack or situation.</li></ul><p>First action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.CMAn6HBaDnkT96FJ]{When the Deal Bombs}</h3><p>There’s always a risk that someone you deal with will try to turn on you. After successfully charming, deceiving, interacting positively with, or using Fast Talk or a similar ability on a creature, if they become hostile to you within a day or so, you automatically reduce the wound severity of their first successful attack against you by one step. Enabler.</p><p><em>At tier 3:</em> Instead of reducing the wound’s severity, you ignore it completely (no damage).</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E]{Fast Kill} (2 Might or Speed)</h3><p>When you hit with a melee or ranged attack, you deal an additional 4 damage. You can’t use this ability in two consecutive rounds. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.q5begsNXUbHRJvVE]{Incapacitating Attack} (4 Speed)</h3><p>Your successful attack also briefly incapacitates the target. Until you use a ten-minute or longer recovery (or until someone uses an action to give them aid), they are prone, unable to stand or crawl more than an immediate distance each round, and their defenses are hindered. Enabler.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.jPBA1uKTXv1dFqju]{Feint} (2 Speed)</h3><p>If you use one action creating a misdirection or diversion, in the next round you can take advantage of your opponent’s lowered defenses. Make a melee attack roll against that opponent. You gain an asset on this attack. If your attack is successful, it inflicts an additional 4 damage. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.GYnjh7vGRQsMHJqC]{Mind Games} (4 Intellect)</h3><p>You use lies and trickery, mockery, and perhaps even hateful, obscene language against a foe that can understand you. If you succeed, the foe is confused, enraged, or otherwise distracted enough that they lose their next turn, and on the turn thereafter, their tasks are hindered. Action.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.7uDrDFT16yaJKCs4]{Knock Out} (5+ Might)</h3><p>Make a hindered melee attack against a foe of level 3 or lower. If the attack hits, instead of inflicting damage you knock them unconscious until you use a ten-minute or longer recovery (or someone uses an action to bring them back around).</p><p><em>Effort</em>: Increase the maximum level of the foe you can affect by 1.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.cFaS9PooW9vkGlCH]{Using the Environment} (4 Intellect)</h3><p>You can use the environment to your advantage. If there is something within immediate distance that plausibly could provide cover (a table, chandelier, banister, second foe, and so on), you have cover and an asset on your melee attacks.</p><p>It is a routine task (no roll required) for you to move anywhere that it is physically possible for you to reach as part of normal movement, climbing, or jumping, and you ignore obstacles and difficult terrain when you do so. For example, you could climb up a tapestry to a balcony or slide down a ship’s sail, but not slip through an arrow slit or enter a locked cage.</p><p>This ability lasts until you use a ten-minute or longer recovery.</p><p>Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO]{Lethal Strike} (6 Speed)</h3><p>With a swift and sudden melee or ranged weapon attack, you strike a foe in a vital spot. If you hit, you inflict an additional 7 damage. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.aP8cWvAeJW5Uno0k]{Twisting the Knife} (4 Speed)</h3><p>If you’ve hit a foe with a melee weapon in this combat, you automatically hit them again with that same weapon (no roll required), dealing normal damage. You can’t use this ability with a special attack or if you want to use Effort to increase damage, but abilities that automatically affect your damage do apply to this attack. Action.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "icon": "icons/skills/melee/blade-tip-chipped-blood-red.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kh6DiddiGDrXUIJY"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oRjOCqiPqQ9OVq4i"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Z6Zplr09KL3mXk7L"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N6Izemd4pbRp5TTG"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.CMAn6HBaDnkT96FJ"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.q5begsNXUbHRJvVE"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jPBA1uKTXv1dFqju"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.GYnjh7vGRQsMHJqC"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7uDrDFT16yaJKCs4"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cFaS9PooW9vkGlCH"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aP8cWvAeJW5Uno0k"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Scratching and Kicking",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kh6DiddiGDrXUIJY"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Z6Zplr09KL3mXk7L"
+        },
+        {
+          "name": "Dirty Trick",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Z6Zplr09KL3mXk7L",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.oRjOCqiPqQ9OVq4i",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.CMAn6HBaDnkT96FJ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.N6Izemd4pbRp5TTG"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kh6DiddiGDrXUIJY"
+        },
+        {
+          "name": "Go for the Eyes",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.kh6DiddiGDrXUIJY"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oRjOCqiPqQ9OVq4i"
+        },
+        {
+          "name": "When the Deal Bombs",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.q5begsNXUbHRJvVE"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.CMAn6HBaDnkT96FJ"
+        },
+        {
+          "name": "Sneak Attack",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.q5begsNXUbHRJvVE",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kQKLFD4IcyECTY4w"
+        },
+        {
+          "name": "Despite My Wounds",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N6Izemd4pbRp5TTG"
+        },
+        {
+          "name": "Incapacitating Attack",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.jPBA1uKTXv1dFqju",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.GYnjh7vGRQsMHJqC"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.q5begsNXUbHRJvVE"
+        },
+        {
+          "name": "Fast Kill",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.jPBA1uKTXv1dFqju",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.GYnjh7vGRQsMHJqC"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.BZbuk9GZCz6hPW6E"
+        },
+        {
+          "name": "Feint",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7uDrDFT16yaJKCs4"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.jPBA1uKTXv1dFqju"
+        },
+        {
+          "name": "Mind Games",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.cFaS9PooW9vkGlCH"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.GYnjh7vGRQsMHJqC"
+        },
+        {
+          "name": "Knock Out",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.aP8cWvAeJW5Uno0k",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7uDrDFT16yaJKCs4"
+        },
+        {
+          "name": "Using the Environment",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.aP8cWvAeJW5Uno0k",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cFaS9PooW9vkGlCH"
+        },
+        {
+          "name": "Twisting the Knife",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aP8cWvAeJW5Uno0k"
+        },
+        {
+          "name": "Lethal Strike",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "uiWxaLsmbPReAIJE",
+  "name": "Scuba gear",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/nautical/diving-helmet.webp",
+  "system": {
+    "description": "<p>Breathe underwater for an hour, down to 130 feet (40 m)</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "234b36cc7942b685",
+  "name": "Deathbinder",
+  "type": "npc",
+  "img": "icons/weapons/guns/pistol-revolver-long.webp",
+  "folder": "Weird West",
+  "system": {
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 27,
+        "max": 27
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>Alchemists who learn enough science and magic to retain corporeal existence after death, like risen, might transition to necrovore status. Unlike a risen, a deathbinder ensures their eternal existence by placing splinters of their soul into six bullets chambered in a “soul pistol.” If all six bullets are fired, the deathbinder is finally destroyed.</p><p>Two pistols are holstered on a deathbinder’s gun belt. the deathbinder’s soul pistol, which they reserve for special circumstances, and their “workaday” six shooter, loaded with unique alchemical rounds.</p><p>A deathbinder usually resides alone, herding cursed beasts or forgeborn creatures of their own creation, probably astride a fleshmare.</p><p><strong>Motive:</strong> Continue alchemical studies and magical collection without interruption</p><p><strong>Environment:</strong> Wilderness, ghost towns, and other underpopulated areas</p><p><strong>Movement:</strong> Short</p><p><strong>Combat:</strong> A deathbinder attacks twice each round with long range pistol attacks.</p><p>The deathbinder also has most or all of the following attacks and traits.</p><ul><li><p><em>Alchemical Pistol.</em> Targets hit by a “workaday” pistol shot take damage and, on a failed Might or Intellect defense roll, suffer one additional effect:</p><ul><li>Target is frozen in amber until they can escape.</li><li>Deathbinder learns one of the target’s secrets.</li><li>Target is teleported to a pre prepared nearby location.</li></ul></li><li><p><em>Soul Pistol.</em> Under extreme circumstances, a deathbinder may fire a precious bullet from their soul pistol, hoping they’ll have a chance later to rebind the liberated soul energy. A bullet from the soul gun has all of the following deadly traits:</p><ul><li>Automatically hits target within long range—a targeted PC should get a GM intrusion for this attack.</li><li>The soul round @NewCypher[inflicts its normal wound, and the character takes two additional major wounds, or one on]{deals damage and the character descends two steps on the damage track, or one step on} a successful Might defense roll.</li><li>Target is cursed on a failed Intellect defense roll.</li></ul></li><li><em>Alchemical Resurrection.</em> If destroyed, a deathbinder usually reforms within 1d6 days unless all six bullets from their soul pistol are fired.</li></ul><p><strong>Interaction:</strong> Deathbinders don’t cotton to interruptions because the reason they chose undeath in the first place was to pursue a specialized purpose—usually, even deeper secrets of alchemy and/or collecting more unique magical artifacts and treasures.</p><p><strong>Use:</strong> A herd of ghost cattle wanders into town and causes problems. Folks say it’s the fault of the “lich cowboy” who lives out in the wastes.</p><p><strong>Loot:</strong> The deathbinder’s pistols have uniquely powerful rounds loaded in them; roll once on the Alchemical Rounds and Slugs table.</p><p><strong>GM Intrusion:</strong> The deathbinder makes an extra pistol attack even if it’s not their turn.</p><p><strong>Genres:</strong> Weird West</p><p><strong>Older edition:</strong> High Noon at Midnight, page 90@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Deathbinder",
+    "texture": {
+      "src": "icons/weapons/guns/pistol-revolver-long.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Weird West"
+      ],
+      "source": {
+        "book": "High Noon at Midnight",
+        "page": 90
+      }
+    }
+  }
+}

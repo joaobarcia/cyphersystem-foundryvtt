@@ -1,0 +1,25 @@
+{
+  "_id": "CqE7cppcDhIeJZ3W",
+  "name": "Invisible Knack",
+  "type": "ability",
+  "img": "icons/magic/unholy/hand-light-pink.webp",
+  "system": {
+    "description": "<p>When you wish, you (including your clothing and equipment) becomes invisible. The effect ends if you do something to reveal your presence or position—attacking, using an ability, moving a large object, and so on—but you can become invisible again on your next turn.</p><p>If you use an action, you can confer the invisibility effect on a creature or object you touch instead of, or in addition to, yourself. This invisibility lasts until the affected target does something to reveal their presence, the object is struck or forcibly moved, or they or you use a ten‑minute or longer recovery.</p><p><em>Effort:</em> Affect a creature or object within long range instead of touch range.</p><p>Enabler for yourself; action for another creature or object.</p><blockquote><p>An invisible character’s attack is eased by two steps. Attacks on an invisible character are hindered by four steps or are nearly impossible if the attacker has no idea where they might be.</p></blockquote>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

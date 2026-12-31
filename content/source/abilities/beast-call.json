@@ -1,0 +1,30 @@
+{
+  "_id": "nr5u35tGNEcru0A1",
+  "name": "Beast Call",
+  "type": "ability",
+  "img": "icons/creatures/abilities/wolf-howl-moon-white.webp",
+  "system": {
+    "description": "<p>You temporarily summon one level 4 beast or a horde of small beasts (who together function as a level 4 creature) to help you. The beast or beasts do your bidding for as long as you focus your attention, but you must use your action each turn to direct them. The beasts are native to the area and arrive under their own power, so if you’re in an unreachable place, this ability won’t work. Action.</p>",
+    "basic": {
+      "cost": "5",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

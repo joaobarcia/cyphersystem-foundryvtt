@@ -1,0 +1,27 @@
+{
+  "_id": "rd0aTE8LuACmLlLe",
+  "name": "Electric Flight",
+  "type": "ability",
+  "img": "icons/magic/lightning/bolt-cloud-sky-white.webp",
+  "system": {
+    "description": "<p>While Electric Armor is active, you can fly. You can move a short distance and take an action, or move a long distance as your action. (Unlike a normal situation of taking an action and moving a short distance, this doesn’t hinder your tasks.) You can carry one creature of your size or smaller with you. They aren’t harmed by your Electric Armor.</p><p><em>Effort:</em> Cover and protect a passenger with Electric Armor as if they were you.</p><p>Enabler.</p>",
+    "basic": {
+      "cost": "0+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

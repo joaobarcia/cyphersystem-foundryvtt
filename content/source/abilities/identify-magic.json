@@ -1,0 +1,27 @@
+{
+  "_id": "clbvsyWn3PQxDfG2",
+  "name": "Identify Magic",
+  "type": "ability",
+  "img": "icons/magic/symbols/rune-sigil-green.webp",
+  "system": {
+    "description": "<p>If you have sensed magic using the tier 1 ability, you can gain more specifics about what you sense: the level of the magic, the source of the magic (a spellcaster, a magical creature, an ongoing magical effect, or an enchanted object), and the general effects of the magic at play. Last action.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

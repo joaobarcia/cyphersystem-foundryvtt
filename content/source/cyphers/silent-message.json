@@ -1,0 +1,22 @@
+{
+  "_id": "U2bSrPUfgtDsLqzV",
+  "name": "Silent Message",
+  "type": "cypher",
+  "img": "icons/sundries/documents/envelope-sealed-red-tan.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Using only gestures and facial expressions, you silently communicate a concept to an ally who can see you. The concept can be anything you could say verbally in about twenty words or ten seconds, and your ally understands exactly what you mean.</p><p><strong>Explanation:</strong> You spent one semester working as a mime in an amusement park. You’re a big fan of silent movies. You and the ally had the same military training.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

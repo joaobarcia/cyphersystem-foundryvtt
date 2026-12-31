@@ -1,0 +1,27 @@
+{
+  "_id": "tQRRWuOD5NHb3kZN",
+  "name": "Extended Range",
+  "type": "ability",
+  "img": "icons/skills/ranged/target-bullseye-arrow-blue.webp",
+  "system": {
+    "description": "<p>You increase how far one of your mental abilities can reach. Choose one of your focus abilities that affects another creature. Your range for this ability increases by one range category (touch to immediate, then short, long, very long, 1 mile, 100 miles, and finally anywhere on the same planet). You can choose this ability multiple times, each time increasing the range of that ability or another ability by an additional range category.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

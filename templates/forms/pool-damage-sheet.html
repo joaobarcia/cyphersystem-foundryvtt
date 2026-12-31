@@ -1,0 +1,27 @@
+<div class="{{sheetSettings.backgroundImageBaseSetting}} {{sheetSettings.backgroundImage}} flexcol " autocomplete="off">
+  <div class="background-image-rectangle {{sheetSettings.backgroundImage}}"></div>
+
+  <section class="sheet-body roll-engine">
+    <h2 class="roll-engine-title"><i class="fas fa-heart-crack"></i> <span>{{localize "CYPHERSYSTEM.PoolDamage"}}</span></h2>
+    <div class="roll-engine-rows">
+      <span>{{localize "CYPHERSYSTEM.Pool"}}</span>
+      <div class="roll-engine-numbers" role="radiogroup" aria-label="{{localize 'CYPHERSYSTEM.Pool'}}">
+        {{#each pools as |pool|}}
+          <input type="radio" name="pool" id="pool-damage-{{pool.name}}" value="{{pool.name}}" {{checked pool.selected}} />
+          <label for="pool-damage-{{pool.name}}">{{localize pool.label}}</label>
+        {{/each}}
+      </div>
+      <span>{{localize "CYPHERSYSTEM.Damage"}}</span>
+      <div class="window-steps">
+        <button type="button" data-action="decrease" aria-label="{{localize 'CYPHERSYSTEM.SubtractQuantity'}}"><i class="fas fa-minus"></i></button>
+        <input type="number" name="damage" value="{{damage}}" min="0" step="1" autofocus aria-label="{{localize 'CYPHERSYSTEM.Damage'}}" />
+        <button type="button" data-action="increase" aria-label="{{localize 'CYPHERSYSTEM.AddQuantity'}}"><i class="fas fa-plus"></i></button>
+      </div>
+    </div>
+    <div class="roll-engine-result">
+      <div class="roll-engine-heading">{{summary}}</div>
+      <div>{{consequence}}</div>
+    </div>
+    <button type="submit" class="dialog-button roll-engine-roll" {{disabled nothing}}>{{localize "CYPHERSYSTEM.Apply"}}</button>
+  </section>
+</div>

@@ -1,0 +1,22 @@
+{
+  "_id": "kNz0xRhp5O0pqt0H",
+  "name": "Bag of light tools (Fantasy)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/hand/screwdriver-flat-steel-black.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

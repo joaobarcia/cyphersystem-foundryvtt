@@ -1,0 +1,30 @@
+{
+  "_id": "C4Z9hzhj0ojUnqhV",
+  "name": "Control the Savage",
+  "type": "ability",
+  "img": "icons/creatures/abilities/lion-roar-yellow.webp",
+  "system": {
+    "description": "<p>Make an Intellect attack roll to control a calm nonhuman beast within short range. You control it as long as you use your action each round to concentrate on the target. Action.</p>",
+    "basic": {
+      "cost": "6",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

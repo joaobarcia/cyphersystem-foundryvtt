@@ -1,0 +1,31 @@
+{
+  "_id": "pVQOiZAT35LMEhVJ",
+  "name": "Totally Chill",
+  "type": "ability",
+  "img": "icons/equipment/head/glasses-sun-aviator.webp",
+  "system": {
+    "description": "<p>Your ten-minute recovery takes you only one action, and your hour-long recovery takes ten minutes.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

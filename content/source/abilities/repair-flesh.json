@@ -1,0 +1,27 @@
+{
+  "_id": "JbxDCB6KmTcnnVQ5",
+  "name": "Repair Flesh",
+  "type": "ability",
+  "img": "icons/skills/wounds/injury-stitched-flesh-red.webp",
+  "system": {
+    "description": "<p>You can knit back together damaged flesh with a touch.</p><p>You can reduce a wound by one severity: major to moderate, moderate to minor, or minor to none.</p><p>Instead of curing a wound, you can enhance a character’s next recovery by +2 Pool points.</p><p>If used on a living or undead NPC, you restore 3 health.</p><p>Action.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

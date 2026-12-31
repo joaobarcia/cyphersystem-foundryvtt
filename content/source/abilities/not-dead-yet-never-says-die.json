@@ -1,0 +1,31 @@
+{
+  "_id": "j8sPdXu3JDmwy5hU",
+  "name": "Not Dead Yet (Never Says Die)",
+  "type": "ability",
+  "img": "icons/magic/death/grave-tombstone-glow-teal.webp",
+  "system": {
+    "description": "<p>When you would normally be dead, you instead fall unconscious for one round and then awaken.</p><p>When you awaken this way, you immediately gain 1d6 + 6 points to restore your stat Pools, and you remove one moderate wound and one major wound.</p><p>Once you use this ability, your tasks are hindered until you use a ten-hour recovery.</p><p>If you die again before you make your ten-hour recovery, you are truly dead.</p><p>You can select this ability twice. The second time you select it, the healing increases to 1d6 + 12 and you remove double the number of wounds.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

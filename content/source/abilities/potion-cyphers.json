@@ -1,0 +1,25 @@
+{
+  "_id": "R3yQMep96t1Peg0o",
+  "name": "Potion Cyphers",
+  "type": "ability",
+  "img": "icons/tools/laboratory/vials-blue-pink.webp",
+  "system": {
+    "description": "<p>You can bear two additional cyphers at a time as long as they are cyphers you created with Brew Potion.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "swords-and-sorcery"
+      ]
+    }
+  }
+}

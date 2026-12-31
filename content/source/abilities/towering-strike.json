@@ -1,0 +1,25 @@
+{
+  "_id": "N4QFrVgVGaF51LNH",
+  "name": "Towering Strike",
+  "type": "ability",
+  "img": "icons/skills/melee/strike-hammer-destructive-blue.webp",
+  "system": {
+    "description": "<p>When you hit with a Might attack, you deal an additional 4 damage. While bigger than normal, each increment (Enlarge, Bigger, Huge, Gargantuan, and Colossal) inflicts an additional 1 damage. This ability renews after you take a recovery. Enabler.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Might"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "HKrmVSvOYukduNHy",
+  "name": "Flash Bomb",
+  "type": "cypher",
+  "img": "icons/magic/light/explosion-star-large-blue-yellow.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Creates an immediate-radius explosion of bright light up to a short distance away. Make separate Speed attacks against each creature in the area. Success means they are blinded until you use a ten-minute or longer recovery.</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Flash Bomb",
+        "fantasy": "Scroll of Blindness",
+        "scienceFiction": "Flash Grenade"
+      },
+      "icons": {
+        "standard": "icons/magic/light/explosion-star-large-blue-yellow.webp",
+        "fantasy": "icons/sundries/scrolls/scroll-yellow-teal.webp",
+        "scienceFiction": "icons/weapons/thrown/grenade-energy.webp"
+      },
+      "power": "medium"
+    }
+  }
+}

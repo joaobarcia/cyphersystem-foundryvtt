@@ -1,0 +1,65 @@
+{
+  "_id": "pI9XoQCYqOvSL1EP",
+  "name": "Heavy",
+  "content": "<p>War never changes—it only changes people like you who have to fight in it or, after the war is lost, battle for survival in a world broken by conflict. For you, the only way forward is to crush even potential enemies so quickly and violently that they’ll never threaten you or that which you cherish again.</p><p>In an often violent postapocalyptic world, your allies appreciate your protection and, when necessary, your aggressive nature when you must force your way into a location that may contain the resources required to survive another day.</p><h2>Background Options</h2><ul><li>You lost your children in the apocalypse. Now your goal is to help and preserve children whenever you can.</li><li>You recently learned that you have a condition that will require before-times medical care.</li><li>You were new to the army when the apocalypse happened before dawn. Since then, you’ve been determined to survive to honor your friends and family who died while still asleep.</li><li>Three weeks ago, your ex-spouse rose to a position of power in your community of survivors.</li><li>You raised a mountain lion from cub to adult, but the creature went missing a few months ago.</li><li>You were given a cocktail of drugs to fight in the war, but the war was what precipitated the apocalypse. Now you try to find any remnants of the generals behind it so you can end them.</li><li>According to new rumors, a community to the west can still manufacture ammunition.</li><li>Last month you and your allies successfully defeated one of the warlords ravaging the area.</li><li>You have a scar on your head from a bullet wound and sometimes experience headaches and blackouts.</li></ul><h2>Heavy Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take three more minor wounds and one more moderate wound</li><li>Add +2 to Might Pool</li><li>Add +2 to Speed Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use all weapons</li><li>Freely use all armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapons)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.VnmYm1zDkQ3a1RVI]{Combat Prowess}</h3><p>You add +1 damage to one type of weapon attack of your choice: melee weapon attacks or ranged weapon attacks.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH]{Desperate Feat}</h3><p>While you have at least one moderate or major wound, you add +1 Edge to the Pool of your choice. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.rYgb6tsgOtPnQXcz]{Expert Combatant}</h3><p>You are trained in a specific weapon attack of your choice, such as swords, axes, or bows; or in a broader category of attacks such as light bashing weapons, light bladed weapons, light ranged weapons, medium bashing weapons, medium bladed weapons, medium ranged weapons, and so on.</p><p><em>At tier 2:</em> You can choose to become specialized in the same attack method you chose at tier 1, but you must gain the skill normally (such as from a character advancement).</p><p><em>At tier 6:</em> You can become an expert in a specific attack method (either the one you chose at tier 1 or another weapon skill you’re already specialized in), but you must gain the skill normally.</p><blockquote><p>For a Heavy, Expert Combatant also means choosing training in weapons appropriate to the genre, such as pistols and rifles.</p></blockquote><h2>Heavy Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A heavy handgun (with 10 @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.OROyHkBuE6TFKEyk]{bullets}) and @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.s0PGcZDorZdiRA5g]{machete}, appropriate clothing, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.vyCz4WC8NQKOyYnC]{Kevlar vest}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.z1hbTrFNQapWeMeX]{sleeping bag}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.oqswUNf9qH2bSGgl]{gas mask}, 50 feet (16 m) of nylon @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.SqiRPMdAKq4i4Cd3]{rope}, a teakettle, a book of matches, two candles, a hammer, and a rusted @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.XWU4HqOfHTTerPbb]{knife}. Your character also starts with currency or barter equivalent to a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ],
+      "icon": "icons/equipment/head/helm-armored-tech-heavy.webp",
+      "changes": {
+        "wounds": {
+          "minor": 3,
+          "moderate": 1
+        },
+        "pools": {
+          "might": 2,
+          "speed": 2
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "heavyWeapon",
+          "lightArmor",
+          "mediumArmor",
+          "heavyArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.XWU4HqOfHTTerPbb",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.OROyHkBuE6TFKEyk",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.z1hbTrFNQapWeMeX",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.vyCz4WC8NQKOyYnC",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.oqswUNf9qH2bSGgl",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.s0PGcZDorZdiRA5g",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.SqiRPMdAKq4i4Cd3"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VnmYm1zDkQ3a1RVI"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.c0I3UGi6CKIBWJFH"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.rYgb6tsgOtPnQXcz"
+          }
+        ]
+      }
+    }
+  }
+}

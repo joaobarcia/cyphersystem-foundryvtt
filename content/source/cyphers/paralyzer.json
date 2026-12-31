@@ -1,0 +1,40 @@
+{
+  "_id": "XFgz5ccyEmJtt45A",
+  "name": "Paralyzer",
+  "type": "cypher",
+  "img": "icons/magic/control/debuff-energy-hold-blue-yellow.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Make an Intellect attack against a foe within short range (if the foe is level 7 or higher, the attack is hindered by two steps). If you succeed, they are stunned and unable to take actions until you use a ten-minute or longer recovery.</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Paralyzer",
+        "fantasy": "Crystal Paralysis Dart",
+        "scienceFiction": "Neurosuppressor"
+      },
+      "icons": {
+        "standard": "icons/magic/control/debuff-energy-hold-blue-yellow.webp",
+        "fantasy": "icons/magic/water/projectile-arrow-ice-gray-blue.webp",
+        "scienceFiction": "icons/weapons/guns/pistol-stun-energy-red.webp"
+      },
+      "power": "medium"
+    }
+  }
+}

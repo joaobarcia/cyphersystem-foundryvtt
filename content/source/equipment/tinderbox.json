@@ -1,0 +1,22 @@
+{
+  "_id": "10UJYYxq74xgHoJ3",
+  "name": "Tinderbox",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/containers/chest/chest-simple-box-steel-brown.webp",
+  "system": {
+    "description": "<p>Asset for creating fire</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

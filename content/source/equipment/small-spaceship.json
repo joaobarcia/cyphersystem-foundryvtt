@@ -1,0 +1,21 @@
+{
+  "_id": "eR0iEILrQPdFdmw2",
+  "name": "Small spaceship",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/engine-tech-thrust-jet-teal.webp",
+  "system": {
+    "description": "<p>Comfortably carries about six people</p>",
+    "price": {
+      "category": "exorbitant"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_id": "uOv8sNOP766ZClIM",
+  "name": "Blank book",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/books/book-simple-brown.webp",
+  "system": {
+    "description": "<p>For writing notes or spells, 100 pages</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

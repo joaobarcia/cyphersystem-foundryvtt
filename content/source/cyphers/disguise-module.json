@@ -1,0 +1,40 @@
+{
+  "_id": "QerbB8zOAL3PFiSU",
+  "name": "Disguise Module",
+  "type": "cypher",
+  "img": "icons/magic/symbols/mask-metal-silver-white.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you are disguised as another person. About half of these cyphers allow you to disguise yourself as a person you’ve interacted with (your choice of who), and the other half have a preset generic disguise (such as a security guard, business person, or store clerk). Disguise tasks to pretend to be that person are eased by two steps.</p><blockquote><p>Some disguise modules take a couple of minutes to fully change your appearance, either to or from the disguise.</p></blockquote><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Disguise Module",
+        "fantasy": "Oil of the Doppelganger",
+        "scienceFiction": "Biomorphic Restructurer"
+      },
+      "icons": {
+        "standard": "icons/magic/symbols/mask-metal-silver-white.webp",
+        "fantasy": "icons/consumables/potions/bottle-round-corked-pink.webp",
+        "scienceFiction": "icons/commodities/tech/electronics-tech-interface-teal.webp"
+      },
+      "power": "low"
+    }
+  }
+}

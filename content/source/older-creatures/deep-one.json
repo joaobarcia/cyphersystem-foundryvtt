@@ -1,0 +1,44 @@
+{
+  "_id": "e7e24ac0dba4c747",
+  "name": "Deep One",
+  "type": "npc",
+  "img": "icons/creatures/fish/fish-man-eye-green.webp",
+  "folder": "Horror",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>Some deep ones dwell in coastal regions on land, usually in isolated villages where they might attempt to pass for human. They are able to breathe both air and water. Most, however, thrive in the ocean depths, in ancient underwater cities like “Cyclopean and many-columned Y’ha-nthlei.” Deep ones sometimes breed with insane humans to produce squamous offspring that eventually develop fully into deep ones well after maturity (or even middle age).</p><p><strong>Motive:</strong> Hungers for flesh</p><p><strong>Environment:</strong> Anywhere near a large body of salt water</p><p><strong>Movement:</strong> Short on land; long in the water</p><p><strong>Modifications:</strong> Swims as level 6; perception as level 3</p><p><strong>Combat:</strong> Deep ones attack with tooth and claw most often, although occasionally one might use a weapon. They usually give no quarter, nor ask for it. Their skin is subject to drying, and they take 1 extra point of damage (ignores Armor) from any attack that deals fire or heat damage. Because of this weakness, deep ones sometimes retreat from fire and fire attacks.</p><p><strong>Interaction:</strong> Deep ones are a strange mix of utter alienness and the vestiges of lost humanity. They are foul and degenerate creatures by human standards, however. Many still retain the ability to speak human languages, but all speak their own slurred, unearthly tongue.</p><p>Deep ones spend a great deal of time in the sincere adoration of their gods, Mother Hydra, Father Dagon, and Cthulhu. Their religion demands frequent blood sacrifices.</p><p><strong>Use:</strong> The PCs wander into a small coastal village where everyone seems standoffish and oddly distant. A few people appear to be sickly and malformed, perhaps from mutation or birth defects. Some of the villagers have squamous skin because they are transforming into deep ones. And, of course, true deep ones hide within the community as well.</p><p><strong>Loot:</strong> A few deep ones will have a cypher.</p><p><strong>GM Intrusion:</strong> The deep one produces a net and throws it over the character. The only physical action the victim can take is to try to get free, as either a Might-based or a Speed-based action.</p><p><strong>Genres:</strong> Horror, Modern Magic</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 319</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Deep One",
+    "texture": {
+      "src": "icons/creatures/fish/fish-man-eye-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Horror",
+        "Modern Magic"
+      ],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 319
+      }
+    }
+  }
+}

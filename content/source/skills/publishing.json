@@ -1,0 +1,32 @@
+{
+  "_id": "7bmRErMhRcWx9WjW",
+  "name": "Publishing",
+  "type": "skill",
+  "img": "icons/sundries/documents/document-writing-brown.webp",
+  "system": {
+    "description": "<p>You’re well-versed in one aspect of publishing, such as writing, editing, copywriting, proofing, marketing, or something else. (Publishing is a modern real-world or science fiction skill. Someone interested in this skill in a historical real-world or fantasy setting might choose scribing instead.)</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Intellect"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "5c46c1b62f6c243d",
+  "name": "Storm Marine",
+  "type": "npc",
+  "img": "icons/creatures/magical/construct-golem-robot-blue.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "damageSeverity": "moderate",
+      "armor": 4
+    },
+    "description": "<p>The storm marine creed is an oft-repeated mantra, “I will never quit, knowing full well that I might die in service to the cause.” Wearing advanced battlesuits, hyped up on a cocktail of experimental military drugs, and able to draw on a suite of cybernetic and network-connected drone guns, few things can stand before a storm marine fireteam. Storm marines usually work for nation-states, conglomerates, and similar entities. They mercilessly conduct their mission, even if that mission is to wipe out a rival. Storm marines that question their orders are quickly dispatched by their fellows.</p><p><strong>Motive:</strong> Achieve mission goals</p><p><strong>Environment:</strong> Alone in or in fireteams of three, anywhere nation-states or similar entities have a financial or military interest</p><p><strong>Movement:</strong> Long; flies a long distance each round</p><p><strong>Modifications:</strong> Perception as level 6; attacks as level 5 due to combat targeting neuro-wetware.</p><p><strong>Combat:</strong> Thanks to their battlesuit, a storm marine has many options in combat. They can deploy an electrified blade to attack every foe in immediate range as a single action, or use a long-range heavy energy rifle that @NewCypher[inflicts a moderate wound]{inflicts 6 points of damage}.</p><p>A storm marine can deploy two level 3 gun drones that fire energy rays at two different targets up to 800 m (2,600 feet) away, @NewCypher[inflicting a moderate wound]{inflicting 6 points of damage}. If the drones focus on a single target, a successful hit @NewCypher[inflicts two major wounds]{deals 9 points of damage and moves the target one step down the damage track}. The drones can attack only once or twice before returning to their cradles in the storm marine’s suit for several rounds to recharge.</p><p><strong>Interaction:</strong> A storm marine might negotiate, but getting one to act against their mission is difficult.</p><p><strong>Use:</strong> A fireteam of storm marines are sent to eliminate the PCs or someone the PCs know on suspicion of being radical elements that need to be dealt with.</p><p><strong>Loot:</strong> Though bio-locked to each storm marine, someone who succeeds on a difficulty 8 Intellect task to reprogram the suit could gain a battlesuit of their own, minus the drones (which fly off or detonate).</p><p><strong>GM Intrusion:</strong> A character targeting a gun drone rather than the storm marine hits the drone, but the drone reacts by darting to the character and exploding, @NewCypher[inflicting a moderate wound on]{inflicting 6 points of damage to} the character and anyone standing within immediate range.</p><p><strong>Genres:</strong> Science Fiction</p><p><strong>Older edition:</strong> The Stars are Fire, page 134@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Storm Marine",
+    "texture": {
+      "src": "icons/creatures/magical/construct-golem-robot-blue.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Science Fiction"
+      ],
+      "source": {
+        "book": "The Stars are Fire",
+        "page": 134
+      }
+    }
+  }
+}

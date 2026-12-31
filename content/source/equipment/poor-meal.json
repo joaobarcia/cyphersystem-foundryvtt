@@ -1,0 +1,22 @@
+{
+  "_id": "StaQTCWMdAhQL6vB",
+  "name": "Poor meal",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/food/pot-soup-white.webp",
+  "system": {
+    "description": "<p>Minimal sustenance for two or three people</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

@@ -1,4 +1,9 @@
 // Import actors & items
+import {registerEditionText} from "./utilities/edition-text.js";
+import {addGenreButton} from "./utilities/genres.js";
+import {addCreatureLevels} from "./utilities/creature-list.js";
+import {addJournalPictures, hideNewCypherCompendiums, prepareNewCypherCompendiums} from "./utilities/compendiums.js";
+import {groupSettings} from "./utilities/settings-groups.js";
 import { CypherActor } from "./actor/actor.js";
 import { CypherItem } from "./item/item.js";
 
@@ -15,6 +20,11 @@ import { CypherActorSheetVehicle } from "./actor/vehicle-sheet.js";
 // Import utility functions
 import { preloadTemplates } from "./utilities/template-paths.js";
 import { applyXPFromIntrusion, regainPoolPoints } from "./utilities/actor-utilities.js";
+import { blockedWoundDialog, removeTreatedWound } from "./utilities/new-cypher-actions.js";
+import { playerCharacters, toggleCharacterMenu } from "./utilities/character-menu.js";
+import { isNewUI } from "./utilities/ui-style.js";
+import { registerContentPages } from "./forms/content-page-sheet.js";
+import { isNewCypher } from "./utilities/rules-edition.js";
 import { sendWelcomeMessage } from "./utilities/welcome-message.js";
 import { createCyphersystemMacro } from "./utilities/create-macros.js";
 
@@ -66,9 +76,12 @@ import {
   chatCardRegainPoints
 } from "./utilities/chat-cards.js";
 import { barBrawlOverwrite } from "./utilities/token-utilities.js";
+import { addImportButton } from "./forms/character-import-sheet.js";
+import { showChecklistAfterSwitch } from "./forms/edition-checklist-sheet.js";
 import { registerGameSettings } from "./utilities/game-settings.js";
 import { registerHandlebars } from "./utilities/handlebars.js";
 import { gameSockets } from "./utilities/game-sockets.js";
+import { activateAddOns } from "./utilities/add-ons.js";
 import { initiativeSettings } from "./utilities/initiative-settings.js";
 import { dataMigration, dataMigrationPacks } from "./utilities/migration.js";
 import { rollEngineMain } from "./utilities/roll-engine/roll-engine-main.js";
@@ -228,8 +241,13 @@ Hooks.once("init", async function () {
   // Load initiative settings
   initiativeSettings();
 
+  // Add-on modules that show data of this system
+  activateAddOns();
+
   // Register system settings
   registerGameSettings();
+  registerEditionText();
+  registerContentPages();
 
   // Register HTML-Handlebars
   registerHandlebars();
@@ -260,6 +278,8 @@ Hooks.on("canvasReady", function (canvas) {
 });
 
 Hooks.once("ready", async function () {
+  prepareNewCypherCompendiums();
+
   // Wait to register hotbar drop hook on ready so that modules could register earlier if they want to
   Hooks.on("hotbarDrop", (bar, data, slot) => {
     if (data.type === "Item") {
@@ -270,6 +290,9 @@ Hooks.once("ready", async function () {
 
   // Migrate actor data
   await dataMigration();
+
+  // What to check after switching to the new Cypher
+  await showChecklistAfterSwitch();
 
   // Remove tinyMCE editor
   game.settings.set("cyphersystem", "sheetEditor", 0);
@@ -357,7 +380,31 @@ Hooks.on("getSceneControlButtons", (controls) => {
   }
 });
 
-Hooks.on("preCreateActor", async function (actor) {
+Hooks.on("renderCompendiumDirectory", function (directory, html) {
+  hideNewCypherCompendiums(html);
+});
+
+Hooks.on("renderActorDirectory", function (directory, html) {
+  addImportButton(html);
+});
+
+Hooks.on("renderSettingsConfig", function (settings, html) {
+  groupSettings(html);
+});
+
+Hooks.on("renderCompendium", function (compendium, html) {
+  addJournalPictures(compendium, html);
+  addCreatureLevels(compendium, html);
+  addGenreButton(compendium, html);
+});
+
+Hooks.on("preCreateActor", function (actor, data) {
+  // In the new Cypher, all Pools start at 8
+  if (actor.type == "pc" && isNewCypher() && !data.system?.pools) {
+    const pool = {value: 8, max: 8};
+    actor.updateSource({"system.pools": {might: pool, speed: pool, intellect: pool}});
+  }
+
   if (["pc", "community"].includes(actor.type)) {
     actor.updateSource({
       "prototypeToken.actorLink": true
@@ -606,6 +653,16 @@ Hooks.on("renderChatMessageHTML", function (message, html) {
     diceRollMacro(dice);
   });
 
+  // Event Listener for blocked attacks and treatments
+  html.find(".blocked-wound, .remove-treated-wound").click((clickEvent) => {
+    const button = clickEvent.currentTarget;
+    const actor = fromUuidSync(button.dataset.actorUuid);
+    if (!actor?.isOwner)
+      return ui.notifications.warn(game.i18n.localize("CYPHERSYSTEM.WarnNotOwner"));
+    if (button.classList.contains("blocked-wound")) blockedWoundDialog(actor);
+    else removeTreatedWound(actor, button.dataset.severity);
+  });
+
   // Event Listener to regain pool points
   html.find(".regain-points").click((clickEvent) => {
     let user = html.find(".regain-points").data("user");
@@ -679,6 +736,15 @@ Hooks.on("renderChatMessageHTML", function (message, html) {
         })
       );
 
+    // New UI: the characters are in a menu next to the button
+    if (isNewUI()) {
+      const characters = playerCharacters().filter(character => character.id != actor.id);
+      if (!characters.length) return applyXPFromIntrusion(actor, "", message.id, 1);
+      return toggleCharacterMenu(clickEvent.currentTarget, character => applyXPFromIntrusion(actor, character.id, message.id, 1), {
+        characters, title: game.i18n.localize("CYPHERSYSTEM.GiveAdditionalXPTo")
+      });
+    }
+
     // Create list of PCs
     let list = "";
     for (const actor of game.actors) {
@@ -687,7 +753,7 @@ Hooks.on("renderChatMessageHTML", function (message, html) {
         actor._id != html.find(".accept-intrusion").data("actor") &&
         actor.hasPlayerOwner
       ) {
-        const owners = "";
+        let owners = "";
         for (const user of game.users) {
           if (!user.isGM) {
             let ownerID = user._id;
@@ -709,6 +775,7 @@ Hooks.on("renderChatMessageHTML", function (message, html) {
 
     // Create dialog
     let d = new foundry.applications.api.DialogV2({
+      classes: ["cypher-dialog"],
       window: { title: game.i18n.localize("CYPHERSYSTEM.GiveAdditionalXP") },
       content: content,
       buttons: [
@@ -744,7 +811,7 @@ Hooks.on("renderChatMessageHTML", function (message, html) {
           actor: actor.name
         })
       );
-    applyXPFromIntrusion(actor, "", data.message._id, -1);
+    applyXPFromIntrusion(actor, "", message.id, -1);
   });
 });
 

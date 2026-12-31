@@ -1,0 +1,22 @@
+{
+  "_id": "3XvTAuWJk60a64rI",
+  "name": "Good meal",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/food/plate-steak-grilled-brown-green.webp",
+  "system": {
+    "description": "<p>Hearty sustenance for one person</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

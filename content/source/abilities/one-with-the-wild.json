@@ -1,0 +1,31 @@
+{
+  "_id": "hkrLTHiOM6bEoskT",
+  "name": "One With the Wild",
+  "type": "ability",
+  "img": "icons/magic/nature/tree-spirit-green.webp",
+  "system": {
+    "description": "<p>You and your allies gain an unusual connection to the wilderness within long range until you use a one-hour or longer recovery. This has three effects:</p><ul><li>Natural animals and plants in the area will not knowingly harm you or your allies.</li><li>You and your allies increase their Might Edge, Speed Edge, and Intellect Edge by 1.</li><li>Any recoveries made during this period restore twice as many points.</li></ul><p>Action to initiate.</p>",
+    "basic": {
+      "cost": "6",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

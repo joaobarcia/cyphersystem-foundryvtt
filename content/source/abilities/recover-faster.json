@@ -1,0 +1,29 @@
+{
+  "_id": "UilR4Ru8hF4hnVtG",
+  "name": "Recover Faster",
+  "type": "ability",
+  "img": "icons/magic/life/heart-cross-strong-green.webp",
+  "system": {
+    "description": "<p>When you rally as your action, you gain an extra action on your turn that you can only use for moving. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

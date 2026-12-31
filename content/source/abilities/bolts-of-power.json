@@ -1,0 +1,27 @@
+{
+  "_id": "6cN11ITH1m2hVRsB",
+  "name": "Bolts of Power",
+  "type": "ability",
+  "img": "icons/magic/lightning/bolts-strike-salvo-blue.webp",
+  "system": {
+    "description": "<p>You simultaneously unleash four lightning bolts, making four separate attacks against targets within short range. Each bolt inflicts 4 damage, or 1 damage on a failed attack roll. Action.</p>",
+    "basic": {
+      "cost": "5",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

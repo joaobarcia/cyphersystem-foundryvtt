@@ -1,0 +1,26 @@
+{
+  "_id": "rhltiw2Z3T2fZSkl",
+  "name": "Phased Attack",
+  "type": "ability",
+  "img": "icons/skills/melee/strike-sword-dagger-runes-gray.webp",
+  "system": {
+    "description": "<p>Attacks you make this turn ignore your foe’s armor. Enabler.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

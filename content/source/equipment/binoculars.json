@@ -1,0 +1,24 @@
+{
+  "_id": "3hOIAO6L7oTUSvz2",
+  "name": "Binoculars",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/navigation/spyglass-telescope-brass-blue.webp",
+  "system": {
+    "description": "<p>Asset for perception tasks at long range or longer</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

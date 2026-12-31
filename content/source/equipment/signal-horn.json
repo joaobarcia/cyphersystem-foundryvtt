@@ -1,0 +1,22 @@
+{
+  "_id": "tmjK271cQs6dmSOI",
+  "name": "Signal horn",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/instruments/horn-flared-wood.webp",
+  "system": {
+    "description": "<p>Can be heard up to 1 mile (1.6 km) away</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

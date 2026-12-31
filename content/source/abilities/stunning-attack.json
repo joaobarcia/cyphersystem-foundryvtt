@@ -1,0 +1,31 @@
+{
+  "_id": "fID5YgjR6SpqOkA4",
+  "name": "Stunning Attack",
+  "type": "ability",
+  "img": "icons/skills/wounds/injury-triple-slash-bleed.webp",
+  "system": {
+    "description": "<p>When making an unarmed attack, you can choose to have the attack roll be hindered; if you hit, in addition to the normal effect of the attack, the foe loses their next turn. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

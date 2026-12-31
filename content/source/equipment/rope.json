@@ -1,0 +1,24 @@
+{
+  "_id": "SqiRPMdAKq4i4Cd3",
+  "name": "Rope",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/survival/rope-coiled-tan.webp",
+  "system": {
+    "description": "<p>Nylon, 50 feet (16 m)</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

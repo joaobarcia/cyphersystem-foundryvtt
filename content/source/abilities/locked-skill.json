@@ -1,0 +1,27 @@
+{
+  "_id": "K55js0xmIhr9gzln",
+  "name": "Locked Skill",
+  "type": "ability",
+  "img": "icons/sundries/misc/lock-steel-blue.webp",
+  "system": {
+    "description": "<p>When you activate Data Processor, choose one of the skills it gives you training in; this is your “locked” skill. Your training in the locked skill lasts until you use a ten-hour recovery.</p><p>If you activate Data Processor again before you use this recovery, you can reset the duration of your locked skill or choose another skill to be your locked skill.</p><p>You can select this ability up to three times. Each time you select it, your maximum number of locked skills increases by one.</p><p>Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

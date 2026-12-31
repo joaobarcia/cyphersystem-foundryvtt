@@ -1,0 +1,29 @@
+{
+  "_id": "WvzWCYxX8fRNypKt",
+  "name": "Speed Surge",
+  "type": "ability",
+  "img": "icons/magic/movement/trail-streak-pink.webp",
+  "system": {
+    "description": "<p>You immediately recover 1d6 + 6 points to your Speed Pool. This ability renews when you make a ten-hour recovery. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

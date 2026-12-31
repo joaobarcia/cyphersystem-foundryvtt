@@ -1,0 +1,23 @@
+{
+  "_id": "iFw4XEWIhFiK8leT",
+  "name": "Bullets (50)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/weapons/ammunition/ammunition-bullets-round.webp",
+  "system": {
+    "description": "<p>Ammunition for handguns and rifles</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

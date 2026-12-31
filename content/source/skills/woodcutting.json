@@ -1,0 +1,30 @@
+{
+  "_id": "Z1WQgywEO14KoJ8f",
+  "name": "Woodcutting",
+  "type": "skill",
+  "img": "icons/skills/trades/woodcutting-logging-axe-stump.webp",
+  "system": {
+    "description": "<p>You’re adept at felling trees, splitting logs, and preparing timber for fuel, construction, and other uses. (Woodcutting is usually an option in any setting except modern real world and science fiction. Someone interested in woodcutting in a sci-fi setting might choose systems operation, allowing them to direct automated woodcutting machinery.)</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Might"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

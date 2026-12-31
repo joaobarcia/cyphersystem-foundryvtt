@@ -1,0 +1,27 @@
+{
+  "_id": "bm69djCB4KwUu96q",
+  "name": "Arcane Flight",
+  "type": "ability",
+  "img": "icons/magic/control/buff-flight-wings-runes-purple.webp",
+  "system": {
+    "description": "<p>You can float and fly through the air at your normal land speed until you use a ten-minute or longer recovery. In terms of overland movement, a flying creature moves about 20 miles (32 km) per hour and is not affected by terrain.</p><p><em>Effort:</em> Affect one additional touched creature of your size or smaller; you direct their movement and they must remain within sight of you or they fall.</p><p>Action to initiate.</p><blockquote><p>Arcane Flight is better than Hover, so if you have both, you can exchange Hover for another tier 2 or lower ability from the Casts Spells focus.</p></blockquote>",
+    "basic": {
+      "cost": "3+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

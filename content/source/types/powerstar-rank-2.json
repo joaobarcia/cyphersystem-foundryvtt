@@ -1,0 +1,73 @@
+{
+  "_id": "agBE87er7NYqELQM",
+  "name": "Powerstar (Rank 2)",
+  "content": "<p>You have a single, often spectacular, core superpower. Beams of energy shoot from your eyes, the power of magnetism is yours to command, your flesh can burst into flames, you can generate lightning, or something equally amazing. This ability forms the backbone of your heroic identity, allowing you to attempt incredible feats, though sometimes posing unique challenges in controlling your gift in all circumstances.</p><p>With a Powerstar on the team, the obstacles villains throw your way are easier to break, burn, or otherwise demolish. Most heroes welcome you into their ranks (or in a temporary team-up), as long as you can keep your volatile abilities leashed.</p><h2>Background</h2><ul><li>Thinking it was your patriotic duty to help round up unregistered superhumans, you did your part. Then you discovered you were probably on the wrong side of history, and now you work against the agencies targeting those with abilities.</li><li>Your secret identity was discovered by a journalist a month ago, but they’ve kept quiet so far.</li><li>When the war broke out, it was your patriotic duty to serve. The war’s long over, but you still feel a duty to protect.</li><li>A year ago your power flared out of control and you nearly hurt innocent bystanders.</li><li>After almost losing your abilities through disuse, you swore to yourself to get out there, make a difference, and, most importantly, use your power well (and often).</li><li>The only way to stop a villain you fought recently was to kill them. But you never found the body.</li><li>You were part of a superteam that disbanded after a series of setbacks six months earlier.</li><li>Your sibling’s child is showing signs of manifesting powers akin to your own.</li></ul><h2>Powerstar Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take three more minor wounds and one more moderate wound</li><li>Add +4 to Might Pool</li><li>Add +4 to Speed Pool</li><li>Add +6 to Intellect Pool</li><li>Add +2 to the Pool you choose for your Superheroics ability</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light weapons</li><li>Freely use all armor</li><li>Three power shifts</li><li>One ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.UVN0HAVsGGDIv2AC]{Origin Superhero Abilities} list</li><li>At tier 3 and tier 6, choose an appropriate ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list or the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF]{Fantasy Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Hi1oApk6DxNxqCY0]{Enhanced Energy}</h3><p>When you succeed on an important task using your powers as determined by your GM, you regain 4 points to your Intellect Pool. Each time you do, you regain 1 less point. This ability renews after you take a ten-hour recovery. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Qg0iPJr3RR28XsIL]{Power Prowess}</h3><p>You inflict +1 damage with any attack you make involving your powers.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.cpOjU8hxBL8wGQcK]{Superheroics}</h3><p>Choose one Pool: Might, Speed, or Intellect. For tasks using your chosen Pool, add your rank to the amount of Effort you can apply, allowing you to apply additional levels of Effort to tasks in that Pool.</p><p>In addition, you can choose to push yourself so hard that you take a moderate wound in exchange for two free levels of Effort you can apply to tasks in your chosen Pool (as long as this doesn’t push you past your Effort limit for that Pool).</p><p>Finally, add your rank as a bonus to your recovery, with those points going only into the Pool you have chosen.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Q1k8mX0umpQeVUTz]{Wider Use}</h3><p>When you pick your focus, in addition to choosing two tier 1 abilities, you also choose one tier 2 ability.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ],
+      "icon": "icons/magic/light/explosion-star-glow-blue.webp",
+      "changes": {
+        "wounds": {
+          "minor": 3,
+          "moderate": 1
+        },
+        "pools": {
+          "might": 4,
+          "speed": 4,
+          "intellect": 6
+        },
+        "choosePool": {
+          "points": 2,
+          "from": [
+            "might",
+            "speed",
+            "intellect"
+          ]
+        },
+        "edge": 1,
+        "freelyUse": [
+          "lightArmor",
+          "mediumArmor",
+          "heavyArmor"
+        ],
+        "powerShifts": 3,
+        "originAbilities": {
+          "choose": 1,
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.UVN0HAVsGGDIv2AC"
+          ]
+        },
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF",
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Hi1oApk6DxNxqCY0"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Qg0iPJr3RR28XsIL"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cpOjU8hxBL8wGQcK"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Q1k8mX0umpQeVUTz"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "jP0rfSOIe6UeaT6F",
+  "name": "Desperate Defense",
+  "type": "ability",
+  "img": "icons/skills/melee/shield-damaged-broken-orange.webp",
+  "system": {
+    "description": "<p>While you have at least one moderate or one major wound, you can choose to enter a state of heightened awareness against threats. While in this state, you can’t use points from your Intellect Pool, but you add +1 to your Speed Edge and gain two assets to block and dodge tasks. If you choose to end the heightened state while you remain wounded, you can’t resume it again until after you use a recovery. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

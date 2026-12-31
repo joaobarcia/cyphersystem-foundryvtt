@@ -1,0 +1,31 @@
+{
+  "_id": "LIQ5gNzV4OXXgEYj",
+  "name": "Orc",
+  "content": "<p>Other species are sometimes prejudiced against orcs, viewing them as misbegotten creatures destined to serve as fodder for more powerful evil overlords. Perhaps that’s true of some; however, you know orcs are a proud (if aggressive) people with a sense of honor. Though they can be deadly enemies, especially to humans and elves, they have been known to ally with others against a larger threat. Whatever your particular upbringing, you’ve ventured out into the wider world looking for new opportunities. How much your heritage affects your outlook is up to you—it might color everything, or it might only come up when someone flinches from your visage.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>You can take one more minor wound than normal.</li><li>You are trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.LzzbyaXQWWbcsI37]{intimidation} (except against other orcs).</li><li>You inflict +1 damage with heavy melee weapons.</li></ul><blockquote><p>Half-orcs gain either the Orc species characteristics or the Human species characteristics, whichever you decide when creating your half-orc character.</p></blockquote>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy"
+      ],
+      "icon": "icons/creatures/abilities/fang-tooth-blood-red.webp",
+      "changes": {
+        "wounds": {
+          "minor": 1
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.LzzbyaXQWWbcsI37"
+            ],
+            "text": "You are trained in intimidation (except against other orcs)."
+          }
+        ],
+        "other": [
+          "You inflict +1 damage with heavy melee weapons."
+        ]
+      }
+    }
+  }
+}

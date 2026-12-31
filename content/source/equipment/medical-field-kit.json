@@ -1,0 +1,21 @@
+{
+  "_id": "xr4Ke8brFBHBGW4Q",
+  "name": "Medical field kit",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/medical/medkit-steel.webp",
+  "system": {
+    "description": "<p>Two assets for five healing tasks, then one asset for five healing tasks</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

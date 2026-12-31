@@ -1,0 +1,40 @@
+{
+  "_id": "gXvlSUrxLcXZMR0L",
+  "name": "Might Booster",
+  "type": "cypher",
+  "img": "icons/magic/earth/strike-fist-stone.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, your Might Edge increases by 1.</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Might Booster",
+        "fantasy": "Potion of Strength",
+        "scienceFiction": "Muscle Stimulator"
+      },
+      "icons": {
+        "standard": "icons/magic/earth/strike-fist-stone.webp",
+        "fantasy": "icons/consumables/potions/flask-corked-red-glow.webp",
+        "scienceFiction": "icons/consumables/potions/potion-tube-corked-red.webp"
+      },
+      "power": "medium"
+    }
+  }
+}

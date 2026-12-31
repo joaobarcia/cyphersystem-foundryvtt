@@ -1,0 +1,31 @@
+{
+  "_id": "HwOn09qRLbkgaB22",
+  "name": "Throw",
+  "type": "ability",
+  "img": "icons/weapons/thrown/throwing-stone.webp",
+  "system": {
+    "description": "<p>When your unarmed attack damages a creature of your size or smaller, you throw that creature 1d20 feet away from you. The creature lands prone. Enabler.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Might"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

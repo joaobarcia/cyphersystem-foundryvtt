@@ -1,0 +1,21 @@
+{
+  "_id": "lzX2pF40J07ddSsg",
+  "name": "Stealthsuit",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/chest/tech-steel.webp",
+  "system": {
+    "description": "<p>Asset for stealth tasks</p>",
+    "price": {
+      "category": "very expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

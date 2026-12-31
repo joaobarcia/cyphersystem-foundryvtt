@@ -1,11 +1,11 @@
-<div class="{{sheetSettings.backgroundImageBaseSetting}} {{sheetSettings.backgroundImage}} flexcol" style="background-image: url({{sheetSettings.backgroundImagePath}});" autocomplete="off">
+<div class="{{sheetSettings.backgroundImageBaseSetting}} {{sheetSettings.backgroundImage}} flexcol {{#if sheetSettings.showOnHover}}buttons-on-hover{{/if}} {{#if sheetSettings.buttonsInMenu}}buttons-in-menu{{/if}}" style="background-image: url({{sheetSettings.backgroundImagePath}});" autocomplete="off">
 
   {{!-- Dice Tray --}}
   {{#unless (or sheetSettings.isLimited sheetSettings.isObserver)}}
     <div class="dice-tray {{sheetSettings.diceTray}} {{sheetSettings.backgroundImage}}">
       <a class="dice-tray-d6" data-action="rollDiceTray" data-dice="d6"><i class="fa-item fa-light fa-dice-d6"></i></a>
       <a class="dice-tray-d10" data-action="rollDiceTray" data-dice="d10"><i class="fa-item fa-light fa-dice-d10"></i></a>
-      <a class="dice-tray-d20" data-action="rollDiceTray" data-dice="d20"><i class="fa-item fa-light fa-dice-d20"></i></a>
+      <a class="dice-tray-d20" data-action="rollDiceTray" data-dice="d20"><i class="cypher-die"></i></a>
       <a class="dice-tray-d100" data-action="rollDiceTray" data-dice="d100"><i class="fa-item fa-light fa-percent"></i></a>
     </div>
   {{/unless}}
@@ -34,31 +34,35 @@
   {{!-- Sheet Body --}}
   <section class="sheet-body pc {{#if sheetSettings.isLimited}}limited{{/if}}">
 
-    {{!-- Skills Tab --}}
+    {{!-- Abilities and Skills Tab --}}
     <div class="tab skills {{tabs.skills.cssClass}} scrollable" data-group="{{tabs.skills.group}}" data-tab="{{tabs.skills.id}}">
-      {{!-- Skills --}}
+      {{> systems/cyphersystem/templates/tabs/abilities-tab/abilities.html}}
+      {{> systems/cyphersystem/templates/tabs/abilities-tab/spells.html}}
       {{> systems/cyphersystem/templates/tabs/skills-tab/skills.html}}
-
-      {{!-- Power Shifts --}}
       {{> systems/cyphersystem/templates/tabs/skills-tab/power-shifts.html}}
     </div>
 
     {{!-- Combat Tab --}}
     <div class="tab combat {{tabs.combat.cssClass}} scrollable" data-group="{{tabs.combat.group}}" data-tab="{{tabs.combat.id}}">
-      {{!-- Damage Track --}}
-      {{> systems/cyphersystem/templates/tabs/combat-tab/damage-track.html}}
-
-      {{!-- Lasting Damage --}}
-      {{> systems/cyphersystem/templates/tabs/combat-tab/lasting-damage.html}}
-
-      {{!-- Attacks --}}
+      {{#if sheetSettings.c2Damage}}
+        {{> systems/cyphersystem/templates/tabs/combat-tab/defense.html}}
+      {{else}}
+        {{> systems/cyphersystem/templates/tabs/combat-tab/damage-track.html}}
+      {{/if}}
       {{> systems/cyphersystem/templates/tabs/combat-tab/attacks.html}}
-
-      {{!-- Ammo --}}
       {{> systems/cyphersystem/templates/tabs/combat-tab/ammo.html}}
-
-      {{!-- Armor --}}
       {{> systems/cyphersystem/templates/tabs/combat-tab/armor.html}}
+      {{#if sheetSettings.c2Damage}}
+        {{#if (and (eq actor.system.basic.unmaskedForm "Mask") actor.system.settings.combat.stress.active)}}
+          {{> systems/cyphersystem/templates/tabs/combat-tab/damage-track.html}}
+        {{/if}}
+      {{/if}}
+      {{> systems/cyphersystem/templates/tabs/combat-tab/lasting-damage.html}}
+    </div>
+
+    {{!-- Healing Tab --}}
+    <div class="tab healing {{tabs.healing.cssClass}} scrollable" data-group="{{tabs.healing.group}}" data-tab="{{tabs.healing.id}}">
+      {{> systems/cyphersystem/templates/tabs/healing-tab/healing.html}}
     </div>
 
     {{!-- Equipment Tab --}}
@@ -90,28 +94,48 @@
       {{/if}}
     </div>
 
-    {{!-- Abilities Tab --}}
-    <div class="tab abilities {{tabs.abilities.cssClass}} scrollable" data-group="{{tabs.abilities.group}}" data-tab="{{tabs.abilities.id}}">
-      {{!-- Abilities --}}
-      {{> systems/cyphersystem/templates/tabs/abilities-tab/abilities.html}}
-
-      {{!-- Spells --}}
-      {{> systems/cyphersystem/templates/tabs/abilities-tab/spells.html}}
+    {{!-- Advancement Tab --}}
+    <div class="tab advancement {{tabs.advancement.cssClass}} scrollable" data-group="{{tabs.advancement.group}}" data-tab="{{tabs.advancement.id}}">
+      {{> systems/cyphersystem/templates/tabs/advancement-tab/advancement.html}}
     </div>
 
     {{!-- Notes Tab --}}
     <div class="tab notes {{tabs.notes.cssClass}} scrollable" data-group="{{tabs.notes.group}}" data-tab="{{tabs.notes.id}}">
-      <prose-mirror toggled name="system.notes" value="{{enrichedHTML.notes}}">{{{enrichedHTML.notes}}}</prose-mirror>
+      <h3 class="pc-text-title">{{localize 'CYPHERSYSTEM.Notes'}}</h3>
+      <prose-mirror
+          name="system.notes"
+          button="true"
+          editable="{{@root.editable}}"
+          toggled="false"
+          value="{{actor.system.notes}}">
+          {{{enrichedHTML.notes}}}
+      </prose-mirror>
     </div>
 
     {{!-- GM-Notes Tab --}}
     <div class="tab gm-notes {{tabs.gm-notes.cssClass}} scrollable" data-group="{{tabs.gm-notes.group}}" data-tab="{{tabs.gm-notes.id}}">
-      <prose-mirror toggled name="system.gmNotes" value="{{enrichedHTML.gmNotes}}">{{{enrichedHTML.gmNotes}}}</prose-mirror>
+      <h3 class="pc-text-title">{{localize 'CYPHERSYSTEM.GMNotes'}}</h3>
+      <prose-mirror
+          name="system.gmNotes"
+          button="true"
+          editable="{{@root.editable}}"
+          toggled="false"
+          value="{{actor.system.gmNotes}}">
+          {{{enrichedHTML.gmNotes}}}
+      </prose-mirror>
     </div>
 
     {{!-- Description Tab --}}
     <div class="tab description {{tabs.description.cssClass}} scrollable" data-group="{{tabs.description.group}}" data-tab="{{tabs.description.id}}">
-      <prose-mirror toggled name="system.description" value="{{enrichedHTML.description}}">{{{enrichedHTML.description}}}</prose-mirror>
+      <h3 class="pc-text-title">{{localize 'CYPHERSYSTEM.Description'}}</h3>
+      <prose-mirror
+          name="system.description"
+          button="true"
+          editable="{{@root.editable}}"
+          toggled="false"
+          value="{{actor.system.description}}">
+          {{{enrichedHTML.description}}}
+      </prose-mirror>
     </div>
 
     {{!-- Tags and Recursions Tab --}}

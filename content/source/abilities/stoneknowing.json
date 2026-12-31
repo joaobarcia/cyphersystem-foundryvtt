@@ -1,0 +1,27 @@
+{
+  "_id": "MyBfUXGce4rr5psE",
+  "name": "Stoneknowing",
+  "type": "ability",
+  "img": "icons/magic/symbols/runes-carved-stone-green.webp",
+  "system": {
+    "description": "<p>You are trained in working any kind of stone.</p><p>In addition, if you touch a crystal or stone object or structure and concentrate, you learn its level and perhaps some relevant facts about its materials and structure. For example, you could learn that a brick wall is level 3 and conceals a hidden space behind it or that a boulder is level 5 and contains iron ore. Your GM may require an Intellect task for you to learn something especially subtle or secret. Last action.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "3C24Dh3atPXCzrq1",
+  "name": "Snap Shot",
+  "type": "ability",
+  "img": "icons/skills/ranged/bullet-sparks-yellow.webp",
+  "system": {
+    "description": "<p>You can attack with your firearm and then attack again as an extra action on your turn. The second attack is hindered by two steps. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

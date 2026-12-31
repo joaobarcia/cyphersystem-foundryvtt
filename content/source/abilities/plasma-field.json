@@ -1,0 +1,27 @@
+{
+  "_id": "klbU7MuB1HkXP6cP",
+  "name": "Plasma Field",
+  "type": "ability",
+  "img": "icons/commodities/tech/bulb-plasma.webp",
+  "system": {
+    "description": "<p>A selected portion of your fire shroud spikes to a temperature hot enough to incinerate incoming ranged attacks (such as arrows, bullets, a thrown metal knife, and so on), instantly turning them to ash. You are immune to such attacks for one round. You must be aware of an attack to incinerate it. Enabler.</p>",
+    "basic": {
+      "cost": "5",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

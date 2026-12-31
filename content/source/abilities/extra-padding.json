@@ -1,0 +1,31 @@
+{
+  "_id": "kDi1kmq5jQE6pjjd",
+  "name": "Extra Padding",
+  "type": "ability",
+  "img": "icons/equipment/head/helm-norman-padded-leather.webp",
+  "system": {
+    "description": "<p>You carry around a little more weight than most—maybe muscle, maybe fat, or a mix of both. This extra padding provides extra protection from physical threats, allowing you to ignore a minor wound you just took (do not mark the wound on your character sheet).</p><p>This ability renews after your ten-hour recovery.</p><p><em>Effort:</em> Ignore a moderate wound instead of a minor wound. Ignore a major wound instead of a minor wound (this requires two levels of Effort).</p><p>Enabler.</p>",
+    "basic": {
+      "cost": "1+",
+      "pool": "Might"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

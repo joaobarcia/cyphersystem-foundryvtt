@@ -1,0 +1,25 @@
+{
+  "_id": "4dPBDFaQcILlZLoE",
+  "name": "Divine Radiance",
+  "type": "ability",
+  "img": "icons/magic/holy/saint-glass-portrait-halo.webp",
+  "system": {
+    "description": "<p>You channel divine influence to gain one of the following effects.</p><ul><li><em>Blessing:</em> A target within short range is charged with benevolent divine grace. At any point before they’ve taken their next ten-minute or longer recovery, they gain an asset to one action.</li></ul><p><em>Effort:</em> Affect two additional targets.</p><p>Action.</p><ul><li><em>Turn Undead</em>: Up to five undead creatures of level 2 or less within short range are blasted by divine radiance (make separate Intellect attack rolls against each target). Affected targets are repulsed and must spend their next turn fleeing your presence.</li></ul><blockquote><p>Depending on the game, your GM may decide Turn Undead works on demons or creatures of similar ilk instead of (or in addition to) undead.</p></blockquote><p><em>Effort:</em> Affect two additional targets. Increase the maximum level of undead you can affect by 1.</p><p>Action.</p><p><em>At tier 3:</em> Instead of causing affected targets to flee, you can make them unable to take actions for one turn.</p><blockquote><p>When an ability or effect lets you attack multiple creatures on your turn, each attack after the first one is an extra action on your turn. An attack made as an extra action on your turn counts as a separate action for the purposes of modifying the task with Effort.</p></blockquote>",
+    "basic": {
+      "cost": "1+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy"
+      ]
+    }
+  }
+}

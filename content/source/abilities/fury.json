@@ -1,0 +1,28 @@
+{
+  "_id": "N4E2XL2x5BL7fR4y",
+  "name": "Fury",
+  "type": "ability",
+  "img": "icons/creatures/unholy/demon-fire-horned-mask.webp",
+  "system": {
+    "description": "<p>Your melee attacks inflict +2 damage. This ability lasts until you use a ten-minute or longer recovery. Action.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Might"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

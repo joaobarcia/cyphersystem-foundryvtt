@@ -1,0 +1,212 @@
+{
+  "_id": "AJIqqqJ3PNLNYpwQ",
+  "name": "Employs Magnetism",
+  "content": "<p>You command metal and the power of magnetism.</p><ul><li><em>Genre themes</em>: iron mage (fantasy), asteroid miner (science fiction), energy-wielder (superhero)</li><li><em>GM intrusions:</em> The metal twists, bends, or produces shrapnel. A lapse in concentration might cause something to slip or drop at just the wrong time.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.YGuSO2HVqCvMsL37]{Craft Metal}</h3><p>You can manipulate metal easily, allowing you to craft metal objects without heat. You also gain an asset to all tasks involving crafting metal.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.6jCybBaDAAwxzWlI]{Move Metal} (1 Intellect)</h3><p>Until you use a one-hour or longer recovery, you can exert force on metal objects within short range as your action. Each use of this ability requires an action, allowing you to move an object at a distance if it contains metal or is made of metal. You can only move or manipulate an object if you could physically do so with your own hands. For example, you could lift and pull a light metal object anywhere within range to yourself or move a heavy object (like a piece of furniture) an immediate distance. This power lacks the fine control to wield a weapon or move objects with much speed, so in most situations, it’s not a means of direct attack; however, you could pull a metallic object from another creature’s grasp, push a creature in metallic armor an immediate distance, or hinder a creature’s attack or defense by applying restraining pressure to an armored leg or arm or to a metallic weapon. Affecting an unwilling creature or their equipment requires an Intellect attack roll.</p><p>You can use your action to create a magnetic disruption within short range, hindering electronic devices, electronic machines, and machine creatures (such as robots) by two steps for one round.</p><p>Action to initiate; action to move metal or disrupt electronics.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.iBg50kGrHfSceeT3]{Sense Metal} (1 Intellect)</h3><p>If there is ferromagnetic metal of any kind within short range, you are aware of that fact, as well as the amount, type, and general location. Last action.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.7Bn9GkN92PDYBcx3]{Electromagnetic Eyes} (2 Intellect)</h3><p>You sense your environment using the electromagnetic fields that invisibly fill most locations—invisible to others, but not to you. You can “see” up to long range even in complete darkness, and you have an asset on perception tasks related to noticing hiding living creatures (which have their own electromagnetic fields) as well as metal and magnetic objects and powered devices. You can see otherwise invisible creatures normally.</p><p>You always know which way is north (assuming you’re on a planet with magnetic poles).</p><p>This ability lasts until you use a ten-minute or longer recovery.</p><p>Action to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.tBXVIUOiozNBYzYU]{Electromagnetically Charge} (1+ Intellect)</h3><p>You gather energy from the electromagnetic fields that invisibly fill most locations, then use it to heal yourself, reducing the severity of one of your wounds. You are healed of a minor wound, reduce a moderate wound to a minor wound, or reduce a major wound to a moderate wound.</p><p>Alternatively, you can use this ability to restore charge to a mundane handheld device, such as a cell phone or small radio, that uses electricity and has lost its charge or whose batteries have been exhausted.</p><p>Each time you use this ability, the Intellect point cost increases by 1. The cost returns to 1 after you take a recovery.</p><p>Last action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.2785wOM9U9iDiOEh]{Repel Metal}</h3><p>By manipulating magnetism, you have an asset to block and dodge rolls against attacks that include metal, such as bullets, thrown knives, metal-tipped arrows and crossbow bolts, and so on.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.1ZumI0AjuTZhn1md]{Guide Bolt} (3+ Intellect)</h3><p>When you make an attack with metallic ammunition—including bullets, thrown knives, metallic bolts, or metal-tipped arrows—on a target within short range, you can improve the attack’s aim and velocity, which grants an asset to the attack and inflicts an additional 3 damage. You can use this ability only once per round.</p><p><em>Effort:</em> Affect an ally’s attack instead of your own if their attack passes within short range.</p><p>Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.N3z0RpJQn1SHYeS5]{Rend Metal} (3+ Intellect)</h3><p>You instantly tear, rip, or burst a metal object of up to level 3 that is within short range. You must be able to see the object and it can’t be bigger than half your size (or, if part of a larger object like a wall, a section that is no bigger than half your size). The affected object is destroyed; optionally, it also expels shrapnel, inflicting 1 damage per level on all creatures in immediate range (make separate Intellect attack rolls).</p><p>Affecting an unwilling creature’s equipment requires an Intellect attack roll, but the roll is eased by two steps.</p><p><em>Effort:</em> Increase the maximum level of the metal object you can affect by 1.</p><p>Action.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.GYg7ugfU4jJyg7mO]{Magnetic Field} (5 Intellect)</h3><p>A field of magnetism around you pulls incoming, ranged, metallic projectile attacks (such as arrows, bullets, a thrown metal knife, and so on) to the ground. It also disperses energy attacks such as electricity, x-rays, lasers, and other attacks that are part of the electromagnetic spectrum. You are immune to such attacks for one round. You must be aware of an attack to foil it. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.UtCdWlRHGd8bsFeU]{Magnetize} (4+ Intellect)</h3><p>Your touch permanently magnetizes an object (regardless of whether it is metallic) no larger than you with a level 5 magnetic force, or demagnetizes an object no larger than you whose magnetic force is level 5 or less. A magnetized object attracts metal brought within 1 foot (30 cm) of it. Pulling the metal away requires a successful Might task. Magnetizing or demagnetizing electronic equipment destroys it if its level is 5 or less. You can use magnetic abilities (such as Move Metal and Command Metal) on a magnetized object.</p><p>Alternatively, you can create a magnetic field that repels metal objects of level 3 or less (in effect, this is much like a force field that only affects metal things).</p><p><em>Effort:</em> Increase the level of a new magnetic force by 1. Increase the maximum level of an existing magnetic force you want to demagnetize by 1.</p><p>Action.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.OtUJhHtw2jhXmuFg]{Command Metal} (5 Intellect)</h3><p>You reshape a metallic object you can see in short range as you desire. The item’s mass can be no greater than your own. You can affect multiple items at once as long as their combined mass does not exceed yours. You can fuse multiple items together. You can use this power to destroy a metal object (as the Rend Metal ability), or you can craft it into another desired shape (crudely, unless you succeed on a sculpting or crafting task). You can then move the new object anywhere within range. For example, you could take a few metal shields or panels, fuse them together, and use the resulting shape to block a doorway.</p><p>You can use this ability to attack one target within short range, causing a foe’s armor to constrict, rendering a metal item into shards that you fling across the battlefield, and so on. Regardless of the form of the attack, it is an Intellect attack that deals 7 damage.</p><p>Last action; action to attack.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.DB6VdTwOFxIvDtRh]{Iron in the Blood}</h3><p>You have honed your magnetic senses, allowing you to sense and manipulate the trace amounts of iron in flesh and blood. You can now move creatures with Move Metal and attack them directly with Rend Metal (inflicting 5 damage with a successful attack) and Command Metal (inflicting 7 damage), although your Intellect attack is hindered when doing so.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.YI6u3M3WU6vgTZeC]{Diamagnetism}</h3><p>You magnetize any nonmetallic object within short range so that it can be affected by your other magnetic powers, as if using Magnetize at range and on the fly (to permanently magnetize an object, you must spend Intellect as noted for Magnetize). Therefore, with Move Metal, you can move any object you can see. With Repel Metal, you have an asset to all block and dodge rolls, regardless of whether the incoming attack uses metal (even pure energy attacks bend slightly to your will). And so on.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Kb2TFhiKXpFSIBvF]{Iron Punch} (8+ Intellect)</h3><p>You magnetically pick up a heavy metallic object within short range and hurl it at a target within short range. With a successful Intellect attack, you deal 10 damage to the target and the object.</p><p><em>Effort:</em> Affect an additional target that is adjacent to the first target.</p><p>Action.</p><blockquote><p>Diamagnetism supersedes Magnetize, so if you have both, you can exchange Magnetize for another equal or lower-tier ability from this focus.</p></blockquote>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera",
+        "superheroes"
+      ],
+      "icon": "icons/commodities/tech/coil-steel.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YGuSO2HVqCvMsL37"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6jCybBaDAAwxzWlI"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.iBg50kGrHfSceeT3"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7Bn9GkN92PDYBcx3"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.tBXVIUOiozNBYzYU"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2785wOM9U9iDiOEh"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.1ZumI0AjuTZhn1md"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N3z0RpJQn1SHYeS5"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.GYg7ugfU4jJyg7mO"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.UtCdWlRHGd8bsFeU"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OtUJhHtw2jhXmuFg"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DB6VdTwOFxIvDtRh"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YI6u3M3WU6vgTZeC"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Kb2TFhiKXpFSIBvF"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Sense Metal",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6jCybBaDAAwxzWlI"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.iBg50kGrHfSceeT3"
+        },
+        {
+          "name": "Move Metal",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.iBg50kGrHfSceeT3",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YGuSO2HVqCvMsL37",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.7Bn9GkN92PDYBcx3",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.2785wOM9U9iDiOEh",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.tBXVIUOiozNBYzYU"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6jCybBaDAAwxzWlI"
+        },
+        {
+          "name": "Craft Metal",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.6jCybBaDAAwxzWlI"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YGuSO2HVqCvMsL37"
+        },
+        {
+          "name": "Electromagnetic Eyes",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.N3z0RpJQn1SHYeS5"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.7Bn9GkN92PDYBcx3"
+        },
+        {
+          "name": "Repel Metal",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.N3z0RpJQn1SHYeS5"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.2785wOM9U9iDiOEh"
+        },
+        {
+          "name": "Electromagnetically Charge",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.1ZumI0AjuTZhn1md"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.tBXVIUOiozNBYzYU"
+        },
+        {
+          "name": "Rend Metal",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.1ZumI0AjuTZhn1md",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.UtCdWlRHGd8bsFeU",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.GYg7ugfU4jJyg7mO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.N3z0RpJQn1SHYeS5"
+        },
+        {
+          "name": "Guide Bolt",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.N3z0RpJQn1SHYeS5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.UtCdWlRHGd8bsFeU",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.GYg7ugfU4jJyg7mO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.1ZumI0AjuTZhn1md"
+        },
+        {
+          "name": "Magnetize",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OtUJhHtw2jhXmuFg"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.UtCdWlRHGd8bsFeU"
+        },
+        {
+          "name": "Magnetic Field",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DB6VdTwOFxIvDtRh"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.GYg7ugfU4jJyg7mO"
+        },
+        {
+          "name": "Command Metal",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DB6VdTwOFxIvDtRh",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Kb2TFhiKXpFSIBvF"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OtUJhHtw2jhXmuFg"
+        },
+        {
+          "name": "Iron in the Blood",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OtUJhHtw2jhXmuFg",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.YI6u3M3WU6vgTZeC"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DB6VdTwOFxIvDtRh"
+        },
+        {
+          "name": "Iron Punch",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Kb2TFhiKXpFSIBvF"
+        },
+        {
+          "name": "Diamagnetism",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YI6u3M3WU6vgTZeC"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "HBtO8bPv7c7R0lGD",
+  "name": "Inspiring Suggestion (Diplomat)",
+  "type": "ability",
+  "img": "icons/skills/social/diplomacy-writing-letter.webp",
+  "system": {
+    "description": "<p>Choose an ally who can see and easily understand you. Suggest a specific action for them to take, such as “attack the leader” or “climb the wall.” If the ally chooses to take that exact action on their next turn, they gain two assets on that task. First action.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": "first"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

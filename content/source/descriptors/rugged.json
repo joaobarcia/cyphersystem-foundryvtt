@@ -1,0 +1,26 @@
+{
+  "_id": "JHToozlODlUU9hCj",
+  "name": "Rugged",
+  "content": "<p>You’re a nature lover accustomed to living rough, pitting your wits against the elements. Most likely, you’re a skilled hunter, gatherer, or naturalist. Years of living in the wild have left their mark with a worn countenance, wild hair, or scars. Your clothing is probably much less refined than the garments worn by city dwellers.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Might Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.xdK9GXCTRuw2AlPg]{animal care} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.RNqbNds5tkGkvydc]{outdoor survival}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "icon": "icons/equipment/feet/boots-hiking.webp",
+      "changes": {
+        "pools": {
+          "might": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.xdK9GXCTRuw2AlPg",
+              "Compendium.cyphersystem.new-cypher-skills.Item.RNqbNds5tkGkvydc"
+            ],
+            "text": "Trained in animal care or outdoor survival"
+          }
+        ]
+      }
+    }
+  }
+}

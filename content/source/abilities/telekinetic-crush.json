@@ -1,0 +1,28 @@
+{
+  "_id": "Pskznke6up2FfrOL",
+  "name": "Telekinetic Crush",
+  "type": "ability",
+  "img": "icons/magic/control/debuff-energy-hold-pink.webp",
+  "system": {
+    "description": "<p>Make a hindered Intellect attack against a nonliving foe (such as a robot or zombie). If you succeed, you crush them, inflicting 6 damage. Action.</p>",
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

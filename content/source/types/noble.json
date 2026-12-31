@@ -1,0 +1,65 @@
+{
+  "_id": "PRw6Q5lA2QuIkLGc",
+  "name": "Noble",
+  "content": "<p>You descend from privilege, wealth, and power. Your family owns significant property, wields political control, and/or has vast wealth—or once did. You’ve stepped away from that somewhat, though you still carry a noble title, whether you want to or not. People recognize you in certain circles, especially those who’ve had dealings with your family.</p><p>With access to the privileges your title can command, you might be able and willing to pay for your group’s passage on a starship, or even provide them with passage outright if your family’s resources are extensive enough (assuming you are on good terms with your siblings and parents). But even if your title is more of an honorific handed down from better times, your nobility still grants access that you and your friends might not otherwise be able to attain.</p><blockquote><p>Different cultures have different titles for nobility. Examples include duke/duchess, marquis/marchioness, earl/countess, viscount/viscountess, and baron/baroness. Work with your GM to determine your title.</p></blockquote><h2>Background Options</h2><ul><li>You were adopted into the family and your siblings never let you forget it. Now your eldest is set to inherit, and you suspect they had something to do with your adopted parents’ death.</li><li>Some look down on you because your family only gained a noble title a few years ago.</li><li>Your mother died a few months ago, and you’ve been under pressure to assume her role.</li><li>Growing up, your only friend was the nanny’s child, until the nanny and her child were cast out on allegations of theft. You’ve always wanted to find them again and make it right.</li><li>You recently received a threat from a long-lost sibling who wasn’t granted a noble’s title.</li><li>Orbital weapons recently destroyed another noble house; rumors say it wasn’t an accident.</li><li>Tales of derring-do in the border worlds kept you sane growing up, and now that you have funds of your own, you’re keen to find adventure.</li><li>You poured considerable family wealth into a project whose founder recently disappeared.</li></ul><h2>Noble Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +1 to Might Pool</li><li>Add +1 to Speed Pool</li><li>Add +2 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light and medium armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapon)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.YESCGUamAYICMwW4]{Exorbitant Reach}</h3><p>You have an exorbitant item of your choice, such as a personal force field or a small spaceship. Work with your GM to determine something appropriate for the setting.</p><p><em>At tier 3:</em> You gain another exorbitant item.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.rG07UrRajxIIwfaK]{Noble Bearing} (2 Intellect)</h3><p>You are adept at claiming the rewards that a noble background can generate. When you use this ability, strangers who are not already attacking give you at least a round to have your say. Alternatively, you can secure a place to stay somewhere that provides accommodations (even if that means others are turned out), get into a restricted area, ignore rules (minor ones, anyway), get in to see and speak with an important person, or gain some similar benefit without needing to succeed on an interaction task (unless your GM determines special circumstances apply, in which case you gain an asset to the task). Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xYGKk33CmhjWCrQV]{Retainer}</h3><p>You enjoy the services of a loyal level 2 follower who looks after your affairs, accounts, meals, clothing, and other trivial needs so you don’t have to. Work with your GM to flesh out the details of your retainer.</p><p>By spending 2 Intellect, you can have your retainer take the attack meant for you. If the attack brings them to 0 health, they are unconscious but not dead and can be restored by using your resource points and arranging or providing for a few days of care.</p><p><em>At higher tiers:</em> Your follower improves when you reach tier 3 and again at tier 5 (this is explained in the section about followers).</p><blockquote><p>Your retainer could be a robot or alien pet if you prefer.</p></blockquote><h2>Noble Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A medium blaster and a weapon @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.0TRF0TpfuyuaeL5A]{energy pack} (50 shots), appropriate clothing, @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.kcO57FpXgew5Zbvt]{spray-on impact armor} (ten uses), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1]{smart device} (glasses, badge, ring, or the like), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA]{breather}, an environmental tent, a single-use @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk]{vacuum suit}, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.kKs5uh72HGXZ5hBQ]{auton}, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv]{everlight}, two days of rations and water, a grooming and toiletry kit, and eyeshades. Your character also starts with currency equivalent to a moderately priced item, as well as something exorbitant; see Exorbitant Reach.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ],
+      "icon": "icons/equipment/head/crown-gold-red.webp",
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "might": 1,
+          "speed": 1,
+          "intellect": 2
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor",
+          "mediumArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.kcO57FpXgew5Zbvt",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.0TRF0TpfuyuaeL5A",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.kKs5uh72HGXZ5hBQ"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.YESCGUamAYICMwW4"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.rG07UrRajxIIwfaK"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xYGKk33CmhjWCrQV"
+          }
+        ]
+      }
+    }
+  }
+}

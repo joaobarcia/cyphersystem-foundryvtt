@@ -1,0 +1,22 @@
+{
+  "_id": "eZxBFsx6LeOjWqGa",
+  "name": "Bolt cutter",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/hand/shears.webp",
+  "system": {
+    "description": "<p>Cuts objects like bolts, chains, and bars up to level 5</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

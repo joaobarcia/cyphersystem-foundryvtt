@@ -1,0 +1,26 @@
+{
+  "_id": "O6KUzfy1VuTbmV2p",
+  "name": "Detect Traps",
+  "type": "ability",
+  "img": "icons/environment/traps/trap-jaw-steel.webp",
+  "system": {
+    "description": "<p><em>2+ Speed or Intellect</em></p><p>When you roll to find a trap and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) You retain your increased trap sensitivity until you use a ten‑minute or longer recovery.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p>",
+    "basic": {
+      "cost": "2+",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery"
+      ]
+    }
+  }
+}

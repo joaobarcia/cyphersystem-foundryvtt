@@ -1,0 +1,26 @@
+{
+  "_id": "YESCGUamAYICMwW4",
+  "name": "Exorbitant Reach",
+  "type": "ability",
+  "img": "icons/magic/unholy/hand-grasping-green.webp",
+  "system": {
+    "description": "<p>You have an exorbitant item of your choice, such as a personal force field or a small spaceship. Work with your GM to determine something appropriate for the setting.</p><p><em>At tier 3:</em> You gain another exorbitant item.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

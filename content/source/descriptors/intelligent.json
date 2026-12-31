@@ -1,0 +1,27 @@
+{
+  "_id": "c7WXgtrBrCnNyTyl",
+  "name": "Intelligent",
+  "content": "<p>You’re quite smart. Your memory is sharp, and you easily grasp concepts that others might struggle with. This aptitude doesn’t necessarily mean that you’ve had years of formal education, but you have learned a great deal in your life, primarily because you pick things up quickly and retain so much.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.TWWPM3YFJSCWD5z0]{chemistry}, @UUID[Compendium.cyphersystem.new-cypher-skills.Item.r287Y1G6GiZxxMgA]{engineering}, @UUID[Compendium.cyphersystem.new-cypher-skills.Item.IvpOKCl8eBL3vQ8V]{mathematics}, or similar</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "icon": "icons/commodities/biological/organ-brain-pink.webp",
+      "changes": {
+        "pools": {
+          "intellect": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.TWWPM3YFJSCWD5z0",
+              "Compendium.cyphersystem.new-cypher-skills.Item.r287Y1G6GiZxxMgA",
+              "Compendium.cyphersystem.new-cypher-skills.Item.IvpOKCl8eBL3vQ8V"
+            ],
+            "text": "Trained in chemistry, engineering, mathematics, or similar"
+          }
+        ]
+      }
+    }
+  }
+}

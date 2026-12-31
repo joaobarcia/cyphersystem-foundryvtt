@@ -1,0 +1,66 @@
+{
+  "_id": "8EQLms35HxpMat44",
+  "name": "Android",
+  "content": "<p>You were manufactured, not born. Some might say that makes you superior to living people, especially those born without the benefit of strict genetic oversight. And even people who have used genetic engineering lack your ability to upgrade yourself as needed to deal with new situations, new jobs, and wherever your curiosity might lead. Your integument and frame are tougher than skin and bones, and you have a way with other machines that most living things never will.</p><p>As adaptable as you are, you can take multiple different roles on your team over time, including serving as a frontline combatant. You’re equally useful in other situations, especially when interfacing with nearby machines. But even that pales in comparison to your android capacity to dump old skills and take on new training in something important to an emerging situation or upcoming mission.</p><h2>Background Options</h2><ul><li>You just discovered you are an android, built to mimic humans, and now you want to find your maker and ask them some tough questions.</li><li>You were sold as a “nanny bot” to a family to watch their children, which you excelled at until the dissident bomb. Now repurposed, you hope to one day bring retribution to the offenders.</li><li>You had an earlier existence, but as you learned a few weeks ago, your memories were erased to give you your current identity.</li><li>One of thousands of military androids that fought in the planetary wars, you ran away.</li><li>Raised by the institute, your life has been protected and serene. Now you’re looking for adventure farther away from the civilized worlds.</li><li>You toiled for years to pay off your manufacture bond and were finally emancipated a few months ago.</li><li>You’ve always loved space travel. One day you hope to upgrade yourself to become a shipmind capable of faster-than-light travel yourself.</li><li>You were the target of a crime against artificial people a few years ago.</li></ul><h2>Android Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +1 to Might Pool</li><li>Add +1 to Speed Pool</li><li>Add +2 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use all weapons</li><li>Freely use all armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapon)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.s6OWiV6CQ9mFMzPW]{Built to Hack} (2+ Intellect)</h3><p>When you roll to hack an unintelligent computer or machine and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.) Hacking tasks—which you can initiate using your ability to wirelessly network or by directly connecting to the target machine—include breaking into secure databases, taking temporary control of remote turrets, unlocking electronically secured entrances, and so on.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Enabler.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.nwoAgvMAaegRRxW3]{Flex Skill}</h3><p>Choose one task (other than an attack or defense skill) on which you will concentrate. For the rest of the day, you’re trained in that task. You can’t use this ability with a skill in which you’re already trained to become specialized. This ability refreshes when you use a ten-hour recovery. Enabler.</p><blockquote><p>Androids using Flex Skill usually accomplish the training by expanding data they already downloaded, compressed, and stored in their system, though in some cases accessing a specialized skill might require connecting to an external data hub.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.lPr78Z2my13HLF3S]{Machine Not Flesh}</h3><p>You are a sophisticated, intelligent machine with a generally humanoid shape; work with your GM to determine specifics. This gives you the following benefits:</p><ul><li>You gain an additional +4 points to permanently distribute among your Pools.</li><li>You gain an additional +1 Edge in one Pool of your choice.</li><li>Your nonbiological body is immune to standard poisons, diseases, and the vacuum of space, and you do not need to eat, drink, or breathe (though you must still rest and take recoveries).</li><li>If you can connect to an electrical conduit, charging station, or similar location that can provide you with power, you can take an extra one-action recovery each day.</li><li>You ease any hacking tasks you attempt.</li></ul><p>Your machine nature also comes with some downsides.</p><ul><li>Instead of using healing, treatment of your wounds requires engineering. Accelerated healing methods developed for biological creatures (such as the Prepared Medic ability from the Medic type) don’t work on you at all.</li></ul><blockquote><p>Repair tasks to successfully treat (remove) your minor, moderate, and major wounds are level 1, level 3, and level 5, respectively.</p></blockquote><ul><li>If you cannot connect to a suitable power supply during your ten-hour recovery, you lose your normal one-action recovery and your bonus (connected to power) recovery until you do so.</li><li>Some biologicals look down on androids. At the GM’s discretion, your positive interaction tasks with such individuals are hindered.</li></ul><h2>Android Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A heavy blaster, five weapon energy packs (50 shots each), appropriate clothing, @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.kcO57FpXgew5Zbvt]{spray-on impact armor} (ten uses), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1]{smart device} (glasses, badge, ring, or the like), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.3hOIAO6L7oTUSvz2]{binoculars}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.9uiswHM25P2zhhnh]{crowbar}, @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.x36CyNdJK9vKZ3Pj]{digital intoxicant} (works with Androids), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.Zk2AyJeZMaoYE1qQ]{bag of light tools}, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv]{everlight}, and eyeshades. Your character also starts with currency equivalent to a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ],
+      "icon": "icons/creatures/magical/construct-golem-robot-blue.webp",
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "might": 1,
+          "speed": 1,
+          "intellect": 2
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "heavyWeapon",
+          "lightArmor",
+          "mediumArmor",
+          "heavyArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.kcO57FpXgew5Zbvt",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.Zk2AyJeZMaoYE1qQ",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.x36CyNdJK9vKZ3Pj",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.3hOIAO6L7oTUSvz2",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.9uiswHM25P2zhhnh"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.s6OWiV6CQ9mFMzPW"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.nwoAgvMAaegRRxW3"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lPr78Z2my13HLF3S"
+          }
+        ]
+      }
+    }
+  }
+}

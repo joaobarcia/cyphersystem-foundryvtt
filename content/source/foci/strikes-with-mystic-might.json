@@ -1,0 +1,189 @@
+{
+  "_id": "Op8DFVFQ2R7iW1yu",
+  "name": "Strikes With Mystic Might",
+  "content": "<p>Your unarmed techniques are infused with otherworldly energies, enabling you to move beyond the merely physical.</p><ul><li><em>Genre themes:</em> mystic monk (fantasy, superhero)</li><li><em>GM intrusions:</em> Powerful strikes resonate, drawing unwanted attention or breaking nearby objects.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.vNTBQLl7eQbba9QM]{Mystic Hand}</h3><p>You inflict an additional 1 damage with unarmed attacks with your mystic source.</p><p>Once per round, if you take a wound and are not helpless, you can spend 3 Speed to reduce the wound’s severity by one step. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.fCvwygKxyhbqYySF]{No Need for Weapons}</h3><p>Your unarmed attacks (such as punches, kicks, elbows, or knees) inflict an additional 2 damage.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Kr3umT5vymkPvx8z]{Supernatural Leap}</h3><p>When you jump, you move twice as far as normal, either horizontally or vertically. Enabler.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe]{Safe Fall}</h3><p>When you take a wound from a fall, reduce its severity by one step. Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.OawRPVwNG6DhZQus]{Surging Hand} (2 Speed)</h3><p>You call upon your mystic source and project it at a target within short range, inflicting 4 damage with a successful Speed attack. Action.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.eyus7w7PmmHJGgaq]{Mystic Flurry}</h3><p>You inflict an additional 1 damage with unarmed attacks with your mystic source.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.STlw3SyAA2UEVgjC]{Perfecting the Body}</h3><p>Your daily kata infuse and protect you, granting you immunity from the effects of fear, mental control, disease, and poison.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.TWyFbIPyVx5Z65ee]{Mystic Step} (4+ Speed)</h3><p>You harness your mystic source to instantly transport yourself to a new location you can see within long range. If you appear within immediate range of a foe, you can make one unarmed attack against them as an extra action.</p><p><em>Effort:</em> Reach a location within range that you can’t see directly because it’s blocked by a wall or structure.</p><p>First action.</p><blockquote><p>If you try to use Mystic Step to reach a location that has no room for you, the ability automatically fails and you don’t leave your original location.</p></blockquote><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.wWrL9ccHEeqyiFSr]{Exploding Hand} (5 Speed)</h3><p>You call upon your mystic source and project it at a target within long range and two additional targets within immediate range of the first target. Make separate attacks against each. A successful attack inflicts 4 damage; even on a miss you still inflict 1 damage. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.VlFaW3wOqat9lSPs]{Resonant Palm} (7 Speed)</h3><p>You forge a mystic connection with a willing creature you touch or a foe you successfully attack (this attack deals 2 less damage than normal). At any point within the next ten days, you can attempt to affect the target in one of the following ways, no matter how far you are from them. This connection breaks once you make this attempt, you force a connection with a different creature, or ten days pass.</p><ul><li>Transfer one wound from the creature to yourself. No abilities, effects, or equipment can reduce the severity of this wound, but you can rally or attempt to heal it using normal methods.</li><li>Make an eased unarmed attack against the target or an eased attack against them with one of your abilities, as if they were in range.</li></ul><p>Last action to initiate; action to heal or attack the creature.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO]{Lethal Strike} (6 Speed)</h3><p>With a swift and sudden melee or ranged weapon attack, you strike a foe in a vital spot. If you hit, you inflict an additional 7 damage. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.efHJIgRmMf4YNuW1]{Perfected Form}</h3><p>Your mystic source infuses you until you use a one-hour or longer recovery, granting you 3 points that you can add to any of your Pools, even if that would exceed their normal maximums. The points remain until you spend them or the duration expires.</p><p>In addition, while the duration lasts, your eyes and hands glow with the power of your mystic source, and you inflict an additional 3 damage with your unarmed attacks.</p><p>This ability renews after your next one-hour or longer recovery.</p><p>Last action.</p><h2>Mystic Source</h2><p>A character who Strikes With Mystic Might relies on an otherworldly, magical source for their power, such as elemental fire, shadow, thorn, or something more esoteric like “The Six Lamps of the West”—work with your GM to flesh out the details. Whatever you choose is probably the same mystic power source used for the character’s higher-tier abilities as well.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ],
+      "icon": "icons/magic/lightning/fist-unarmed-strike-blue.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.vNTBQLl7eQbba9QM"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fCvwygKxyhbqYySF"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Kr3umT5vymkPvx8z"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OawRPVwNG6DhZQus"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.eyus7w7PmmHJGgaq"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.STlw3SyAA2UEVgjC"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.TWyFbIPyVx5Z65ee"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.wWrL9ccHEeqyiFSr"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VlFaW3wOqat9lSPs"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.efHJIgRmMf4YNuW1"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "No Need for Weapons",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.vNTBQLl7eQbba9QM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OawRPVwNG6DhZQus"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fCvwygKxyhbqYySF"
+        },
+        {
+          "name": "Mystic Hand",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fCvwygKxyhbqYySF",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Kr3umT5vymkPvx8z",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OawRPVwNG6DhZQus"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.vNTBQLl7eQbba9QM"
+        },
+        {
+          "name": "Supernatural Leap",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.vNTBQLl7eQbba9QM",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OawRPVwNG6DhZQus"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Kr3umT5vymkPvx8z"
+        },
+        {
+          "name": "Safe Fall",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.STlw3SyAA2UEVgjC"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qcFxt2nqUbLCmtIe"
+        },
+        {
+          "name": "Surging Hand",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.eyus7w7PmmHJGgaq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OawRPVwNG6DhZQus"
+        },
+        {
+          "name": "Perfecting the Body",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.eyus7w7PmmHJGgaq",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.TWyFbIPyVx5Z65ee"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.STlw3SyAA2UEVgjC"
+        },
+        {
+          "name": "Mystic Flurry",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.STlw3SyAA2UEVgjC",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.TWyFbIPyVx5Z65ee"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.eyus7w7PmmHJGgaq"
+        },
+        {
+          "name": "Mystic Step",
+          "tier": 4,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.wWrL9ccHEeqyiFSr",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.VlFaW3wOqat9lSPs"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.TWyFbIPyVx5Z65ee"
+        },
+        {
+          "name": "Exploding Hand",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.efHJIgRmMf4YNuW1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.wWrL9ccHEeqyiFSr"
+        },
+        {
+          "name": "Resonant Palm",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.efHJIgRmMf4YNuW1",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.VlFaW3wOqat9lSPs"
+        },
+        {
+          "name": "Perfected Form",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.efHJIgRmMf4YNuW1"
+        },
+        {
+          "name": "Lethal Strike",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZPCgEkPAzpzIrZMO"
+        }
+      ]
+    }
+  }
+}

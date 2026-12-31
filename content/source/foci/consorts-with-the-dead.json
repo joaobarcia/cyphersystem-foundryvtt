@@ -1,0 +1,214 @@
+{
+  "_id": "sQNsMMEp9XllbHaM",
+  "name": "Consorts With the Dead",
+  "content": "<p>The dead answer your questions, and their reanimated corpses serve you.</p><ul><li><em>Genre themes:</em> necromancer (fantasy), mad scientist (real world, superhero)</li><li><em>GM intrusions:</em> The character’s necromantic reputation precedes them. A corpse seeks revenge for being reanimated.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xGpf3F9RGMKitgAB]{Basic Necromancy} (3 Intellect)</h3><p>You animate the body of a dead creature of approximately your size or smaller within immediate range, creating a level 1 follower that is an undead creature. It has none of the intelligence, memories, or special abilities that it had in life. The creature follows your verbal commands until you use a one-hour or longer recovery, at which point it becomes an inert corpse. You can reanimate it again when it becomes inert or if it is “killed” by damage (though you may have to spend a few minutes with a needle and thread to reattach detached or loose parts).</p><p>Last action to animate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.md0FoZAM4cZvjv64]{Bone Lore} (1 Intellect)</h3><p>With a touch, you ascertain the cause of death of a corpse, how long since its death, and its species when it was alive. Last action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.iEzAWS5UUtUgYZjx]{Speaker for the Dead} (2 Intellect)</h3><p>You touch a corpse of a dead being and ask it a question. It can’t answer questions that it wouldn’t have understood in life, and it can’t provide answers that it wouldn’t have known in life.</p><p>The dead being is not compelled to answer you at all, so you might need to interact with it in a way that would have convinced it to answer while it was alive. For example, you might promise to give the corpse a proper burial, avenge their death, or carry a message to someone they knew when they were alive. This probably requires an interaction roll (typically charm or intimidation).</p><p>Action.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.d3gm5dLQTmeA6vYJ]{Blood Sorcery}</h3><p>You draw upon your own blood, spirit, or life energy to power your abilities. You take a moderate wound and add +1 Edge to the Pool of your choice while you retain that wound. Enabler.</p><blockquote><p>Only one +1 Edge can be gained at a time using Blood Sorcery.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Q8PtPE8Xa3S2IphY]{Improved Necromancy}</h3><p>You can use Basic Necromancy to animate multiple bodies at the same time. Each animated creature beyond the first costs 1 additional Intellect point (so 4 points for two bodies, 5 points for three, and so on).</p><p>Your range for Basic Necromancy (including when animating multiple bodies) increases to short.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.K6ph6hp9BdHIDzgT]{Improved Speaker}</h3><p>When using Speaker for the Dead, for each additional Intellect point you spend beyond the initial ability cost, you can ask one additional question. Enabler.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.DCsqokb02v5hP65O]{Reading the Room} (3 Intellect)</h3><p>You gain knowledge about an area by speaking with dead spirits or their residual energies.</p><p>You may ask the GM one question, which must be simple and matter-of-fact. You must succeed at an Intellect roll against the difficulty of the question, as set by the GM. “What killed the cattle in this barn?” is a good example of a simple question. “Why were these cattle killed?” is not an appropriate question because it has more to do with the mindset of the killer than the barn. Simple questions usually have a difficulty of 2, but extremely technical questions or those that involve facts meant to be kept secret can have a much higher difficulty.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.JbxDCB6KmTcnnVQ5]{Repair Flesh} (3 Intellect)</h3><p>You can knit back together damaged flesh with a touch.</p><p>You can reduce a wound by one severity: major to moderate, moderate to minor, or minor to none.</p><p>Instead of curing a wound, you can enhance a character’s next recovery by +2 Pool points.</p><p>If used on a living or undead NPC, you restore 3 health.</p><p>Action.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.aneLNDY5SFiJyGAr]{Greater Necromancy} (5+ Intellect)</h3><p>You animate the body of a dead creature up to twice your size within short range, creating a level 3 follower that is an undead creature. It has none of the intelligence, memories, or special abilities that it had in life. The creature follows your verbal commands until you use a one-hour or longer recovery, at which time it becomes an inert corpse. You can reanimate it again when it becomes inert, or if it is “killed” by damage (though you may have to spend some time with a needle and thread to reattach detached or loose parts).</p><p>Each animated creature beyond the first costs 2 additional Intellect points (so 7 points for two bodies, 9 points for three, and so on).</p><p>Action to animate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.B46NicaKSKj6Z9A7]{Wraith Cloak} (4 Intellect)</h3><p>At your command, a nearby undead spirit wraps itself around you until you use a ten-minute or longer recovery. The spirit is empowered during this period, automatically inflicting 4 damage (no roll required) to anyone who tries to touch you or strike you with a melee attack. While the wraith cloak is active, all your stealth tasks are eased. Enabler.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ZQY8BLHNqilt2xsM]{Terrifying Gaze} (6 Intellect)</h3><p>You project a fearsome gaze at up to five living creatures within short range who can see you. Make a separate Intellect attack roll for each creature. Success means that the creature is frozen in fear, not moving or taking actions until you use a ten‑minute or longer recovery, they are attacked, or you leave their field of view. Some creatures without minds (such as slime monsters or animated statues) might be immune to Terrifying Gaze. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.OOFIWyngvFFeX1GK]{Wall of Bones} (5 Intellect)</h3><p>You create a barrier of bones tainted with undeath composed of four 10-foot by 10-foot (3.5 m by 3.5 m) squares, each 1 inch (2.5 cm) thick, arranged as you wish. The wall is a level 5 barrier. One or both sides emanate necrotic energy; anyone within immediate distance of such a side takes 5 damage (no rolls required) or double that if they pass through. The wall lasts until you use a ten-minute or longer recovery. Action to create.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.nCyb0E1FuwwbhOCx]{True Necromancy} (8+ Intellect)</h3><p>You animate the body of a dead creature up to twice your size within short range, creating a level 5 follower that is an undead creature. It has none of the intelligence, memories, or special abilities that it had in life. The creature follows your verbal commands until you use a one-hour or longer recovery, at which time it becomes an inert corpse. You can reanimate it again when it becomes inert or if it is “killed” by damage (though you may have to spend some time with a needle and thread to reattach detached or loose parts).</p><p>Each animated creature beyond the first costs 3 additional Intellect points (so 11 points for two bodies, 14 points for three, and so on).</p><p>Action to animate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq]{Word of Death} (6 Intellect)</h3><p>You speak a magic word so potent that it can instantly kill a foe. Make an Intellect attack against a foe within short range. If you succeed, you inflict 10 damage. Action.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ],
+      "icon": "icons/magic/death/undead-ghosts-trio-blue.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xGpf3F9RGMKitgAB"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.md0FoZAM4cZvjv64"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.iEzAWS5UUtUgYZjx"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.d3gm5dLQTmeA6vYJ"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Q8PtPE8Xa3S2IphY"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.K6ph6hp9BdHIDzgT"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DCsqokb02v5hP65O"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.JbxDCB6KmTcnnVQ5"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aneLNDY5SFiJyGAr"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.B46NicaKSKj6Z9A7"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZQY8BLHNqilt2xsM"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OOFIWyngvFFeX1GK"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.nCyb0E1FuwwbhOCx"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Bone Lore",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xGpf3F9RGMKitgAB",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.Q8PtPE8Xa3S2IphY",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.d3gm5dLQTmeA6vYJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.md0FoZAM4cZvjv64"
+        },
+        {
+          "name": "Basic Necromancy",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.md0FoZAM4cZvjv64",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.iEzAWS5UUtUgYZjx",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.d3gm5dLQTmeA6vYJ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xGpf3F9RGMKitgAB"
+        },
+        {
+          "name": "Speaker for the Dead",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.xGpf3F9RGMKitgAB",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.d3gm5dLQTmeA6vYJ",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.K6ph6hp9BdHIDzgT"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.iEzAWS5UUtUgYZjx"
+        },
+        {
+          "name": "Improved Necromancy",
+          "tier": 2,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.JbxDCB6KmTcnnVQ5"
+          ],
+          "note": "Requires Basic Necromancy",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Q8PtPE8Xa3S2IphY"
+        },
+        {
+          "name": "Blood Sorcery",
+          "tier": 2,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.JbxDCB6KmTcnnVQ5",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DCsqokb02v5hP65O"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.d3gm5dLQTmeA6vYJ"
+        },
+        {
+          "name": "Improved Speaker",
+          "tier": 2,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.DCsqokb02v5hP65O"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.K6ph6hp9BdHIDzgT"
+        },
+        {
+          "name": "Repair Flesh",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.aneLNDY5SFiJyGAr",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.B46NicaKSKj6Z9A7"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.JbxDCB6KmTcnnVQ5"
+        },
+        {
+          "name": "Reading the Room",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.B46NicaKSKj6Z9A7"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.DCsqokb02v5hP65O"
+        },
+        {
+          "name": "Greater Necromancy",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OOFIWyngvFFeX1GK"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.aneLNDY5SFiJyGAr"
+        },
+        {
+          "name": "Wraith Cloak",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.OOFIWyngvFFeX1GK",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ZQY8BLHNqilt2xsM"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.B46NicaKSKj6Z9A7"
+        },
+        {
+          "name": "Wall of Bones",
+          "tier": 5,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.nCyb0E1FuwwbhOCx",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.OOFIWyngvFFeX1GK"
+        },
+        {
+          "name": "Terrifying Gaze",
+          "tier": 5,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ZQY8BLHNqilt2xsM"
+        },
+        {
+          "name": "True Necromancy",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.nCyb0E1FuwwbhOCx"
+        },
+        {
+          "name": "Word of Death",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.fRZHnUzjQMEXKMpq"
+        }
+      ]
+    }
+  }
+}

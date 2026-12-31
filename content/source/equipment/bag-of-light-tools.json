@@ -1,0 +1,23 @@
+{
+  "_id": "Zk2AyJeZMaoYE1qQ",
+  "name": "Bag of light tools",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/hand/screwdriver-flat-steel-black.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

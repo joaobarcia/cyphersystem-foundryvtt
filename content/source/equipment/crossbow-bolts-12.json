@@ -1,0 +1,22 @@
+{
+  "_id": "YrA0SS8dQbaOwMVF",
+  "name": "Crossbow bolts (12)",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/weapons/ammunition/arrows-bodkin-yellow-red.webp",
+  "system": {
+    "description": "<p>Ammunition for crossbow</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

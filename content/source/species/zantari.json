@@ -1,0 +1,28 @@
+{
+  "_id": "MfVZa2aE1IZZYc8O",
+  "name": "Zantari",
+  "content": "<p>Your antennae give you improved senses and your thick skin helps insulate you against the cold of the icy moon your people call home, but otherwise you appear humanoid. However, appearances can be deceptive, as zantari have five genders, which outsiders find difficult to distinguish. As a zantari, you value honor, ritual combat, and military service, but also artistry. Others sometimes describe you as emotional, but for you that’s a compliment—without intensity of feeling, how could life be worth living?</p><p><strong>You gain the following characteristics:</strong></p><ul><li>Reduce the severity of wounds you receive from ice and cold by one step.</li><li>You are trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.UzTFuasEZlaLWl5M]{perception}.</li><li>You inflict +1 damage with ranged energy weapons.</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ],
+      "icon": "icons/commodities/biological/antenna-blue.webp",
+      "changes": {
+        "other": [
+          "Reduce the severity of wounds you receive from ice and cold by one step.",
+          "You inflict +1 damage with ranged energy weapons."
+        ],
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.UzTFuasEZlaLWl5M"
+            ],
+            "text": "You are trained in perception."
+          }
+        ]
+      }
+    }
+  }
+}

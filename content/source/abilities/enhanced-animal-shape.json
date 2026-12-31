@@ -1,0 +1,26 @@
+{
+  "_id": "v2UeOwr7owPfum4H",
+  "name": "Enhanced Animal Shape",
+  "type": "ability",
+  "img": "icons/creatures/abilities/cougar-roar-rush-orange.webp",
+  "system": {
+    "description": "<p>When you use Animal Shape, your animal form gains the following additional bonuses: +3 to your Might Pool, +2 to your Speed Pool, and you can ignore minor wounds from physical attacks. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

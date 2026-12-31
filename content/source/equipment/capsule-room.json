@@ -1,0 +1,21 @@
+{
+  "_id": "xxQh3tDVUmGaKcks",
+  "name": "Capsule room",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/containers/chest/chest-tech-silver.webp",
+  "system": {
+    "description": "<p>One night in tiny, coffin-like pod</p>",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

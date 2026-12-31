@@ -1,0 +1,21 @@
+{
+  "_id": "fdnxBYgnACgCYbUb",
+  "name": "False ID",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/sundries/documents/passport-document-identification.webp",
+  "system": {
+    "description": "<p>False identification accurate enough to get the character past most official checkpoints</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

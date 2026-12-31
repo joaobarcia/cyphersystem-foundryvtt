@@ -15,7 +15,8 @@
   margin: 0px;
 }
 
-.sheet.journal-entry .journal-entry-page blockquote {
+/* The pages of the New UI have their own boxes */
+.sheet.journal-entry .journal-entry-page blockquote:where(:not(.content-page *)) {
   padding: 0 1rem;
 }
 

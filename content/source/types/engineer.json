@@ -1,0 +1,58 @@
+{
+  "_id": "fP5tAqmFBRvXmoi8",
+  "name": "Engineer",
+  "content": "<p>Listen to those engines hum! Wait, are those harmonics in spec? For you, every machine is a potential opportunity to learn something, to fix something, or maybe even to make something new—however temporary—from its parts. If you don’t know something, you know what archives are most likely to contain the blueprints or other answers you need, even if that knowledge is encoded in restricted databases.</p><p>You’re a maker, a fixer, and a hard-edged knowledge worker with real-world experience in all kinds of scenarios. Because of your presence, your team’s mission is more likely to succeed, rather than fail for want of a turbo encabulator.</p><h2>Background Options</h2><ul><li>Having barely survived a system failure in your childhood asteroid habitat, you’ve dedicated yourself to technical pursuits to prevent similar disasters in the future.</li><li>Last week, the news reported that an engineering professor you studied under was murdered.</li><li>When the dissidents attacked, they cut the main power, resulting in your parents’ deaths. You’ve sworn to one day find their leadership and return the favor.</li><li>Your paper on an ion drive refinement means you’re still recognized in narrow circles.</li><li>You woke up from a medically induced coma ten years ago with no memory of your past and no identifying documents. After all these years, you still have no answers.</li><li>Last month, the engines on a tramp freighter you were trying to repair exploded.</li><li>You recently returned from a three-year tour of the outer planet deuterium refineries.</li><li>When the colony radiation scrubber broke a month ago, you were able to make a quick fix.</li></ul><h2>Engineer Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +1 to Speed Pool</li><li>Add +3 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light and medium armor</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.cbCoLlK1rGRrem3i]{Connected Knowledge} (1 Intellect)</h3><p>You can connect to restricted data (via an implant, a handheld device, a robotic drone assistant, or the like) that isn’t publicly accessible. Ask your GM a question and get a short but accurate answer if you succeed on an Intellect task. The difficulty is routine if it’s something anyone could learn via their own method of access, level 3 if the sensitive or secret knowledge is primarily an engineering or scientific topic, and level 5 or higher if your GM decides the information is particularly sensitive or secret, whether scientific in nature or not. Last action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.1hhORqTm2EbN6Tnm]{Expert Engineer}</h3><p>You are trained in engineering.</p><p><em>At tier 6:</em> You can become an expert in engineering if you are already specialized, but you must gain the skill normally (such as from a character advancement).</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.yrkEpViZAEKH3JYj]{Modify Device} (3 Intellect)</h3><p>You quickly jury-rig a piece of equipment or a power source in order to repair or upgrade it. This requires access to appropriate parts and tools.</p><p><em>Repair:</em> If you succeed on an engineering task (difficulty equal to the device’s level + 1), you temporarily repair a piece of broken equipment or an inactive power source to get a few more uses out of it.</p><blockquote><p>Fully repairing a device—as opposed to the jury-rigged repair of Modify Device—is often possible, but usually requires at least a few days, specialized tools and parts, and the application of resource points ).</p></blockquote><p><em>Upgrade:</em> If you succeed at a difficulty 3 engineering task, you make the device function about 25 percent above its rated specifications. When you take a ten-hour recovery, the device breaks, requiring a full repair (as opposed to another Modify Device task) to regain its original, unmodified function. For example, you could overclock a medium blaster so that it deals 1 additional damage, modify a food printer so that each cup of coffee made with it tastes better, modify a spacecraft’s engine so that its acceleration is improved by 25 percent, and so on.</p><p>Whether you repair or upgrade the device, it now has a depletion of 1–6 on a d20 (check each use).</p><p>Ten minutes to complete.</p><p><em>At tier 3:</em> The modified device’s depletion improves to 1–2 on a d20.</p><h2>Engineer Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A set of tools specialized for engineering, appropriate clothing, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1]{smart device} (glasses, badge, ring, or the like), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA]{breather}, an environmental tent, a bolt cutter, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv]{everlight}, two days of rations and water, a grooming and toiletry kit, and eyeshades. Your character also starts with currency equivalent to a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction"
+      ],
+      "icon": "icons/commodities/tech/cog-gear-steel-glass.webp",
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "speed": 1,
+          "intellect": 3
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor",
+          "mediumArmor"
+        ],
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.cbCoLlK1rGRrem3i"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.1hhORqTm2EbN6Tnm"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.yrkEpViZAEKH3JYj"
+          }
+        ]
+      }
+    }
+  }
+}

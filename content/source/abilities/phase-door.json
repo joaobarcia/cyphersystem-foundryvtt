@@ -1,0 +1,26 @@
+{
+  "_id": "sA6pKcDcJvG6O0rw",
+  "name": "Phase Door",
+  "type": "ability",
+  "img": "icons/environment/settlement/stone-gatehouse-tan.webp",
+  "system": {
+    "description": "<p>You can phase into an adjacent solid object and then phase out of any other solid object within long range of the first, even if the two objects are not connected. There must be no intervening barriers between the two objects, and you must be aware of or able to see the destination object.</p><p><em>Effort:</em> Increase the traveling range by a long distance.</p><p>Action.</p>",
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

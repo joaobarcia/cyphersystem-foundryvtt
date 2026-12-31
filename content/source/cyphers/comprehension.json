@@ -1,0 +1,40 @@
+{
+  "_id": "SxV2pWOuhFUWZAYb",
+  "name": "Comprehension",
+  "type": "cypher",
+  "img": "icons/skills/social/diplomacy-peace-alliance.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Over a few minutes of interacting with a creature or device that uses a language you don’t understand, you learn the language and can communicate using it. This learning is permanent and does not count toward your cypher limit.</p><blockquote><p>Some comprehension cyphers have a preset language rather than allowing you to choose an unfamiliar language. A comprehension cypher works even if you normally don’t use language—for example, if you’re naturally telepathic.</p></blockquote><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Comprehension",
+        "fantasy": "Scroll of Translation",
+        "scienceFiction": "Translator Implant"
+      },
+      "icons": {
+        "standard": "icons/skills/social/diplomacy-peace-alliance.webp",
+        "fantasy": "icons/sundries/scrolls/scroll-writing-tan.webp",
+        "scienceFiction": "icons/commodities/tech/electronics-chip-data.webp"
+      },
+      "power": "low"
+    }
+  }
+}

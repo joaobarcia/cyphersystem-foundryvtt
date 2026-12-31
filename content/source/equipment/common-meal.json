@@ -1,0 +1,22 @@
+{
+  "_id": "ZzM5WKgqt9pOEk9W",
+  "name": "Common meal",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/food/bowl-stew-brown.webp",
+  "system": {
+    "description": "",
+    "price": {
+      "category": "inexpensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "Cdg3rUqZfgJWFMrI",
+  "name": "Fireball",
+  "type": "ability",
+  "img": "icons/magic/fire/projectile-fireball-smoke-strong-orange.webp",
+  "system": {
+    "description": "<p>You create a burst of fire within long range, filling an immediate area. Roll against each creature in the area; you inflict 3 damage on a success, or 1 damage on a failure. Flammable objects may catch fire. Each level of Effort applied to increase damage adds 2 damage to each target (instead of 3). Action.</p>",
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

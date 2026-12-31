@@ -1,6 +1,170 @@
+import {GenresSheet} from "../forms/genres-sheet.js";
+import {updateGenres} from "./genres.js";
+import {updateRoundBars} from "./round-bar.js";
+import {EditionChecklistSheet} from "../forms/edition-checklist-sheet.js";
+import {RulesEditionSheet} from "../forms/rules-edition-sheet.js";
 import {SheetCustomization} from "../forms/sheet-customization.js";
+import {isNewCypher} from "./rules-edition.js";
+import {registerGMBar} from "./gm-bar.js";
+import {applyUIStyle, isNewUI} from "./ui-style.js";
 
 export async function registerGameSettings() {
+  // Rules edition (first, because it affects everything else). It's changed in its own window, which explains what happens.
+  game.settings.register("cyphersystem", "damageRules", {
+    scope: "world",
+    type: String,
+    default: "classic",
+    choices: {
+      classic: game.i18n.localize("CYPHERSYSTEM.SettingDamageRulesClassic"),
+      c2: game.i18n.localize("CYPHERSYSTEM.SettingDamageRulesC2"),
+    },
+    config: false
+  });
+
+  game.settings.registerMenu("cyphersystem", "rulesEditionMenu", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingDamageRules"),
+    label: game.i18n.localize("CYPHERSYSTEM.SettingChangeRules"),
+    hint: game.i18n.localize(isNewCypher() ? "CYPHERSYSTEM.SettingRulesNowNew" : "CYPHERSYSTEM.SettingRulesNowClassic"),
+    icon: "fa-solid fa-book",
+    type: RulesEditionSheet,
+    restricted: true
+  });
+
+  if (isNewCypher()) {
+    game.settings.registerMenu("cyphersystem", "editionChecklistMenu", {
+      name: game.i18n.localize("CYPHERSYSTEM.Checklist.Title"),
+      label: game.i18n.localize("CYPHERSYSTEM.Checklist.Open"),
+      hint: game.i18n.localize("CYPHERSYSTEM.Checklist.SettingHint"),
+      icon: "fa-solid fa-list-check",
+      type: EditionChecklistSheet,
+      restricted: true
+    });
+  }
+
+  // Whether the checklist opens after the next start
+  game.settings.register("cyphersystem", "showEditionChecklist", {
+    scope: "world",
+    type: Boolean,
+    default: false,
+    config: false
+  });
+
+  // The ids of the characters that the GM has checked
+  game.settings.register("cyphersystem", "editionChecklistDone", {
+    scope: "world",
+    type: Array,
+    default: [],
+    config: false
+  });
+
+  game.settings.register("cyphersystem", "interfaceStyle", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingInterfaceStyle"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingInterfaceStyleHint"),
+    scope: "world",
+    type: String,
+    default: "standard",
+    choices: {
+      standard: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleStandard"),
+      fantasy: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleFantasy"),
+      scienceFiction: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleScienceFiction"),
+      horror: game.i18n.localize("CYPHERSYSTEM.SettingInterfaceStyleHorror")
+    },
+    config: true,
+    requiresReload: true
+  });
+
+  game.settings.register("cyphersystem", "cypherStyle", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyle"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleHint"),
+    scope: "world",
+    type: String,
+    default: "standard",
+    choices: {
+      standard: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleStandard"),
+      fantasy: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleFantasy"),
+      scienceFiction: game.i18n.localize("CYPHERSYSTEM.SettingCypherStyleScienceFiction")
+    },
+    config: true,
+    requiresReload: true
+  });
+
+  game.settings.registerMenu("cyphersystem", "genresMenu", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingGenres"),
+    label: game.i18n.localize("CYPHERSYSTEM.SettingGenresChoose"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingGenresHint"),
+    icon: "fa-solid fa-masks-theater",
+    type: GenresSheet,
+    restricted: true
+  });
+
+  game.settings.register("cyphersystem", "genres", {
+    scope: "world",
+    type: new foundry.data.fields.SetField(new foundry.data.fields.StringField()),
+    default: [],
+    config: false,
+    onChange: updateGenres
+  });
+
+  // The interface depends on the rules edition and the interface style
+  applyUIStyle();
+  registerGMBar();
+
+  game.settings.register("cyphersystem", "treatmentTime", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTime"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTimeHint"),
+    scope: "world",
+    type: String,
+    default: "standard",
+    choices: {
+      realistic: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTimeRealistic"),
+      standard: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTimeStandard"),
+      heroic: game.i18n.localize("CYPHERSYSTEM.SettingTreatmentTimeHeroic")
+    },
+    config: true
+  });
+
+  game.settings.register("cyphersystem", "roundActions", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingRoundActions"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingRoundActionsHint"),
+    scope: "world",
+    type: Boolean,
+    default: true,
+    config: true,
+    requiresReload: true
+  });
+
+  game.settings.register("cyphersystem", "skipFollowUp", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingSkipFollowUp"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingSkipFollowUpHint"),
+    scope: "world",
+    type: Boolean,
+    default: false,
+    config: true,
+    onChange: () => {
+      ui.combat?.render();
+      updateRoundBars();
+    }
+  });
+
+  game.settings.register("cyphersystem", "useSpecies", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingUseSpecies"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingUseSpeciesHint"),
+    scope: "world",
+    type: Boolean,
+    default: false,
+    config: true,
+    requiresReload: true
+  });
+
+  game.settings.register("cyphersystem", "drawCyphers", {
+    name: game.i18n.localize("CYPHERSYSTEM.SettingDrawCyphers"),
+    hint: game.i18n.localize("CYPHERSYSTEM.SettingDrawCyphersHint"),
+    scope: "world",
+    type: Boolean,
+    default: true,
+    config: true
+  });
+
   // Roll settings
   game.settings.register("cyphersystem", "effectiveDifficulty", {
     name: game.i18n.localize("CYPHERSYSTEM.SettingRollMacro"),
@@ -35,7 +199,7 @@ export async function registerGameSettings() {
     hint: game.i18n.localize("CYPHERSYSTEM.SettingShowButtonsOnHoverHint"),
     scope: "world",
     type: Boolean,
-    default: false,
+    default: isNewUI(),
     config: true
   });
 
@@ -44,7 +208,7 @@ export async function registerGameSettings() {
     hint: game.i18n.localize("CYPHERSYSTEM.SettingMacroAllInOneHint"),
     scope: "world",
     type: Boolean,
-    default: false,
+    default: isNewUI(),
     config: true
   });
 
@@ -203,6 +367,22 @@ export async function registerGameSettings() {
     config: false
   });
 
+  // Whether compendiums sort creatures by level: "ascending", "descending", or empty for Foundry's order
+  game.settings.register("cyphersystem", "creaturesByLevel", {
+    scope: "client",
+    config: false,
+    type: String,
+    default: ""
+  });
+
+  // Whether the All-in-One Roll shows all options
+  game.settings.register("cyphersystem", "rollMoreOptions", {
+    scope: "client",
+    config: false,
+    type: Boolean,
+    default: false
+  });
+
   game.settings.register("cyphersystem", "rollDifficulty", {
     scope: "world",
     config: false,
@@ -238,7 +418,7 @@ export async function registerGameSettings() {
     label: game.i18n.localize("CYPHERSYSTEM.SettingSheetCustomizationLabel"),
     icon: "fa-solid fa-paintbrush-pencil",
     type: SheetCustomization,
-    restricted: false
+    restricted: isNewCypher()  // players can't save it
   });
 
   game.settings.register("cyphersystem", "sheetCustomizationBackgroundImage", {
@@ -283,11 +463,13 @@ export async function registerGameSettings() {
     default: 0.5
   });
 
+  // The standard style is black and red
+  const redLogo = isNewUI() && game.settings.get("cyphersystem", "interfaceStyle") == "standard";
   game.settings.register("cyphersystem", "sheetCustomizationLogoImage", {
     scope: "world",
     config: false,
     type: String,
-    default: "black"
+    default: redLogo ? "color" : "black"
   });
 
   game.settings.register("cyphersystem", "sheetCustomizationLogoImagePath", {

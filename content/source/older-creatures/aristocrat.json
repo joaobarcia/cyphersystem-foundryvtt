@@ -1,0 +1,43 @@
+{
+  "_id": "7f38770255ae63ba",
+  "name": "Aristocrat",
+  "type": "npc",
+  "img": "icons/equipment/head/crown-gold-red.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>Aristocrats are not quite high royalty—they are not kings or queens, nor even princes and princesses—but they are those with money and power enough to wield in dangerous or glorious ways. Knights and barons are typically aristocrats, as are characters like Bluebeard and Mr. Fox. Some aristocrats, such as knights, may only want to do good and protect the things that matter to them. Others, of course, prefer to use the darker side of their privileged position.</p><p><strong>Motive:</strong> Money, power, marriage, take who or what they want, protect what they care about</p><p><strong>Environment:</strong> Typically in cities and towns, occasionally off by themselves in large castles and manors</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Social engineering, persuasion, intimidation, and lying as level 6</p><p><strong>Combat:</strong> Many aristocrats have had training in combat maneuvers, as is appropriate to their station. Others may wield knives, scalpels, or butcher’s tools with precision.</p><p><strong>Interaction:</strong> Interaction with an aristocrat often starts out positive—after all, it is delightful to be in the glow of someone so charming and powerful. For some, the interaction remains positive. A knight is just a knight. For others, a sense of unease begins to settle in after a time, as if there’s something not quite right behind the facade.</p><p><strong>Use:</strong> An aristocrat is about to marry and someone is worried about the safety of their future spouse. A knight is outmatched by a dragon or other strong opponent and seeks someone to come to their aid.</p><p><strong>Loot:</strong> Most aristocrats have currency equal to a very expensive item, in addition to fine clothes or medium armor, weapons, and miscellaneous items.</p><p><strong>GM Intrusion:</strong> The aristocrat’s house has a sentient door or lock that suddenly begins to yell about intruders.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 137</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Aristocrat",
+    "texture": {
+      "src": "icons/equipment/head/crown-gold-red.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 137
+      }
+    }
+  }
+}

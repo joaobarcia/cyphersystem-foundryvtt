@@ -1,0 +1,31 @@
+{
+  "_id": "Zj4WXoXcfawtLu8k",
+  "name": "Again and Again",
+  "type": "ability",
+  "img": "icons/magic/time/arrows-circling-green.webp",
+  "system": {
+    "description": "<p>You can take an extra action on your turn. Enabler.</p>",
+    "basic": {
+      "cost": "6",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

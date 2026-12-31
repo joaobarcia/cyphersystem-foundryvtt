@@ -3,8 +3,9 @@
 * @extends {ApplicationV2}
 */
 
-import {CypherActorSheet} from "../actor/actor-sheet.js";
+import {CypherActorSheet, compatibleLogo} from "../actor/actor-sheet.js";
 import {CypherItemSheet} from "../item/item-sheet.js";
+import {isNewUI} from "../utilities/ui-style.js";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api
 
@@ -34,6 +35,10 @@ export class SheetCustomization extends HandlebarsApplicationMixin(ApplicationV2
     form: {
       template: "systems/cyphersystem/templates/forms/sheet-customization.html",
     }
+  }
+
+  _initializeApplicationOptions(options) {
+    return styleWindow(super._initializeApplicationOptions(options), 620);
   }
 
   async _prepareContext(options) {
@@ -92,6 +97,14 @@ export class SheetCustomization extends HandlebarsApplicationMixin(ApplicationV2
       }
     };
 
+    // The New UI only has the logo, with a picture for each choice
+    context.sheetSettings = getDialogBackground();
+    context.logos = Object.entries(context.sheetCustomizationChoices.logoImage).map(([value, label]) => ({
+      value, label, selected: value == context.logoImage,
+      path: ["none", "custom"].includes(value) ? "" : compatibleLogo(value),
+      icon: (value == "none") ? "fa-ban" : "fa-folder-open"
+    }));
+
     // Return data
     return context;
   }
@@ -107,15 +120,19 @@ export class SheetCustomization extends HandlebarsApplicationMixin(ApplicationV2
 
   static async #onSubmitForm(event, form, formData) {
     const data = formData.object;
-    await setBackgroundImage(data.backgroundImage);
-    await setBackgroundImagePath(data.backgroundImagePath);
-    await setBackgroundImageOverlayOpacity(data.backgroundImageOverlayOpacity);
-    await setBackgroundIcon(data.backgroundIcon);
-    await setBackgroundIconPath(data.backgroundIconPath);
-    await setBackgroundIconOpacity(data.backgroundIconOpacity);
+    if (!isNewUI()) {
+      await setBackgroundImage(data.backgroundImage);
+      await setBackgroundImagePath(data.backgroundImagePath);
+      await setBackgroundImageOverlayOpacity(data.backgroundImageOverlayOpacity);
+      await setBackgroundIcon(data.backgroundIcon);
+      await setBackgroundIconPath(data.backgroundIconPath);
+      await setBackgroundIconOpacity(data.backgroundIconOpacity);
+    }
     await setLogoImage(data.logoImage);
-    await setLogoImagePath(data.logoImagePath);
-    await setLogoImageOpacity(data.logoImageOpacity);
+    if (data.logoImagePath !== undefined) {
+      await setLogoImagePath(data.logoImagePath);
+      await setLogoImageOpacity(data.logoImageOpacity);
+    }
     await rerenderAllActorWindows();
     await this.render(true);
   };
@@ -130,8 +147,9 @@ async function rerenderAllActorWindows() {
   }
 }
 
-// Get functions
+// Get functions. The backgrounds of the New UI depend on the Interface Style, so the ones chosen here are only for the Classic UI.
 export function getBackgroundImage() {
+  if (isNewUI()) return "cypher-blue";
   return game.settings.get("cyphersystem", "sheetCustomizationBackgroundImage");
 }
 
@@ -143,7 +161,29 @@ export function getBackgroundImageOverlayOpacity() {
   return game.settings.get("cyphersystem", "sheetCustomizationBackgroundImageOverlayOpacity");
 }
 
+// Background of the smaller windows, such as recoveries
+// Small windows are light and wider in the New UI
+export function styleWindow(options, width) {
+  if (!isNewUI()) return options;
+  options.classes = [...new Set([...options.classes, "sheet", "dialog", "themed", "theme-light"])];
+  options.position.width = width;
+  return options;
+}
+
+export function getDialogBackground() {
+  const background = {
+    backgroundImageBaseSetting: "background-image",
+    backgroundImage: getBackgroundImage()
+  };
+  if (background.backgroundImage == "custom") {
+    background.backgroundImagePath = "/" + getBackgroundImagePath();
+    background.backgroundOverlayOpacity = getBackgroundImageOverlayOpacity();
+  }
+  return background;
+}
+
 export function getBackgroundIcon() {
+  if (isNewUI()) return "none";
   return game.settings.get("cyphersystem", "sheetCustomizationBackgroundIcon");
 }
 

@@ -1,0 +1,21 @@
+{
+  "_id": "0FMEcySFYxtSLiOc",
+  "name": "Hotel room, moderate",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/environment/settlement/house-two-stories.webp",
+  "system": {
+    "description": "<p>One week in a modern room with wifi</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "superheroes"
+      ]
+    }
+  }
+}

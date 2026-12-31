@@ -1,0 +1,25 @@
+{
+  "_id": "ARJ8lOOQm4iKK2hR",
+  "name": "Mage Armor",
+  "type": "ability",
+  "img": "icons/magic/defensive/shield-barrier-flaming-diamond-blue.webp",
+  "system": {
+    "description": "<p>An invisible field of energy surrounds you until you use a ten-hour recovery. This allows you to try blocking attacks with an eased Intellect defense roll instead of a Might defense roll; if you succeed, you reduce the severity of the wound by one step. Action.</p><p><em>At tier 3:</em> Your Intellect defense roll to block an attack is eased by two steps total.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+<section class="content-page-ability">
+  {{#if ability.img}}<img src="{{ability.img}}" alt="" />{{/if}}
+  <div class="content-page-text">
+    <div class="content-page-ability-name">
+      <h3>{{{ability.name}}}</h3>
+      {{#if ability.cost}}<span class="content-page-cost">{{ability.cost}}</span>{{/if}}
+      {{#if ability.use}}<span class="content-page-tag">{{ability.use}}</span>{{/if}}
+    </div>
+    {{{ability.description}}}
+  </div>
+</section>

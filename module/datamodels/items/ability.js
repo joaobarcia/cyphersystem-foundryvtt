@@ -14,6 +14,7 @@ export class AbilityData extends BaseItemData {
         rollButton: rollButtonField(),
         general: new fields.SchemaField({
           sorting: new fields.StringField({ initial: "Ability" }),
+          action: new fields.StringField({ initial: "" }),  // new Cypher: "first" or "last"
           spellTier: new fields.StringField({ initial: "low" }),
           unmaskedForm: new fields.StringField({ initial: "Mask" })
         })

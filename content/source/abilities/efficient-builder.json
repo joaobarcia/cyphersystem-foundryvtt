@@ -1,0 +1,27 @@
+{
+  "_id": "NzYLRXopdrcMNDkW",
+  "name": "Efficient Builder",
+  "type": "ability",
+  "img": "icons/sundries/documents/blueprints.webp",
+  "system": {
+    "description": "<p>Anytime you gain resource points, you gain 1 additional point, but that point can be spent only on repairing or crafting.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

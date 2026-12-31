@@ -1,0 +1,31 @@
+{
+  "_id": "LmZ6TmgSBjuCKVsp",
+  "name": "Knowledge of Nature",
+  "type": "ability",
+  "img": "icons/sundries/books/book-symbol-leaf-green.webp",
+  "system": {
+    "description": "<p>While in the wilderness, you can always find edible food of some kind and potable water if it exists. Likewise, you can find medicinal herbs or natural remedies that grant you an asset on treatments to heal wounds, disease, or poison.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

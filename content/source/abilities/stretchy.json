@@ -1,0 +1,25 @@
+{
+  "_id": "ocpJiKNLDY3XSPyU",
+  "name": "Stretchy",
+  "type": "ability",
+  "img": "icons/creatures/slimes/slime-movement-pseudopod-green.webp",
+  "system": {
+    "description": "<p>Your body is elastic and rubbery, granting you the following benefits.</p><p>You can take an extra moderate wound.</p><p>As your action, you can stretch and reshape your body and limbs thin enough to easily pull free from mundane bindings, or squeeze through a tight spot as small as half an inch (1 cm) in diameter.</p><p>You can stretch your arms up to a long distance, allowing you to touch, grab, or interact with anything you can see as if you were standing next to it and could use your hands normally.</p><p>You can attempt to grab a creature as an eased attack by enveloping yourself around them or wrapping them in extra lengths of your stretchy limbs. If you hit, you prevent them from moving on their turn, and their physical attacks are hindered. If they try to escape, you must succeed at a Might task to maintain your grip. As your action, you can automatically inflict 4 damage to a grabbed target by squeezing them.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

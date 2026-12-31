@@ -1,0 +1,64 @@
+{
+  "_id": "KX4bncwvi4ABvRnl",
+  "name": "Axe Fighter",
+  "content": "<p>When combat calls, your chosen weapon is a sturdy axe—maybe a handaxe, a battleaxe, or even a greataxe. Thus, they name you Deathhew, Axe Reaver, or maybe just what you are: an Axe Fighter. You’ve split many skulls with your axe, and if the gods continue to watch over you, many more will fall before you in the years ahead.</p><p>Like others in your band, you’re ready for combat. You don’t mind if an ally gets in the first blow against cursed creatures you often face, because you know you’re more than capable of finishing the job with a final, sundering swing of your blade.</p><h2>Background Options</h2><ul><li>Raised in a forest-bound village, you took up your axe to fight encroaching dire wolves.</li><li>Six months ago in a miasmic jungle, you acquired a jade pommel for your axe.</li><li>Last week you returned to a merchant’s home for payment but found them dead.</li><li>A clan warrior, you were exiled from your mountainous homeland at age 16 for killing (or at least being accused of killing) your best friend.</li><li>A shrine to ancient, prehuman evils was discovered under your village a month ago.</li><li>Your axe is scratched from countless skirmishes during your years as a mercenary, but now you wish to pursue a new goal. You’re just not quite sure what.</li><li>The monstrous troll head you mounted as a trophy disappeared last week.</li><li>Your mother, who taught you the ways of the axe, went blind mysteriously a year ago.</li></ul><h2>Axe Fighter Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take three more minor wounds and one more moderate wound</li><li>Add +4 to Might Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use all axes</li><li>Freely use all armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapons)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF]{Fantasy Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.QGs6winw0UGQa7WS]{Axe Hook} (1 Might)</h3><p>This is an axe attack that relies on your axe’s “beard” (the portion of the blade directly below the axe’s cutting edge) to hook a target’s weapon or shield. A successful attack deals 2 less damage than normal but causes them to drop one or the other. To retrieve their weapon or shield, the target must use an action.</p><p>Alternatively, you can hook a limb to pull your target off balance. This attack deals 1 less damage than normal but hinders your target’s tasks until your next turn.</p><p>Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.umCzbyHGHvXQ2kOm]{Expert Combatant}</h3><p>You are trained in a specific weapon attack of your choice, such as swords, axes, or bows; or in a broader category of attacks such as light bashing weapons, light bladed weapons, light ranged weapons, medium bashing weapons, medium bladed weapons, medium ranged weapons, and so on.</p><p><em>At tier 2:</em> You can choose to become specialized in the same attack method you chose at tier 1, but you must gain the skill normally (such as from a character advancement).</p><p><em>At tier 6:</em> You can become an expert in a specific attack method (either the one you chose at tier 1 or another weapon skill you’re already specialized in), but you must gain the skill normally.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.w5NC94rRTyxpLFxc]{Split Skull} (1 Might)</h3><p>You attack with an axe in a way that has a greater risk of making an error but gains an additional benefit. Your GM intrusion range for this attack increases by 2 (from 1 on a d20 to 1–3 on a d20), but if you hit you can choose one of the following additional effects:</p><p><em>Brute Force:</em> The foe takes +2 damage.</p><p><em>Head Trauma:</em> The attack inflicts 1 less damage, but the foe’s actions are hindered until they use an action to recover.</p><p>Action.</p><blockquote><p><strong>Split Skull GM intrusions:</strong> Your axe flies out of your hand, landing a short distance away. Your axe head becomes stuck in the foe and pulls free of your grasp. Your axe haft splinters or breaks, making it unusable until repaired. Your axe ricochets and you inflict a moderate wound on yourself.</p></blockquote><h2>Axe Fighter Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A greataxe and a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.7R0TBcAmP9bSQGEc]{handaxe}, appropriate clothing, @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.QV9xz6knCilJw6Sa]{chainmail} armor, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.vOjPTQip6UFVCihc]{bedroll}, 50 feet (16 m) of @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.h7TaFKNE0sUbjDRh]{rope}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.tmjK271cQs6dmSOI]{signal horn}, three torches, rations and water for three days, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.10UJYYxq74xgHoJ3]{tinderbox}, and enough extra currency to buy a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "swords-and-sorcery"
+      ],
+      "icon": "icons/skills/melee/hand-grip-axe-strike-orange.webp",
+      "changes": {
+        "wounds": {
+          "minor": 3,
+          "moderate": 1
+        },
+        "pools": {
+          "might": 4
+        },
+        "edge": 1,
+        "other": [
+          "Freely use all axes"
+        ],
+        "freelyUse": [
+          "lightArmor",
+          "mediumArmor",
+          "heavyArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.wVC9EDl4oWmauSlF"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.tmjK271cQs6dmSOI",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.10UJYYxq74xgHoJ3",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.QV9xz6knCilJw6Sa",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.vOjPTQip6UFVCihc",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.7R0TBcAmP9bSQGEc",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.h7TaFKNE0sUbjDRh"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.QGs6winw0UGQa7WS"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.umCzbyHGHvXQ2kOm"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.w5NC94rRTyxpLFxc"
+          }
+        ]
+      }
+    }
+  }
+}

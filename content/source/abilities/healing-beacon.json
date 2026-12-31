@@ -1,0 +1,31 @@
+{
+  "_id": "nNrwXA5PxxxclgtZ",
+  "name": "Healing Beacon",
+  "type": "ability",
+  "img": "icons/magic/life/cross-beam-green.webp",
+  "system": {
+    "description": "<p>One of your allies automatically is healed whenever you use your healing power. Choose one ally to be your healing beacon. Until you use a one-hour or longer recovery, when you use Healing Hand or a similar ability, the beacon ally gets to reduce the severity of one of their own wounds too (as long as it’s not a higher severity than the one you’re healing). The beacon ally must be within short range of you to gain this healing.</p><p>The beacon ally doesn’t gain this effect if you directly heal them.</p><p>Action to initiate.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

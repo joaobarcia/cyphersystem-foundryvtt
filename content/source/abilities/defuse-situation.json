@@ -1,0 +1,28 @@
+{
+  "_id": "dKrtzlZbRevO4MB9",
+  "name": "Defuse Situation",
+  "type": "ability",
+  "img": "icons/skills/social/diplomacy-peace-alliance.webp",
+  "system": {
+    "description": "<p>During the course of an investigation, your questions sometimes elicit an angry or even violent response. Through dissembling, verbal distraction, or similar evasion, you prevent a living foe from attacking anyone or anything for one round if you succeed on a charm, deception, intimidation, or other interaction task. Action.</p>",
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

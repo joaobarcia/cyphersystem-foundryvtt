@@ -1,0 +1,27 @@
+{
+  "_id": "qUJVKp324My3LdAL",
+  "name": "Winter Gauntlets",
+  "type": "ability",
+  "img": "icons/skills/melee/strike-weapon-polearm-ice-blue.webp",
+  "system": {
+    "description": "<p>Your Frost Bolt ray inflicts an additional 3 damage, or an additional 3 damage as part of a touch or weapon attack. Any creature you hit with Frost Bolt, cold touch, or a cold-enhanced weapon attack is restrained in place (as Winter’s Grip). Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

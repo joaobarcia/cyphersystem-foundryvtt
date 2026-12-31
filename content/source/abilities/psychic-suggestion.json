@@ -1,0 +1,27 @@
+{
+  "_id": "JCArbcXfBgPZpd27",
+  "name": "Psychic Suggestion",
+  "type": "ability",
+  "img": "icons/magic/control/hypnosis-mesmerism-eye.webp",
+  "system": {
+    "description": "<p>You attempt to make a foe within short range take the action you indicate on their next turn. Make an Intellect attack against the foe. If the action would cause direct harm to themself or their allies, the mental attack is hindered. Action.</p>",
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

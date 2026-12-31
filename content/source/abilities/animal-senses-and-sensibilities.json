@@ -1,0 +1,31 @@
+{
+  "_id": "p6ob3hrd9jTpYYCQ",
+  "name": "Animal Senses and Sensibilities",
+  "type": "ability",
+  "img": "icons/creatures/abilities/paw-print-tan.webp",
+  "system": {
+    "description": "<p>Most of the time, if you’re about to walk into an ambush or a trap that is level 4 or lower, the GM should alert you (though depending on the circumstances, you may not have time to warn your companions).</p><p>Even if you are unaware of an incoming attack, the attacker doesn’t gain any advantage against you, such as from surprise.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

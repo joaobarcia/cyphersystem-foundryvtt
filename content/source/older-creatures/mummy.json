@@ -1,0 +1,43 @@
+{
+  "_id": "b43d2ffaa2015597",
+  "name": "Mummy",
+  "type": "npc",
+  "img": "icons/magic/death/hand-withered-gray.webp",
+  "folder": "Horror",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>Mummies are intelligent undead, usually royalty or members of the priesthood, risen from their burial places to destroy those who disturbed their rest. Many seek to undo wrongs against them from ages past or re-establish themselves in their former high stations.</p><p><strong>Motive:</strong> Vengeance, love, power</p><p><strong>Environment:</strong> Regions where mummification was common</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Climb, stealth, ancient history, and ancient religion as level 8</p><p><strong>Combat:</strong> Mummies are strong, capable of lifting an adult human with one hand and throwing the person across a room. They attack with weapons that were buried with them or use their fists. A mummy usually has one or more of the following abilities:</p><ul><li><em>Curse.</em> Anyone who disturbs a mummy’s tomb must make an Intellect defense roll or become cursed, which hinders their actions by two steps (forever, or until cured).</li><li><em>Disease.</em> The mummy’s attacks carry a rotting disease. The target must make a level 5 Might defense roll every twelve hours or @NewCypher[take a moderate wound (armor doesn’t help)]{take 5 points of ambient damage}.</li><li><em>Lifelike appearance.</em> A mummy can repair its body to assume a fully human appearance. This usually requires time and the flesh of several people, often those who awakened it.</li><li><em>Magic.</em> Once per hour, the mummy can cast a spell from the Minor Wish character ability.</li><li><em>Minion.</em> Animate up to four mummified bodies as mindless lesser mummies or skeletons (depending on how well the bodies are preserved), lasting for one day.</li><li><em>Swarm.</em> Call a swarm of bugs (usually scarab beetles or scorpions) to attack a foe or obscure vision.</li></ul><p><strong>Lesser mummy:</strong> level 3, climb and stealth as level 4; health 12; Armor 1</p><p><strong>Swarm of bugs:</strong> level 3</p><p><strong>Interaction:</strong> Mummies want to destroy anyone who disturbs their burial places. Ambitious mummies might choose living beings to be their spies and servants, bribing them with funereal treasures or threatening them into submission.</p><p><strong>Use:</strong> Villagers whisper that a tomb has been opened and a mummy’s curse will strike down anyone who gets in the creature’s way.</p><p><strong>Loot:</strong> Mummies usually have treasures equivalent to three or four expensive items and perhaps a handful of magical manifest cyphers or even a magical artifact.</p><p><strong>GM Intrusions:</strong> A dying mummy speaks a curse upon those who killed it, hindering all their actions by two steps (forever, or until cured).</p><p>What was overlooked as a fake or a prop turns out to be an actual mummy and attacks a character.</p><p><strong>Genres:</strong> Horror</p><p><strong>Older edition:</strong> Stay Alive!, page 113@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Mummy",
+    "texture": {
+      "src": "icons/magic/death/hand-withered-gray.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Horror"
+      ],
+      "source": {
+        "book": "Stay Alive!",
+        "page": 113
+      }
+    }
+  }
+}

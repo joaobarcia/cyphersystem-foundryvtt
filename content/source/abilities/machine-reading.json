@@ -1,0 +1,27 @@
+{
+  "_id": "fCrysaHPZvc4thhH",
+  "name": "Machine Reading",
+  "type": "ability",
+  "img": "icons/commodities/tech/electronics-tech-sensor-blue.webp",
+  "system": {
+    "description": "<p>You can read the surface “thoughts” of a machine within short range, even if it doesn’t want you to. You must be able to see it. Once you have established contact, you can read the machine’s thoughts until you use a ten-minute or longer recovery. Action to initiate.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

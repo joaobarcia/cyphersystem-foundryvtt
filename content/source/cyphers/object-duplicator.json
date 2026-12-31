@@ -1,0 +1,40 @@
+{
+  "_id": "a7mQuaL2ExUIXIMj",
+  "name": "Object Duplicator",
+  "type": "cypher",
+  "img": "icons/magic/symbols/squares-3d-green.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You duplicate a touched item that you can hold in one hand (such as a weapon, shield, or piece of equipment), creating a working copy. The original item must be level 6 or less. The duplicated item persists until you take a one-hour or longer recovery, unless it’s the sort of equipment that is expended after use (such as a box of bullets or a grenade).</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Object Duplicator",
+        "fantasy": "Promethean Clay",
+        "scienceFiction": "Nanoreplicator"
+      },
+      "icons": {
+        "standard": "icons/magic/symbols/squares-3d-green.webp",
+        "fantasy": "icons/commodities/stone/clay-orange.webp",
+        "scienceFiction": "icons/commodities/tech/console-steel.webp"
+      },
+      "power": "medium"
+    }
+  }
+}

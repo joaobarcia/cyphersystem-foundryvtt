@@ -1,0 +1,30 @@
+{
+  "_id": "C6J8ElivpPpOdaqE",
+  "name": "Battleaxe",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/axes/axe-battle.webp",
+  "system": {
+    "description": "<p>Medium weapon</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

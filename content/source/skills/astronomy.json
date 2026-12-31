@@ -1,0 +1,32 @@
+{
+  "_id": "KS091BKItktiOGWF",
+  "name": "Astronomy",
+  "type": "skill",
+  "img": "icons/skills/trades/academics-astronomy-navigation-blue.webp",
+  "system": {
+    "description": "<p>You are well-versed in the study of the stars, planets, and cosmology in general.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Intellect"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

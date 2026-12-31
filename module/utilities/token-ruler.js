@@ -1,3 +1,5 @@
+import {isMarkedForFollowUp, updateHoverLight} from "./turn-marker.js";
+
 export class CypherSystemTokenRuler extends foundry.canvas.placeables.tokens.TokenRuler {
   static WAYPOINT_LABEL_TEMPLATE = "systems/cyphersystem/templates/token-ruler/tokenrulerlabel.hbs";
 
@@ -160,6 +162,47 @@ function getCategory(token, cost, unit) {
 }
 
 export class CypherSystemToken extends foundry.canvas.placeables.Token {
+  /** @override */
+  _refreshState() {
+    super._refreshState();
+    updateHoverLight(this);
+  }
+
+  /** @override */
+  _onDragLeftStart(event) {
+    super._onDragLeftStart(event);
+    this.renderFlags.set({refreshState: true});
+  }
+
+  /** @override */
+  _finalizeDragLeft(event) {
+    super._finalizeDragLeft(event);
+    this.renderFlags.set({refreshState: true});
+  }
+
+  /** @override */
+  _refreshTurnMarker() {
+    this.#refreshTurnMarker();
+    updateHoverLight(this);  // the ring is larger around the marker
+  }
+
+  #refreshTurnMarker() {
+    const isMarked = isMarkedForFollowUp(this);
+    if (isMarked === null) return super._refreshTurnMarker();
+
+    // Foundry only marks the current turn, which is the one before or after the Follow-up actions
+    const isEnabled = CONFIG.Combat.settings.turnMarker.enabled && this.document.turnMarker.mode != CONST.TOKEN_TURN_MARKER_MODES.DISABLED;
+    if (isMarked && isEnabled) {
+      this.turnMarker ??= this.addChildAt(new foundry.canvas.placeables.tokens.TokenTurnMarker(this), 0);
+      canvas.tokens.turnMarkers.add(this);
+      this.turnMarker.draw();
+    } else if (this.turnMarker) {
+      canvas.tokens.turnMarkers.delete(this);
+      this.turnMarker.destroy();
+      this.turnMarker = null;
+    }
+  }
+
   _initializeRuler() {
     const rulerClass = CypherSystemTokenRuler;
     const excludedActorTypesString = game.settings.get("cyphersystem", "disableRulerTypes");

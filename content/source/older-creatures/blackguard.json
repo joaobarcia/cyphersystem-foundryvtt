@@ -1,0 +1,43 @@
+{
+  "_id": "f85ae2803515a5bf",
+  "name": "Blackguard",
+  "type": "npc",
+  "img": "icons/equipment/head/helm-barbute-horned-grey.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>Blackguards are evil knights who serve dark entities or their own corrupt agendas. Some were once honorable knights who fell to temptation and have abandoned their original principles, but many were raised under evil circumstances and have never known anything but hatred and conflict.</p><p><strong>Motive:</strong> Power, domination of others, slaughter</p><p><strong>Environment:</strong> Almost anywhere, either alone or as part of a cult or evil organization</p><p><strong>Armor:</strong> 2 or 3</p><p><strong>Movement:</strong> Short; long when mounted</p><p><strong>Modifications:</strong> Perception and Intellect defense as level 7</p><p><strong>Combat:</strong> Blackguards use high-quality armor and weapons (usually decorated with symbols depicting death, demons, or evil gods). Many wear heavy armor and prefer weapons that inflict bleeding wounds, but some take a more subtle approach and act more like assassins than knights. A blackguard typically has two or three of the following abilities:</p><ul><li><em>Fiendish Beast.</em> The blackguard has a companion creature such as a dog, horse, or raven with an eerie, unnatural look (in the case of small animals, the creature may also be an exceptionally large specimen of its kind). The creature is actually a semi-intelligent fiend in animal shape (and therefore immune to abilities that affect only normal animals) that can understand the blackguard’s commands, and may even be able to speak. If the beast is a horse or similar creature, the blackguard might ride it as a mount.</li><li><em>Necromancy.</em> The blackguard uses a ten-minute ritual to animate a human-sized corpse as a zombie under their control. The zombie becomes a corpse again after a day.</li><li><em>Poison.</em> The blackguard coats their weapons with a level 6 poison; a foe who fails a Might defense roll @NewCypher[takes an additional major wound]{moves one step down the damage track}.</li><li><em>Spells.</em> The blackguard knows several spells granted by an evil entity, typically spells that cause a foe to flee in fear for one minute, restore 10 health, create an eerie darkness or fog in long range, or grant +5 Armor against energy and magical attacks for an hour.</li><li><em>Surprise Attack.</em> When the blackguard attacks from a hidden vantage, with surprise, or before their opponent has acted in combat, they get an asset on the attack and @NewCypher[inflict a major wound]{inflict +4 points of damage}. Unholy</li><li><em>Aura.</em> Defense rolls by foes within immediate distance of the blackguard are hindered.</li><li><em>Unholy Blessing.</em> The blackguard’s defense rolls are eased.</li></ul><p><strong>Fiendish beast:</strong> level 4, stealth as level 5, Might and Intellect defense as level 5</p><p><strong>Interaction:</strong> Blackguards enjoy killing righteous paragons of good and are often cruel for the sake of cruelty itself.</p><p><strong>Use:</strong> A blackguard has united various groups of bandits into a small army. An evil wizard sends her blackguard lieutenant to kill the people interfering with her plans.</p><p><strong>Loot:</strong> Blackguards usually have treasures equivalent to three or four expensive items, a few useful manifest cyphers, and an artifact weapon or armor.</p><p><strong>GM Intrusions:</strong> The blackguard’s weapon flares with unholy power, @NewCypher[inflicting a major wound (armor doesn’t help)]{inflicting an additional 6 points of damage (ignores Armor)}. A slain blackguard rises as an undead or is possessed by a demon and continues to fight.</p><p><strong>Genres:</strong> Fantasy</p><p><strong>Older edition:</strong> Godforsaken, page 100@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Blackguard",
+    "texture": {
+      "src": "icons/equipment/head/helm-barbute-horned-grey.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fantasy"
+      ],
+      "source": {
+        "book": "Godforsaken",
+        "page": 100
+      }
+    }
+  }
+}

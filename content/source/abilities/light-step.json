@@ -1,0 +1,26 @@
+{
+  "_id": "ggL4sDTXrHqQJyaP",
+  "name": "Light Step",
+  "type": "ability",
+  "img": "icons/magic/air/wind-stream-blue-gray.webp",
+  "system": {
+    "description": "<p>You can reduce the weight of your footprints to about the weight of a piece of paper, which means you don’t trigger pressure plates or similar weight-based devices.</p><p>You also reduce your falling damage by one wound severity.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

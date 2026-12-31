@@ -1,0 +1,27 @@
+{
+  "_id": "RmoS2LkgqpYJ4vZD",
+  "name": "Improved Apportation",
+  "type": "ability",
+  "img": "icons/magic/unholy/orb-swirling-pink.webp",
+  "system": {
+    "description": "<p>You pull a creature of level 3 or lower to you across almost any distance. You can choose a kind of creature that you’ve already encountered, or (once between each ten-hour recovery) you can let the GM randomly determine what creature appears. The creature appears next to you. They have no memory of anything before being called by you, but they have the general knowledge of a typical creature of their type. The creature is open to communicating and helping you. Action.</p><blockquote><p><strong>Random Creature</strong></p><p><strong>d20 Results</strong></p><p>1–16 Level 3</p><p>17–18 Level 4</p><p>19–20 Level 5</p></blockquote>",
+    "basic": {
+      "cost": "6",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

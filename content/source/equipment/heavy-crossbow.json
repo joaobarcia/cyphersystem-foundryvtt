@@ -1,0 +1,35 @@
+{
+  "_id": "bAdB4i0OcxcSFkbS",
+  "name": "Heavy crossbow",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/crossbows/crossbow-heavy-black.webp",
+  "system": {
+    "description": "<p>Heavy weapon, long range</p>",
+    "price": {
+      "category": "very expensive"
+    },
+    "basic": {
+      "type": "heavy weapon",
+      "damage": 6,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "long range",
+      "notes": ""
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

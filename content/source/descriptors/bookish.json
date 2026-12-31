@@ -1,0 +1,27 @@
+{
+  "_id": "XlOjCftE2YttWCbi",
+  "name": "Bookish",
+  "content": "<p>You’ve spent most of your life in sedentary pursuits—reading books, watching the stars, writing poetry, and so on—rather than active ones. You’re well-versed in all manner of academia or other intellectual pursuits. You’re not necessarily weak or feeble (although this is a good descriptor for characters who are elderly), but you have no experience in more physical activities.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.yRM9xEUuWWRGEBpe]{history}, @UUID[Compendium.cyphersystem.new-cypher-skills.Item.xRfgcXHDsceQRfn8]{philosophy}, @UUID[Compendium.cyphersystem.new-cypher-skills.Item.s90AGmxzc0upyWxX]{psychology}, or similar</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "icon": "icons/sundries/books/book-stack.webp",
+      "changes": {
+        "pools": {
+          "intellect": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.yRM9xEUuWWRGEBpe",
+              "Compendium.cyphersystem.new-cypher-skills.Item.xRfgcXHDsceQRfn8",
+              "Compendium.cyphersystem.new-cypher-skills.Item.s90AGmxzc0upyWxX"
+            ],
+            "text": "Trained in history, philosophy, psychology, or similar"
+          }
+        ]
+      }
+    }
+  }
+}

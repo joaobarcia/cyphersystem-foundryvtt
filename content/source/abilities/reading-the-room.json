@@ -1,0 +1,27 @@
+{
+  "_id": "DCsqokb02v5hP65O",
+  "name": "Reading the Room",
+  "type": "ability",
+  "img": "icons/creatures/eyes/humanoid-single-yellow.webp",
+  "system": {
+    "description": "<p>You gain knowledge about an area by speaking with dead spirits or their residual energies.</p><p>You may ask the GM one question, which must be simple and matter-of-fact. You must succeed at an Intellect roll against the difficulty of the question, as set by the GM. “What killed the cattle in this barn?” is a good example of a simple question. “Why were these cattle killed?” is not an appropriate question because it has more to do with the mindset of the killer than the barn. Simple questions usually have a difficulty of 2, but extremely technical questions or those that involve facts meant to be kept secret can have a much higher difficulty.</p><p>Action.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

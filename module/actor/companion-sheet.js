@@ -11,7 +11,7 @@ export class CypherActorSheetCompanion extends CypherActorSheet {
   }
 
   static PARTS = {
-    companion: { template: "systems/cyphersystem/templates/actor-sheets/companion-sheet.html", scrollable: [".scrollable"] }
+    companion: { template: "systems/cyphersystem/templates/actor-sheets/companion-sheet.html", scrollable: [".scrollable.active"] }
   }
 
   static TABS = {

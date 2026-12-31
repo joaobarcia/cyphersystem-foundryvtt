@@ -14,6 +14,7 @@ export class SkillData extends BaseItemData {
         general: new fields.SchemaField({
           sorting: new fields.StringField({ initial: "Skill" }),
           initiative: new fields.BooleanField({ initial: false }),
+          defense: new fields.StringField({ initial: "" }),  // new Cypher: "block", "dodge", or "treatment"
           unmaskedForm: new fields.StringField({ initial: "Mask" })
         })
       })

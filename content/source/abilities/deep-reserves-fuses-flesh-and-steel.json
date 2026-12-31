@@ -1,0 +1,27 @@
+{
+  "_id": "J91DSUp7U2DiqE7j",
+  "name": "Deep Reserves (Fuses Flesh and Steel)",
+  "type": "ability",
+  "img": "icons/commodities/tech/battery-cell-square.webp",
+  "system": {
+    "description": "<p>When others are exhausted, you can push through. You can transfer up to 6 points among your Pools in any combination, at a rate of 1 point per round. For example, you could transfer 3 points of Speed to Might and 3 points of Intellect to Might, which would take a total of six rounds. This ability renews when you use a ten-hour recovery. Action.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

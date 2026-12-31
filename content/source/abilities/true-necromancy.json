@@ -1,0 +1,27 @@
+{
+  "_id": "nCyb0E1FuwwbhOCx",
+  "name": "True Necromancy",
+  "type": "ability",
+  "img": "icons/magic/death/undead-skeleton-lich-armor.webp",
+  "system": {
+    "description": "<p>You animate the body of a dead creature up to twice your size within short range, creating a level 5 follower that is an undead creature. It has none of the intelligence, memories, or special abilities that it had in life. The creature follows your verbal commands until you use a one-hour or longer recovery, at which time it becomes an inert corpse. You can reanimate it again when it becomes inert or if it is “killed” by damage (though you may have to spend some time with a needle and thread to reattach detached or loose parts).</p><p>Each animated creature beyond the first costs 3 additional Intellect points (so 11 points for two bodies, 14 points for three, and so on).</p><p>Action to animate.</p>",
+    "basic": {
+      "cost": "8+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "e1296e9bef56e243",
+  "name": "Wolf, Big Bad",
+  "type": "npc",
+  "img": "icons/creatures/mammals/wolf-howl-moon-gray.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 8
+    },
+    "pools": {
+      "health": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "damageSeverity": "major",
+      "armor": 1
+    },
+    "description": "<p>The Big Bad Wolf (just call him the Wolf, for he is truly the only one worthy of that title) is a beast of near immortality, kept alive by the legends that swirl around him, the constant stream of terrorizing tales. Once the stalker of the woods, now he stalks the streets and towns, no longer staying to the shadows, no longer merely hunting girls and grandmothers. As his reputation has grown, so has his appetite. He hungers. He swallows worlds. He will not be contained.</p><p><strong>Motive:</strong> Hunger</p><p><strong>Environment:</strong> Woods, cities, behind you</p><p><strong>Movement:</strong> Long</p><p><strong>Modifications:</strong> Hunting, seeking, and sneaking as level 9</p><p><strong>Combat:</strong> The Wolf ‘s bite @NewCypher[inflicts a major wound]{does 8 points of damage}. Additionally, he has a variety of abilities that he may use.</p><ul><li><em>What Big Ears You Have.</em> Can track and hear his prey up to a mile away. Tracking ignores all cloaking abilities, including magical ones.</li><li><em>What Big Eyes You Have.</em> Mesmerizes his victims for two rounds, convincing them that he is a friend and that they should do what he suggests.</li><li><em>What Big Teeth You Have.</em> Swallows his victim whole, holding them in his belly. It’s a level 8 Speed or Might defense task to avoid being eaten whole. Captured characters can attempt to cut themselves free, which requires three successful attacks.</li><li><em>Huff and Puff.</em> Exhale creates a wind so strong it can knock over foes, trees, and even houses. Inflicts @NewCypher[a moderate wound on]{6 points of damage to} everything within long distance, and knocks most things prone. Once the Wolf uses this ability, he can’t use it again for three rounds.</li></ul><p><strong>Interaction:</strong> Despite his constant hunger and his gnawing need to swallow the world, the Wolf makes an interesting ally (provided that he’s well fed at the time) for he is smart and cunning, and has myriad tricks for moving through the world.</p><p><strong>Use:</strong> The Big Bad Wolf is a great character to introduce into a modern fairy tale game. Imagine his new iteration as an urban legend, spreading through the internet.</p><p><strong>GM Intrusions:</strong> The Wolf makes a great leap, knocking down foes. The Wolf already has someone swallowed in his belly, and that person calls for help from out of the Wolf’s mouth.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 111@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Wolf, Big Bad",
+    "texture": {
+      "src": "icons/creatures/mammals/wolf-howl-moon-gray.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 111
+      }
+    }
+  }
+}

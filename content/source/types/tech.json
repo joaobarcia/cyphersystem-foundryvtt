@@ -1,0 +1,61 @@
+{
+  "_id": "wKZS3DZMx6vi75Mi",
+  "name": "Tech",
+  "content": "<p>You’re not simply good with machines; you’re a galactic-level genius. Where others see a pile of junk, a boring appliance, or a simple device, you see potential—circuits, energy conduits, and power cells enabling you to build an explosive, repair a weapon, fashion a new custom-built device, or keep a starship limping along when by all rights that last enemy disintegration beam should have spelled the end.</p><p>Others on your team probably celebrate your technical know-how, especially as it usually falls to you to bypass dumb devices like surveillance monitors and force screens. And if they can protect you from direct enemy action, you can produce a gadget that might just be the key to accomplishing the overall objective.</p><h2>Background Options</h2><ul><li>You grew up in a hollowed-out asteroid away from all dangers, learning the secrets of technology from your clade. Now you’re ready to step out and share your skills with the universe.</li><li>Until you recently paid off your bond, you spent several years laboring for a megacorporation.</li><li>You barely escaped your homeworld’s destruction when the planet mind AI went rogue and converted all mass to computronium. Now you seek out and destroy malignant AI wherever you travel.</li><li>You were paid to produce an explosive device, but recently discovered it was used as a weapon.</li><li>A close friend of yours was murdered a year ago, but by who or why is still unknown.</li><li>Your parents grew and assembled you from a biological printer. Tests say you’re normal, but you’re always concerned that someone will find out you’re not “real.”</li><li>The habitat air purification machine you built ten years ago still works, against all odds.</li><li>You were part of a team of bounty hunters until six months ago, when the group disbanded.</li></ul><h2>Tech Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +1 to Speed Pool</li><li>Add +3 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapon)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.kkjTV1qinsg4K4jR]{Always Tinkering}</h3><p>You build a single-use technological device. You can choose its effect from the Low-Power Manifest Cyphers table. Your device counts toward your cypher limit (or the limit of anyone you give the device to). If you are already at your cypher limit, your choice of one of your current cyphers shorts out, had to be salvaged for parts to create the new device, or something similar, and the new device takes its place.</p><p>Ten minutes to build.</p><p><em>At tier 3:</em> You can choose a low or medium-power manifest cypher as a single-use device.</p><p><em>At tier 6:</em> You can choose a low, medium-, or advanced-power manifest cypher as a single-use device.</p><blockquote><p>Each time you use Always Tinkering, you can choose a different manifest cypher you want to build.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.n9lQxra7risQBLWw]{Craft Device} (5+ Intellect)</h3><p>You build a new—but somewhat fragile—device if you succeed at a difficulty 3 engineering task. You can choose its effect from the Low-Power Manifest Cyphers table. The resulting device is not a cypher, doesn’t count toward your cypher limit, and usually isn’t limited to one use; instead, it has a depletion of 1 in 1d6. The device is small enough that you can carry it.</p><p>One hour to build.</p><p><em>At tier 3:</em> If you apply a level of Effort to this ability you can choose a medium-power manifest cypher as your device.</p><p><em>At tier 6:</em> If you apply two levels of Effort to this ability you can choose an advanced-power manifest cypher as your device.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.lpN8n37C5AG7xp9m]{Cypher Use}</h3><p>You can bear one additional cypher at a time.</p><h2>Tech Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A medium blaster and a weapon @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.0TRF0TpfuyuaeL5A]{energy pack} (50 shots), appropriate clothing, a set of tools specialized for building your devices, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1]{smart device} (glasses, badge, ring, or the like), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA]{breather}, a bolt cutter, an environmental tent, a single-use @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk]{vacuum suit}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.UYvRbvElbHR5m1vB]{first aid kit}, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv]{everlight}, two days of rations and water, a grooming and toiletry kit, and eyeshades. Your character also starts with currency equivalent to a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ],
+      "icon": "icons/commodities/tech/electronics-chip-data.webp",
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "speed": 1,
+          "intellect": 3
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.0TRF0TpfuyuaeL5A",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.UYvRbvElbHR5m1vB",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.kkjTV1qinsg4K4jR"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.n9lQxra7risQBLWw"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.lpN8n37C5AG7xp9m"
+          }
+        ]
+      }
+    }
+  }
+}

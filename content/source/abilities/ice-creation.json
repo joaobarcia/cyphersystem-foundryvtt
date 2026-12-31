@@ -1,0 +1,27 @@
+{
+  "_id": "GkwFtR4QaT3gmaDg",
+  "name": "Ice Creation",
+  "type": "ability",
+  "img": "icons/magic/water/barrier-ice-water-cube.webp",
+  "system": {
+    "description": "<p>You create an object of your size or smaller that is made of level 3 ice. It is crude and can have no moving parts, so you can make a sword, a shield, a small wall, a short ladder, and so on. If you aren’t within short range of the object, it breaks or melts once you use a ten-minute or longer recovery.</p><p>You can choose this ability multiple times. Each additional time you choose it, you double the base size of the object you can create.</p><p><em>Effort</em>: Double the maximum size of the object you can create. Increase the distance the object can be from you by one range category.</p><p>Action.</p><blockquote><p>A wall of ice that is about 5 feet by 5 feet and 1 inch thick (1.5 m by 1.5 m and 3 cm thick) is about the same size as a person.</p></blockquote>",
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

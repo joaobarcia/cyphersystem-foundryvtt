@@ -1,0 +1,43 @@
+{
+  "_id": "cbc07a99eee20b7e",
+  "name": "Air Elemental",
+  "type": "npc",
+  "img": "icons/magic/air/wind-tornado-funnel-blue-grey.webp",
+  "folder": "Fantasy",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 0
+    },
+    "description": "<p>Air elementals are capricious pieces of air with simple minds. They spontaneously appear in clouds and high mountains, and often resemble an area of mist or a cloudlike humanoid shape.</p><p><strong>Motive:</strong> Mischief and destruction</p><p><strong>Environment:</strong> Anywhere the wind blows</p><p><strong>Movement:</strong> Long when flying</p><p><strong>Modifications:</strong> Stealth as level 6</p><p><strong>Combat:</strong> Air elementals slice foes up to a short distance away with blades of fierce wind, or use blasts of air to throw small objects. Once every other round, an air elemental can turn into a tornado-like vortex that @NewCypher[inflicts a moderate wound on]{inflicts 4 points of damage to} all creatures within immediate range. In this form, the elemental gains +1 to Armor and an additional +2 to Armor against physical projectile weapons such as arrows and javelins. The elemental reverts to its normal form at the start of its next turn.</p><p>An air elemental can disperse itself over a short area as an action. In this form it is invisible, unable to attack, and can’t be attacked except with area attacks. The elemental can remain in this form indefinitely, but must use an action to return to its normal form.</p><p>Air elementals are elusive opponents and hard to destroy. If an air elemental is reduced to 0 health, there is a 50 percent chance that it rejuvenates a few rounds later with 6 health. The elemental then continues to fight or flees to cause trouble elsewhere.</p><p><strong>Interaction:</strong> Air elementals see and hear many things, but they are flighty and what they remember usually isn’t important or relevant. They can be summoned with magic but don’t like being controlled, and there is a 10 percent chance that they free themselves and strike out on their own.</p><p><strong>Use:</strong> A safe mountain trail has become hazardous due to unseasonal winds that threaten to push travelers off a cliff. An old tree is surrounded by whispers of conversations that took place recently and has started hurling sticks and fruit at anyone who comes too close.</p><p><strong>GM Intrusion:</strong> A violent blast of wind disarms a character and sends whatever they were holding up to a long distance away (depending on the object’s size and weight).</p><p><strong>Genres:</strong> Fantasy</p><p><strong>Older edition:</strong> Godforsaken, page 105@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Air Elemental",
+    "texture": {
+      "src": "icons/magic/air/wind-tornado-funnel-blue-grey.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fantasy"
+      ],
+      "source": {
+        "book": "Godforsaken",
+        "page": 105
+      }
+    }
+  }
+}

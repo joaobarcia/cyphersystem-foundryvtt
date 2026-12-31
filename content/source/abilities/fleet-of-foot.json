@@ -1,0 +1,29 @@
+{
+  "_id": "Szwdy7KdC5Qbq3dP",
+  "name": "Fleet of Foot",
+  "type": "ability",
+  "img": "icons/skills/movement/feet-winged-boots-brown.webp",
+  "system": {
+    "description": "<p>As an extra action on this turn you can move up to a short distance. (This movement doesn’t hinder your tasks.)</p><p><em>Effort:</em> As an extra action on this turn you can move up to a long distance (instead of a short distance); this movement doesn’t hinder your tasks.</p><p>Enabler.</p>",
+    "basic": {
+      "cost": "1+",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

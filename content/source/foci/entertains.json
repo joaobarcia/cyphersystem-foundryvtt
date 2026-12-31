@@ -1,0 +1,190 @@
+{
+  "_id": "9D7ziPz05fiQTgyR",
+  "name": "Entertains",
+  "content": "<p>You perform, mostly for the benefit of others.</p><ul><li><em>Genre themes:</em> bard (fantasy, historical), entertainer (historical, real world, science fiction)</li><li><em>GM intrusions:</em> The audience is annoyed or offended. Musical instruments break. Paints dry in their pots. The words to a poem or song are forgotten.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.3hNnqc6w93iEtDcH]{Anecdote} (2 Intellect)</h3><p>You can lift the spirits of a group of creatures and help them bond together by entertaining them with an uplifting or pointed anecdote. Choose one task (other than an attack or defense task) related to your anecdote. Until you use a one-hour or longer recovery, those who pay attention to your story are trained in that task.</p><p>Alternatively, you can spend time interacting with a group of people within short range. As long as they are at least neutral toward you (rather than hostile), they become friendly toward you until you use a one-hour or longer recovery.</p><p>Action to initiate; one minute to complete.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.MH1pJIhrLHbB9W2H]{Inspiring Suggestion} (2 Intellect)</h3><p>When you make a helpful suggestion to an ally, they have a better chance of succeeding at what they’re doing. Choose an ally who can see and understand you, then suggest a specific action for them to take, such as “attack the leader” or “climb the wall.” If the ally chooses to take that exact action, they gain two assets on that task. First action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.EtnEfAbbZeK97vVX]{Knowing the Audience} (1 Intellect)</h3><p>You ascertain the general mood of a group of people within short range. If they are trying to conceal that information, you may attempt a difficulty 3 task to learn the truth of their attitude. On the following round, you also gain an asset to a single recognizing motive task regarding one person in that group to gain more detail and information about that individual. Last action.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.hc1i4GtbGQOaDB5i]{Inspiring Ease}</h3><p>Through stories, songs, art, or other forms of entertainment, you inspire your allies. When you and any number of allies spend a ten-hour recovery together (yours or theirs), the allies are inspired by you. Once per day, each inspired ally can ease one task. This inspiration remains while you remain within a long distance of them. The inspiration is suspended at greater distances, but resumes automatically if you get within range. The inspiration ends if you use a ten‑hour recovery while away from the ally. Ten‑hour recovery to initiate.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.rTvTspoO0HyFDPIy]{Rising Courage} (2 Intellect)</h3><p>A target you choose within immediate range has an asset to their next Intellect defense task and next initiative task. Enabler.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.C5B0szyYrbvqqYYb]{Find Motivation} (3+ Intellect)</h3><p>When your mind would be negatively affected by an effect of level 4 or less (psychic commands, illness, fear, boredom, mind control, and so on), you can ignore the effect. If the effect lasts for a while (such as fear or mind control), it has no power over you until you use a ten-minute or longer recovery. If the effect is instantaneous (such as a psychic blast that inflicts damage), it doesn’t affect you at all.</p><p><em>Effort:</em> Increase the maximum effect level you can ignore by 1.</p><p>Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.LrXiT8ZQZOa8fxWw]{Perfect Stranger} (3 Intellect)</h3><p>You completely throw yourself into a role, becoming almost unrecognizable until you use a one-hour or longer recovery. This often involves altering your voice, posture, accent, or clothing to “sell” this new guise.</p><p>All tasks to pretend to be someone other than yourself are eased. Three times while this ability is active, if you use Effort on an interaction or knowledge task related to this role, you gain a free level of Effort.</p><p>Action to initiate.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.e3lUA4Dgihw2J9zq]{Calm} (3 Intellect)</h3><p>If you succeed on an Intellect attack against a living foe who can see and hear you, you prevent them from attacking anyone or anything for one round by way of your jokes, song, or other performance. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.9D7JjvjPwntq7cC2]{Captivate or Inspire}</h3><p>You can use this ability in one of two ways.</p><p><em>Captivate:</em> Your words keep the attention of all NPCs in immediate range that hear them for as long as you speak, if you succeed on a persuasion, deception, or intimidation skill roll against a difficulty level equal to the highest level of an NPC in the crowd.</p><p><em>Inspire:</em> Your words inspire all NPCs that hear them, allowing them to perform tasks as if one level higher until you use a one-hour or longer recovery.</p><p>In either case, you choose which NPCs are affected. If anyone in the crowd is attacked while you’re trying to speak to them, you lose the crowd’s attention.</p><p>Action to initiate.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.eGEoAHs15FCrG4F9]{Willing Sacrifice}</h3><p>When you successfully draw the attack or take the attack meant for another character and you fail to dodge or block the attack, reduce the severity of the attack’s wound by one step (major to moderate, moderate to minor, minor to none).</p><p>You can draw or take more than one attack in a given round if all of the attacks were meant for one target.</p><p>Enabler.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.TRUNcdAPG4Af4iNd]{Master Entertainer}</h3><p>Your allies affected by Inspiring Ease can ease a second task each day, or ease one task by two steps instead of just one.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ET6PrJtDGeP0Lrgl]{Vindictive Performance} (5 Intellect)</h3><p>When you tell a joke, perform a song or poem, draw a picture, relate an anecdote, or otherwise provide entertainment, you can select one creature within short range who is able to understand you. During your performance, you heap indirect but biting derision on this creature. If you succeed, the creature doesn’t realize that they’ve become the victim of your performance until you wrap up the entertainment at a moment you choose in a way that strikes home. The creature takes 6 Intellect damage (ignores armor) and loses their next turn. One or more actions to initiate.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ],
+      "icon": "icons/tools/instruments/harp-gold-glowing.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3hNnqc6w93iEtDcH"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MH1pJIhrLHbB9W2H"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.EtnEfAbbZeK97vVX"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hc1i4GtbGQOaDB5i"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.rTvTspoO0HyFDPIy"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.C5B0szyYrbvqqYYb"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LrXiT8ZQZOa8fxWw"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.e3lUA4Dgihw2J9zq"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9D7JjvjPwntq7cC2"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.eGEoAHs15FCrG4F9"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.TRUNcdAPG4Af4iNd"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ET6PrJtDGeP0Lrgl"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Inspiring Suggestion",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.EtnEfAbbZeK97vVX",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hc1i4GtbGQOaDB5i"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.MH1pJIhrLHbB9W2H"
+        },
+        {
+          "name": "Knowing the Audience",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.MH1pJIhrLHbB9W2H",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.3hNnqc6w93iEtDcH",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.hc1i4GtbGQOaDB5i",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.rTvTspoO0HyFDPIy"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.EtnEfAbbZeK97vVX"
+        },
+        {
+          "name": "Anecdote",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.EtnEfAbbZeK97vVX",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.rTvTspoO0HyFDPIy"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.3hNnqc6w93iEtDcH"
+        },
+        {
+          "name": "Inspiring Ease",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.C5B0szyYrbvqqYYb"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.hc1i4GtbGQOaDB5i"
+        },
+        {
+          "name": "Rising Courage",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.LrXiT8ZQZOa8fxWw"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.rTvTspoO0HyFDPIy"
+        },
+        {
+          "name": "Find Motivation",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.e3lUA4Dgihw2J9zq",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9D7JjvjPwntq7cC2"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.C5B0szyYrbvqqYYb"
+        },
+        {
+          "name": "Perfect Stranger",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.e3lUA4Dgihw2J9zq",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.9D7JjvjPwntq7cC2"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.LrXiT8ZQZOa8fxWw"
+        },
+        {
+          "name": "Calm",
+          "tier": 4,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.eGEoAHs15FCrG4F9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.e3lUA4Dgihw2J9zq"
+        },
+        {
+          "name": "Captivate or Inspire",
+          "tier": 4,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.eGEoAHs15FCrG4F9"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.9D7JjvjPwntq7cC2"
+        },
+        {
+          "name": "Willing Sacrifice",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.TRUNcdAPG4Af4iNd",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ET6PrJtDGeP0Lrgl"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.eGEoAHs15FCrG4F9"
+        },
+        {
+          "name": "Master Entertainer",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "note": "Requires Inspiring Ease",
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.TRUNcdAPG4Af4iNd"
+        },
+        {
+          "name": "Vindictive Performance",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ET6PrJtDGeP0Lrgl"
+        }
+      ]
+    }
+  }
+}

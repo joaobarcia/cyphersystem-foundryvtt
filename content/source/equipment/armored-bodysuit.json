@@ -1,0 +1,25 @@
+{
+  "_id": "IoftRXoRRhoIXGLa",
+  "name": "Armored bodysuit",
+  "type": "armor",
+  "folder": "Armor",
+  "img": "icons/equipment/chest/tech-green.webp",
+  "system": {
+    "description": "<p>Medium armor</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "medium armor",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

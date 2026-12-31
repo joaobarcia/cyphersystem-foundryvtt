@@ -1,0 +1,33 @@
+{
+  "_id": "9GOiLO4GRIPSIJxK",
+  "name": "Medium blaster pistol",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/guns/pistol-energy-blast.webp",
+  "system": {
+    "description": "<p>Medium weapon, long range; fantastic-level technology</p>",
+    "price": {
+      "category": "expensive"
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "long range",
+      "notes": "fantastic-level technology"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Speed"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "space-opera"
+      ]
+    }
+  }
+}

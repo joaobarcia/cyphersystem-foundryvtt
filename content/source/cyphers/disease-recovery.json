@@ -1,0 +1,22 @@
+{
+  "_id": "EujrqVdTOIYw6QGT",
+  "name": "Disease Recovery",
+  "type": "cypher",
+  "img": "icons/skills/wounds/illness-disease-glowing-green.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> One disease of level 4 or lower that is currently in your system has no further effect on you.</p><p><strong>Explanation:</strong> You have a strong immune system. You’ve been exposed to this disease before. The strain of infection was already weakened before it got to you.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

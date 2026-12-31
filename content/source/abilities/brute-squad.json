@@ -1,0 +1,31 @@
+{
+  "_id": "52omjT3FeJpHKnmO",
+  "name": "Brute Squad",
+  "type": "ability",
+  "img": "icons/environment/people/infantry.webp",
+  "system": {
+    "description": "<p>You can perform two Might tasks on this turn, one with your normal action and one with an extra action. For example, you could make a melee attack and smash open a door, throw a heavy couch and jump over a wall, or make two melee attacks. Enabler.</p>",
+    "basic": {
+      "cost": "8",
+      "pool": "Might"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

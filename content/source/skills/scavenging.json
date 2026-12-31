@@ -1,0 +1,32 @@
+{
+  "_id": "QiBy7CL4BJ2tecHM",
+  "name": "Scavenging",
+  "type": "skill",
+  "img": "icons/environment/settlement/rubble-scrap-refuse-wood-metal.webp",
+  "system": {
+    "description": "<p>You’re experienced in scavenging for food, water, shelter, and when you’re especially lucky, a random piece of postapocalyptic equipment. A scavenging task attempt usually requires a minimum of ten minutes but could stretch to two to four hours spent searching through the rubble and ruins.</p><p>Scavenging and Related Tasks</p><table><tr><th><strong>Level</strong></th><th><strong>Task</strong></th></tr><tr><td>5</td><td>Find enough food and clean water for a group of five characters to eat and drink for one day</td></tr><tr><td>5</td><td>Find a place of relative safety to regroup, take shelter from the elements, and hide from other dangerous groups or creatures</td></tr><tr><td>–</td><td>The task is hindered by one step for every two more people (above five) a scavenger tries to find resources or a refuge for</td></tr><tr><td>+</td><td>The task is eased by one step for every two fewer people (below five) a scavenger tries to find resources or a refuge for</td></tr></table><blockquote><p>Scavenging is most appropriate for postapocalypse settings with easy access to the ruins of a fallen civilization that still contain potentially useful things, including preserved food and potable water. In other genres, or if attempting to find useful things in the wilderness, use outdoor survival.</p></blockquote>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Intellect"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

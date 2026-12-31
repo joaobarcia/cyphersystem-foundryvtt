@@ -1,0 +1,40 @@
+{
+  "_id": "PFei2oVtIAeBoaap",
+  "name": "Flight",
+  "type": "cypher",
+  "img": "icons/magic/control/buff-flight-wings-blue.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you can fly at your normal ground movement speed in any direction. You can carry additional weight (up to about the weight of an average adult human), slowing your movement to about an immediate distance as your action, but any more weight than that prevents you from flying.</p><blockquote><p>The specific mechanism of your flight varies for each flight cypher. One might carry you on a translucent force field that you mentally control, another might temporarily give you wings, and another might propel you with jets of air.</p></blockquote><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Flight",
+        "fantasy": "Cloak of Flying",
+        "scienceFiction": "Jetpack"
+      },
+      "icons": {
+        "standard": "icons/magic/control/buff-flight-wings-blue.webp",
+        "fantasy": "icons/equipment/back/cloak-collared-feathers-green.webp",
+        "scienceFiction": "icons/commodities/tech/engine-thrust-jet.webp"
+      },
+      "power": "medium"
+    }
+  }
+}

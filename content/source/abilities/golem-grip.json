@@ -1,0 +1,27 @@
+{
+  "_id": "Te2M59QuyHbm4IRZ",
+  "name": "Golem Grip",
+  "type": "ability",
+  "img": "icons/magic/earth/construct-stone-long-arms.webp",
+  "system": {
+    "description": "<p>You can easily grab foes with your stone fists. Make an eased attack against a foe. If you succeed, you restrict their movement, preventing them from moving away and hindering their physical attacks and attempts to break free.</p><p>If the target attempts to break free as their action, you must make a Might roll to continue holding them.</p><p>If you are holding a target, you can squeeze them automatically on your turn (no roll required), inflicting 4 damage.</p><p>Action.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Might"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

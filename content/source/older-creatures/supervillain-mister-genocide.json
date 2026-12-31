@@ -1,0 +1,41 @@
+{
+  "_id": "6647356ba8bd00c2",
+  "name": "Mister Genocide",
+  "type": "npc",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "Superheroes",
+  "system": {
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>People with amazing abilities who use them for evil earn the label of supervillain.</p><p>Real name Alfred Webster, Mister Genocide has the unfortunate ability to synthesize deadly poison from his skin. His touch can kill, but if he wishes it, so can his spittle or even his breath.</p><p>Anyone who spends too much time in Mister Genocide’s presence becomes ill, even if the villain isn’t actively using his power. Thus, his cronies usually wear gas masks and protective clothing. Mister Genocide has promoted himself to the head of the mob in the city where he resides and is always looking to expand his operations, sometimes at the expense of other criminals.</p><p>When victims are killed by Mister Genocide’s poison, their skin and the whites of their eyes take on a bright green hue, which increases the terror that normal people feel regarding him. Even superheroes have been brought down by his toxins.</p><p>Mister Genocide sometimes teams up with Anathema, because the red mountain is the only villain who can withstand the poison that Genocide constantly emits.</p><p>Assume that Mister Genocide has two power shifts in his poison power, one in intelligence, and two in resilience. These shifts are already figured into his modifications and other stats.</p><p><strong>Motive:</strong> Accumulate power</p><p><strong>Environment:</strong> Anywhere crime lords congregate</p><p><strong>Damage Inflicted:</strong> @NewCypher[Speed damage; see Combat]{5 points; see Combat}</p><p><strong>Movement:</strong> Short</p><p><strong>Modifications:</strong> Poison breath attack and Might defense as level 7; Intellect defense and evil genius as level 6</p><p><strong>Combat:</strong> Targets touched by Mister Genocide must make a difficulty 7 Might defense roll or take 5 points of Speed damage (ignores Armor) from the poison transmitted. Worse, the poison continues to inflict 2 points of Speed damage each round until the victim succeeds at a Might defense roll.</p><p>Every other round, Mister Genocide can make a level 7 poison attack that can affect up to ten victims within short range as a single action. Those who fail a Might defense roll take 7 points of Speed damage (ignores Armor) and spend a round helpless as they cough and gag. The inhalant poison does not continue to inflict damage each round.</p><p>Mister Genocide is immune to most venoms, toxins, and poisons.</p><p><strong>Interaction:</strong> Certifiably insane, Mister Genocide likes to kill people. He may negotiate for a while, but if there is not enough gain to be had, he might kill everyone with a breath just for the fun of watching them suffocate and turn green.</p><p><strong>Use:</strong> Gang warfare between two criminal organizations is shooting up downtown, and many innocent bystanders caught in the crossfire end up bullet-ridden or poisoned (with green skin). Someone needs to put a stop to Mister Genocide.</p><p><strong>Loot:</strong> The supervillain carries currency equivalent to 1d6 expensive items, a cypher or two, and a variety of poisoned knives, needles, and vials.</p><p><strong>GM Intrusion:</strong> A character affected by the poison must make a second Might defense roll or fall unconscious from shock. Unconsciousness lasts for up to a minute, or until the victim is jostled awake.</p><p><strong>Genres:</strong> Superheroes</p><p><strong>Older edition:</strong> Cypher System Rulebook, page 359@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Mister Genocide",
+    "texture": {
+      "src": "icons/magic/death/skull-poison-green.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [],
+      "source": {
+        "book": "Cypher System Rulebook",
+        "page": 359
+      }
+    }
+  }
+}

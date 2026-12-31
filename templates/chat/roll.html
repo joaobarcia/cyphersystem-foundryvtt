@@ -1,0 +1,46 @@
+<div class="roll-card">
+  {{!-- What was rolled --}}
+  <div class="roll-card-title">
+    {{#if image}}<img src="{{image}}" />{{else if icon}}<i class="{{icon}}"></i>{{/if}}
+    <span>{{title}}</span>
+    {{#unless skipRoll}}
+      <div class="chat-card-buttons" data-actor-uuid="{{actorUuid}}">
+        {{#if regainPoints}}
+          <a class="regain-points" data-tooltip="{{localize 'CYPHERSYSTEM.RegainPoints'}}" data-user="{{user}}" data-actor-uuid="{{actorUuid}}" data-cost="{{data.costTotal}}" data-pool="{{data.pool}}" data-teen="{{data.teen}}"><i class="fas fa-coins"></i></a>
+        {{/if}}
+        <a class="reroll-stat" data-tooltip="{{localize 'CYPHERSYSTEM.RerollHint'}}" data-user="{{user}}" data-data="{{dataString}}"><i class="cypher-die"></i></a>
+      </div>
+    {{/unless}}
+  </div>
+  {{#if attack}}<div class="roll-card-note">{{attackSummary attack}}</div>{{/if}}
+  {{#each notes as |note|}}<div class="roll-card-note">{{note}}</div>{{/each}}
+
+  {{!-- The most important numbers --}}
+  <div class="roll-card-numbers">
+    {{#each numbers as |number|}}
+      <div class="{{number.class}}">{{localize number.label}}<b>{{number.value}}</b></div>
+    {{/each}}
+  </div>
+  {{#each results as |result|}}<div class="roll-card-result {{result.class}}">{{result.text}}</div>{{/each}}
+
+  {{!-- Buttons of the new Cypher --}}
+  {{{extraButtons}}}
+
+  {{!-- Everything else --}}
+  {{#if description}}
+    <details {{#if showDescription}}open{{/if}}>
+      <summary>{{localize "CYPHERSYSTEM.Description"}}</summary>
+      <div class="chat-card-item-description">
+        {{{description}}}
+      </div>
+    </details>
+  {{/if}}
+  {{#if details}}
+    <details {{#if showDetails}}open{{/if}}>
+      <summary>{{localize "CYPHERSYSTEM.Details"}}</summary>
+      {{#each details as |detail|}}
+        <div class="roll-card-detail"><span>{{detail.label}}</span><span>{{detail.value}}</span></div>
+      {{/each}}
+    </details>
+  {{/if}}
+</div>

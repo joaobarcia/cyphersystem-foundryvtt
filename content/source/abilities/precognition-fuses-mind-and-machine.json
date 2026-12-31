@@ -1,0 +1,27 @@
+{
+  "_id": "FrXUoYJ0Hz3g6PaW",
+  "name": "Precognition (Fuses Mind and Machine)",
+  "type": "ability",
+  "img": "icons/commodities/tech/clock-watch-stopwatch.webp",
+  "system": {
+    "description": "<p>You dimly sense the future until you use a ten-minute or longer recovery. During this time, you gain the following benefits:</p><ul><li>You gain an asset on defense tasks.</li><li>You can predict the actions of those around you. You gain an asset to seeing through deceptions and attempts to betray you as well as avoiding traps and ambushes.</li><li>You know what people are probably thinking and what they will say before they say it. You gain an asset to all interaction tasks.</li></ul><p>Enabler.</p>",
+    "basic": {
+      "cost": "6",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

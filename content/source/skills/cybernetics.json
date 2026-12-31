@@ -1,0 +1,29 @@
+{
+  "_id": "JIZzSZiBLTp8aAPH",
+  "name": "Cybernetics",
+  "type": "skill",
+  "img": "icons/commodities/tech/robotics-frame-steel-blue.webp",
+  "system": {
+    "description": "<p>You’re knowledgeable about cybernetic prosthetics, enhancements, and related machine-body and machine-mind devices, with some practice in installing, maintaining, repairing, and removing them.</p>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Intellect"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ]
+    }
+  }
+}

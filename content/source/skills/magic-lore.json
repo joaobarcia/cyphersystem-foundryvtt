@@ -1,0 +1,26 @@
+{
+  "_id": "6NuqcIz15aMQc1Ua",
+  "name": "Magic lore",
+  "type": "skill",
+  "img": "icons/sundries/books/book-embossed-jewel-blue-red.webp",
+  "system": {
+    "description": "<p>You’ve studied magical traditions of many different sorts and know something about the different organizations and schools, leading magical practitioners, sources of power, fabled artifacts, and more. Your lore helps you identify magic items, the potential purpose of a strange ritual, or how an active spell is working, or gain some similar insight. By spending a minute concentrating on an object or area, you can determine if there is any magic present; by examining a magical object or area and making a magic lore roll against the target’s level, you can determine the magic’s general purpose or function.</p><blockquote><p>Magic lore might be called “occultism” in real-world or science fiction settings where magic isn’t real (or, at least, is generally <em>believed</em> not to be real).</p></blockquote>",
+    "basic": {
+      "rating": "Trained"
+    },
+    "settings": {
+      "rollButton": {
+        "pool": "Intellect"
+      },
+      "general": {
+        "initiative": false,
+        "defense": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

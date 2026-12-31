@@ -1,0 +1,31 @@
+{
+  "_id": "N1bbU2n2k1bSRiUM",
+  "name": "Exceptional Follower",
+  "type": "ability",
+  "img": "icons/environment/people/infantry-armored.webp",
+  "system": {
+    "description": "<p>You gain a level 3 follower.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

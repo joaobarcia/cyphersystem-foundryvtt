@@ -1,0 +1,40 @@
+{
+  "_id": "UfehhUdT6OIaxhcc",
+  "name": "Knowledge Augmentation",
+  "type": "cypher",
+  "img": "icons/skills/trades/academics-book-study-purple.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you gain two assets in one area of knowledge. Roll on the table below to find what kind of knowledge the cypher provides.</p><ul><li><strong>d00 Knowledge</strong></li><li>01–07 Astronomy</li><li>08–15 Biology</li><li>16–23 Chemistry</li><li>24–31 Geology</li><li>32–39 History</li><li>40–47 Magic lore</li><li>48–54 Mathematics</li><li>55–61 Philosophy</li><li>62–69 Physics</li><li>70–77 Psychic lore</li><li>78–84 Psychology</li><li>85–92 Religious lore</li><li>93–00 Other (campaign-specific)</li></ul><blockquote><p><strong>Knowledge augmentation GM intrusion:</strong> The character becomes addicted to the instant training from the cypher, permanently hindering one skill that they’ve used this sort of cypher for.</p></blockquote><p><strong>Power:</strong> Low</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Knowledge Augmentation",
+        "fantasy": "Potion of Knowledge",
+        "scienceFiction": "Academic Implant"
+      },
+      "icons": {
+        "standard": "icons/skills/trades/academics-book-study-purple.webp",
+        "fantasy": "icons/consumables/potions/bottle-pear-corked-labeled-ornamental-purple.webp",
+        "scienceFiction": "icons/commodities/tech/usb-thumb-drive.webp"
+      },
+      "power": "low"
+    }
+  }
+}

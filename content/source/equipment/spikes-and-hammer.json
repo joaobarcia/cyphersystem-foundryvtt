@@ -1,0 +1,22 @@
+{
+  "_id": "rYdihDs19gV36Dw3",
+  "name": "Spikes and hammer",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/tools/hand/hammer-and-nail.webp",
+  "system": {
+    "description": "<p>10 spikes</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

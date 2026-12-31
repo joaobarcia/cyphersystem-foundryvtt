@@ -1,0 +1,32 @@
+{
+  "_id": "s0PGcZDorZdiRA5g",
+  "name": "Machete",
+  "type": "attack",
+  "folder": "Weapons",
+  "img": "icons/weapons/swords/scimitar-broad.webp",
+  "system": {
+    "description": "<p>Medium weapon</p>",
+    "price": {
+      "category": "moderate"
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "",
+      "notes": ""
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "real-world",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

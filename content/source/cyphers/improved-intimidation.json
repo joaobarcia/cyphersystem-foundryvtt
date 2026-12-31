@@ -1,0 +1,22 @@
+{
+  "_id": "wlSn8y0RAB9Fg9Hp",
+  "name": "Improved Intimidation",
+  "type": "cypher",
+  "img": "icons/skills/social/intimidation-impressing.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> You have three assets on your intimidation task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.</p><p><strong>Explanation:</strong> You remind a foe of someone they’re afraid of. That vein in your forehead just started throbbing. They greatly underestimated how tough you look.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": []
+    }
+  }
+}

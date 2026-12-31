@@ -3,7 +3,7 @@
     <li class="item flexrow item-header">
       <div class="item-name">
         {{#if (eq actor.system.settings.equipment.cyphers.label "")}}
-          {{localize 'CYPHERSYSTEM.Cyphers'}}
+          {{rulesLink 'CYPHERSYSTEM.Cyphers' 'Cyphers'}}
         {{else}}
           {{actor.system.settings.equipment.cyphers.label}}
         {{/if}}
@@ -18,9 +18,14 @@
           <input class="input-cypher-limit" type="text" name="system.equipment.cypherLimit" value="{{actor.system.equipment.cypherLimit}}" {{sheetSettings.disabledStaticStats}} />
         </div>
       {{/if}}
-      <div class="item-quantity">
-        {{localize 'CYPHERSYSTEM.Level'}}
-      </div>
+      {{!-- In the new Cypher, the level depends on the type and rarely matters --}}
+      {{#if sheetSettings.isNewUI}}
+        <div class="item-quantity cypher-type">{{localize 'CYPHERSYSTEM.Type'}}</div>
+      {{else}}
+        <div class="item-quantity">
+          {{localize 'CYPHERSYSTEM.Level'}}
+        </div>
+      {{/if}}
       <div class="item-controls flexrow">
         <a class="item-control {{disabled ./sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.CreateItem'}}" data-type="cypher" data-action="itemCreate">
           <i class="fa-item fas fa-plus"></i>

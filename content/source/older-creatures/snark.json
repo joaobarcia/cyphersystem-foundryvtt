@@ -1,0 +1,43 @@
+{
+  "_id": "465e2b5446e1ffec",
+  "name": "Snark",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-hooked-purple.webp",
+  "folder": "Fairy Tale",
+  "system": {
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 21,
+        "max": 21
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 2
+    },
+    "description": "<p>The snark is unimaginable. It is a Boojum, you see. An agony in eight fits. Part snail and shark and bark and snake and snarl. It has feathers that bite, claws that catch, and jaws that snatch. It softly and suddenly vanishes away, never to be met with again. It smells of the will-o-wisp, sleeps late in the day, and breathes fire when it finds something funny (which is nearly never).</p><p><strong>Motive:</strong> Unfathomable</p><p><strong>Environment:</strong> Upon islands filled with chasms and crags, near bathing machines, and around those whose coats are too tight in the waist</p><p><strong>Movement:</strong> Short when moving perpendicular; long when moving sideways</p><p><strong>Modifications:</strong> Invisibility, shapeshifting, confusion, and mimsy as level 8</p><p><strong>Combat:</strong> Inflicts @NewCypher[a moderate wound]{5 points of damage} with biting feathers, catching claws, and snatching jaws. Also blows out a stream of fire that can light a match or @NewCypher[inflict a minor wound on]{inflict 3 points of damage to} everyone in close range.</p><p><strong>Interaction:</strong> Not recommended.</p><p><strong>Use:</strong> The characters are given the impossible task of hunting a snark. Whether or not they actually find one, they have grand adventures along the way.</p><p><strong>Loot:</strong> The frabjous joy of catching the impossible, improbable, unimaginable snark.</p><p><strong>GM Intrusion:</strong> Everything about the snark is a GM intrusion.</p><p><strong>Genres:</strong> Fairy Tale</p><p><strong>Older edition:</strong> We Are All Mad Here, page 110@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Snark",
+    "texture": {
+      "src": "icons/creatures/claws/claw-hooked-purple.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Fairy Tale"
+      ],
+      "source": {
+        "book": "We Are All Mad Here",
+        "page": 110
+      }
+    }
+  }
+}

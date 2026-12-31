@@ -1,3 +1,5 @@
+import {isNewCypher} from "../utilities/rules-edition.js";
+
 /**
  * Extend the base Actor entity by defining a custom roll data structure which is ideal for the Cypher system.
  * @extends {Actor}
@@ -10,6 +12,20 @@ export class CypherActor extends Actor {
     // prepareBaseData(), prepareEmbeddedDocuments() (including active effects),
     // prepareDerivedData().
     super.prepareBaseData();
+  }
+
+  // Pools of the new Cypher never have less than 0 points. The classic rules stay as they are.
+  async _preUpdate(changes, options, user) {
+    if ((await super._preUpdate(changes, options, user)) === false) return false;
+    if (this.type != "pc" || !isNewCypher()) return;
+    for (const pools of [changes.system?.pools, changes.system?.teen?.pools]) {
+      for (const pool of Object.values(pools ?? {})) {
+        if (!(pool?.value < 0)) continue;
+        pool.value = 0;
+        // If it was 0 before, nothing changes, but the sheet may show the number that was entered
+        if (this.sheet?.rendered) this.sheet.render();
+      }
+    }
   }
 
   prepareDerivedData() {
@@ -55,35 +71,22 @@ export class CypherActor extends Actor {
     systemData.teen.combat.armor.armorValueTotal = teenArmorTotal;
     systemData.teen.combat.armor.speedCostTotal = teenSpeedCostTotal;
 
-    // Calculate total modifier of attacks
-    for (let i of actorData.items) {
-      if (i.type == 'attack') {
-
-        let skillRating = 0;
-        // parseInt to correct old error
-        let modifiedBy = parseInt(i.system.basic.steps);
-        let totalModifier = 0;
-        let totalModified = "";
-
-        if (i.system.basic.skillRating == "Inability") skillRating = -1;
-        if (i.system.basic.skillRating == "Trained") skillRating = 1;
-        if (i.system.basic.skillRating == "Specialized") skillRating = 2;
-
-        if (i.system.basic.modifier == "hindered") modifiedBy = modifiedBy * -1;
-
-        totalModifier = skillRating + modifiedBy;
-
-        if (totalModifier == 1) totalModified = game.i18n.localize("CYPHERSYSTEM.eased");
-        if (totalModifier >= 2) totalModified = game.i18n.format("CYPHERSYSTEM.easedBySteps", {amount: totalModifier});
-        if (totalModifier == -1) totalModified = game.i18n.localize("CYPHERSYSTEM.hindered");
-        if (totalModifier <= -2) totalModified = game.i18n.format("CYPHERSYSTEM.hinderedBySteps", {amount: Math.abs(totalModifier)});
-
-        // Assign and return
-        if (i.system.totalModified != totalModified) {
-          i.system.totalModified = totalModified;
-          this.actor.updateEmbeddedDocuments("Item", [i]);
-        }
-      }
-    }
+    prepareWounds(systemData.combat.wounds);
+    prepareWounds(systemData.teen.combat.wounds);
   }
+}
+
+function prepareWounds(wounds) {
+  if (!wounds) return;
+  for (const severity of ["minor", "moderate", "major"]) {
+    if (!wounds[severity]) continue;
+    const extra = Math.min(3, Math.max(0, Number.parseInt(wounds[severity].extra, 10) || 0));
+    wounds[severity].max = 3 + extra;
+    wounds[severity].value = Math.min(
+      Math.max(Number.parseInt(wounds[severity].value, 10) || 0, 0),
+      wounds[severity].max
+    );
+  }
+  wounds.dead = (wounds.major.value >= wounds.major.max)
+  wounds.hindered = (wounds.moderate.value >= wounds.moderate.max ? 1 : 0) + wounds.major.value
 }

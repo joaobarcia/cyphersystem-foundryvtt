@@ -1,0 +1,27 @@
+{
+  "_id": "hsA1DtTrcxKQ01mD",
+  "name": "Steady Hand",
+  "type": "ability",
+  "img": "icons/equipment/hand/gloves-leather-tan.webp",
+  "system": {
+    "description": "<p>Using your telekinesis to stabilize yourself or improve your grip, you gain a free level of Effort to use on one physical noncombat task. You can’t use this ability again until after you take a recovery action. Enabler.</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

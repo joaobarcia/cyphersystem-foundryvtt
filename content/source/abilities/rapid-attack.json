@@ -1,0 +1,31 @@
+{
+  "_id": "Xqde9ZYpMZsZlyin",
+  "name": "Rapid Attack",
+  "type": "ability",
+  "img": "icons/skills/melee/blade-tips-triple-steel.webp",
+  "system": {
+    "description": "<p>You make an additional attack on your turn with your chosen weapon. You can use this ability only once per round. Enabler.</p>",
+    "basic": {
+      "cost": "3",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

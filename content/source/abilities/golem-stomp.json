@@ -1,0 +1,27 @@
+{
+  "_id": "HjUK3cn9eMaKTEMT",
+  "name": "Golem Stomp",
+  "type": "ability",
+  "img": "icons/magic/earth/construct-stone.webp",
+  "system": {
+    "description": "<p>You stomp on the ground with all of your strength, creating a shock wave. Make separate attacks against three creatures in immediate range. Each creature you hit takes 3 damage and you choose if they are pushed out of immediate range or are knocked prone. Action.</p>",
+    "basic": {
+      "cost": "4",
+      "pool": "Might"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "qgxi9V6WewZhLiGL",
+  "name": "Quick Draw",
+  "type": "ability",
+  "img": "icons/weapons/guns/pistol-revolver-leather-grip.webp",
+  "system": {
+    "description": "<p>Once per turn if you take down a foe with your medium or heavy ranged attack, you can immediately make another attack on that same turn against a new foe within short range as an extra action on your turn. Enabler.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

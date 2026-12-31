@@ -1,0 +1,61 @@
+{
+  "_id": "CWZuVgGPil9y1Jvi",
+  "name": "Operative",
+  "content": "<p>You imagine yourself as the glitch in the system, or the “ghost in the machine” that gets in and then out without alerting automated surveillance until you’re already elsewhere. As far as your foes are concerned, you’re one of them, blending in with everyone else so that no one suspects you’re an operative working for the enemy. But if you are caught out, you don’t hesitate—you eliminate those who recognize you so quickly that they can’t raise the alarm.</p><p>Some situations would benefit from having someone on your team already on the inside, which is perfect for you. Or at least someone who doesn’t draw enemy fire until you can slip past perimeter security to shut down surveillance and/or take out guards who don’t realize you’re a foe.</p><h2>Background Options</h2><ul><li>Orphaned, you survived in the hidden places of the spinning space habitat and spent most of your life alone. Today, you try to break out of that life and mindset, hoping to find friends despite how everything you’ve learned fights against that.</li><li>On your last job, you discovered the corporation was into explicitly illegal activities.</li><li>Your parents’ belief that you’re a musician who plays various gigs was recently shaken.</li><li>Your family’s moon mine was illegally seized by a megacorp. Now you work to expose and dismantle megacorps whenever you can.</li><li>The stray data modules you grabbed on your last job turned out to contain classified info.</li><li>They hired you to be a body double, but you fled after they told you to assassinate your target first.</li><li>Raised from childhood to be an assassin, you escaped the daily tortures to make a new life for yourself. One day you hope to find and punish those who hurt you.</li><li>Last month you discovered that your employers in turn work for a mysterious secret group.</li></ul><h2>Operative Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +2 to Speed Pool</li><li>Add +2 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light and medium armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapon)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.6L5xNTbeJb2HoNC6]{Escape} (2+ Speed)</h3><p>When you roll to escape (such as slipping your restraints, squeezing through the bars, breaking the grip of a creature holding you, or pulling free from sucking quicksand) and your roll is less than a 9, treat the roll as a 9. (This means you don’t get a GM intrusion if you roll a 1.)</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xpss79iuvcAOXXjA]{Sneak Attack} (1 Speed)</h3><p>If you use a light weapon to attack a foe under one of the following conditions, your attack inflicts +5 damage. (This ability doesn’t work with medium or heavy weapons.)</p><ul><li>You attack with surprise.</li><li>An ally uses their action to ease your attack.</li><li>Your foe’s defenses are hindered due to some other ongoing direct distraction.</li><li>Your foe is unable to take their next turn due to some disabling attack or situation.</li></ul><p>First action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ENgkbTyJQNhzjU9R]{Spin Identity} (2+ Intellect)</h3><p>When you roll to convince an intelligent creature (including computers and surveillance systems) that you are someone or something other than who you actually are, and your roll is less than a 6, treat the roll as a 6. (This means you don’t get a GM intrusion if you roll a 1.)</p><p>This ability doesn’t let you impersonate a specific individual. Instead, you convince onlookers that you are someone they do not know belonging to a certain category of people. “I’m with the government.” “I’m just a simple traveler going about my business.” “Your commander sent me.”</p><p>Successful uses of Spin Identity persist until you use a ten-minute or longer recovery, unless your actions or other circumstances reveal your true identity earlier.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 12.</p><h2>Operative Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A molecular blade, appropriate clothing, @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.kcO57FpXgew5Zbvt]{spray-on impact armor} (ten uses), extra clothes and accessories for disguise, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1]{smart device} (glasses, badge, ring, or the like), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA]{breather}, an environmental tent, a single-use @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk]{vacuum suit}, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv]{everlight}, two days of rations and water, a grooming and toiletry kit, and eyeshades. Your character also starts with currency equivalent to a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction"
+      ],
+      "icon": "icons/weapons/guns/pistol-automatic-silenced.webp",
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "speed": 2,
+          "intellect": 2
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor",
+          "mediumArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.kcO57FpXgew5Zbvt",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wTvUNQnlhgSe4bvk",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.6L5xNTbeJb2HoNC6"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xpss79iuvcAOXXjA"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ENgkbTyJQNhzjU9R"
+          }
+        ]
+      }
+    }
+  }
+}

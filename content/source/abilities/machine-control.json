@@ -1,0 +1,28 @@
+{
+  "_id": "F8AH6TWqbvWyE2Jm",
+  "name": "Machine Control",
+  "type": "ability",
+  "img": "icons/commodities/tech/lever.webp",
+  "system": {
+    "description": "<p>You use your knowledge of robot commands and controls against a robot, mechanized system, or intelligent machine within short range (or within short range of a device you can remotely transmit signals from). Choose whether you want to command one creature or deactivate multiple creatures, and make separate Intellect attack rolls against each target. If your roll is less than a 6, treat the roll as a 6. (This means you don’t get a GM intrusion if you roll a 1.)</p><p><em>Command:</em> Success means you take active control of your target until you use a ten-minute or longer recovery, commanding it to do simple tasks on your behalf while you concentrate.</p><p><em>Deactivate:</em> Success means you make affected targets unable to take actions for as long as you concentrate on them.</p><p><em>Effort:</em> Increase the minimum number rolled for this ability by 3.</p><p>Action to initiate.</p><p><em>At tier 3:</em> The minimum number rolled for this ability increases to 9.</p>",
+    "basic": {
+      "cost": "2+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

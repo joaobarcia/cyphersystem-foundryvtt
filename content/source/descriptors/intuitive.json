@@ -1,0 +1,26 @@
+{
+  "_id": "6iT97DAzwKP0oj5H",
+  "name": "Intuitive",
+  "content": "<p>You are often tickled by a sense of knowing what someone will say, how they will react, or how events might unfold. Maybe you have a mutant sense, maybe you can see a few moments ahead through time, or maybe you’re just good at reading people and extrapolating a situation. Whatever the case, many who look into your eyes immediately glance away, as if afraid of what you might see in their expression.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.s90AGmxzc0upyWxX]{psychology} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.mTIfxIkwwjmbbrC3]{recognizing motive}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "icon": "icons/magic/light/orb-lightbulb-gray.webp",
+      "changes": {
+        "pools": {
+          "intellect": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.s90AGmxzc0upyWxX",
+              "Compendium.cyphersystem.new-cypher-skills.Item.mTIfxIkwwjmbbrC3"
+            ],
+            "text": "Trained in psychology or recognizing motive"
+          }
+        ]
+      }
+    }
+  }
+}

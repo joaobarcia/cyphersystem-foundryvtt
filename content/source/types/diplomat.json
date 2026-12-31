@@ -1,0 +1,58 @@
+{
+  "_id": "YUyQxTXeuNwwqYoj",
+  "name": "Diplomat",
+  "content": "<p>You play the long game while everyone else is reacting to the latest provocation. You know how to smile, flatter, and offer gifts to your potential new ally, even when you’d prefer to jump across the table and strangle them. Sometimes less obvious means are required for negotiation. When possible, you try to discover as much as you can about who you’ll be talking to. If they won’t do as you ask initially, perhaps they’ll make a deal in light of something they need that you can help arrange—or, if you’re not above making veiled threats, because you know something they’d prefer not come out.</p><p>You understand others, so you’re probably someone who can advise and assist teammates and serve as an intermediary between your allies and strangers. Many times, a bit of diplomacy—or a bit of distraction through verbal diversion—is what allows the rest of the team to reach a sensitive location, talk your way out of the same, or, when the stakes are really high, avoid escalating tensions.</p><h2>Background Options</h2><ul><li>Your family was part of an asteroid co-op, but your big mouth got you voted out and now you seek to better yourself.</li><li>You brokered a deal between two multiplanetary corps last month, ending years of hostility.</li><li>You, your parents, and your siblings went down in a moon shuttle crash when you were young. You’ve always suspected a conspiracy was behind it but haven’t found any hard evidence. Yet.</li><li>You were recently fired by the new head of the government bureau that employed you.</li><li>One of your colleagues, a fellow analyst in a spy agency, was recently charged with treason.</li><li>You were last in your graduating class, roundly reviled by your classmates, yet here you are, determined to make a difference and prove them all wrong.</li><li>You can’t say anything about your biggest diplomatic success lest you risk renewed war.</li><li>Your grandchild helps keep you doing what you do—they deserve a better future.</li></ul><h2>Diplomat Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +1 to Speed Pool</li><li>Add +3 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light armor</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ArJUsEgRRg3wbWYy]{Connected} (2+ Intellect)</h3><p>You know people who get things done—not just respected people in positions of authority, but also a variety of online hackers and regular street criminals. These people are not necessarily your friends and might not be trustworthy, but they owe you a favor or two. When you use this ability, you remember or otherwise establish a level 2 contact you can reach out to in a specific location. You and your GM can work out the specifics.</p><p><em>Effort:</em> Increase the level of the new contact by 1.</p><p>This ability renews when you access a new location or when at least a month has elapsed in the same location where you last used this ability.</p><p>Enabler.</p><p><em>At tier 3:</em> You can establish two contacts in a specific location simultaneously.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Nay4jPpOuWCEaMft]{Fast Talk} (1 Intellect)</h3><p>When speaking with an intelligent creature who can understand you and isn’t hostile, you convince them to take one reasonable action in the next round. A reasonable action must be agreed upon by your GM; it should not put the creature or its allies in obvious danger or be wildly out of character. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.HBtO8bPv7c7R0lGD]{Inspiring Suggestion} (2 Intellect)</h3><p>Choose an ally who can see and easily understand you. Suggest a specific action for them to take, such as “attack the leader” or “climb the wall.” If the ally chooses to take that exact action on their next turn, they gain two assets on that task. First action.</p><h2>Diplomat Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A briefcase (vacuum-proof), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.FHcSj2juKKsGCfBl]{surelock} (to keep others out of your briefcase), appropriate clothing, an extra set of very fine clothing, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1]{smart device} (glasses, badge, ring, or the like), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA]{breather}, an environmental tent, an @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv]{everlight}, two days of rations and water, a grooming and toiletry kit, and eyeshades. Your character also starts with currency equivalent to a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera"
+      ],
+      "icon": "icons/skills/social/diplomacy-handshake.webp",
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "speed": 1,
+          "intellect": 3
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor"
+        ],
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.1RAlNIm8Dol92cQ1",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.wGcjiSQySjzkWlKv",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.HkKMjwoDPWdb16AA",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.FHcSj2juKKsGCfBl"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ArJUsEgRRg3wbWYy"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Nay4jPpOuWCEaMft"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.HBtO8bPv7c7R0lGD"
+          }
+        ]
+      }
+    }
+  }
+}

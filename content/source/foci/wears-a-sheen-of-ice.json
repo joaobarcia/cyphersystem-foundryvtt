@@ -1,0 +1,170 @@
+{
+  "_id": "ZzZuV0Ji0awjwB8W",
+  "name": "Wears a Sheen of Ice",
+  "content": "<p>You command the wintry power of cold and ice.</p><ul><li><em>Genre themes:</em> elemental ancestry (fantasy), lord of ice (superhero)</li><li><em>GM intrusions:</em> Ice makes surfaces slippery. Extreme cold causes objects to crack and break.</li></ul><h2>Tier 1</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.H02U5yNB7h9R5iQK]{Cool Water} (1 Intellect)</h3><p>You cause water in the air to condense, creating enough potable cold water to sustain five creatures for one day. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.yTpTs0vIPgmVPtMu]{Ice Armor} (1 Intellect)</h3><p>You cover your body in a sheen of ice until you use a ten-minute or longer recovery, easing your Might defense rolls to block attacks.</p><p>In addition, reduce the severity of wounds from cold and ice effects used against you by one step (major to moderate, moderate to minor, minor to none). For example, if you are hit by a blast of cold that causes a moderate wound, you instead take a minor wound.</p><p>You can make a “cold touch” light unarmed attack against a foe, inflicting 2 cold damage from the ice armor if your attack succeeds.</p><p>Enabler.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.vQtyb69P3Qg2C6rN]{Lower Temperature} (1 Intellect)</h3><p>You make it up to 30˚ F (15˚ C) cooler in an immediate area until you make a ten-minute or longer recovery (this reduces wound severity from warm temperature environments by two steps). This effect is centered on you and moves with you. Action.</p><h2>Tier 2</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.ypiAmsPIYw1TlYGi]{Frost Bolt} (2 Intellect)</h3><p>You emit a ray of intense cold at a foe within short range. If it hits, it inflicts 4 damage from cold.</p><p>Instead of attacking with a ray, you can increase the intensity of the cold that Ice Armor has on your hands, adding 2 damage to your cold touch and to your melee and ranged weapon damage. This aspect of this ability lasts until you use a ten-minute or longer recovery.</p><p>Action; action to initiate more intense cold.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.WmwXGvObuSsIwteB]{Ice Slide} (2 Intellect)</h3><p>You create a path of smooth ice from yourself to a location within long range and safely slide to there. You must have a clear and unobstructed path to that location, but otherwise it can be above, below, or even across a gap. The ice melts away after a few seconds. Action.</p><h2>Tier 3</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.GkwFtR4QaT3gmaDg]{Ice Creation} (4+ Intellect)</h3><p>You create an object of your size or smaller that is made of level 3 ice. It is crude and can have no moving parts, so you can make a sword, a shield, a small wall, a short ladder, and so on. If you aren’t within short range of the object, it breaks or melts once you use a ten-minute or longer recovery.</p><p>You can choose this ability multiple times. Each additional time you choose it, you double the base size of the object you can create.</p><p><em>Effort</em>: Double the maximum size of the object you can create. Increase the distance the object can be from you by one range category.</p><p>Action.</p><blockquote><p>A wall of ice that is about 5 feet by 5 feet and 1 inch thick (1.5 m by 1.5 m and 3 cm thick) is about the same size as a person.</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.oTNXrFbWlKchr3tz]{Winter’s Grip} (3+ Intellect)</h3><p>Make an Intellect attack against a foe within short range. Success means they are restrained by a layer of ice until you use a ten-minute or longer recovery or until they use an action to break free. The foe can’t move from their current position, and their physical tasks (including attacks and defense) are hindered.</p><p>If Ice Armor is active and you instead touch the foe, the Intellect attack is eased and you add the 2 damage from your cold touch.</p><p><em>Effort:</em> Inflict 3 damage from cold on the round the foe is first held.</p><p>Action.</p><h2>Tier 4</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.iZ4z8MKJ9cSBSUPZ]{Improved Ice Armor}</h3><p>Your Ice Armor eases your Might defense rolls to block attacks by an additional step.</p><p>The damage from your Ice Armor’s cold touch, Frost Bolt, and Winter’s Grip increases by 1.</p><h2>Tier 5</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.l7OkVywJrlsP5mIF]{Cold Burst} (5+ Intellect)</h3><p>You emit a short-range burst of cold in all directions from yourself. Make an Intellect attack against any number of creatures in range; success means they take 5 damage from cold. Each level of Effort you use for extra damage increases the damage by 2 points, or 1 point on a failed attack.</p><p><em>Effort</em>: Attempt to blind all targets you successfully hit (a successful second attack roll against a target means they are blinded, hindering all vision-based tasks by two steps, until you use a ten-minute or longer recovery).</p><p>Action.</p><h2>Tier 6</h2><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.8H7wHy84RibHSmWa]{Ice Monster} (6 Intellect)</h3><p>You create an automaton made of snow or ice that is your general shape and size, lasting until you use a ten-minute or longer recovery. This NPC ally acts as you direct each round. Directing the monster is an action, and you can command it only when you are within long range of it. Without a command, the monster continues to follow your previous command. You can also give it a simple programmed action, such as “Wait here and attack anyone who comes within short range until they’re dead.” Action to create; action to direct.</p><blockquote><p><strong>Automaton:</strong> level 5; Armor 1; bash attacks deal 6 damage (half from intense cold)</p></blockquote><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.qUJVKp324My3LdAL]{Winter Gauntlets}</h3><p>Your Frost Bolt ray inflicts an additional 3 damage, or an additional 3 damage as part of a touch or weapon attack. Any creature you hit with Frost Bolt, cold touch, or a cold-enhanced weapon attack is restrained in place (as Winter’s Grip). Enabler.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "space-opera",
+        "superheroes"
+      ],
+      "icon": "icons/magic/water/barrier-ice-shield.webp",
+      "changes": {
+        "choose": {
+          "first": 2,
+          "later": 1
+        },
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.H02U5yNB7h9R5iQK"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.yTpTs0vIPgmVPtMu"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.vQtyb69P3Qg2C6rN"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ypiAmsPIYw1TlYGi"
+          },
+          {
+            "tier": 2,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WmwXGvObuSsIwteB"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.GkwFtR4QaT3gmaDg"
+          },
+          {
+            "tier": 3,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oTNXrFbWlKchr3tz"
+          },
+          {
+            "tier": 4,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.iZ4z8MKJ9cSBSUPZ"
+          },
+          {
+            "tier": 5,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.l7OkVywJrlsP5mIF"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8H7wHy84RibHSmWa"
+          },
+          {
+            "tier": 6,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qUJVKp324My3LdAL"
+          }
+        ]
+      },
+      "flowchart": [
+        {
+          "name": "Lower Temperature",
+          "tier": 1,
+          "column": 0,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.yTpTs0vIPgmVPtMu"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.vQtyb69P3Qg2C6rN"
+        },
+        {
+          "name": "Ice Armor",
+          "tier": 1,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.vQtyb69P3Qg2C6rN",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.H02U5yNB7h9R5iQK",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.WmwXGvObuSsIwteB",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.ypiAmsPIYw1TlYGi"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.yTpTs0vIPgmVPtMu"
+        },
+        {
+          "name": "Cool Water",
+          "tier": 1,
+          "column": 4,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.yTpTs0vIPgmVPtMu"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.H02U5yNB7h9R5iQK"
+        },
+        {
+          "name": "Ice Slide",
+          "tier": 2,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.oTNXrFbWlKchr3tz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.GkwFtR4QaT3gmaDg"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.WmwXGvObuSsIwteB"
+        },
+        {
+          "name": "Frost Bolt",
+          "tier": 2,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.oTNXrFbWlKchr3tz",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.GkwFtR4QaT3gmaDg"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.ypiAmsPIYw1TlYGi"
+        },
+        {
+          "name": "Winter’s Grip",
+          "tier": 3,
+          "column": 1,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.iZ4z8MKJ9cSBSUPZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.oTNXrFbWlKchr3tz"
+        },
+        {
+          "name": "Ice Creation",
+          "tier": 3,
+          "column": 3,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.iZ4z8MKJ9cSBSUPZ"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.GkwFtR4QaT3gmaDg"
+        },
+        {
+          "name": "Improved Ice Armor",
+          "tier": 4,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.l7OkVywJrlsP5mIF"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.iZ4z8MKJ9cSBSUPZ"
+        },
+        {
+          "name": "Cold Burst",
+          "tier": 5,
+          "column": 2,
+          "to": [
+            "Compendium.cyphersystem.new-cypher-abilities.Item.8H7wHy84RibHSmWa",
+            "Compendium.cyphersystem.new-cypher-abilities.Item.qUJVKp324My3LdAL"
+          ],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.l7OkVywJrlsP5mIF"
+        },
+        {
+          "name": "Ice Monster",
+          "tier": 6,
+          "column": 1,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.8H7wHy84RibHSmWa"
+        },
+        {
+          "name": "Winter Gauntlets",
+          "tier": 6,
+          "column": 3,
+          "to": [],
+          "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.qUJVKp324My3LdAL"
+        }
+      ]
+    }
+  }
+}

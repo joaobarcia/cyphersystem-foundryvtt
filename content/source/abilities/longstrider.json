@@ -1,0 +1,25 @@
+{
+  "_id": "dX8n6zm0GEva3pwf",
+  "name": "Longstrider",
+  "type": "ability",
+  "img": "icons/equipment/feet/boots-hiking.webp",
+  "system": {
+    "description": "<p>When you are larger than normal, your long-term movement speed (not your movement each round, but when walking, running, or hiking over a minute or longer) is doubled thanks to your bigger stride and your greater endurance.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

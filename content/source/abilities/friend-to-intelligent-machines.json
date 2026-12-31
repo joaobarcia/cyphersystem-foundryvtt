@@ -1,0 +1,28 @@
+{
+  "_id": "ynlG7YGTAUoNpPU5",
+  "name": "Friend to Intelligent Machines",
+  "type": "ability",
+  "img": "icons/creatures/magical/construct-golem-robot-blue.webp",
+  "system": {
+    "description": "<p>You have an asset to tasks to charm or positively interact with intelligent machines. You can use this asset if you attempt to hack or otherwise gain control of the intelligent machine (whether or not you know it is intelligent when you make the attempt), but never again for that machine regardless of whether the attempt succeeds. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

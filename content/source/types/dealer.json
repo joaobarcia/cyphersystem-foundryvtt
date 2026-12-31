@@ -1,0 +1,60 @@
+{
+  "_id": "uCvnmxLOuPzbDgaC",
+  "name": "Dealer",
+  "content": "<p>You make your way through civilization’s ruins as best you know how, trading for supplies with your natural talent for bullshit. When things go south, you run away, or maybe plant a knife in your would-be trading partner’s back. You have a way of connecting people to the things they want—or at least promising to do so—and folks sometimes call you a Fixer or Supplier. And though you might be moved to help others with their needs, if we’re being honest, your own skin is your most important commodity.</p><p>You’re adept at talking, so you’re probably one of the people your band relies on to deal with strangers, allies, and potential foes for as long as words serve the situation. Others in your band also benefit from your trading prowess, such as it is. But when the situation turns ugly, you’re ready to dance away from a double-cross, or maybe instigate the same yourself.</p><h2>Background Options</h2><ul><li>You raised a family before the apocalypse, but lost them in the interim. Now you’re always looking for news about them despite the odds being stacked against their survival after all this time.</li><li>You hid a stash of psychedelic drugs somewhere around here six months ago, but you forget where.</li><li>The warlord you stabbed and left for dead a year ago is still alive, according to recent rumors.</li><li>You got into a vehicle accident, and when you woke up from a coma months later, the apocalypse had happened. You’re still not quite sure what caused it but are determined to find out one day.</li><li>A few weeks ago you learned that one of the teenagers in the community is probably your child.</li><li>The raider band that made camp nearby a month ago didn’t attack your group because of your verbal skills.</li><li>You managed a superstore before the apocalypse, but got separated from it. You believe that if you can get back to it, you’ll be set up for decades.</li><li>Last year you negotiated a deal that should’ve saved everyone, but you were double-crossed.</li></ul><h2>Dealer Abilities</h2><p>You gain all of the following benefits:</p><ul><li>Able to take two more minor wounds and one more moderate wound</li><li>Add +2 to Speed Pool</li><li>Add +2 to Intellect Pool</li><li>Add +1 Edge in Pool of your choice</li><li>Freely use light and medium weapons</li><li>Freely use light armor</li><li>Gain one weapon of your choice (or accept the equipment bundle weapon)</li><li>At tier 3 and tier 6, choose an ability from the @UUID[Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S]{Science Fiction Genre Abilities} list</li><li>At tier 1, you gain the following abilities:</li></ul><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.Nay4jPpOuWCEaMft]{Fast Talk} (1 Intellect)</h3><p>When speaking with an intelligent creature who can understand you and isn’t hostile, you convince them to take one reasonable action in the next round. A reasonable action must be agreed upon by your GM; it should not put the creature or its allies in obvious danger or be wildly out of character. Action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.xpss79iuvcAOXXjA]{Sneak Attack} (1 Speed)</h3><p>If you use a light weapon to attack a foe under one of the following conditions, your attack inflicts +5 damage. (This ability doesn’t work with medium or heavy weapons.)</p><ul><li>You attack with surprise.</li><li>An ally uses their action to ease your attack.</li><li>Your foe’s defenses are hindered due to some other ongoing direct distraction.</li><li>Your foe is unable to take their next turn due to some disabling attack or situation.</li></ul><p>First action.</p><h3>@UUID[Compendium.cyphersystem.new-cypher-abilities.Item.CMAn6HBaDnkT96FJ]{When the Deal Bombs}</h3><p>There’s always a risk that someone you deal with will try to turn on you. After successfully charming, deceiving, interacting positively with, or using Fast Talk or a similar ability on a creature, if they become hostile to you within a day or so, you automatically reduce the wound severity of their first successful attack against you by one step. Enabler.</p><p><em>At tier 3:</em> Instead of reducing the wound’s severity, you ignore it completely (no damage).</p><h2>Dealer Equipment Bundle</h2><p>Choose the following equipment bundle to quickly outfit your character, or assemble your own starting equipment.</p><p>A medium handgun (with 10 @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.OROyHkBuE6TFKEyk]{bullets}), appropriate clothing, a bag of trade goods (which include a few pieces of candy, a couple of batteries, a few lighters, and so on), a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.7R0TBcAmP9bSQGEc]{handaxe}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo]{backpack}, a @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.z1hbTrFNQapWeMeX]{sleeping bag}, @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.3hOIAO6L7oTUSvz2]{binoculars}, a fishing rod and tackle, a cast-iron pot, a book of matches, two candles, a hammer, and a rusted @UUID[Compendium.cyphersystem.new-cypher-equipment.Item.XWU4HqOfHTTerPbb]{knife}. Your character also starts with currency or barter equivalent to a moderately priced item.</p>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ],
+      "icon": "icons/sundries/gaming/gaming-set-chips.webp",
+      "changes": {
+        "wounds": {
+          "minor": 2,
+          "moderate": 1
+        },
+        "pools": {
+          "speed": 2,
+          "intellect": 2
+        },
+        "edge": 1,
+        "freelyUse": [
+          "mediumWeapon",
+          "lightArmor"
+        ],
+        "chooseWeapon": 1,
+        "genreAbilities": {
+          "tiers": [
+            3,
+            6
+          ],
+          "from": [
+            "Compendium.cyphersystem.new-cypher-genre-abilities.JournalEntry.V3aLoKOPUEbtqx3S"
+          ]
+        },
+        "equipmentBundle": [
+          "Compendium.cyphersystem.new-cypher-equipment.Item.XWU4HqOfHTTerPbb",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.OROyHkBuE6TFKEyk",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.z1hbTrFNQapWeMeX",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.3hOIAO6L7oTUSvz2",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.2xVANgvLPy05HBzo",
+          "Compendium.cyphersystem.new-cypher-equipment.Item.7R0TBcAmP9bSQGEc"
+        ],
+        "abilities": [
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.Nay4jPpOuWCEaMft"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.xpss79iuvcAOXXjA"
+          },
+          {
+            "tier": 1,
+            "uuid": "Compendium.cyphersystem.new-cypher-abilities.Item.CMAn6HBaDnkT96FJ"
+          }
+        ]
+      }
+    }
+  }
+}

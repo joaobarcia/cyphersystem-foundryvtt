@@ -1,0 +1,25 @@
+{
+  "_id": "7jZAIUjOMI72TEoh",
+  "name": "Fantastic Armament",
+  "type": "ability",
+  "img": "icons/weapons/guns/pistol-energy-blaster.webp",
+  "system": {
+    "description": "<p>You have a weapon, either mystical or technological in nature. You can freely use this weapon. Work with your GM to determine its origin, its history, and whether it’s a ranged or melee weapon.</p><p>You wield this weapon as a medium weapon that inflicts an additional +2 damage.</p><p>Your weapon also has one power of its own. Choose an ability from the Low‑Power Manifest Cyphers or Medium‑Power Manifest Cyphers table. You can use that power as your action, costing 3 Intellect if it’s a low-power ability or 5 Intellect if it’s a medium-power ability.</p><p>If you lose your weapon, you can (depending on your skill) craft a replacement or arrange for one to be made for you, requiring 1d6 days of concerted effort.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

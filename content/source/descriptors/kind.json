@@ -1,0 +1,26 @@
+{
+  "_id": "lfFuhy9fUQHcJBoT",
+  "name": "Kind",
+  "content": "<p>It’s always been easy for you to see things from the point of view of other people. That ability has made you sympathetic to what they really want or need. From your perspective, you’re just applying the old proverb that “it’s easier to catch flies with honey than with vinegar,” but others see your behavior as kindness. Of course, being kind takes time, and yours is limited. You’ve learned that a small fraction of people don’t deserve your time or kindness—true sadists, narcissists, and similar folk will only waste your energy. So you deal with them swiftly, saving your kindness for those who deserve it and can benefit from your attention.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.tX7wu4KZsVwaGCz9]{charm} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.FhLm5TFm58Fzu2Q0]{healing}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "icon": "icons/magic/nature/plant-sprout-hand-flower-pink.webp",
+      "changes": {
+        "pools": {
+          "intellect": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.tX7wu4KZsVwaGCz9",
+              "Compendium.cyphersystem.new-cypher-skills.Item.FhLm5TFm58Fzu2Q0"
+            ],
+            "text": "Trained in charm or healing"
+          }
+        ]
+      }
+    }
+  }
+}

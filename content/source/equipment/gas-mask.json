@@ -1,0 +1,20 @@
+{
+  "_id": "oqswUNf9qH2bSGgl",
+  "name": "Gas mask",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/equipment/head/tech-helm-yellow.webp",
+  "system": {
+    "description": "<p>Breathable air for four hours</p>",
+    "price": {
+      "category": "moderate"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

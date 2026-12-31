@@ -1,0 +1,25 @@
+{
+  "_id": "2uW4bh9hCIum6jhp",
+  "name": "Towering Throw",
+  "type": "ability",
+  "img": "icons/magic/earth/projectile-boulder-debris.webp",
+  "system": {
+    "description": "<p>When you deal damage to a creature of your size or smaller with an unarmed attack, you throw that creature 1d20 feet away from you. The creature lands prone. While bigger than normal, each increment (Enlarge, Bigger, Huge, Gargantuan, and Colossal) increases the distance you throw the creature by another 1d6 feet and deals an additional 1 damage upon their impact. Enabler.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Might"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

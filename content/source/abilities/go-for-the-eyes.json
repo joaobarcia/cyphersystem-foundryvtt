@@ -1,0 +1,31 @@
+{
+  "_id": "oRjOCqiPqQ9OVq4i",
+  "name": "Go for the Eyes",
+  "type": "ability",
+  "img": "icons/skills/wounds/injury-eyes-blood-red.webp",
+  "system": {
+    "description": "<p>You attempt to injure your foe’s eye, such as by gouging it or throwing dirt in their face. Make a hindered melee attack; success means their vision is impaired until you use a ten-minute or longer recovery, hindering their tasks that rely on sight (which is most tasks). Action.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Speed"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

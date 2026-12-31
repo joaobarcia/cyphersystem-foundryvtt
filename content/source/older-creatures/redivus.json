@@ -1,0 +1,43 @@
+{
+  "_id": "019a32927403cff8",
+  "name": "Redivus",
+  "type": "npc",
+  "img": "icons/magic/light/projectile-halo-teal.webp",
+  "folder": "Science Fiction",
+  "system": {
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "damageSeverity": "moderate",
+      "armor": 4
+    },
+    "description": "<p>Redivi spend most of their lives—uncounted millennia—hurtling through space. Most never encounter anything, but some few impact other worlds, are captured by alien spacecraft, or otherwise intercepted. Their traveling form resembles rocky space rubble the size of a small spacecraft—until they unfurl glowing magnetic plasma wings, revealing themselves as strange creatures of living mineral. Redivi can interact with almost any electronic system and manipulate electromagnetic fields. Redivi are searchers, all sent forth by the Great Mother, billions upon billions of them (they say), looking for the seed of the next great cosmic expansion. Thus, most redivi are consumed with finding out more, finding other redivi, and eventually, finding their “universal seed.”</p><p><strong>Motive:</strong> Knowledge</p><p><strong>Environment:</strong> Almost anywhere, searching</p><p><strong>Movement:</strong> Flies (magnetically levitates) a short distance each round</p><p><strong>Combat:</strong> The stone carapace of a redivus makes a huge “club” when it rams into foes. However, it can also control metal within short range, causing it to flex, animate, crush, or smash. For instance, targets wearing metal space suits are in trouble when that metal begins to unravel. Alternatively, a redivus can use nearby metal to wrap around a target and constrict it, @NewCypher[inflicting a moderate wound (armor doesn’t help)]{inflicting 5 points of damage (ignores Armor)} each round until the target can escape.</p><p><strong>Interaction:</strong> If any kind of radio or similar communication is in use, these creatures can commandeer it and speak through it, learning a new language seemingly over the course of minutes. Redivi will cooperate with reasonable requests and negotiate, especially if there’s a chance they’ll find out something new.</p><p><strong>Use:</strong> A redivi pod smashes into the side of the spacecraft, and might at first seem like some kind of attack or boarding action of something truly terrible.</p><p><strong>GM Intrusion:</strong> The character’s metal-containing equipment is stripped away, then used as ammunition against that PC or an ally.</p><p><strong>Genres:</strong> Science Fiction</p><p><strong>Older edition:</strong> The Stars are Fire, page 130@NewCypher[ (edited: wounds instead of damage and the damage track)]{}</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Redivus",
+    "texture": {
+      "src": "icons/magic/light/projectile-halo-teal.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Science Fiction"
+      ],
+      "source": {
+        "book": "The Stars are Fire",
+        "page": 130
+      }
+    }
+  }
+}

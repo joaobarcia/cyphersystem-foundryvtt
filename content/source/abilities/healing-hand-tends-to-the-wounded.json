@@ -1,0 +1,31 @@
+{
+  "_id": "NrLrrHkJYGnWW4Oy",
+  "name": "Healing Hand (Tends to the Wounded)",
+  "type": "ability",
+  "img": "icons/tools/medical/bandages-gauze.webp",
+  "system": {
+    "description": "<p>With a touch, you reduce one wound’s severity by one step (unless the target can take no more wounds of that lower severity). A healed minor wound is gone completely, one moderate wound becomes a minor wound, or one major wound becomes a moderate wound.</p><p>Each time you use Healing Hand, the Intellect cost increases by 1. The cost returns to 1 after you take a recovery.</p><p>Last action.</p>",
+    "basic": {
+      "cost": "1+",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

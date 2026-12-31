@@ -1,0 +1,22 @@
+{
+  "_id": "784lJNcmTkkXdHA7",
+  "name": "Banquet",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/consumables/food/plate-lobster-red.webp",
+  "system": {
+    "description": "<p>Hearty and extravagant meal for one person</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy"
+      ]
+    }
+  }
+}

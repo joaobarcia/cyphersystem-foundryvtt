@@ -1,0 +1,31 @@
+{
+  "_id": "EN3aUwoN9Zwinxif",
+  "name": "Taunting Defense",
+  "type": "ability",
+  "img": "icons/creatures/abilities/mouth-teeth-tongue-purple.webp",
+  "system": {
+    "description": "<p>When you defend against a melee attack, your mocking moves, entertaining quips at your foe’s expense, or a certain something draws out your foe’s anger. Your foe’s attack is hindered, but if they hit, they deal an additional minor wound. Enabler.</p>",
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

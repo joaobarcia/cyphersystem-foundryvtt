@@ -1,0 +1,26 @@
+{
+  "_id": "hmOc6eE2QxNbIW3Y",
+  "name": "Perceptive",
+  "content": "<p>You miss little. You pick out the small details in the world around you and are skilled at making deductions from the information you find. Your talents make you an exceptional sleuth or a talented scout.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.UzTFuasEZlaLWl5M]{perception} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.mTIfxIkwwjmbbrC3]{recognizing motive}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "icon": "icons/magic/perception/eye-ringed-green.webp",
+      "changes": {
+        "pools": {
+          "intellect": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.UzTFuasEZlaLWl5M",
+              "Compendium.cyphersystem.new-cypher-skills.Item.mTIfxIkwwjmbbrC3"
+            ],
+            "text": "Trained in perception or recognizing motive"
+          }
+        ]
+      }
+    }
+  }
+}

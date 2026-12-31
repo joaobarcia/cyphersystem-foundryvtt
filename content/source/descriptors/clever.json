@@ -1,0 +1,26 @@
+{
+  "_id": "c0IO9c22eEULERGo",
+  "name": "Clever",
+  "content": "<p>You’re quick-witted, thinking well on your feet. You understand people, so you can fool them but are rarely fooled. Because you easily see things for what they are, you get the lay of the land swiftly, size up threats and allies, and assess situations with accuracy. Perhaps you’re physically attractive, maybe you use your wit to overcome any physical or mental imperfections, or perhaps you have turned your mind to compromising digital devices because you’re just that clever.</p><p><strong>You gain the following characteristics:</strong></p><ul><li>+2 to your Intellect Pool</li><li>Trained in @UUID[Compendium.cyphersystem.new-cypher-skills.Item.mVQI4iTsTGg8fFud]{deception} or @UUID[Compendium.cyphersystem.new-cypher-skills.Item.mTIfxIkwwjmbbrC3]{recognizing motive}</li></ul>",
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "icon": "icons/creatures/mammals/humanoid-fox-cat-archer.webp",
+      "changes": {
+        "pools": {
+          "intellect": 2
+        },
+        "skills": [
+          {
+            "choose": 1,
+            "from": [
+              "Compendium.cyphersystem.new-cypher-skills.Item.mVQI4iTsTGg8fFud",
+              "Compendium.cyphersystem.new-cypher-skills.Item.mTIfxIkwwjmbbrC3"
+            ],
+            "text": "Trained in deception or recognizing motive"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "_id": "WcPG6HAVwTxxQJWJ",
+  "name": "Radiation detector",
+  "type": "equipment",
+  "folder": "Other Equipment",
+  "img": "icons/commodities/tech/dial-meter-gauge-blue.webp",
+  "system": {
+    "description": "<p>Alert noise increases with intensity</p>",
+    "price": {
+      "category": "expensive"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "postapocalypse"
+      ]
+    }
+  }
+}

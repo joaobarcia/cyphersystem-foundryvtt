@@ -1,0 +1,23 @@
+{
+  "_id": "4GMkiQdlkoieMRQ4",
+  "name": "Inhibit Foe",
+  "type": "cypher",
+  "img": "icons/magic/control/debuff-energy-snare-purple-pink.webp",
+  "folder": "Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> As a second action after a successful attack, you hamper your foe so that until your next turn the severity of the wounds their attacks inflict decreases by one step.</p><p><strong>Explanation:</strong> Your attack hobbled them. They were demoralized by your aggression. They were distracted by something.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        1,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [],
+      "cypherKind": "nonstandard"
+    }
+  }
+}

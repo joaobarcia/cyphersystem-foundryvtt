@@ -1,0 +1,40 @@
+{
+  "_id": "ZHECMaV2MKwVrmy2",
+  "name": "Penultimate Key",
+  "type": "cypher",
+  "img": "icons/sundries/misc/key-gold.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, when you roll to unlock or lock something, if you roll an 18 or less, treat the roll as an 18. (This means you don’t get a GM intrusion if you roll a 1.) This ability only works on devices that use a key, such as doors, cabinets, treasure chests, and so on.</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Penultimate Key",
+        "fantasy": "Chime of Opening",
+        "scienceFiction": "Universal Locksmith"
+      },
+      "icons": {
+        "standard": "icons/sundries/misc/key-gold.webp",
+        "fantasy": "icons/tools/instruments/bell-gold.webp",
+        "scienceFiction": "icons/commodities/tech/lever.webp"
+      },
+      "power": "medium"
+    }
+  }
+}

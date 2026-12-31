@@ -1,0 +1,43 @@
+{
+  "_id": "ddad7954a5959b02",
+  "name": "Nightgaunt",
+  "type": "npc",
+  "img": "icons/creatures/abilities/wing-batlike-purple-blue.webp",
+  "folder": "Horror",
+  "system": {
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "damageSeverity": "moderate",
+      "armor": 1
+    },
+    "description": "<p>A nightgaunt’s hands and feet have no opposable digits. All its fingers and toes can grasp with firm but unpleasant boneless strength. Hungry nightgaunts swoop out of the night, grab prey, and fly off into darkness. The creatures sometimes “work” for other agencies, though often enough, their goals are obscure.</p><p><strong>Motive:</strong> Unknowable</p><p><strong>Environment:</strong> Anywhere dark, usually in groups of four to seven</p><p><strong>Movement:</strong> Immediate; long when flying (short when flying with a victim)</p><p><strong>Modifications:</strong> Perception and Speed defense as level 4; stealth as level 7</p><p><strong>Combat:</strong> A nightgaunt can attack with its barbed tail. To catch a foe, a nightgaunt dives through the air from just outside of short range. When it does, it moves 100 feet (30 m) in a round and attempts to grab a victim near the midpoint of its movement. A target who fails a Speed defense roll (and who isn’t more than twice the size of the nightgaunt) is jerked into the creature’s boneless clutches and carried upward, finding themselves dangling from a height of 50 feet (15 m).</p><p>The nightgaunt automatically tickles grabbed victims with its barbed tail. This subtle form of torture hinders all the victim’s actions by two steps.</p><p><strong>Interaction:</strong> Nightgaunts never speak, and they ignore anyone who attempts to interact with them, whether the communication takes the form of commanding, beseeching, or frantically pleading. Such is the way of nightgaunts.</p><p><strong>Use:</strong> Someone who bears one or more of the PCs a grudge discovers a tome of spells and summons a flight of nightgaunts, which set off in search of their prey.</p><p><strong>Loot:</strong> One in three nightgaunts has a valuable souvenir from a past victim, which might be an expensive watch, a ring, an amulet, or sometimes a cypher.</p><p><strong>GM Intrusion:</strong> The character is startled by the nightgaunt and suffers the risk of temporary dementia. On a failed Intellect defense roll, the character shrieks and faints (or, at the GM’s option, babbles, drools, laughs, and so on). The character can attempt a new Intellect defense roll each round to return to normal.</p><p><strong>Genres:</strong> Horror</p><p><strong>Older edition:</strong> Stay Alive!, page 114</p>",
+    "notes": ""
+  },
+  "prototypeToken": {
+    "name": "Nightgaunt",
+    "texture": {
+      "src": "icons/creatures/abilities/wing-batlike-purple-blue.webp"
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "olderEdition": true,
+      "sourceGenres": [
+        "Horror"
+      ],
+      "source": {
+        "book": "Stay Alive!",
+        "page": 114
+      }
+    }
+  }
+}

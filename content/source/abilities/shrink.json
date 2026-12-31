@@ -1,0 +1,25 @@
+{
+  "_id": "GauSns7GpRouQFCh",
+  "name": "Shrink",
+  "type": "ability",
+  "img": "icons/creatures/invertebrates/ant-strength-green.webp",
+  "system": {
+    "description": "<p>Your size proportionally decreases to a height of 1 inch (3 cm) until you use a ten-minute or longer recovery. Your clothing and equipment changes size with you. While small, you add 7 points to your Speed Pool and add +2 to your Speed Edge. While you are this small, your dodge and stealth tasks are eased by two steps and your movement speed is one-tenth normal; your melee attacks still inflict normal damage because the force is concentrated in a very small area.</p><p>Each time you use Shrink, the Might cost increases by 1. The cost returns to 1 after you take a recovery.</p><p>First action; enabler to use again to remain shrunken.</p>",
+    "basic": {
+      "cost": "1+",
+      "pool": "Might"
+    },
+    "settings": {
+      "general": {
+        "action": "first"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "pcIek5ahRI379tmW",
+  "name": "Motion Sensor",
+  "type": "cypher",
+  "img": "icons/magic/perception/hand-eye-fire-blue.webp",
+  "folder": "Manifest Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Until you use a one-hour or longer recovery, you know when any movement occurs within short range and when large creatures or objects move within long range (you can tell the difference between the two). You sense this motion even if the source is hidden, behind a barrier, or invisible. When you detect this motion, you also know the number and size of what is moving.</p><p><strong>Power:</strong> Medium</p>",
+    "basic": {
+      "level": "6",
+      "type": [
+        2,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "superheroes"
+      ],
+      "names": {
+        "standard": "Motion Sensor",
+        "fantasy": "Potion of Alertness",
+        "scienceFiction": "Omnidar"
+      },
+      "icons": {
+        "standard": "icons/magic/perception/hand-eye-fire-blue.webp",
+        "fantasy": "icons/consumables/potions/bottle-circular-corked-labeled-green.webp",
+        "scienceFiction": "icons/commodities/tech/communications-dish-tan.webp"
+      },
+      "power": "medium"
+    }
+  }
+}

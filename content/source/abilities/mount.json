@@ -1,0 +1,30 @@
+{
+  "_id": "wSI6ikDRAZhs1XDH",
+  "name": "Mount",
+  "type": "ability",
+  "img": "icons/environment/creatures/horse-brown.webp",
+  "system": {
+    "description": "<p>You gain a follower that is a level 3 beast who serves you as a mount. You and the GM must work out the appearance and personality of your beast. Its movement is based on its creature type (avian, swimmer, and so on).</p><p>Instead of gaining a new creature as your mount, your beast companion can become your mount (this may involve a growth spurt), increasing their level to 3, in which case you gain a different level 2 beast companion.</p><p>While riding your mount, on your turn they can move and you can make an attack, and you gain an asset on the attack. (This is a special exception to how followers normally can aid your attack.)</p><p>Any focus ability you have that affects your beast companion (such as Beast Eyes or Improved Companion) can instead affect your mount (your choice).</p><p>If your mount dies, you can use your resources hunting in the wild for about a week to locate and train a new one.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}

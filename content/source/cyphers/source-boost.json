@@ -1,0 +1,25 @@
+{
+  "_id": "RQ8lTik55k2HwJio",
+  "name": "Source Boost",
+  "type": "cypher",
+  "img": "icons/magic/symbols/runes-star-blue.webp",
+  "folder": "Power Boost Cyphers",
+  "system": {
+    "description": "<p><strong>Effect:</strong> Your ability costs 6 fewer Pool points.</p>",
+    "basic": {
+      "level": "4",
+      "type": [
+        0,
+        0
+      ]
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "superheroes"
+      ],
+      "cypherKind": "powerBoost"
+    }
+  }
+}

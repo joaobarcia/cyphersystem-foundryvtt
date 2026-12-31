@@ -1,0 +1,1424 @@
+{
+  "creature-abomination": {
+    "icon": "creatures/abilities/mouth-teeth-misshapen-pink",
+    "folder": "Post-Apocalyptic",
+    "wounds": {
+      "or descend one step on the damage track": "or take an additional major wound"
+    }
+  },
+  "creature-ai": {
+    "icon": "commodities/tech/electronics-chip-data",
+    "wounds": {
+      "inflicting 10 points of damage from": "inflicting a major wound from"
+    }
+  },
+  "creature-ai-post-apocalyptic": {
+    "icon": "commodities/tech/electronics-sensor-eye"
+  },
+  "creature-ai-zombie": {
+    "icon": "magic/death/undead-skeleton-energy-green",
+    "wounds": {
+      "inflicting 5 points of damage": "inflicting a moderate wound",
+      "that move a target down one step on the damage track": "that inflict a major wound on a target"
+    }
+  },
+  "creature-angalith": {
+    "icon": "magic/holy/saint-glass-portrait-halo",
+    "page": 85,
+    "wounds": {
+      "for 1 ambient damage": "for a minor wound (armor doesn’t help)"
+    }
+  },
+  "creature-angel-of-the-apocalypse": {
+    "icon": "magic/holy/angel-winged-humanoid-blue",
+    "wounds": {
+      "inflicting 8 points of damage to": "inflicting a major wound on",
+      "and 2 points even": "and a minor wound even"
+    }
+  },
+  "creature-bargainer-fiend": {
+    "icon": "creatures/unholy/demon-horned-winged-laughing",
+    "wounds": {
+      "inflicting 4 points of damage": "inflicting a moderate wound"
+    }
+  },
+  "creature-basilisk": {
+    "icon": "creatures/reptiles/lizard-mouth-glowing-red",
+    "wounds": {
+      "inflicting 5 points of damage": "inflicting a moderate wound",
+      "take 1 point of poison damage": "take a minor wound",
+      "takes 5 points of ambient damage": "takes a moderate wound (armor doesn’t help)",
+      "injecting a poison that moves the target one step down the damage track": "injecting a poison that inflicts an additional major wound",
+      "inflicting 1 point of damage and moving the target one step down the damage track": "inflicting a minor wound, and an additional major wound",
+      "instead of moving down the damage track": "instead of the additional major wound",
+      "killed by this damage": "killed by this wound"
+    }
+  },
+  "creature-black-dog": {
+    "icon": "creatures/mammals/wolf-shadow-black",
+    "wounds": {
+      "inflicting 8 points of damage": "inflicting a major wound",
+      "and moves one step down the damage track": "and takes a major wound"
+    }
+  },
+  "creature-blob": {
+    "icon": "creatures/slimes/slime-movement-splashing-red",
+    "damageText": "Major (acid gout)",
+    "wounds": {
+      "takes 10 points of damage": "takes a major wound"
+    }
+  },
+  "creature-cat-sidhe": {
+    "icon": "creatures/mammals/cat-hunched-glowing-red",
+    "wounds": {
+      "for 6 points of damage": "for a moderate wound"
+    }
+  },
+  "creature-chimera": {
+    "icon": "creatures/mammals/goat-horned-blue",
+    "folder": "Fantasy",
+    "wounds": {
+      "or take 4 additional points of damage": "or take a major wound instead"
+    }
+  },
+  "creature-chronophage": {
+    "icon": "magic/time/clock-spinning-gold-pink",
+    "folder": "Science Fiction",
+    "wounds": {
+      "deals 10 points of damage": "inflicts a major wound"
+    }
+  },
+  "creature-cryptic-moth": {
+    "icon": "magic/perception/eye-winged-pink"
+  },
+  "creature-cybrid": {
+    "icon": "equipment/head/tech-steel-helm-heavy",
+    "wounds": {
+      "inflicting 10 points of damage": "inflicting a major wound",
+      "suffer 2 points of damage": "take a minor wound",
+      "inflicts 14 points of damage": "inflicts a major wound",
+      "or 6 points even": "or a moderate wound even",
+      "that drops the character one step on the damage track": "that inflicts a major wound on the character"
+    }
+  },
+  "creature-cyclops": {
+    "icon": "creatures/eyes/humanoid-single-yellow",
+    "wounds": {
+      "inflicts 8 points of damage to": "inflicts a major wound on",
+      "take 7 points of damage": "take a moderate wound"
+    }
+  },
+  "creature-deathbinder": {
+    "icon": "weapons/guns/pistol-revolver-long",
+    "wounds": {
+      "deals damage and the character descends two steps on the damage track, or one step on": "inflicts its normal wound, and the character takes two additional major wounds, or one on"
+    }
+  },
+  "creature-deep-one": {
+    "icon": "creatures/fish/fish-man-eye-green",
+    "folder": "Horror"
+  },
+  "creature-deinonychus": {
+    "icon": "creatures/claws/claw-hooked-curved",
+    "folder": "General",
+    "wounds": {
+      "inflicting 6 points of damage": "inflicting a moderate wound"
+    }
+  },
+  "creature-demigod": {
+    "icon": "magic/lightning/bolt-strike-hand-gray",
+    "folder": "Fantasy",
+    "wounds": {
+      "deals 9 points of damage to": "inflicts a major wound on",
+      "suffer 5 points of damage": "take a moderate wound"
+    }
+  },
+  "creature-demon": {
+    "icon": "creatures/unholy/demon-fire-horned-mask",
+    "folder": "Horror",
+    "wounds": {
+      "inflicts 5 points of damage from": "inflicts a moderate wound from"
+    }
+  },
+  "creature-demon-lord": {
+    "icon": "creatures/unholy/demon-fire-horned-winged-roar",
+    "wounds": {
+      "suffer 5 points of damage": "take a moderate wound",
+      "inflicting 12 points of damage on one target or 9 points of damage on all": "inflicting a major wound on one target or on all"
+    }
+  },
+  "creature-devil": {
+    "icon": "creatures/unholy/demon-horned-black-yellow",
+    "folder": "Horror",
+    "wounds": {
+      "inflicts 5 points of damage": "inflicts a moderate wound",
+      "take 5 points of damage": "take a moderate wound",
+      "take 2 additional points of damage from being impaled (a total of 7 points of damage)": "be impaled"
+    }
+  },
+  "creature-devolved": {
+    "icon": "creatures/abilities/mouth-teeth-crooked-blue",
+    "damageText": "Moderate or major; see Combat",
+    "wounds": {
+      "inflicting 6 points of damage": "inflicting a moderate wound",
+      "the damage it inflicts increases by 2 points (to a maximum of 12 points)": "it inflicts a major wound",
+      "the amount of damage it inflicts and": "the severity of its wounds and"
+    }
+  },
+  "creature-dire-coyote": {
+    "icon": "creatures/abilities/wolf-howl-moon-purple",
+    "wounds": {
+      "for 4 points of damage": "for a moderate wound"
+    }
+  },
+  "creature-divinity-of-the-city": {
+    "icon": "environment/settlement/city-night",
+    "wounds": {
+      "inflict 8 points of damage": "inflict a major wound",
+      "for 6 points of damage": "for a moderate wound"
+    }
+  },
+  "creature-djinni": {
+    "icon": "creatures/magical/spirit-mischief-fire-blue",
+    "folder": "Fantasy"
+  },
+  "creature-dragon": {
+    "icon": "creatures/abilities/dragon-fire-breath-orange",
+    "folder": "Fantasy",
+    "wounds": {
+      "doing 7 points of damage to": "inflicting a moderate wound on",
+      "take 3 points of damage": "take a minor wound"
+    }
+  },
+  "creature-ecophagic-swarm": {
+    "icon": "magic/air/fog-gas-smoke-dense-gray",
+    "wounds": {
+      "take 4 points of damage": "take a moderate wound",
+      "take 1 point of damage": "take a minor wound"
+    }
+  },
+  "creature-elder-thing": {
+    "icon": "creatures/tentacles/tentacle-eyes-yellow-pink",
+    "wounds": {
+      "inflicts 6 points of damage": "inflicts a moderate wound"
+    }
+  },
+  "creature-elemental-air": {
+    "icon": "magic/air/wind-tornado-funnel-blue-grey",
+    "wounds": {
+      "inflicts 4 points of damage to": "inflicts a moderate wound on"
+    }
+  },
+  "creature-elemental-earth": {
+    "icon": "creatures/magical/construct-stone-earth-gray",
+    "folder": "Fantasy",
+    "wounds": {
+      "take 5 points of damage": "take a moderate wound"
+    }
+  },
+  "creature-elemental-electricity": {
+    "icon": "magic/lightning/bolt-strike-creature-pink"
+  },
+  "creature-elemental-fire": {
+    "icon": "magic/fire/elemental-fire-humanoid",
+    "folder": "Fantasy",
+    "damageText": "Moderate; see Combat",
+    "wounds": {
+      "deals 4 points of damage": "inflicts a moderate wound",
+      "deals 5 points of damage": "inflicts a moderate wound",
+      "deals 6 points of damage": "inflicts a moderate wound",
+      "deals 7 points of damage": "inflicts a moderate wound",
+      "takes 3 points of damage": "takes a minor wound"
+    }
+  },
+  "creature-elemental-thorn": {
+    "icon": "magic/nature/root-vine-spiral-thorns-teal",
+    "wounds": {
+      "they move down one step on the damage track": "they take a major wound"
+    }
+  },
+  "creature-elemental-water": {
+    "icon": "magic/water/water-elemental-blue-teeth",
+    "wounds": {
+      "takes 4 points of damage": "takes a moderate wound",
+      "or move one step down the damage track from": "or take a major wound from"
+    }
+  },
+  "creature-enthraller": {
+    "icon": "magic/control/hypnosis-mesmerism-swirl",
+    "folder": "Science Fiction",
+    "damageText": "Intellect damage; see Combat",
+    "wounds": {
+      "If it moves a PC down the damage track": "If it inflicts a wound on a PC"
+    }
+  },
+  "creature-erlking": {
+    "icon": "magic/nature/tree-spirit-black",
+    "wounds": {
+      "inflicts 6 points of damage": "inflicts a moderate wound"
+    }
+  },
+  "creature-exoslime": {
+    "icon": "creatures/slimes/slime-movement-dripping-pseudopods-green",
+    "wounds": {
+      "takes 6 points of acid damage": "takes a moderate wound"
+    }
+  },
+  "creature-faerie": {
+    "icon": "creatures/magical/fae-fairy-winged-glowing-green",
+    "wounds": {
+      "inflicts 2 points of damage": "inflicts a minor wound",
+      "suffer the same amount of damage they just dealt to the faerie": "take a wound for the damage they just dealt to the faerie: minor up to 3 points, moderate up to 7, and major from 8"
+    }
+  },
+  "creature-fallen-angel": {
+    "icon": "magic/control/buff-flight-wings-red",
+    "folder": "Horror",
+    "damageText": "Moderate by day, major at night"
+  },
+  "creature-four-horsemen-beast": {
+    "icon": "magic/control/mouth-smile-deception-purple",
+    "parent": "creature-four-horsemen",
+    "wounds": {
+      "deal 2 additional points of damage with a successful attack": "inflict a wound one step more severe with a successful attack"
+    }
+  },
+  "creature-four-horsemen-famine": {
+    "icon": "magic/death/undead-skeleton-deformed-red",
+    "parent": "creature-four-horsemen",
+    "wounds": {
+      "and descend one step on the damage track": "and take a major wound"
+    }
+  },
+  "creature-four-horsemen-plague": {
+    "icon": "skills/wounds/illness-disease-glowing-green",
+    "parent": "creature-four-horsemen",
+    "wounds": {
+      "or descend one step on the damage track": "or take a major wound"
+    }
+  },
+  "creature-four-horsemen-sword": {
+    "icon": "skills/melee/sword-damaged-broken-glow-red",
+    "parent": "creature-four-horsemen",
+    "wounds": {
+      "take 6 points of damage from": "take a moderate wound from",
+      "or 2 points even": "or a minor wound even"
+    }
+  },
+  "creature-frostwalker": {
+    "icon": "magic/death/undead-skeleton-worn-blue",
+    "wounds": {
+      "take 4 points of ambient damage from": "take a moderate wound (armor doesn’t help) from"
+    }
+  },
+  "creature-fundamental-angel": {
+    "icon": "magic/perception/eye-ringed-glow-angry-large-teal",
+    "wounds": {
+      "inflicts 8 points of damage": "inflicts a major wound",
+      "inflicts 4 points of damage": "inflicts a moderate wound"
+    }
+  },
+  "creature-fusion-hound": {
+    "icon": "magic/nature/wolf-paw-glow-large-orange",
+    "folder": "Post-Apocalyptic",
+    "wounds": {
+      "suffers 1 point of damage": "takes a minor wound"
+    }
+  },
+  "creature-gamma-worm": {
+    "icon": "environment/creatures/bug-worm-spiked"
+  },
+  "creature-gargoyle": {
+    "icon": "creatures/magical/construct-gargoyle-stone-gray",
+    "wounds": {
+      "for 4 points of ambient damage (ignores Armor)": "for a moderate wound (armor doesn’t help)",
+      "inflicting 4 points of damage": "inflicting a moderate wound",
+      "inflicts 4 points of damage to": "inflicts a moderate wound on"
+    }
+  },
+  "creature-ghost": {
+    "icon": "creatures/magical/spirit-undead-ghost-blue",
+    "folder": "Horror",
+    "wounds": {
+      "moves the victim one step down the damage track": "inflicts a major wound on the victim"
+    }
+  },
+  "creature-ghoul": {
+    "icon": "magic/death/hand-dirt-undead-zombie",
+    "folder": "Horror"
+  },
+  "creature-giant": {
+    "icon": "magic/unholy/silhouette-evil-horned-giant",
+    "folder": "Fantasy",
+    "wounds": {
+      "dealing 4 points of damage": "inflicting a moderate wound",
+      "10 points of ambient damage": "a major wound (armor doesn’t help)",
+      "inflicting 3 points of damage": "inflicting a minor wound"
+    }
+  },
+  "creature-giant-rat": {
+    "icon": "creatures/mammals/rodent-rat-diseaed-gray",
+    "folder": "Fantasy",
+    "wounds": {
+      "take 4 points of damage": "take a moderate wound",
+      "take 5 points of ambient damage": "take a moderate wound (armor doesn’t help)"
+    }
+  },
+  "creature-giant-snake": {
+    "icon": "creatures/reptiles/snake-fangs-bite-green",
+    "folder": "Fantasy",
+    "damageText": "Moderate or major; see Combat",
+    "wounds": {
+      "deals 8 points of damage": "inflicts a major wound",
+      "take 5 points of crushing damage": "take a moderate wound"
+    }
+  },
+  "creature-giant-spider": {
+    "icon": "creatures/invertebrates/spider-mandibles-brown",
+    "folder": "Fantasy",
+    "wounds": {
+      "3 damage": "a minor wound"
+    }
+  },
+  "creature-glowing-roach": {
+    "icon": "creatures/invertebrates/bug-cross-green",
+    "wounds": {
+      "inflicting 4 points of damage": "inflicting a moderate wound",
+      "inflicts 7 damage": "inflicts a moderate wound"
+    }
+  },
+  "creature-godmind": {
+    "icon": "skills/wounds/anatomy-organ-brain-pink-red",
+    "wounds": {
+      "inflicting 15 points of damage": "inflicting a major wound"
+    }
+  },
+  "creature-golem": {
+    "icon": "creatures/magical/construct-golem-stone-blue",
+    "folder": "Fantasy",
+    "wounds": {
+      "inflict 2 additional points of damage (total of 8 points)": "inflict a major wound",
+      "for 6 additional points of damage": "for an additional moderate wound"
+    }
+  },
+  "creature-gorgon": {
+    "icon": "creatures/reptiles/serpent-horned-green",
+    "wounds": {
+      "takes 2 points of damage from": "takes a minor wound from",
+      "take 5 points of ambient damage": "take a moderate wound (armor doesn’t help)"
+    }
+  },
+  "creature-harpy": {
+    "icon": "creatures/claws/claw-talons-yellow-red"
+  },
+  "creature-haunted-car": {
+    "icon": "environment/vehicles/car-automobile-classic",
+    "wounds": {
+      "inflicting 6 points of damage": "inflicting a moderate wound",
+      "inflicts an additional 5 points of damage": "inflicts a major wound"
+    }
+  },
+  "creature-hell-mary": {
+    "icon": "magic/death/undead-ghost-scream-teal"
+  },
+  "creature-hellfire-steed": {
+    "icon": "creatures/mammals/beast-horned-scaled-glowing-orange",
+    "wounds": {
+      "takes 2 points of damage from": "takes a minor wound from",
+      "takes 5 points of fire damage": "takes a moderate wound"
+    }
+  },
+  "creature-hivemind-child": {
+    "icon": "magic/control/hypnosis-mesmerism-eye",
+    "wounds": {
+      "this inflicts damage equal to the hivemind child’s level or the controlled creature’s level, whichever is greater": "the wound depends on the hivemind child’s level or the controlled creature’s level, whichever is greater: minor up to 3, moderate up to 7, and major from 8",
+      "increasing their level and damage by +2 for one round": "increasing their level by +2 for one round, in which they inflict a moderate wound"
+    }
+  },
+  "creature-hollow-knight": {
+    "icon": "equipment/head/helm-barbute-evil-green",
+    "wounds": {
+      "inflicts 7 points of damage": "inflicts a moderate wound"
+    }
+  },
+  "creature-hollowed-ranger": {
+    "icon": "weapons/guns/rifle-repeater"
+  },
+  "creature-hooked-blossom": {
+    "icon": "magic/nature/plant-maneater-purple",
+    "wounds": {
+      "inflicting 3 ambient damage": "inflicting a minor wound (armor doesn’t help)",
+      "takes 3 points of ambient damage from": "takes a minor wound (armor doesn’t help) from"
+    }
+  },
+  "creature-hungry-haze": {
+    "icon": "magic/air/fog-gas-smoke-swirling-pink",
+    "wounds": {
+      "inflicting 5 points of damage": "inflicting a moderate wound"
+    }
+  },
+  "creature-hydra": {
+    "icon": "creatures/reptiles/dragon-horned-blue",
+    "wounds": {
+      "dealing 9 points of damage": "inflicting a major wound"
+    }
+  },
+  "creature-ichthysian": {
+    "icon": "creatures/fish/fish-fangtooth-skeletal-green"
+  },
+  "creature-infovore": {
+    "icon": "commodities/tech/claw-mechanical",
+    "damageText": "Minor, moderate from level 4, major from level 8",
+    "wounds": {
+      "Damage, attacks, and defense continue": "Wounds (moderate from level 4, major from level 8), attacks, and defense continue"
+    }
+  },
+  "creature-inkubus": {
+    "icon": "creatures/unholy/demon-female-succubus-orange"
+  },
+  "creature-inquisitor": {
+    "icon": "creatures/tentacles/tentacles-octopus-black-pink"
+  },
+  "creature-internet-daemon": {
+    "icon": "commodities/tech/data-pad"
+  },
+  "creature-kaiju": {
+    "icon": "creatures/abilities/dragon-breath-purple",
+    "folder": "Science Fiction",
+    "wounds": {
+      "take 7 points of damage": "take a moderate wound",
+      "deals 20 points of damage": "inflicts a major wound",
+      "deals 10 points of damage to": "inflicts a major wound on",
+      "(or 8 points if a victim makes": "(even if a victim makes"
+    }
+  },
+  "creature-kelpie": {
+    "icon": "magic/water/wave-water-teal",
+    "wounds": {
+      "inflicting 4 points of damage (ignores Armor)": "inflicting a moderate wound (armor doesn’t help)"
+    }
+  },
+  "creature-killer-clown": {
+    "icon": "equipment/head/mask-clown",
+    "folder": "Horror",
+    "wounds": {
+      "inflicts 5 points of damage": "inflicts a moderate wound",
+      "suffers 5 points of damage from": "takes a moderate wound from"
+    }
+  },
+  "creature-killing-white-light": {
+    "icon": "magic/light/explosion-star-glow-silhouette",
+    "folder": "Horror"
+  },
+  "creature-lich": {
+    "icon": "magic/death/undead-skeleton-lich-armor",
+    "wounds": {
+      "inflict 8 points of damage": "inflict a major wound",
+      "8 points of damage": "a major wound",
+      "and 4 points on any": "and a moderate wound on any",
+      "moves two steps down the damage track": "takes two additional major wounds"
+    }
+  },
+  "creature-malware-fatal": {
+    "icon": "commodities/tech/electronics-button-skull-red"
+  },
+  "creature-manticore": {
+    "icon": "creatures/abilities/stinger-poison-scorpion-brown",
+    "wounds": {
+      "inflicting 4 points of damage": "inflicting a moderate wound",
+      "inflicts 1 point of damage": "inflicts a minor wound"
+    }
+  },
+  "creature-mechanical-soldier": {
+    "icon": "commodities/tech/cog-gear-steel-glass",
+    "folder": "Science Fiction",
+    "wounds": {
+      "for 4 points of damage": "for a moderate wound",
+      "inflicting 6 points of damage to": "inflicting a moderate wound on"
+    }
+  },
+  "creature-melted": {
+    "icon": "creatures/slimes/slime-face-melting-green",
+    "damageText": "Moderate; see Combat",
+    "wounds": {
+      "inflicts 6 points of damage": "inflicts a moderate wound",
+      "take 6 points of ambient damage": "take a moderate wound (armor doesn’t help)",
+      "inflict 6 points of damage (instead of 4)": "inflict a moderate wound"
+    }
+  },
+  "creature-mi-go": {
+    "icon": "creatures/claws/pincer-crab-red",
+    "folder": "Horror",
+    "wounds": {
+      "inflicts 6 points of damage": "inflicts a moderate wound"
+    }
+  },
+  "creature-minotaur": {
+    "icon": "creatures/abilities/bull-head-horns-glowing",
+    "wounds": {
+      "inflicting 6 points of damage": "inflicting a moderate wound",
+      "inflicts an additional 3 points of damage": "inflicts a major wound"
+    }
+  },
+  "creature-minotaur-the": {
+    "icon": "creatures/mammals/bull-horns-eyes-glowin-orange",
+    "wounds": {
+      "inflicting 10 points of damage": "inflicting a major wound",
+      "inflict an additional 5 points of damage": "inflict a major wound"
+    }
+  },
+  "creature-mock-organism": {
+    "icon": "creatures/magical/humanoid-silhouette-glowing-pink",
+    "wounds": {
+      "take 3 points of ambient damage": "take a minor wound (armor doesn’t help)"
+    }
+  },
+  "creature-mokuren": {
+    "icon": "creatures/mammals/humanoid-cat-skulking-teal",
+    "folder": "Fantasy",
+    "damageText": "Minor, unless enlarged; see Combat",
+    "wounds": {
+      "deals 7 points of damage": "inflicts a moderate wound"
+    }
+  },
+  "creature-mummy": {
+    "icon": "magic/death/hand-withered-gray",
+    "wounds": {
+      "take 5 points of ambient damage": "take a moderate wound (armor doesn’t help)"
+    }
+  },
+  "creature-nightgaunt": {
+    "icon": "creatures/abilities/wing-batlike-purple-blue"
+  },
+  "creature-nuppeppo": {
+    "icon": "creatures/slimes/slime-giant-face-eyes",
+    "folder": "Fantasy",
+    "wounds": {
+      "deals 4 points of damage (ignores Armor)": "inflicts a moderate wound (armor doesn’t help)"
+    }
+  },
+  "creature-omworwar": {
+    "icon": "creatures/tentacles/tentacles-eyes-poisoned-green"
+  },
+  "creature-photonomorph": {
+    "icon": "magic/light/explosion-beam-impact-silhouette"
+  },
+  "creature-pollution-goblin": {
+    "icon": "creatures/slimes/slime-face-teeth-purple",
+    "wounds": {
+      "or move one step down the damage track": "or take a major wound"
+    }
+  },
+  "creature-puppet-tree": {
+    "icon": "magic/control/control-influence-puppet",
+    "folder": "Fantasy"
+  },
+  "creature-radioactive-bear": {
+    "icon": "creatures/abilities/bear-roar-bite-brown-green"
+  },
+  "creature-ravage-bear": {
+    "icon": "creatures/claws/claw-bear-paw-swipe-red",
+    "folder": "Fantasy",
+    "wounds": {
+      "suffers 4 points of damage": "takes a moderate wound",
+      "does 2 additional points of damage": "inflicts a major wound"
+    }
+  },
+  "creature-reanimated": {
+    "icon": "skills/wounds/injury-stitched-flesh-red",
+    "wounds": {
+      "inflicts 4 points of damage": "inflicts a moderate wound"
+    }
+  },
+  "creature-redivus": {
+    "icon": "magic/light/projectile-halo-teal",
+    "wounds": {
+      "inflicting 5 points of damage (ignores Armor)": "inflicting a moderate wound (armor doesn’t help)"
+    }
+  },
+  "creature-risen": {
+    "icon": "magic/death/hand-undead-skeleton-fire-green",
+    "wounds": {
+      "for an additional 3 points of damage (ignores Armor)": "for an additional minor wound (armor doesn’t help)"
+    }
+  },
+  "creature-sapient-tree": {
+    "icon": "magic/nature/tree-animated-squint",
+    "wounds": {
+      "inflicting 2 points of ambient damage": "inflicting a minor wound (armor doesn’t help)",
+      "inflicting 4 points of damage": "inflicting a moderate wound",
+      "take 4 points of damage": "take a moderate wound"
+    }
+  },
+  "creature-sentinel-tree": {
+    "icon": "magic/nature/plant-poison-spit-green",
+    "wounds": {
+      "inflicting 3 points of damage": "inflicting a minor wound",
+      "for 3 points of damage": "for a minor wound",
+      "plus 3 points again each": "plus another one each"
+    }
+  },
+  "creature-shade-of-the-tomb": {
+    "icon": "magic/unholy/silhouette-robe-evil-glow"
+  },
+  "creature-shadow": {
+    "icon": "magic/perception/silhouette-stealth-shadow",
+    "wounds": {
+      "inflicting 4 points of damage": "inflicting a moderate wound"
+    }
+  },
+  "creature-shining-one": {
+    "icon": "magic/light/orb-hands-humanoid-yellow",
+    "wounds": {
+      "inflicting 6 points of damage": "inflicting a moderate wound",
+      "take 3 points of damage": "take a minor wound"
+    }
+  },
+  "creature-shoggoth": {
+    "icon": "creatures/eyes/slime-stalks-yellow-purple"
+  },
+  "creature-silicon-parasite": {
+    "icon": "commodities/tech/metal-claws",
+    "wounds": {
+      "inflicts 5 points of damage": "inflicts a moderate wound",
+      "takes 5 points of damage": "takes a moderate wound"
+    }
+  },
+  "creature-skeleton": {
+    "icon": "magic/death/skeleton-worn-skull-tan",
+    "folder": "Fantasy",
+    "damageText": "Minor (claw) or moderate (ranged weapon)",
+    "wounds": {
+      "dealing 7 points of damage": "inflicting a moderate wound",
+      "inflicts 5 points of damage to": "inflicts a moderate wound on"
+    }
+  },
+  "creature-snark": {
+    "icon": "creatures/claws/claw-hooked-purple",
+    "wounds": {
+      "5 points of damage": "a moderate wound",
+      "inflict 3 points of damage to": "inflict a minor wound on"
+    }
+  },
+  "creature-soul-eater": {
+    "icon": "magic/death/skull-energy-light-purple",
+    "wounds": {
+      "inflicts 5 points of damage": "inflicts a moderate wound",
+      "5 points of damage": "a moderate wound"
+    }
+  },
+  "creature-space-rat": {
+    "icon": "creatures/mammals/rodent-rat-green",
+    "wounds": {
+      "inflicting 5 points of damage": "inflicting a moderate wound"
+    }
+  },
+  "creature-sphinx": {
+    "icon": "creatures/abilities/lion-roar-yellow"
+  },
+  "creature-statue-animate": {
+    "icon": "magic/earth/construct-stone",
+    "folder": "Fantasy",
+    "wounds": {
+      "take 9 points of damage": "take a major wound"
+    }
+  },
+  "creature-sulfur-stalker": {
+    "icon": "creatures/invertebrates/centipede-brown",
+    "wounds": {
+      "for 3 points of damage from": "for a minor wound from",
+      "dealing 9 points of damage": "inflicting a major wound",
+      "2 points of damage": "a minor wound"
+    }
+  },
+  "creature-supernal": {
+    "icon": "magic/control/buff-flight-wings-blue"
+  },
+  "creature-television-thoughtform": {
+    "icon": "commodities/tech/antenna-powered-purple",
+    "damageText": "Minor or moderate (see below)",
+    "wounds": {
+      "inflicting 3 points of damage": "inflicting a minor wound",
+      "inflicting 6 points of damage": "inflicting a moderate wound"
+    }
+  },
+  "creature-thundering-behemoth": {
+    "icon": "creatures/abilities/mouth-teeth-rows-red",
+    "wounds": {
+      "taking 5 points of damage": "taking a moderate wound",
+      "taking 9 additional points of damage": "taking an additional major wound"
+    }
+  },
+  "creature-tombdrift": {
+    "icon": "magic/death/skull-sand-white-yellow",
+    "wounds": {
+      "for 5 points of ambient damage": "for a moderate wound (armor doesn’t help)"
+    }
+  },
+  "creature-tyrannosaurus-rex": {
+    "icon": "magic/death/skeleton-dinosaur-skull-tan",
+    "folder": "General",
+    "wounds": {
+      "take 2 points of damage": "take a minor wound"
+    }
+  },
+  "creature-urban-brownie": {
+    "icon": "creatures/magical/humanoid-silhouette-green",
+    "wounds": {
+      "takes 3 points of damage": "takes a minor wound"
+    }
+  },
+  "creature-vacuum-fungus": {
+    "icon": "magic/nature/mushrooms-fire-glow-blue",
+    "wounds": {
+      "take 6 points of damage from": "take a moderate wound from"
+    }
+  },
+  "creature-vampire": {
+    "icon": "creatures/abilities/fang-tooth-blood-red",
+    "folder": "Horror"
+  },
+  "creature-vampire-transitional": {
+    "icon": "creatures/abilities/fangs-teeth-bite",
+    "folder": "Horror",
+    "genresOf": "creature-vampire"
+  },
+  "creature-vat-reject": {
+    "icon": "commodities/tech/creature-tank-green",
+    "folder": "Science Fiction",
+    "wounds": {
+      "inflicts 2 points of damage": "inflicts a minor wound",
+      "2 points of damage": "a minor wound",
+      "inflicts 6 points of damage": "inflicts a moderate wound",
+      "inflicting 6 points of damage": "inflicting a moderate wound",
+      "deals +3 damage in melee (6 points total)": "inflicts a moderate wound in melee",
+      "(and 1 point even": "(and a minor wound even",
+      "descends one step on the damage track": "takes an additional major wound"
+    }
+  },
+  "creature-vulture-spirit": {
+    "icon": "creatures/birds/corvid-flying-wings-purple",
+    "wounds": {
+      "take 4 points of damage": "take a moderate wound"
+    }
+  },
+  "creature-wardroid": {
+    "icon": "equipment/head/tech-heavy",
+    "folder": "Science Fiction",
+    "wounds": {
+      "inflicts 5 points of damage": "inflicts a moderate wound",
+      "inflicting 5 points of damage": "inflicting a moderate wound",
+      "inflicts 6 points of damage": "inflicts a moderate wound",
+      "inflicting 8 points of damage": "inflicting a major wound"
+    }
+  },
+  "creature-werewolf": {
+    "icon": "creatures/abilities/wolf-howl-moon-white",
+    "folder": "Horror",
+    "wounds": {
+      "deals 2 additional points of damage (7 points total)": "inflicts a moderate wound",
+      "moves down one step on the damage track due to damage inflicted by a werewolf": "takes a major wound from a werewolf"
+    }
+  },
+  "creature-west-wind": {
+    "icon": "magic/air/weather-wind-gust",
+    "wounds": {
+      "6 points of damage to": "a moderate wound on"
+    }
+  },
+  "creature-wharn-interceptor": {
+    "icon": "magic/earth/projectile-moonrock-asteroid",
+    "wounds": {
+      "inflicting 8 points of damage to": "inflicting a major wound on",
+      "the 15 points of damage inflicted ignores Armor": "armor doesn’t help against the major wound"
+    }
+  },
+  "creature-wind-children": {
+    "icon": "magic/air/wind-swirl-pink-purple",
+    "wounds": {
+      "4 points of damage": "a moderate wound"
+    }
+  },
+  "creature-witchfox": {
+    "icon": "creatures/mammals/humanoid-fox-cat-archer"
+  },
+  "creature-worm-that-walks": {
+    "icon": "environment/creatures/bug-larva-yellow",
+    "wounds": {
+      "takes 5 points of damage (ignores Armor)": "takes a moderate wound (armor doesn’t help)"
+    }
+  },
+  "creature-wraith": {
+    "icon": "creatures/magical/spirit-undead-winged-ghost",
+    "wounds": {
+      "dealing 5 points of damage": "inflicting a moderate wound"
+    }
+  },
+  "creature-wyvern": {
+    "icon": "creatures/reptiles/dragon-winged-blue"
+  },
+  "creature-xenoparasite": {
+    "icon": "environment/creatures/monster-barbed-carapace-purple",
+    "folder": "Science Fiction",
+    "wounds": {
+      "inflicts 6 points of damage": "inflicts a moderate wound",
+      "inflicts 3 points of damage": "inflicts a minor wound",
+      "dealing 12 points of damage": "inflicting a major wound"
+    }
+  },
+  "creature-yithian": {
+    "icon": "creatures/eyes/slime-stalk-green",
+    "wounds": {
+      "inflicts 7 points of damage": "inflicts a moderate wound"
+    }
+  },
+  "creature-zero-point-phantom": {
+    "icon": "creatures/magical/spirit-undead-ghost-purple",
+    "wounds": {
+      "to drop them one step on the damage track": "a major wound",
+      "until they succeed or drop three steps on the damage track; however, those who fall to the third step on the damage track from": "until they succeed or have three major wounds; however, those who take the third one from"
+    }
+  },
+  "creature-zombie": {
+    "icon": "magic/death/undead-zombie-grave-green",
+    "folder": "Horror",
+    "wounds": {
+      "inflicting 5 points of damage": "inflicting a moderate wound",
+      "that moves a victim down one step on the damage track": "that inflicts a major wound on a victim"
+    }
+  },
+  "creature-zombie-hulk": {
+    "icon": "creatures/magical/construct-iron-stomping-yellow"
+  },
+  "creature-zombie-sprinter": {
+    "icon": "skills/movement/figure-running-gray",
+    "level": 3,
+    "damage": 3,
+    "wounds": {
+      "inflict 3 damage": "inflict a minor wound"
+    }
+  },
+  "creature-zorp": {
+    "icon": "creatures/magical/humanoid-silhouette-aliens-green",
+    "wounds": {
+      "inflicts 2 points of damage": "inflicts a minor wound"
+    }
+  },
+  "npc-aine-fairy-queen-of-light-and-love": {
+    "icon": "magic/nature/symbol-sun-yellow",
+    "wounds": {
+      "inflicts 12 points of damage": "inflicts a major wound",
+      "7 points of damage": "a moderate wound",
+      "inflicts 6 points of damage": "inflicts a moderate wound",
+      "for 3 points of damage": "for a minor wound"
+    }
+  },
+  "npc-alchemist": {
+    "icon": "consumables/potions/bottle-conical-bubbling-blue",
+    "wounds": {
+      "1 point of damage": "a minor wound"
+    }
+  },
+  "npc-aristocrat": {
+    "icon": "equipment/head/crown-gold-red"
+  },
+  "npc-assassin": {
+    "icon": "skills/melee/strike-dagger-poison-dripping-green",
+    "folder": "General",
+    "wounds": {
+      "that moves victims who fail a Might defense roll one step down the damage track": "that inflicts an additional major wound on victims who fail a Might defense roll"
+    }
+  },
+  "npc-bard": {
+    "icon": "skills/trades/music-singing-voice-blue",
+    "wounds": {
+      "inflicts 3 points of damage (ignores Armor) to one target": "inflicts a minor wound on one target (armor doesn’t help)"
+    }
+  },
+  "npc-berserker": {
+    "icon": "skills/melee/strike-axe-blood-red",
+    "wounds": {
+      "inflict an additional 2 points of damage": "inflict a moderate wound"
+    }
+  },
+  "npc-blackguard": {
+    "icon": "equipment/head/helm-barbute-horned-grey",
+    "wounds": {
+      "moves one step down the damage track": "takes an additional major wound",
+      "inflict +4 points of damage": "inflict a major wound",
+      "inflicting an additional 6 points of damage (ignores Armor)": "inflicting a major wound (armor doesn’t help)"
+    }
+  },
+  "npc-cailleach": {
+    "icon": "magic/water/ice-crystal-white",
+    "wounds": {
+      "does 6 points of damage": "inflicts a moderate wound",
+      "inflicts 5 points of ambient damage (ignores Armor)": "inflicts a moderate wound (armor doesn’t help)",
+      "move someone up one step on the damage track": "remove a major wound"
+    }
+  },
+  "npc-cambion": {
+    "icon": "creatures/unholy/demon-winged-horned-orange",
+    "wounds": {
+      "takes 6 points of damage": "takes a moderate wound",
+      "inflicting 4 points of damage": "inflicting a moderate wound"
+    }
+  },
+  "npc-cannibal": {
+    "icon": "creatures/abilities/mouth-teeth-human",
+    "wounds": {
+      "inflict 2 additional points of damage": "inflict a moderate wound"
+    }
+  },
+  "npc-cannibal-post-apocalyptic": {
+    "icon": "equipment/head/mask-carved-scream-tan",
+    "wounds": {
+      "descends on step on damage track": "takes a major wound"
+    }
+  },
+  "npc-changeling": {
+    "icon": "magic/symbols/mask-metal-silver-white"
+  },
+  "npc-child": {
+    "icon": "equipment/head/hood-red"
+  },
+  "npc-corporate-mage": {
+    "icon": "magic/symbols/runes-star-pentagon-blue",
+    "wounds": {
+      "inflicts 4 damage": "inflicts a moderate wound"
+    }
+  },
+  "npc-corrupt-mage": {
+    "icon": "creatures/magical/spirit-undead-horned-blue",
+    "wounds": {
+      "moving the creature one step down the damage track": "inflicting a major wound",
+      "inflict +3 points of damage": "inflict a wound one step more severe"
+    }
+  },
+  "npc-crafter": {
+    "icon": "skills/trades/smithing-anvil-silver-red"
+  },
+  "npc-crime-boss": {
+    "icon": "equipment/head/hat-fedora",
+    "folder": "General",
+    "wounds": {
+      "deal 1 additional point of damage": "inflict at least a moderate wound"
+    }
+  },
+  "npc-death": {
+    "icon": "magic/death/weapon-scythe-rune-green",
+    "standard": true
+  },
+  "npc-demon-hunter": {
+    "icon": "skills/melee/strike-stake-gray",
+    "wounds": {
+      "deal 6 damage": "inflict a moderate wound",
+      "inflict 5 damage": "inflict a moderate wound"
+    }
+  },
+  "npc-detective": {
+    "icon": "skills/trades/academics-investigation-study-blue",
+    "folder": "General"
+  },
+  "npc-druid": {
+    "icon": "magic/nature/leaf-juggle-humanoid-green"
+  },
+  "npc-dwarf": {
+    "icon": "skills/melee/hand-grip-hammer-spiked-blue",
+    "wounds": {
+      "inflicts 8 points of damage": "inflicts a major wound",
+      "damage inflicted 7 points": "inflicts a moderate wound"
+    }
+  },
+  "npc-elf": {
+    "icon": "environment/people/archer",
+    "wounds": {
+      "inflicts an additional 2 points of damage": "inflicts a moderate wound"
+    }
+  },
+  "npc-enchanter": {
+    "icon": "magic/perception/orb-crystal-ball-scrying-blue",
+    "wounds": {
+      "do 5 points of damage": "inflict a moderate wound"
+    }
+  },
+  "npc-enchanter-morgan-le-fay": {
+    "icon": "magic/symbols/runes-star-magenta",
+    "standard": true,
+    "abilitiesOf": "npc-enchanter"
+  },
+  "npc-enchanter-oz-the-great-and-terrible": {
+    "icon": "skills/social/symbol-pyramid-eye",
+    "standard": true,
+    "abilitiesOf": "npc-enchanter",
+    "wounds": {
+      "deal 4 points of damage": "inflict a moderate wound"
+    }
+  },
+  "npc-enchanter-virgilius-the-sorcerer": {
+    "icon": "skills/trades/academics-book-study-runes",
+    "standard": true,
+    "abilitiesOf": "npc-enchanter"
+  },
+  "npc-evil-priest": {
+    "icon": "magic/unholy/silhouette-robe-evil-power",
+    "wounds": {
+      "moving them one stepdown the damage track": "inflicting a major wound"
+    }
+  },
+  "npc-fairy-godmother": {
+    "icon": "weapons/wands/wand-star-gold"
+  },
+  "npc-goblin": {
+    "icon": "creatures/magical/humanoid-silhouette-dashing-blue",
+    "folder": "Fantasy",
+    "wounds": {
+      "deal 2 additional points of damage": "inflict a moderate wound",
+      "move one step down the damage track": "take a major wound"
+    }
+  },
+  "npc-grainne-the-wayward-daughter": {
+    "icon": "weapons/staves/staff-ornate-green",
+    "wounds": {
+      "inflicts 12 points of damage": "inflicts a major wound",
+      "deals 9 points of damage to": "inflicts a major wound on"
+    }
+  },
+  "npc-grey": {
+    "icon": "creatures/magical/humanoid-silhoette-alien-gray",
+    "folder": "Science Fiction",
+    "wounds": {
+      "take 4 points of ambient damage from": "take a moderate wound (armor doesn’t help) from"
+    }
+  },
+  "npc-guard": {
+    "icon": "environment/people/infantry-armored",
+    "folder": "General"
+  },
+  "npc-hag": {
+    "icon": "equipment/head/hat-pointed-leather-black-glowing",
+    "wounds": {
+      "inflict 6 points of damage": "inflict a moderate wound",
+      "or divide this energy (and damage) among several foes as the hag sees fit": "or divide this energy among several foes, who take a minor wound each",
+      "(3 points if": "(a minor wound if"
+    }
+  },
+  "npc-halfling": {
+    "icon": "skills/social/theft-pickpocket-bribery-brown"
+  },
+  "npc-hex-gunner": {
+    "icon": "weapons/guns/pistol-revolver-energy-heavy",
+    "wounds": {
+      "inflicting 1 point of ambient damage": "inflicting a minor wound (armor doesn’t help)"
+    }
+  },
+  "npc-huntsman-woodcutter": {
+    "icon": "skills/trades/woodcutting-logging-axe-stump",
+    "wounds": {
+      "inflicts twice the normal damage": "inflicts a moderate wound"
+    }
+  },
+  "npc-jotunn-fire": {
+    "icon": "magic/fire/flame-burning-fist-strike",
+    "parent": "npc-jotunn-norse-giant",
+    "damage": 9,
+    "damageText": "Major, because of the fire",
+    "wounds": {
+      "inflict 1 point of fire damage": "inflict a minor wound",
+      "inflicting 6 points of damage plus another 3 points of ambient fire damage conducted": "inflicting a major wound because of the heat conducted",
+      "inflicting 6 points of damage plus 3 points of fire damage": "inflicting a major wound"
+    }
+  },
+  "npc-jotunn-frost": {
+    "icon": "magic/water/strike-weapon-blade-ice-blue",
+    "parent": "npc-jotunn-norse-giant",
+    "damage": 9,
+    "damageText": "Major, because of the cold",
+    "wounds": {
+      "inflict 1 point of cold damage": "inflict a minor wound",
+      "inflicting 6 points of damage plus another 3 points of ambient cold damage conducted": "inflicting a major wound because of the cold conducted",
+      "inflicting 6 points of damage plus 3 points of cold damage": "inflicting a major wound"
+    }
+  },
+  "npc-mad-scientist": {
+    "icon": "consumables/potions/bottle-conical-fumes-green",
+    "wounds": {
+      "inflicts 7 points of damage": "inflicts a moderate wound"
+    }
+  },
+  "npc-merfolk": {
+    "icon": "weapons/polearms/trident-silver-blue"
+  },
+  "npc-morlock": {
+    "icon": "magic/perception/shadow-stealth-eyes-purple"
+  },
+  "npc-natathim-homo-aquus": {
+    "icon": "equipment/head/helmet-nautical-diving"
+  },
+  "npc-necromancer": {
+    "icon": "magic/death/skull-humanoid-crown-white-blue",
+    "wounds": {
+      "inflicts 3 points of damage": "inflicts a minor wound",
+      "for 3 points of damage": "for a minor wound",
+      "or move down one step on the damage track": "or take a major wound"
+    }
+  },
+  "npc-noble-knight": {
+    "icon": "environment/people/cavalry-heavy"
+  },
+  "npc-occultist": {
+    "icon": "magic/symbols/rune-sigil-red-orange",
+    "folder": "Modern Magic",
+    "wounds": {
+      "inflicts 5 points of damage": "inflicts a moderate wound",
+      "for 3 points of damage": "for a minor wound"
+    }
+  },
+  "npc-ogre": {
+    "icon": "weapons/clubs/club-spiked-glowing",
+    "folder": "Fantasy",
+    "wounds": {
+      "inflicts 5 points of damage": "inflicts a moderate wound"
+    }
+  },
+  "npc-orc": {
+    "icon": "equipment/head/helm-norman-brutal",
+    "folder": "Fantasy",
+    "wounds": {
+      "inflicts 4 points of damage": "inflicts a moderate wound",
+      "inflict 6 points of damage": "inflict a moderate wound",
+      "Deal 2 additional points of damage": "Inflict a moderate wound"
+    }
+  },
+  "npc-paladin": {
+    "icon": "magic/holy/barrier-shield-winged-cross",
+    "wounds": {
+      "inflict only 4 points of damage with their attacks but gain": "gain",
+      "inflict an additional 4 points of damage": "inflict a major wound"
+    }
+  },
+  "npc-pharmaceutical-sorcerer": {
+    "icon": "consumables/potions/vial-cork-empty"
+  },
+  "npc-posthuman": {
+    "icon": "magic/control/silhouette-aura-energy",
+    "wounds": {
+      "deal 9 points of damage": "inflict a major wound",
+      "deals 7 points of damage to": "inflicts a moderate wound on",
+      "and 1 point even": "and a minor wound even"
+    }
+  },
+  "npc-princess-of-summer": {
+    "icon": "magic/nature/leaf-flower-wreath-glow-green-blue",
+    "folder": "Fairy Tale"
+  },
+  "npc-queen": {
+    "icon": "magic/control/control-influence-crown-gold",
+    "wounds": {
+      "do 4 points of damage": "inflict a moderate wound"
+    }
+  },
+  "npc-queen-queen-grimhilde": {
+    "icon": "consumables/fruit/apple-ripe-red",
+    "abilitiesOf": "npc-witch",
+    "wounds": {
+      "inflicting 4 points of damage": "inflicting a moderate wound"
+    }
+  },
+  "npc-queen-the-red-queen": {
+    "icon": "equipment/head/crown-gold-blue",
+    "standard": true,
+    "damage": 3,
+    "wounds": {
+      "inflicts 3 points of damage": "inflicts a minor wound"
+    }
+  },
+  "npc-queen-the-snow-queen": {
+    "icon": "magic/water/snowflake-ice-blue-white",
+    "standard": true,
+    "damage": 5,
+    "wounds": {
+      "inflicting 2 points of damage": "inflicting a minor wound",
+      "inflicts 5 points of damage": "inflicts a moderate wound"
+    }
+  },
+  "npc-raider-fell-rider": {
+    "icon": "equipment/head/helmet-motorcycle",
+    "parent": "npc-raider",
+    "wounds": {
+      "inflicting 8 points of damage": "inflicting a major wound",
+      "descend one step on the damage track": "take an additional major wound"
+    }
+  },
+  "npc-raider-marauder": {
+    "icon": "equipment/head/goggles-mask-cloth-wrapped",
+    "parent": "npc-raider",
+    "damageText": "Moderate; see Combat",
+    "wounds": {
+      "inflict 6 points of damage": "inflict a moderate wound"
+    }
+  },
+  "npc-raider-warlord": {
+    "icon": "equipment/head/mask-horned-skull",
+    "parent": "npc-raider",
+    "wounds": {
+      "inflicts 7 points of damage": "inflicts a moderate wound",
+      "inflicting 10 points of damage": "inflicting a major wound",
+      "deal 1 additional point of damage": "inflict at least a moderate wound",
+      "and 2 points on those": "and a minor wound on those"
+    }
+  },
+  "npc-replicant": {
+    "icon": "creatures/eyes/human-single-blue",
+    "folder": "Science Fiction",
+    "wounds": {
+      "inflicting 10 points of damage to": "inflicting a major wound on"
+    }
+  },
+  "npc-robber": {
+    "icon": "equipment/head/hood-leather-orange-mask"
+  },
+  "npc-satyr": {
+    "icon": "magic/nature/instrument-recorder-leaves",
+    "standard": true,
+    "wounds": {
+      "inflicts +3 damage": "inflicts a wound one step more severe"
+    }
+  },
+  "npc-scholar": {
+    "icon": "skills/trades/academics-study-reading-book"
+  },
+  "npc-secret-agent": {
+    "icon": "weapons/guns/pistol-automatic-silenced",
+    "folder": "General"
+  },
+  "npc-shadow-elf": {
+    "icon": "equipment/head/hood-cowl-mask-purple",
+    "folder": "Fantasy",
+    "wounds": {
+      "inflict 3 additional points of damage (8 total)": "inflict a major wound"
+    }
+  },
+  "npc-storm-marine": {
+    "icon": "creatures/magical/construct-golem-robot-blue",
+    "wounds": {
+      "inflicts 6 points of damage": "inflicts a moderate wound",
+      "inflicting 6 points of damage": "inflicting a moderate wound",
+      "inflicting 6 points of damage to": "inflicting a moderate wound on",
+      "deals 9 points of damage and moves the target one step down the damage track": "inflicts two major wounds"
+    }
+  },
+  "npc-supervillain-anathema": {
+    "icon": "skills/melee/unarmed-punch-fist-yellow-red",
+    "folder": "Superheroes",
+    "parent": "npc-supervillain",
+    "wounds": {
+      "his attacks deal 3 additional points of damage (15 total)": "his attacks inflict a major wound"
+    }
+  },
+  "npc-supervillain-doctor-dread": {
+    "icon": "equipment/head/helm-evil-immortan",
+    "folder": "Superheroes",
+    "parent": "npc-supervillain",
+    "wounds": {
+      "inflicts 4 points of damage": "inflicts a moderate wound",
+      "inflicts 7 points of damage": "inflicts a moderate wound"
+    }
+  },
+  "npc-supervillain-magnetar": {
+    "icon": "magic/lightning/orb-ball-purple",
+    "folder": "Superheroes",
+    "parent": "npc-supervillain",
+    "wounds": {
+      "takes 10 points of damage": "takes a major wound"
+    }
+  },
+  "npc-supervillain-mister-genocide": {
+    "icon": "magic/death/skull-poison-green",
+    "folder": "Superheroes",
+    "parent": "npc-supervillain",
+    "damageText": "Speed damage; see Combat"
+  },
+  "npc-supervillain-wrath": {
+    "icon": "magic/fire/flame-burning-eye",
+    "folder": "Superheroes",
+    "parent": "npc-supervillain"
+  },
+  "npc-synthetic-person": {
+    "icon": "equipment/head/tech-silver",
+    "wounds": {
+      "take 7 points of damage": "take a moderate wound"
+    }
+  },
+  "npc-thief": {
+    "icon": "skills/trades/security-lockpicking-chest-blue"
+  },
+  "npc-thug": {
+    "icon": "skills/melee/strike-club-red",
+    "folder": "General"
+  },
+  "npc-tin-woodman": {
+    "icon": "skills/wounds/anatomy-organ-heart-red",
+    "wounds": {
+      "7 points of damage": "a moderate wound",
+      "inflicts 7 points of damage": "inflicts a moderate wound"
+    }
+  },
+  "npc-troll": {
+    "icon": "creatures/claws/claw-curved-jagged-gray",
+    "wounds": {
+      "take 10 points of damage": "take a major wound",
+      "inflict 5 points of damage": "inflict a moderate wound",
+      "suffers 5 points of damage": "takes a moderate wound"
+    }
+  },
+  "npc-witch": {
+    "icon": "equipment/head/hat-pointed-buckle-leather-purple",
+    "folder": "Fairy Tale",
+    "wounds": {
+      "inflicts 2 points of damage": "inflicts a minor wound"
+    }
+  },
+  "npc-witch-baba-yaga": {
+    "icon": "environment/settlement/house-farmland-small",
+    "standard": true,
+    "abilitiesOf": "npc-witch"
+  },
+  "npc-witch-dame-gothel": {
+    "icon": "environment/settlement/tower-stone-blue",
+    "standard": true,
+    "abilitiesOf": "npc-witch"
+  },
+  "npc-witch-the-blind-witch": {
+    "icon": "consumables/food/candy-lollipop",
+    "standard": true,
+    "abilitiesOf": "npc-witch"
+  },
+  "npc-witch-the-sea-witch": {
+    "icon": "creatures/fish/octopus-pink",
+    "standard": true,
+    "abilitiesOf": "npc-witch"
+  },
+  "npc-witch-the-wicked-witch-of-the-west": {
+    "icon": "creatures/birds/corvid-call-sound-glowing",
+    "standard": true,
+    "abilitiesOf": "npc-witch"
+  },
+  "npc-wizard-mighty": {
+    "icon": "weapons/staves/staff-orb-purple",
+    "folder": "Fantasy"
+  },
+  "npc-wolf-big-bad": {
+    "icon": "creatures/mammals/wolf-howl-moon-gray",
+    "wounds": {
+      "does 8 points of damage": "inflicts a major wound",
+      "6 points of damage to": "a moderate wound on"
+    }
+  },
+  "npc-wraith-homo-vacuus": {
+    "icon": "magic/air/fog-gas-smoke-purple",
+    "wounds": {
+      "take an additional 3 points of ambient damage": "take an additional minor wound (armor doesn’t help)"
+    }
+  }
+}

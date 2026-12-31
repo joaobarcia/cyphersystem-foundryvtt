@@ -1,0 +1,28 @@
+{
+  "_id": "STlw3SyAA2UEVgjC",
+  "name": "Perfecting the Body",
+  "type": "ability",
+  "img": "icons/magic/holy/meditation-chi-focus-blue.webp",
+  "system": {
+    "description": "<p>Your daily kata infuse and protect you, granting you immunity from the effects of fear, mental control, disease, and poison.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "epic-fantasy",
+        "space-opera",
+        "superheroes"
+      ]
+    }
+  }
+}

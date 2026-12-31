@@ -1,0 +1,25 @@
+{
+  "_id": "WGMQ5SN2SPQYZppH",
+  "name": "Lightning Bolt",
+  "type": "ability",
+  "img": "icons/magic/lightning/bolt-strike-blue.webp",
+  "system": {
+    "description": "<p>You unleash a bolt of lightning at a target within long range, inflicting 6 damage with a successful attack roll. Alternatively, work with your GM if you want your bolt to be composed of a different kind of energy or use the same energy type as that suggested by your focus. For instance, if your focus is Blazes With Fire, this ability could produce a ray of fire and be called Fiery Bolt. Last action.</p><p><em>At tier 3:</em> The bolt branches and also attacks a second target in short range of the first target (make separate attack rolls for each).</p>",
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    },
+    "settings": {
+      "general": {
+        "action": "last"
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "epic-fantasy"
+      ]
+    }
+  }
+}

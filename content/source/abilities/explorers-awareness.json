@@ -1,0 +1,31 @@
+{
+  "_id": "YxhZICUBsGmlulsi",
+  "name": "Explorer’s Awareness",
+  "type": "ability",
+  "img": "icons/tools/navigation/spyglass-telescope-brass.webp",
+  "system": {
+    "description": "<p>You’re instinctively vigilant about potential threats, foes, obstacles, and hazards in your line of sight. When you use Effort on initiative and perception tasks, you gain two free levels of Effort. Enabler.</p>",
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    },
+    "settings": {
+      "general": {
+        "action": ""
+      }
+    }
+  },
+  "flags": {
+    "cyphersystem": {
+      "genres": [
+        "dungeon-fantasy",
+        "swords-and-sorcery",
+        "epic-fantasy",
+        "hard-science-fiction",
+        "space-opera",
+        "postapocalypse",
+        "superheroes"
+      ]
+    }
+  }
+}
