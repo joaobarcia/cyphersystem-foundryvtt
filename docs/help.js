@@ -1,4 +1,3 @@
-// The style from the address, such as index.html?style=fantasy, or the last one that was chosen
 const STYLES = [...document.querySelectorAll(".styles [data-style]")].map(button => button.dataset.style);
 
 function setStyle(style) {
@@ -9,15 +8,57 @@ function setStyle(style) {
   }
 }
 
-const saved = () => { try { return localStorage.getItem("style"); } catch { return null; } };
-setStyle([new URLSearchParams(location.search).get("style"), saved()].find(style => STYLES.includes(style)) ?? "standard");
+// The script at the start of the page has already chosen the style
+setStyle(STYLES.find(style => document.body.classList.contains(`cypher-style-${style}`)));
 
-document.addEventListener("click", ({target}) => {
+// The fonts, background, and pictures of a style are loaded before it's shown. Otherwise, the page would flash in other fonts.
+const loading = {};
+const loadedImages = [];  // keeps them in memory
+function loadStyle(style) {
+  return loading[style] ??= Promise.allSettled([...loadLook(style), ...loadPictures(style)]);
+}
+function loadImage(address) {
+  const image = new Image();
+  image.src = address;
+  loadedImages.push(image);
+  return image.decode();
+}
+// The fonts, and the background of the page
+function loadLook(style) {
+  const example = document.createElement("div");
+  example.className = `cypher-new-ui cypher-style-${style}`;
+  example.style.background = "var(--cypher-sheet)";
+  document.body.append(example);
+  const values = getComputedStyle(example);
+  const families = ["--cypher-font", "--cypher-title-font"].flatMap(name => values.getPropertyValue(name).split(","));
+  const backgrounds = [...values.backgroundImage.matchAll(/url\("(.+?)"\)/g)].map(match => match[1]);
+  example.remove();
+  return [
+    ...[...new Set(families)].flatMap(family => [400, 700].map(weight => document.fonts.load(`${weight} 16px ${family}`))),
+    ...backgrounds.map(loadImage)
+  ];
+}
+function loadPictures(style) {
+  return [...document.querySelectorAll("main [data-picture]")].map(({dataset}) => loadImage(`pictures/${style}/${dataset.picture}.webp`));
+}
+
+// The other styles load after the page, one after the other, unless the visitor wants to save data
+addEventListener("load", async () => {
+  if (navigator.connection?.saveData) return;
+  for (const style of STYLES) await loadStyle(style);
+});
+
+let chosen;
+document.addEventListener("click", async ({target}) => {
   const button = target.closest("[data-style]");
   if (!button) return;
   const {style} = button.dataset;
   // Not there when it's blocked
   if (button.getAttribute("aria-pressed") != "true") window.goatcounter?.count?.({path: `style-${style}`, title: `Style: ${style}`, event: true});
+  // On a slow connection, the style changes after a second, even if something is missing
+  chosen = style;
+  await Promise.race([loadStyle(style), new Promise(resolve => setTimeout(resolve, 1000))]);
+  if (chosen != style) return;
   setStyle(style);
   if (viewer.open) showPicture(shown);
   try { localStorage.setItem("style", style); } catch { /* not available for local files in some browsers */ }
