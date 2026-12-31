@@ -702,7 +702,7 @@ html:has(#viewer[open]) header {
 }
 
 /* Phones: the whole screen, and no space for buttons at the sides */
-@media (max-width: 700px) {
+@media (max-width: 740px) {
   #viewer {
     inset: 0;
     z-index: 2;
@@ -724,14 +724,14 @@ html:has(#viewer[open]) header {
 }
 
 /* Swiping replaces the buttons */
-@media (max-width: 700px) and (hover: none) {
+@media (max-width: 740px) and (hover: none) {
   #viewer :is(.previous, .next) {
     display: none;
   }
 }
 
 /* Phones */
-@media (max-width: 700px) {
+@media (max-width: 740px) {
   html {
     scroll-padding-top: 62px;
   }
