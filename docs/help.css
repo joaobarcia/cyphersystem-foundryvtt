@@ -202,14 +202,14 @@ button:hover {
   grid-template-columns: 178px minmax(0, 646px);
   gap: 61px;
   justify-content: center;
-  padding: 48px 34px 102px;
+  padding: 28px 34px 102px;
 }
 
 nav {
   position: sticky;
-  top: 95px;
+  top: 75px;
   align-self: start;
-  max-height: calc(100vh - 110px);
+  max-height: calc(100vh - 90px);
   overflow-y: auto;
 }
 
@@ -398,11 +398,21 @@ body:not(.cypher-style-standard) .intro .color,
   display: none;
 }
 
-h1 small {
-  margin-left: 4px;
+/* Below the contents, and on phones below the introduction */
+.version {
   color: var(--cypher-text-muted);
-  font: 13px var(--cypher-font);
+  font-size: 13px;
   white-space: nowrap;
+}
+
+nav .version {
+  grid-column: 1 / -1;
+  margin: 27px 0 0;
+  padding-left: 14px;
+}
+
+.intro .version {
+  display: none;
 }
 
 h1 .home {
@@ -538,6 +548,10 @@ dd {
     margin-top: 0;
   }
 
+  nav .version {
+    margin-top: 0;
+  }
+
   .pair,
   .beside {
     flex-wrap: wrap;
@@ -599,6 +613,10 @@ figcaption {
 
 .gallery figure {
   margin: 0;
+}
+
+.gallery + p {
+  margin-top: 27px;
 }
 
 /* Below the header */
@@ -764,6 +782,7 @@ html:has(#viewer[open]) header {
 
   /* The contents are a bar with the three parts, which stays at the top */
   .columns {
+    gap: 10px;
     padding-top: 0;
   }
 
@@ -798,6 +817,14 @@ html:has(#viewer[open]) header {
   nav a.current-part {
     border-color: var(--cypher-accent-line);
     color: var(--cypher-text);
+  }
+
+  nav .version {
+    display: none;
+  }
+
+  .intro .version {
+    display: block;
   }
 
   /* The logo is above the text */
@@ -867,11 +894,6 @@ html:has(#viewer[open]) header {
 
   h1 .foundry {
     height: 15px;
-  }
-
-  h1 small {
-    margin-left: 1px;
-    font-size: 11px;
   }
 }
 
