@@ -143,9 +143,9 @@ function renderGMBar() {
     bar.append(createHeader(isOpen));
     if (isOpen) {
       bar.append(
-        createButton("CYPHERSYSTEM.OfferCypher", "fa-gift", offerRandomCypher),
+        createButton("CYPHERSYSTEM.OfferCypher", "fa-dice", offerRandomCypher),
         createButton("CYPHERSYSTEM.ProposeIntrusion", "fa-bolt", chooseIntrusion),
-        createButton("CYPHERSYSTEM.GenerateLoot", "fa-dice", openLoot),
+        createButton("CYPHERSYSTEM.GenerateLoot", "fa-treasure-chest", openLoot),
         createToggle("CYPHERSYSTEM.TargetDifficulty", "fa-bullseye", hasDifficulty, toggleTargetDifficulty)
       );
     }
