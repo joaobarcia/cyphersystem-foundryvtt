@@ -111,8 +111,8 @@ h1 .foundry {
 }
 
 /* Black logos on light styles, and white ones on dark styles */
-body:is(.cypher-style-scienceFiction, .cypher-style-horror) h1 .black,
-body:is(.cypher-style-standard, .cypher-style-fantasy) h1 .white {
+body:is(.cypher-style-scienceFiction, .cypher-style-horror) .logo.black,
+body:is(.cypher-style-standard, .cypher-style-fantasy) .logo.white {
   display: none;
 }
 
@@ -370,8 +370,32 @@ img {
 }
 
 .intro {
+  display: flex;
+  align-items: center;
+  gap: 34px;
   margin-bottom: 48px;
   font-size: 18px;
+}
+
+.intro p {
+  margin: 0;
+}
+
+.intro p + p {
+  margin-top: 12px;
+}
+
+.intro .logo {
+  flex: none;
+  width: 170px;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Red and black on the standard style */
+body:not(.cypher-style-standard) .intro .color,
+.cypher-style-standard .intro .black {
+  display: none;
 }
 
 h1 small {
@@ -776,6 +800,12 @@ html:has(#viewer[open]) header {
     color: var(--cypher-text);
   }
 
+  /* The logo is above the text */
+  .intro {
+    flex-direction: column-reverse;
+    gap: 24px;
+  }
+
   /* Centered pictures without captions */
   figcaption,
   #viewer figcaption {
@@ -793,6 +823,15 @@ html:has(#viewer[open]) header {
   .beside > div {
     flex-basis: 100%;
     text-align: left;
+  }
+
+  /* The text is above the picture */
+  .text-first {
+    gap: 0;
+  }
+
+  .text-first > div {
+    order: -1;
   }
 
   .beside figure,
