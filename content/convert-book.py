@@ -237,7 +237,18 @@ def table_html(paragraphs, page):
                     break
         elif page.chapter == "Equipment and Cyphers" and p.cell[2] == 1 and p.cell[1] > 0 and key(name) in ENTRIES["cyphers"]:
             p.html = link_to("cyphers", name)
-    return convert.table_html(paragraphs)
+    table = without_empty_columns(convert.table_html(paragraphs))
+    # Without a heading, the first row is like the others: only its first words are bold
+    return re.sub(r"^<table><tr><th>(<strong>[^<]*</strong>[^<]+)</th></tr>", r"<table><tr><td>\1</td></tr>", table)
+
+
+def without_empty_columns(table):
+    """The document has columns for page numbers and icons, which are empty"""
+    rows = [re.findall(r"<t[hd]>.*?</t[hd]>", row) for row in re.findall(r"<tr>(.*?)</tr>", table)]
+    used = [i for i in range(len(rows[0])) if any(i < len(row) and re.sub("<[^>]*>", "", row[i]) for row in rows[1:])]
+    if len(used) == len(rows[0]) or len({len(row) for row in rows}) > 1:
+        return table
+    return "<table>" + "".join("<tr>" + "".join(row[i] for i in used) + "</tr>" for row in rows) + "</table>"
 
 
 def page_html(page):

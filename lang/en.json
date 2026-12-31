@@ -760,6 +760,8 @@
   "CYPHERSYSTEM.MenuPin": "Pin at the Top",
   "CYPHERSYSTEM.MenuUnpin": "Unpin",
   "CYPHERSYSTEM.SheetClassBook": "Cypher Book",
+  "CYPHERSYSTEM.GoToRules": "Go to rules",
+  "CYPHERSYSTEM.RollOnTable": "Roll",
   "CYPHERSYSTEM.GoToPage": "Go to page",
   "CYPHERSYSTEM.OpenLink": "Open {name}",
   "CYPHERSYSTEM.SheetClassContentPage": "Cypher Content",

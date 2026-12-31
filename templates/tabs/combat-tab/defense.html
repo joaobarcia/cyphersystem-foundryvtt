@@ -1,5 +1,5 @@
 <div class="pc-actions">
-  <b>{{localize 'CYPHERSYSTEM.Defense'}}</b>
+  <b>{{rulesLink 'CYPHERSYSTEM.Defense' 'Defending'}}</b>
   {{#each defenses as |defense|}}
     <a class="pc-action {{disabled @root.sheetSettings.isObserver}}" title="{{defense.hint}}" data-action="{{defense.action}}" data-defense="{{defense.use}}">
       <span class="pc-action-icon"><i class="{{defense.icon}}"></i><i class="cypher-die"></i></span>

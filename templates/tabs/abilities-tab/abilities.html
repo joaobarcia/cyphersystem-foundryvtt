@@ -3,7 +3,7 @@
     <li class="item flexrow item-header">
       <div class="item-name">
         {{#if (or (eq actor.system.settings.abilities.labelCategory1 "") (eq actor.system.basic.unmaskedForm "Teen"))}}
-          {{localize 'CYPHERSYSTEM.Abilities'}}
+          {{rulesLink 'CYPHERSYSTEM.Abilities' 'Genre Character Abilities from Types and Foci'}}
         {{else}}
           {{actor.system.settings.abilities.labelCategory1}}
         {{/if}}

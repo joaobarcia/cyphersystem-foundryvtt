@@ -1,10 +1,10 @@
 {{!-- Recovery --}}
 <div class="pc-actions stat-block">
   <div class="pc-actions-title">
-    <b>{{localize 'CYPHERSYSTEM.Recovery'}}</b>
+    <b>{{rulesLink 'CYPHERSYSTEM.Recovery' 'Recoveries'}}</b>
+    <a class="hover-button {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ResetRecovery'}}" data-action="resetRecoveryRolls"><i class="fas fa-sync-alt"></i></a>
     <small>{{localize 'CYPHERSYSTEM.RecoveryHelp'}}</small>
   </div>
-  <a class="hover-button {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ResetRecovery'}}" data-action="resetRecoveryRolls"><i class="fas fa-sync-alt"></i></a>
   <a class="pc-action {{disabled sheetSettings.isObserver}}" data-action="recoveryRoll">
     <span class="pc-action-icon"><i class="fas fa-heart"></i><i class="cypher-die"></i></span>
     {{localize 'CYPHERSYSTEM.RecoveryRoll'}} <span>({{recoveryFormula}})</span>
@@ -27,7 +27,7 @@
 {{!-- Treatment --}}
 <div class="pc-actions">
   <div class="pc-actions-title">
-    <b>{{localize 'CYPHERSYSTEM.Treatment'}}</b>
+    <b>{{rulesLink 'CYPHERSYSTEM.Treatment' 'Healing Wounds' 'treatment'}}</b>
     <small>{{localize 'CYPHERSYSTEM.TreatmentHelp'}}</small>
     <small>{{localize 'CYPHERSYSTEM.TreatmentHelpTime'}}</small>
   </div>
@@ -41,7 +41,7 @@
 {{!-- Rally --}}
 <div class="pc-actions">
   <div class="pc-actions-title">
-    <b>{{localize 'CYPHERSYSTEM.RallyTitle'}}</b>
+    <b>{{rulesLink 'CYPHERSYSTEM.RallyTitle' 'Healing Wounds' 'rallying'}}</b>
     <small>{{localize 'CYPHERSYSTEM.RallyHelp'}}</small>
     <small>{{localize 'CYPHERSYSTEM.RallyHelpTime'}}</small>
   </div>

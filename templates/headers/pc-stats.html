@@ -30,7 +30,7 @@
   {{#if sheetSettings.c2Damage}}
     <div class="pc-wounds stat-block">
       <div class="pc-wounds-title">
-        <b>{{localize 'CYPHERSYSTEM.Wounds'}}</b>
+        <b>{{rulesLink 'CYPHERSYSTEM.Wounds' 'Damage' 'wounds'}}</b>
         <div class="pc-wounds-controls">
           <a data-action="poolDamage" class="hover-button {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.PoolDamage'}}: {{localize 'CYPHERSYSTEM.PoolDamageHint'}}"><i class="fas fa-heart-crack"></i></a>
           <a data-action="clearAllWounds" class="hover-button {{disabled sheetSettings.isObserver}}" title="{{localize 'CYPHERSYSTEM.ClearWounds'}}"><i class="fas fa-sync-alt"></i></a>

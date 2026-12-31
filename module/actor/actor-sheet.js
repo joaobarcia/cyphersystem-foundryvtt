@@ -25,6 +25,7 @@ import {
 } from "../utilities/sorting.js";
 import { canGive, canReceiveItems, chooseRecipient, giveItem } from "../utilities/give-items.js";
 import { rollHint, useHint, useItem } from "../utilities/item-use.js";
+import { openRules } from "../utilities/rules-book.js";
 import { useRecoveries } from "../utilities/actor-utilities.js";
 import { taggingEngineMain } from "../utilities/tagging-engine/tagging-engine-main.js";
 import {
@@ -90,6 +91,7 @@ export class CypherActorSheet extends foundry.applications.api.HandlebarsApplica
       decField: this.#onDecField,
       resetField: this.#onResetField,
       toggleField: this.#onToggleField,
+      openRules: (_event, target) => openRules(target.dataset.page, target.dataset.anchor)
     }
   }
 

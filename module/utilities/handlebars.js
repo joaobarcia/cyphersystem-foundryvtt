@@ -2,6 +2,7 @@ import {withArticle} from "./article.js";
 import {CYPHER_KINDS, CYPHER_POWERS, cypherKind, cypherPower} from "./cypher-types.js";
 import {canUse} from "./item-use.js";
 import {standardName} from "./cypher-style.js";
+import {rulesLink} from "./rules-book.js";
 import {byNameAscending} from "./sorting.js";
 import {actionTiming, ARMOR_STEPS, isShieldBroken, WEAPONS} from "./rules-edition.js";
 import {uiTheme} from "./ui-style.js";
@@ -99,6 +100,11 @@ export async function registerHandlebars() {
 
   // The theme of Foundry that fits the interface style
   Handlebars.registerHelper("uiTheme", uiTheme);
+
+  // The title of a section, as a link to a page of the rules, and to a heading on it
+  Handlebars.registerHelper("rulesLink", function (key, page, anchor) {
+    return new Handlebars.SafeString(rulesLink(game.i18n.localize(key), page, (typeof anchor == "string") ? anchor : null));
+  });
 
   // "is a" or "is an", depending on the next word, or its placeholder
   Handlebars.registerHelper("withArticle", function (key, next, placeholder) {

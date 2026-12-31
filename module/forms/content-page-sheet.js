@@ -7,6 +7,7 @@
  */
 
 import {genreNames} from "../utilities/genres.js";
+import {addRollButtons, rollTable} from "../utilities/rules-book.js";
 import {isNewUI, uiTheme} from "../utilities/ui-style.js";
 
 const {JournalEntryPageProseMirrorSheet, JournalEntrySheet} = foundry.applications.sheets.journal;
@@ -429,6 +430,12 @@ const isCover = page => hasNoName(page?.parent.categories.get(page.category));
 // The rules. The pages are normal text, and the window has the list of chapters.
 export class BookPageSheet extends JournalEntryPageProseMirrorSheet {
 
+  static DEFAULT_OPTIONS = {
+    actions: {
+      rollTable: (_event, target) => rollTable(target.closest(".cypher-book-roll"))
+    }
+  };
+
   static VIEW_PARTS = {
     content: {template: "systems/cyphersystem/templates/journal/book-page.html", root: true}
   };
@@ -446,6 +453,7 @@ export class BookPageSheet extends JournalEntryPageProseMirrorSheet {
   async _onRender(context, options) {
     await super._onRender(context, options);
     nameLinks(this.element, this.page);
+    if (this.isView) addRollButtons(this.element);
   }
 }
 
@@ -554,7 +562,7 @@ export class BookSheet extends JournalEntrySheet {
     this.#markHeading();
   }
 
-  // The heading that was clicked while it's visible, or else the last one that starts above the visible text
+  // The heading that was clicked while it's visible, or else the last one that starts above the text, or at its top
   #markHeading() {
     const text = this.element?.querySelector(".journal-entry-pages");
     if (!text) return;
@@ -565,7 +573,7 @@ export class BookSheet extends JournalEntrySheet {
     const topOf = heading => heading.getBoundingClientRect().top;
     const chosen = headings.find(heading => heading.dataset.anchor == this.#chosenHeading && topOf(heading) >= top - 5 && topOf(heading) < bottom);
     if (!chosen) this.#chosenHeading = null;
-    const current = chosen ?? headings.findLast(heading => topOf(heading) <= top + 5);
+    const current = chosen ?? headings.findLast(heading => topOf(heading) <= top + 40);
     for (const link of allLinks) link.classList.toggle("current", links.includes(link) && link.dataset.anchor == current?.dataset.anchor);
   }
 
@@ -584,7 +592,7 @@ export class BookSheet extends JournalEntrySheet {
         const {top, height} = entry.getBoundingClientRect();
         const list = entry.closest(".toc").getBoundingClientRect();
         const middle = top + height / 2;
-        if (middle < list.top || middle > list.bottom) entry.scrollIntoView({behavior: "instant", block: "nearest"});
+        if (middle < list.top || middle > list.bottom) entry.scrollIntoView({behavior: "instant", block: "center"});
       }
     }
     this.#markHeading();

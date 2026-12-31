@@ -3725,6 +3725,11 @@ section.cypher-note > p {
     font-size: 18px;
   }
 
+  .cyphersystem .pc-actions-title .hover-button {
+    margin-left: 8px;
+    font-size: 14px;
+  }
+
   .cyphersystem .pc-actions-title small {
     display: block;
     margin-top: 4px;
@@ -7066,6 +7071,12 @@ section.cypher-note > p {
   margin: 26px 0 10px;
 }
 
+/* Space above a heading that a link goes to */
+
+.cypher-book-page :is(h2, h3, h4) {
+  scroll-margin-top: 32px;
+}
+
 .cypher-book-page table {
   margin-bottom: 24px;
 }
@@ -7126,6 +7137,41 @@ section.cypher-note > p {
   text-decoration: underline dotted var(--cypher-line-button);
   text-underline-offset: 3px;
   cursor: help;
+}
+
+/* Rolls on random tables */
+
+.cypher-book-page .cypher-book-roll {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 34px;
+  margin: 0 0 14px;
+}
+
+.cypher-book-roll button {
+  flex: none;
+  width: auto;
+}
+
+.cypher-book-roll b {
+  margin-right: 10px;
+}
+
+.content-page.cypher-book-page tr.chosen {
+  background: var(--cypher-panel-hover);
+}
+
+/* Titles on the sheets that open the rules. They only look like links with the mouse over them. */
+
+.cyphersystem a.rules-link {
+  color: inherit;
+  text-shadow: none;
+}
+
+.cyphersystem a.rules-link:hover {
+  text-decoration: underline var(--cypher-line-button);
+  text-underline-offset: 4px;
 }
 
 /* Cover */

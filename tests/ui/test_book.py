@@ -297,6 +297,92 @@ def test(t):
         equal(page.locator("#tooltip").inner_text(), "Open Rides the Lightning")
     t.check("tooltips of links say what they open", link_tooltips)
 
+    def random_tables():
+        go_to("Manifest Cyphers")
+        rolls = book.locator(".cypher-book-roll")
+        equal(rolls.count(), 6)
+        # Every number of the die has a row
+        t.js("() => { globalThis.randomUniform = CONFIG.Dice.randomUniform; }")
+        missing = t.js("""async names => {
+          const missing = [];
+          for (const name of names) {
+            await book.sheet.goToPage(book.pages.getName(name).id);
+            for (const bar of book.sheet.element.querySelectorAll(".cypher-book-roll")) {
+              for (let number = 1; number <= 100; number++) {
+                CONFIG.Dice.randomUniform = () => (number - 0.5) / 100;
+                bar.querySelector("span").replaceChildren();
+                try { bar.querySelector("button").click(); } catch {}
+                const text = bar.querySelector("span").textContent;
+                if (!text.startsWith(String(number % 100).padStart(2, "0")) || text.length < 4 || bar.nextElementSibling.querySelectorAll(".chosen").length != 1) missing.push([name, number, text]);
+              }
+            }
+          }
+          CONFIG.Dice.randomUniform = randomUniform;
+          return missing;
+        }""", ["Manifest Cyphers", "Example Cyphers", "Power Boost Cyphers"])
+        equal(missing, [])
+        go_to("Example Cyphers")
+        equal(rolls.locator("button").inner_text().strip(), "Roll")
+        rolls.locator("button").scroll_into_view_if_needed()
+        rolls.locator("button").click()
+        page.mouse.move(5, 5)
+        t.wait(300)
+        t.shot(book, "book-roll")
+        # The result opens the cypher
+        rolls.locator("a.content-link").click()
+        page.locator(".item-sheet").first.wait_for()
+        t.js("() => { for (const app of foundry.applications.instances.values()) if (app.document?.documentName == 'Item') app.close(); }")
+    t.check("rolls on random tables", random_tables)
+
+    def titles_of_the_sheet():
+        t.js("""async () => {
+          await book.sheet.close();
+          const actor = await Actor.create({name: "Reader", type: "pc"});
+          await actor.sheet.render({force: true});
+        }""")
+        sheet = page.locator(".cypher-sheet:not(.item-sheet)")
+        sheet.wait_for()
+        t.wait(600)
+        links = sheet.locator("a.rules-link").evaluate_all("list => list.map(e => ({text: e.textContent, page: e.dataset.page, anchor: e.dataset.anchor ?? null}))")
+        assert len(links) >= 14 and "Abilities" in [link["text"] for link in links], links
+        for link in links:
+            t.js("""async ({page, anchor}) => {
+              const link = [...document.querySelectorAll(".cypher-sheet a.rules-link")].find(e => e.dataset.page == page && (e.dataset.anchor ?? null) == anchor);
+              link.click();
+            }""", link)
+            page.wait_for_function("name => document.querySelector('.cypher-book .content-page-title')?.textContent == name", arg=link["page"])
+            t.wait(300)
+            if link["anchor"]:
+                place = book.evaluate("""(book, anchor) => {
+                  const heading = book.querySelector(`.journal-entry-pages [data-anchor="${anchor}"]`);
+                  return heading && heading.getBoundingClientRect().top - book.querySelector(".journal-entry-pages").getBoundingClientRect().top;
+                }""", link["anchor"])
+                assert place is not None and 25 <= place < 600, (link, place)
+        # Always the same window
+        equal(t.js("() => [...foundry.applications.instances.values()].filter(app => app.document?.name == book.name).length"), 1)
+        t.js("() => book.sheet.close()")
+        t.js("() => document.querySelector('.cypher-sheet a.rules-link[data-anchor=treatment]').click()")
+        book.wait_for()
+        t.wait(600)
+        t.shot(book, "book-heading")
+        # The index shows the page together with its headings
+        inside = book.locator(".toc").evaluate("""toc => {
+          const list = toc.getBoundingClientRect();
+          return [...toc.querySelectorAll(".active .page-heading, .active .heading")].filter(e => e.getBoundingClientRect().top < list.top || e.getBoundingClientRect().bottom > list.bottom).length;
+        }""")
+        equal(inside, 0)
+        equal(book.locator(".toc .current").all_inner_texts(), ["Treatment"])
+        t.js("() => book.sheet.close()")
+        for tab in ("combat", "healing", "advancement"):
+            t.open_tab(sheet, tab)
+            sheet.locator(f".tab.{tab} a.rules-link").first.hover()
+            t.wait(300)
+            equal(page.locator("#tooltip").inner_text(), "Go to rules")
+            t.shot(sheet, f"book-title-{tab}")
+        t.js("async () => { await game.actors.getName('Reader').delete(); await book.sheet.render({force: true}); }")
+        book.wait_for()
+    t.check("titles of the sheet open the rules", titles_of_the_sheet)
+
     def classic():
         t.set_edition(False)
         t.reload()

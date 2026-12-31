@@ -3,7 +3,7 @@
     <li class="item flexrow item-header">
       <div class="item-name">
         {{#if (eq actor.system.settings.equipment.cyphers.label "")}}
-          {{localize 'CYPHERSYSTEM.Cyphers'}}
+          {{rulesLink 'CYPHERSYSTEM.Cyphers' 'Cyphers'}}
         {{else}}
           {{actor.system.settings.equipment.cyphers.label}}
         {{/if}}
