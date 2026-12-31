@@ -369,6 +369,11 @@ img {
   font-size: 14px;
 }
 
+.intro {
+  margin-bottom: 48px;
+  font-size: 18px;
+}
+
 h1 small {
   margin-left: 4px;
   color: var(--cypher-text-muted);
