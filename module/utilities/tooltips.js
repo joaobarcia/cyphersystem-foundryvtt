@@ -5,7 +5,7 @@
  */
 
 // Everything that belongs to this system
-const AREAS = ".cyphersystem, .cypher-dialog, .roll-card, .cypher-round-action, .cypher-follow-up";
+const AREAS = ".cyphersystem, .cypher-dialog, .roll-card, .cypher-round-action, .cypher-follow-up, .cypher-book";
 const TOOLTIPS = "[data-tooltip], [data-tooltip-text], [data-tooltip-html]";
 const WITH_DELAY = ".builder [data-tooltip-html]";
 const TEXT_EDITORS = "prose-mirror, .ProseMirror";

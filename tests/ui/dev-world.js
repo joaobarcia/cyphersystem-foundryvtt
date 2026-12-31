@@ -5,11 +5,15 @@ import {openCharacterAdvancement} from "/systems/cyphersystem/module/forms/chara
 import {openCharacterBuilder} from "/systems/cyphersystem/module/forms/character-builder-sheet.js";
 
 // Change this to what is being worked on
-const SHOWN = "combat";
+const SHOWN = "book";
 
 const NAME = "New Character";
 
 const OPEN = {
+  async book() {
+    const [book] = await game.packs.get("cyphersystem.new-cypher-book").getDocuments();
+    await book.sheet.render({force: true});
+  },
   async builder() {
     const actor = game.actors.find((actor) => actor.name == NAME && canBuild(actor)) ?? await Actor.create({name: NAME, type: "pc"});
     openCharacterBuilder(actor);

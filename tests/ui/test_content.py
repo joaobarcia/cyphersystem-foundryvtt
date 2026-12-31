@@ -390,7 +390,7 @@ def test(t):
 
     def classic():
         listed = lambda: t.js("document.querySelectorAll('#compendium [data-pack^=\\'cyphersystem.new-cypher-\\']').length")
-        equal(listed(), len(PACKS) - 1)  # without the lists of genre abilities
+        equal(listed(), len(PACKS))  # with the book, but without the lists of genre abilities
         equal(page.locator("#compendium [data-pack='cyphersystem.new-cypher-genre-abilities']").count(), 0)
         t.set_edition(False)
         t.reload()

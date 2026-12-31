@@ -2,16 +2,28 @@
 
 - `source/` has one readable JSON file for each entry. Folders are compendiums.
 - `convert.py` creates `source/` from the Cypher Reference Document (.docx). It overwrites changes made by hand, so correct mistakes in the script.
+- `convert-book.py` creates `source/book/`, the rules, from the same document. Run it after `convert.py`.
 - `icons.json` has the icon for each entry, as a path in the `icons` folder of Foundry without `.webp`. Versions of an entry with their source in parentheses share its icon, unless they have their own. Journal entries have no picture in Foundry, so theirs is in `flags.cyphersystem.icon`, and the system adds it to the lists of the compendiums. Change icons here. The icons are part of Foundry and may not be redistributed, so never copy them to this repository.
 - `flowcharts.json` has the flowchart of each focus, which the document only has as a picture. For each ability: its tier, its column (in halves of a box), the abilities that its arrows lead `to`, and the `note` next to it, if any. Arrows between abilities of the same tier can go both ways.
 - `build.mjs` builds the compendiums in `packs/new-cypher-*` from `source/`. Run it after every change to `source/`.
 
 ```
 python3 -I content/convert.py path/to/CypherReferenceDocument.docx
+python3 -I content/convert-book.py path/to/CypherReferenceDocument.docx
 FOUNDRY_APP=path/to/foundry node content/build.mjs
 ```
 
 The rest of the system doesn't depend on this content. The compendiums aren't listed in worlds that use the classic rules. See `LICENSE.md` for the license.
+
+`convert.py` deletes everything in `source/`, so run `convert-book.py` and `convert-older.py` again after it.
+
+## The rules as a book
+
+`packs/new-cypher-book` is a single journal. Each file in `source/book/` is a page, in the order of the numbers. A `chapter` is a category of the journal. The cover has none, and shows the day when the document was last changed. Types, foci, abilities, cyphers, and so on aren't repeated in the book, but linked. At the end, the script lists every paragraph of the document that is neither in the book nor in another compendium.
+
+`convert-book.py` adds links to names of abilities, foci, types, and pages, and to the words in `RULES`. The words in `TERMS` show their entry in the glossary as a tooltip. Both appear once on each page.
+
+The sheets `cyphersystem.BookSheet` and `cyphersystem.BookPageSheet` only exist with the new Cypher.
 
 ## Creatures of the older edition
 

@@ -1,0 +1,9 @@
+{
+  "_id": "5xynltxLW97gkebO",
+  "book": "Cypher Reference Document",
+  "bookId": "wmrYNVmHdr9AqCZB",
+  "name": "Superhero Equipment",
+  "chapter": "Equipment and Cyphers",
+  "level": 2,
+  "content": "<p>A typical superhero game takes place in a real-world (modern-day Earth) setting, so you can use the @UUID[Compendium.cyphersystem.new-cypher-book.JournalEntry.wmrYNVmHdr9AqCZB.JournalEntryPage.i1c9ndc6uwnHjhWj]{Real-World Equipment} table to see what sorts of things are available. Keep in mind that for most superheroes, powers and skills make the character, and equipment is almost irrelevant. However, the following items may be useful for a busy hero on the go.</p><h2>Inexpensive Items</h2><table><tr><th><strong>Item</strong></th><th><strong>Note</strong></th></tr><tr><td>@UUID[Compendium.cyphersystem.new-cypher-equipment.Item.LxGKBkTwxPVJilX5]{Homemade costume}</td><td>Looks cheap, easily destroyed</td></tr></table><h2>Moderately Priced Items</h2><table><tr><th><strong>Item</strong></th><th><strong>Note</strong></th></tr><tr><td>@UUID[Compendium.cyphersystem.new-cypher-equipment.Item.6Bfto37he8gJxAAa]{Simple cape}</td><td>Mostly cosmetic, easily destroyed</td></tr><tr><td>@UUID[Compendium.cyphersystem.new-cypher-equipment.Item.xmmSavxouArAUK0j]{Spandex costume}</td><td>Elastic, fairly durable</td></tr></table><h2>Expensive Items</h2><table><tr><th><strong>Item</strong></th><th><strong>Note</strong></th></tr><tr><td>@UUID[Compendium.cyphersystem.new-cypher-equipment.Item.DAaTyR6qN7Kvepib]{Advanced synthetic costume}</td><td>Elastic, durable, adapts to unusual superpowers (like stretching and invisibility)</td></tr><tr><td>@UUID[Compendium.cyphersystem.new-cypher-equipment.Item.5BvaeXgFiH9wJEZF]{Dramatic cape}</td><td>Enhances dramatic entrances, risks getting snagged</td></tr></table>"
+}

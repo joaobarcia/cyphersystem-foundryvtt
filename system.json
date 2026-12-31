@@ -115,6 +115,18 @@
       }
     },
     {
+      "name": "new-cypher-book",
+      "label": "Rules",
+      "system": "cyphersystem",
+      "path": "packs/new-cypher-book",
+      "type": "JournalEntry",
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
       "name": "new-cypher-types",
       "label": "Types",
       "system": "cyphersystem",
@@ -255,6 +267,7 @@
       "name": "Cypher (2026)",
       "sorting": "m",
       "packs": [
+        "new-cypher-book",
         "new-cypher-types",
         "new-cypher-foci",
         "new-cypher-descriptors",

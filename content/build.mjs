@@ -77,6 +77,42 @@ function addJournal(entry, batch) {
   });
 }
 
+// The book is a single journal. Its chapters are the categories of its pages.
+function addBook(pages, batch) {
+  const bookId = pages[0].bookId;
+  const chapters = [...new Set(pages.map(page => page.chapter))];
+  const categoryId = chapter => makeId(`book/chapter/${chapter}`);
+  for (const [index, chapter] of chapters.entries()) {
+    const id = categoryId(chapter);
+    batch.put(`!journal.categories!${bookId}.${id}`, {_id: id, name: chapter, sort: (index + 1) * 1000, flags: {}, _stats: stats});
+  }
+  for (const [index, page] of pages.entries()) {
+    batch.put(`!journal.pages!${bookId}.${page._id}`, {
+      _id: page._id,
+      name: page.name,
+      type: "text",
+      title: {show: true, level: page.level},
+      text: {format: 1, content: page.content},
+      category: categoryId(page.chapter),
+      sort: (index + 1) * 1000,
+      ownership: {default: -1},
+      flags: {core: {sheetClass: "cyphersystem.BookPageSheet"}},
+      _stats: stats
+    });
+  }
+  batch.put(`!journal!${bookId}`, {
+    _id: bookId,
+    name: pages[0].book,
+    pages: pages.map(page => page._id),
+    categories: chapters.map(categoryId),
+    folder: null,
+    sort: 0,
+    ownership: {default: 0},
+    flags: {cyphersystem: {icon: "icons/sundries/books/book-embossed-jewel-silver-red.webp"}, core: {sheetClass: "cyphersystem.BookSheet"}},
+    _stats: stats
+  });
+}
+
 for (const pack of readdirSync(join(content, "source")).sort()) {
   // Creatures of the older edition also fit the classic rules
   const path = join(root, "packs", (pack.startsWith("older-")) ? pack : `new-cypher-${pack}`);
@@ -85,8 +121,10 @@ for (const pack of readdirSync(join(content, "source")).sort()) {
   const database = new ClassicLevel(path, {keyEncoding: "utf8", valueEncoding: "json"});
   await database.open();
   const batch = database.batch();
-  addFolders(pack, documents, batch);
+  if (pack == "book") addBook(documents, batch);
+  else addFolders(pack, documents, batch);
   for (const document of documents) {
+    if (pack == "book") break;
     if (document.content) addJournal(document, batch);
     else if (document.type == "npc") addActor(pack, document, batch);
     else addItem(pack, document, batch);

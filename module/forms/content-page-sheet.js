@@ -308,6 +308,19 @@ export function activateContentPage(element, {followsCursor = true, isActive = (
   }
 }
 
+// The tooltip of a link says what a click does: go to another page of the same journal, or open another window.
+// The one of Foundry is only the type of document, such as "Text Page".
+function nameLinks(element, page) {
+  for (const link of element.querySelectorAll("a.content-link[data-uuid]")) {
+    const {id, uuid} = link.dataset;
+    const isSameJournal = page.parent.pages.has(id);
+    const name = isSameJournal ? null : fromUuidSync(uuid, {strict: false})?.name;
+    if (!isSameJournal && !name) continue;
+    delete link.dataset.tooltip;
+    link.dataset.tooltipText = isSameJournal ? game.i18n.localize("CYPHERSYSTEM.GoToPage") : game.i18n.format("CYPHERSYSTEM.OpenLink", {name});
+  }
+}
+
 // Where abilities are chosen, arrows are active if they come from one that the character has or that is chosen
 export function showArrows(element, isTaken, leads) {
   for (const node of element.querySelectorAll(".content-page-chart-node.reached")) node.classList.remove("reached");
@@ -377,6 +390,7 @@ export class ContentPageSheet extends JournalEntryPageProseMirrorSheet {
   async _onRender(context, options) {
     await super._onRender(context, options);
     activateContentPage(this.element);
+    nameLinks(this.element, this.page);
   }
 
   static #onShowAbility(_event, target) {
@@ -407,8 +421,266 @@ export class ContentEntrySheet extends JournalEntrySheet {
   }
 }
 
+// The cover is in a category without a name, because Foundry shows pages without a category at the end,
+// and only displays a text instead of an empty name
+const hasNoName = category => category?._source.name === "";
+const isCover = page => hasNoName(page?.parent.categories.get(page.category));
+
+// The rules. The pages are normal text, and the window has the list of chapters.
+export class BookPageSheet extends JournalEntryPageProseMirrorSheet {
+
+  static VIEW_PARTS = {
+    content: {template: "systems/cyphersystem/templates/journal/book-page.html", root: true}
+  };
+
+  async _prepareContentContext(context, options) {
+    await super._prepareContentContext(context, options);
+    context.uiTheme = uiTheme();
+    context.name = this.page.name;
+    if (isCover(this.page)) {
+      const color = {standard: "color", fantasy: "black"}[game.settings.get("cyphersystem", "interfaceStyle")] ?? "white";
+      context.logo = `systems/cyphersystem/icons/background/compatible-cypher-${color}.png`;
+    }
+  }
+
+  async _onRender(context, options) {
+    await super._onRender(context, options);
+    nameLinks(this.element, this.page);
+  }
+}
+
+export class BookSheet extends JournalEntrySheet {
+
+  static DEFAULT_OPTIONS = {
+    classes: ["cypher-book"],
+    position: {width: 1080, height: 860},
+    actions: {
+      toggleSection: this.#onToggleSection,
+      goToHeading: this.#onGoToHeading,
+      toggleSearch: this.#onToggleSearch
+    }
+  };
+
+  // IDs of the open chapters and of the open pages with pages or headings below them. At first, only those of the
+  // current page.
+  #open = new Set();
+  #shownPage = null;
+
+  // Search the whole text, unless the button for the names of pages is clicked
+  #searchMode = CONST.DIRECTORY_SEARCH_MODES.FULL;
+
+  get searchMode() {
+    return this.#searchMode;
+  }
+
+  // The heading that was clicked in the sidebar
+  #chosenHeading = null;
+
+  // Foundry would draw the whole sidebar again for each page, which flashes
+  _configureRenderOptions(options) {
+    super._configureRenderOptions(options);
+    if (!this.rendered || !options.pageChanged || options.modeChanged || options.renderContext) return;
+    const listed = [...this.element.querySelectorAll(".toc [data-page-id]")].map(entry => entry.dataset.pageId);
+    if (listed.join() == Object.keys(this._pages).join()) options.parts = options.parts.filter(part => part != "sidebar");
+  }
+
+  _replaceHTML(result, content, options) {
+    super._replaceHTML(result, content, options);
+    if (result.sidebar) this.#prepareSidebar();
+    this.#showPage();
+  }
+
+  goToPage(pageId, options = {}) {
+    this.#chosenHeading = options.anchor;
+    const result = super.goToPage(pageId, options);
+    this.#markHeading();
+    return result;
+  }
+
+  // The sidebar has the headings of all pages from the start, so only the text needs to be prepared
+  async _renderHeadings(_pageNode, toc) {
+    for (const {slug, element} of Object.values(toc ?? {})) {
+      if (element) element.dataset.anchor = slug;
+    }
+  }
+
+  // The sidebar has three levels: chapters, pages, and either the pages below a page or its main headings
+  #prepareSidebar() {
+    const list = this.element.querySelector(".toc");
+    const {scrollTop} = list;
+    for (const entry of list.querySelectorAll("[data-page-id]")) {
+      const page = this.entry.pages.get(entry.dataset.pageId);
+      entry.classList.toggle("cypher-book-cover-link", isCover(page));
+      if (!entry.classList.contains("level2") && !entry.nextElementSibling?.classList.contains("level2")) this.#addHeadings(entry, page);
+    }
+    for (const {element} of this.#findSections()) this.#addToggle(element);
+    this.#showSections();
+    list.scrollTop = scrollTop;
+  }
+
+  #addHeadings(entry, page) {
+    const headings = Object.values(page.toc ?? {}).filter(heading => heading.level == 2).sort((a, b) => a.order - b.order);
+    if (!headings.length) return;
+    const list = document.createElement("ol");
+    list.className = "headings";
+    for (const {slug, text} of headings) {
+      const item = document.createElement("li");
+      item.className = "heading h2";
+      item.dataset.anchor = slug;
+      const link = document.createElement("a");
+      link.className = "heading-link";
+      link.dataset.action = "goToHeading";
+      link.textContent = text;
+      item.append(link);
+      list.append(item);
+    }
+    entry.append(list);
+  }
+
+  // Marks the current page in the sidebar, and opens what it's in
+  #showPage() {
+    for (const entry of this.element.querySelectorAll(".toc [data-page-id]")) entry.classList.toggle("active", entry.dataset.pageId == this.pageId);
+    if (this.pageId == this.#shownPage) return;
+    this.#shownPage = this.pageId;
+    this.#open.add(this.pageId);
+    for (const {id, pages} of this.#findSections()) {
+      if (pages.some(page => page.dataset.pageId == this.pageId)) this.#open.add(id);
+    }
+    this.#showSections();
+  }
+
+  // Foundry calls this when headings appear or disappear while scrolling, and would scroll the sidebar too
+  _synchronizeSidebar() {
+    this.#markHeading();
+  }
+
+  // The heading that was clicked while it's visible, or else the last one that starts above the visible text
+  #markHeading() {
+    const text = this.element?.querySelector(".journal-entry-pages");
+    if (!text) return;
+    const {top, bottom} = text.getBoundingClientRect();
+    const allLinks = [...this.element.querySelectorAll(".toc .headings [data-anchor]")];
+    const links = allLinks.filter(link => link.closest("[data-page-id]").dataset.pageId == this.pageId);
+    const headings = [...text.querySelectorAll("[data-anchor]")].filter(heading => links.some(link => link.dataset.anchor == heading.dataset.anchor));
+    const topOf = heading => heading.getBoundingClientRect().top;
+    const chosen = headings.find(heading => heading.dataset.anchor == this.#chosenHeading && topOf(heading) >= top - 5 && topOf(heading) < bottom);
+    if (!chosen) this.#chosenHeading = null;
+    const current = chosen ?? headings.findLast(heading => topOf(heading) <= top + 5);
+    for (const link of allLinks) link.classList.toggle("current", links.includes(link) && link.dataset.anchor == current?.dataset.anchor);
+  }
+
+  async _onRender(context, options) {
+    await super._onRender(context, options);
+
+    // The whole window has the interface style, also if the journals of Foundry have another theme
+    this.element.classList.remove("theme-dark", "theme-light");
+    this.element.classList.add("themed", uiTheme());
+
+    if (options.pageChanged) {
+      this.#chosenHeading = options.anchor;
+      const entry = this.element.querySelector(`.toc [data-page-id="${this.pageId}"] > .page-heading`);
+      if (entry) {
+        // What was clicked doesn't move, also if it's partly hidden at the edge
+        const {top, height} = entry.getBoundingClientRect();
+        const list = entry.closest(".toc").getBoundingClientRect();
+        const middle = top + height / 2;
+        if (middle < list.top || middle > list.bottom) entry.scrollIntoView({behavior: "instant", block: "nearest"});
+      }
+    }
+    this.#markHeading();
+  }
+
+  // Everything that can be closed: chapters with all of their pages, and pages of the first level with the pages of
+  // the second level after them, or with headings
+  #findSections() {
+    const sections = [];
+    let chapter, parent;
+    for (const element of this.element.querySelectorAll(".toc > ol > li")) {
+      if (isCover(this.entry.pages.get(element.dataset.pageId))) continue;
+      if (element.dataset.categoryId) {
+        if (hasNoName(this.entry.categories.get(element.dataset.categoryId))) element.hidden = true;
+        else sections.push(chapter = {id: element.dataset.categoryId, element, pages: []});
+        continue;
+      }
+      chapter?.pages.push(element);
+      if (element.classList.contains("level1")) sections.push(parent = {id: element.dataset.pageId, element, pages: []});
+      else parent?.pages.push(element);
+    }
+    return sections.filter(({element, pages}) => pages.length || element.querySelector(".headings"));
+  }
+
+  #addToggle(element) {
+    if (element.querySelector(".cypher-book-toggle")) return;
+    const icon = '<i class="fa-solid fa-chevron-right" inert></i>';
+    if (element.dataset.categoryId) {
+      const title = element.querySelector("strong");
+      title.dataset.action = "toggleSection";
+      title.classList.add("cypher-book-toggle");
+      title.setAttribute("role", "button");
+      title.insertAdjacentHTML("afterbegin", icon);
+      delete element.dataset.tooltip;  // only repeats the title
+    }
+    // A click on the title of a page opens the page
+    else element.querySelector(".page-heading").insertAdjacentHTML("afterbegin", `<a class="cypher-book-toggle" role="button" data-action="toggleSection">${icon}</a>`);
+  }
+
+  // A search finds pages in all chapters
+  _onSearchFilter(event, query, rgx, html) {
+    super._onSearchFilter(event, query, rgx, html);
+    html.classList.toggle("searching", !!query);
+    for (const {element, pages} of this.#findSections()) {
+      if (element.dataset.categoryId) element.hidden = pages.every(page => page.hidden);
+    }
+  }
+
+  #showSections() {
+    const sections = this.#findSections();
+    const closed = new Set();
+    for (const {id, element, pages} of sections) {
+      const isOpen = this.#open.has(id);
+      element.classList.toggle("open", isOpen);
+      element.querySelector(".cypher-book-toggle").ariaExpanded = isOpen;
+      if (!isOpen) pages.forEach(page => closed.add(page));
+    }
+    for (const page of this.element.querySelectorAll(".toc [data-page-id]")) page.classList.toggle("in-closed-section", closed.has(page));
+    for (const list of this.element.querySelectorAll(".toc .headings")) list.hidden = !this.#open.has(list.closest("li").dataset.pageId);
+  }
+
+  static #onToggleSearch() {
+    const {FULL, NAME} = CONST.DIRECTORY_SEARCH_MODES;
+    this.#searchMode = (this.#searchMode == FULL) ? NAME : FULL;
+    return this.render({parts: ["sidebar"]});
+  }
+
+  // A click on the title of the open page closes or opens what is below it in the sidebar
+  static #onGoToHeading(event, target) {
+    const entry = target.closest("[data-page-id]");
+    const {pageId} = entry.dataset;
+    const anchor = target.closest("[data-anchor]")?.dataset.anchor;
+    const canClose = entry.querySelector(".cypher-book-toggle") && !entry.closest(".searching");
+    if (!anchor && pageId == this.pageId && !this.isMultiple && canClose) BookSheet.#onToggleSection.call(this, event, target);
+    else this.goToPage(pageId, {anchor});
+  }
+
+  static #onToggleSection(_event, target) {
+    const {categoryId, pageId} = target.closest("li").dataset;
+    const id = categoryId ?? pageId;
+    if (!this.#open.delete(id)) this.#open.add(id);
+    this.#showSections();
+  }
+}
+
 export function registerContentPages() {
   if (!isNewUI()) return;
+  foundry.applications.apps.DocumentSheetConfig.registerSheet(JournalEntry, "cyphersystem", BookSheet, {
+    makeDefault: false,
+    label: "CYPHERSYSTEM.SheetClassBook"
+  });
+  foundry.applications.apps.DocumentSheetConfig.registerSheet(JournalEntryPage, "cyphersystem", BookPageSheet, {
+    types: ["text"],
+    makeDefault: false,
+    label: "CYPHERSYSTEM.SheetClassBook"
+  });
   foundry.applications.apps.DocumentSheetConfig.registerSheet(JournalEntry, "cyphersystem", ContentEntrySheet, {
     makeDefault: false,
     label: "CYPHERSYSTEM.SheetClassContentPage"

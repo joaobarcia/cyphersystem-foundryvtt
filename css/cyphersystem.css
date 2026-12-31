@@ -6841,3 +6841,338 @@ section.cypher-note > p {
   opacity: 0.45;
   pointer-events: none;
 }
+/* The rules, as a journal with chapters */
+
+.sheet.journal-entry.cypher-book {
+  --sidebar-width-expanded: 330px;
+  background: var(--cypher-sheet);
+  color: var(--cypher-text);
+  font-family: var(--cypher-font);
+}
+
+.cypher-book .journal-header {
+  display: none;
+}
+
+.cypher-book .journal-entry-page {
+  padding: 0;
+}
+
+.sheet.journal-entry.cypher-book .journal-entry-content {
+  background: none;
+}
+
+.sheet.journal-entry.cypher-book .window-header {
+  background: #333;
+  color: #f0f0f0;
+}
+
+.cypher-dark-ui .sheet.journal-entry.cypher-book .window-header {
+  background: rgb(var(--cypher-dark-2), 0.6);
+}
+
+.sheet.journal-entry.cypher-book .journal-entry-pages {
+  margin: 0;
+}
+
+.sheet.journal-entry.cypher-book .journal-sidebar {
+  border-right: 1px solid var(--cypher-line);
+  background: var(--cypher-panel);
+  color: var(--cypher-text);
+}
+
+.sheet.journal-entry.cypher-book .journal-sidebar :is(button, input) {
+  --button-text-color: var(--cypher-text-muted);
+  --button-border-color: transparent;
+  --button-hover-border-color: transparent;
+  --button-hover-background-color: var(--cypher-panel-hover);
+  --button-hover-text-color: var(--cypher-text);
+  --input-text-color: var(--cypher-text);
+  --input-placeholder-color: var(--cypher-text-muted);
+  --input-focus-outline-color: var(--cypher-line-button);
+}
+
+.sheet.journal-entry.cypher-book .journal-sidebar input {
+  font-family: var(--cypher-font);
+}
+
+/* All pages at once would be far too long, and the pages have titles instead of numbers */
+
+.cypher-book .journal-sidebar :is(.view-mode, .page-index, .page-ownership) {
+  display: none;
+}
+
+.cypher-book.expanded .journal-sidebar .toc {
+  padding: 0 14px;
+}
+
+.cypher-book:not(.expanded) .journal-sidebar .toc {
+  visibility: hidden;
+}
+
+/* Each level starts below the text of the level above it. The arrows are in the space before the text. */
+
+.sheet.journal-entry.cypher-book .journal-sidebar .toc {
+  --step: 18px;
+  --start: 8px;
+  --level-indent: 0;
+}
+
+.sheet.journal-entry.cypher-book .journal-sidebar .toc li {
+  --text: calc(var(--start) + 2 * var(--step));
+  border: none;
+  line-height: 1.3;
+}
+
+.sheet.journal-entry.cypher-book .journal-sidebar .toc li.level2 {
+  --text: calc(var(--start) + 3 * var(--step));
+}
+
+/* The cover is on the same level as the chapters */
+
+.sheet.journal-entry.cypher-book .journal-sidebar .toc li.cypher-book-cover-link {
+  --text: calc(var(--start) + var(--step));
+}
+
+.sheet.journal-entry.cypher-book .journal-sidebar .toc li.category strong {
+  margin-top: 8px;
+  padding: 8px 8px 8px var(--start);
+  border-radius: var(--cypher-corner);
+  color: var(--cypher-text);
+  font-family: var(--cypher-title-font);
+  font-size: 19px;
+  letter-spacing: normal;
+  line-height: 1.2;
+  text-align: left;
+  text-transform: none;
+  cursor: pointer;
+}
+
+.sheet.journal-entry.cypher-book .journal-sidebar .toc .page-heading {
+  position: relative;
+  padding: 6px 8px 6px var(--text);
+  border-radius: var(--cypher-corner);
+  font-size: 15px;
+}
+
+.sheet.journal-entry.cypher-book .journal-sidebar .toc :is(.page-title, .heading-link) {
+  height: auto;
+  max-height: none;
+  padding: 0;
+  text-shadow: none;
+  white-space: normal;
+  word-break: normal;
+}
+
+.cypher-book .journal-sidebar .toc :is(.page-heading, .heading-link, .category strong):hover {
+  background: var(--cypher-row-hover);
+}
+
+.cypher-book .journal-sidebar .toc .active > .page-heading {
+  background: var(--cypher-panel-hover);
+  font-weight: bold;
+}
+
+.cypher-book-toggle i {
+  display: inline-block;
+  width: var(--step);
+  color: var(--cypher-text-muted);
+  font-size: 11px;
+  text-align: center;
+  transform: translateX(-3px);
+}
+
+.cypher-book .category .cypher-book-toggle i {
+  vertical-align: 2px;
+}
+
+.cypher-book .page-heading .cypher-book-toggle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--text) - var(--step));
+  display: flex;
+  align-items: center;
+}
+
+.cypher-book .page-heading .cypher-book-toggle:hover i {
+  color: var(--cypher-text);
+}
+
+.cypher-book .toc li.open .cypher-book-toggle i,
+.cypher-book .toc.searching .category .cypher-book-toggle i {
+  transform: translateX(-3px) rotate(90deg);
+}
+
+.cypher-book .toc.searching .page-heading .cypher-book-toggle,
+.sheet.journal-entry.cypher-book .toc:not(.searching) .in-closed-section {
+  display: none;
+}
+
+/* The headings of the open page */
+
+.sheet.journal-entry.cypher-book .journal-sidebar .toc .headings {
+  display: block;
+  margin: 2px 0 8px;
+  padding: 0;
+  color: var(--cypher-text-muted);
+  font-size: 14px;
+}
+
+.sheet.journal-entry.cypher-book .journal-sidebar .toc .headings[hidden],
+.sheet.journal-entry.cypher-book .journal-sidebar .toc.searching .headings,
+.sheet.journal-entry.cypher-book:not(.expanded) .journal-sidebar .toc .headings {
+  display: none;
+}
+
+.sheet.journal-entry.cypher-book .journal-sidebar .toc .headings .heading {
+  --text: inherit;
+  height: auto;
+  padding: 0;
+  line-height: 1.3;
+}
+
+.sheet.journal-entry.cypher-book .journal-sidebar .toc .heading-link {
+  display: block;
+  padding: 4px 8px 4px calc(var(--text) + var(--step));
+  border-radius: var(--cypher-corner);
+}
+
+.cypher-book .journal-sidebar .toc .current > .heading-link {
+  color: var(--cypher-text);
+  font-weight: bold;
+}
+
+.content-page.cypher-book-page {
+  padding: 32px 44px 56px;
+  border-radius: 0;
+  background: none;
+}
+
+.content-page.cypher-book-page .content-page-title {
+  margin: 0 0 22px;
+  border: none;
+  color: inherit;
+  text-shadow: none;
+}
+
+/* The lines aren't longer than they are in a book */
+
+.cypher-book-page .content-page-text > * {
+  max-width: 700px;
+}
+
+.cypher-book-page h3 {
+  margin: 26px 0 10px;
+}
+
+.cypher-book-page table {
+  margin-bottom: 24px;
+}
+
+.cypher-book-page :is(th, td) {
+  padding: 6px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.cypher-book-page .content-page-text > .cypher-book-list {
+  max-width: none;
+  margin: 0 0 24px;
+  padding: 0;
+  columns: 3 180px;
+  column-gap: 24px;
+  list-style: none;
+}
+
+.cypher-book-page .cypher-book-list li {
+  break-inside: avoid;
+}
+
+.content-page.cypher-book-page blockquote {
+  margin: 22px 0;
+  padding: 18px 22px;
+}
+
+.cypher-book-page blockquote > :first-child {
+  margin-top: 0;
+}
+
+/* Links are only a color and a line, because there are many of them */
+
+.cypher-book-page a.content-link {
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--cypher-accent-text);
+  text-decoration: underline var(--cypher-line-button);
+  text-underline-offset: 3px;
+}
+
+.cypher-book-page a.content-link i {
+  display: none;
+}
+
+.cypher-book-page a.content-link:hover {
+  text-decoration-color: currentcolor;
+  text-shadow: none;
+}
+
+.cypher-book-page :is(.cypher-book-list, table) a.content-link {
+  text-decoration: none;
+}
+
+.cypher-book-term {
+  text-decoration: underline dotted var(--cypher-line-button);
+  text-underline-offset: 3px;
+  cursor: help;
+}
+
+/* Cover */
+
+.cypher-book .journal-entry-page:has(.cypher-book-cover),
+.cypher-book .journal-entry-page:has(.cypher-book-cover) > div {
+  height: 100%;
+}
+
+.content-page.cypher-book-cover {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+}
+
+.cypher-book-cover > img {
+  width: min(340px, 60%);
+  margin-bottom: 36px;
+}
+
+.cypher-book-cover .cypher-book-title {
+  max-width: none;
+  margin: 0 0 14px;
+  font-family: var(--cypher-title-font);
+  font-size: 48px;
+  font-weight: bold;
+  line-height: 1.1;
+}
+
+.cypher-book-cover .cypher-book-version {
+  max-width: none;
+  color: var(--cypher-text-muted);
+  font-size: 17px;
+}
+
+.cypher-book-cover .cypher-book-credits {
+  max-width: none;
+  margin-top: 40px;
+  font-size: 18px;
+}
+
+.cypher-book-cover .cypher-book-credits span {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--cypher-text-muted);
+  font-size: 15px;
+}
