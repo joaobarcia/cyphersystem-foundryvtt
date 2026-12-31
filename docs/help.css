@@ -100,24 +100,21 @@ h1 img {
   box-shadow: none;
 }
 
-/* As high as the anvil, without the empty space around the logo in its picture */
+/* As high as the die, without the empty space around the logo in its picture */
 h1 .logo {
   height: 26px;
   margin: 0 -1px;
 }
 
 h1 .foundry {
-  height: 17px;
+  height: 25px;
 }
 
-/* Black logos on light styles, and white ones on dark styles */
-body:is(.cypher-style-scienceFiction, .cypher-style-horror) .logo.black,
+/* Red and black logos on the standard style, black ones on fantasy, and white ones on the dark styles */
+body:not(.cypher-style-standard) .logo.color,
+body:not(.cypher-style-fantasy) .logo.black,
 body:is(.cypher-style-standard, .cypher-style-fantasy) .logo.white {
   display: none;
-}
-
-body:is(.cypher-style-scienceFiction, .cypher-style-horror) h1 .foundry {
-  filter: invert(1);
 }
 
 .tools {
@@ -390,12 +387,6 @@ img {
   width: 170px;
   border-radius: 0;
   box-shadow: none;
-}
-
-/* Red and black on the standard style */
-body:not(.cypher-style-standard) .intro .color,
-.cypher-style-standard .intro .black {
-  display: none;
 }
 
 /* Below the contents, and on phones below the introduction */
@@ -745,11 +736,11 @@ html:has(#viewer[open]) header {
     scroll-padding-top: 62px;
   }
 
-  /* Two rows: the title with the GitHub icon, and the styles */
+  /* Two rows: the title, and the styles. The link to GitHub is next to the version instead. */
   header {
     justify-content: center;
     gap: 12px 14px;
-    padding: 14px 10px;
+    padding: 14px 17px;
   }
 
   .tools {
@@ -757,7 +748,6 @@ html:has(#viewer[open]) header {
   }
 
   .styles {
-    order: 1;
     flex-basis: 100%;
     justify-content: center;
   }
@@ -772,12 +762,14 @@ html:has(#viewer[open]) header {
     white-space: nowrap;
   }
 
-  .github span {
+  header .github {
     display: none;
   }
 
-  .github svg {
-    width: 20px;
+  .version .github {
+    display: inline-flex;
+    margin-left: 4px;
+    vertical-align: bottom;
   }
 
   /* The contents are a bar with the three parts, which stays at the top */
@@ -877,7 +869,7 @@ html:has(#viewer[open]) header {
   }
 }
 
-/* The title and the GitHub icon still fit on one row on narrow phones */
+/* The title and its logos still fit on one row on narrow phones */
 @media (max-width: 400px) {
   header {
     column-gap: 9px;
@@ -893,7 +885,7 @@ html:has(#viewer[open]) header {
   }
 
   h1 .foundry {
-    height: 15px;
+    height: 22px;
   }
 }
 
