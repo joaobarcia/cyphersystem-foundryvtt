@@ -3146,8 +3146,8 @@ section.cypher-note > p {
 .combat-tracker .cypher-follow-up {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 16px;
-  padding: 8px;
+  gap: 4px;
+  padding: 4px 2px;
   border: 1px solid transparent;
   border-radius: 4px;
 }
@@ -3156,6 +3156,9 @@ section.cypher-note > p {
   display: flex;
   align-items: center;
   gap: 8px;
+  padding: 4px 8px 4px 6px;
+  border-radius: 4px;
+  cursor: var(--cursor-pointer);
 }
 
 .combat-tracker .cypher-follow-up img {
@@ -3170,6 +3173,110 @@ section.cypher-note > p {
 .combat-tracker .cypher-follow-up.active {
   background: var(--entry-active-bg, rgb(255 255 255 / 15%));
   border-color: var(--color-warm-2);
+}
+
+/* New UI: Foundry marks the row of the token below the mouse. It's lit like the token on the map, also for the current combatant. */
+.cypher-new-ui .combat-tracker :is(.combatant, .cypher-follow-up span).hover {
+  background: rgb(255 255 255 / 17%);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 34%), inset 0 0 12px rgb(255 255 255 / 20%);
+}
+
+.cypher-new-ui .combat-tracker :is(.combatant .token-image, .cypher-follow-up img):is(.hover *) {
+  filter: brightness(1.35);
+}
+
+/* Combatants can be dragged to the sections that are possible */
+.combat-tracker .cypher-dragged {
+  opacity: 0.4;
+}
+
+.combat-tracker .cypher-round-section.possible {
+  opacity: 1;
+}
+
+.combat-tracker .cypher-round-section.possible.target {
+  background: var(--color-warm-2);
+  color: white;
+}
+
+/* New UI: below the name are the most important values, or with the mouse over the row the buttons */
+.cypher-new-ui .combat-tracker .token-name {
+  display: grid;
+  grid-template: 1fr 1fr / 1fr;
+  align-items: center;
+}
+
+.cypher-new-ui .combat-tracker .token-name > :is(.combatant-controls, .cypher-tracker-data) {
+  grid-area: 2 / 1;
+}
+
+.combat-tracker .cypher-tracker-data {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  font-size: 13px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.cypher-tracker-rows {
+  display: grid;
+  gap: 3px;
+}
+
+.cypher-tracker-bar {
+  width: 72px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgb(255 255 255 / 18%);
+  overflow: hidden;
+}
+
+.cypher-tracker-bar.health {
+  height: 5px;
+}
+
+.cypher-tracker-bar i {
+  display: block;
+  height: 100%;
+  background: #c4525a;
+}
+
+.cypher-tracker-bar.speed i {
+  background: #5f9e63;
+}
+
+.cypher-tracker-bar.intellect i {
+  background: #5a86c4;
+}
+
+/* The boxes of the character sheet: minor, moderate, and major */
+.cypher-tracker-wounds span {
+  display: flex;
+  gap: 3px;
+}
+
+.cypher-tracker-wounds i {
+  width: 7px;
+  height: 4px;
+  background: rgb(255 255 255 / 18%);
+}
+
+.cypher-tracker-wounds i.filled {
+  background: #e0737a;
+}
+
+/* Both change at the same moment, so that they never cover each other */
+.cypher-new-ui .combat-tracker .combatant-controls button {
+  transition: none;
+}
+
+@media (hover: hover) {
+  .cypher-new-ui .combat-tracker .combatant:not(:hover, :has(.combatant-controls :focus-visible)) .combatant-controls button,
+  .cypher-new-ui .combat-tracker .combatant:is(:hover, :has(.combatant-controls :focus-visible)) .cypher-tracker-data {
+    opacity: 0;
+  }
 }
 
 /* The bar on character sheets during encounters. It always has the same height. */

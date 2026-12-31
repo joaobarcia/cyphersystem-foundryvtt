@@ -29,10 +29,16 @@ def test(t):
             await tess.createEmbeddedDocuments('Item', found.map(d => d.toObject()));
         }
         const friend = await Actor.create({name: 'Friend', type: 'pc'});
-        const ogre = await Actor.create({name: 'Ogre', type: 'npc'});
+        const ogre = await Actor.create({name: 'Ogre', type: 'npc', img: 'icons/creatures/abilities/mouth-teeth-long-red.webp', system: {basic: {level: 4}, pools: {health: {value: 12, max: 20}}}});
+        await tess.update({'system.combat.wounds.minor.value': 2, 'system.combat.wounds.moderate.value': 1});
+        const scene = await Scene.create({name: 'Arena', width: 1400, height: 800, padding: 0, grid: {size: 100}, tokenVision: false});
+        await scene.activate();
+        const places = [];
+        for (const actor of [tess, friend, ogre]) places.push((await actor.getTokenDocument({x: 400 + 200 * places.length, y: 300, actorLink: true, texture: {src: actor.img}})).toObject());
+        const tokens = await scene.createEmbeddedDocuments('Token', places);
         await game.users.getName('Pat').update({character: tess.id});
         const combat = await Combat.create({active: true});
-        await combat.createEmbeddedDocuments('Combatant', [tess, friend, ogre].map(a => ({actorId: a.id, name: a.name})));
+        await combat.createEmbeddedDocuments('Combatant', tokens.map(token => ({tokenId: token.id, sceneId: scene.id, actorId: token.actorId, name: token.name})));
         await new Promise(resolve => setTimeout(resolve, 800));
         const initiative = {Friend: 20, Ogre: 15, Tess: 10};
         await combat.updateEmbeddedDocuments('Combatant', combat.combatants.map(c => ({_id: c.id, initiative: initiative[c.name]})));

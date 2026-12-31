@@ -1,10 +1,16 @@
 import {initiativeRoll} from "./new-cypher-actions.js";
 import {compareNextRound, compareRoundActions, leaveFollowUp, renderRoundActions, stopAtFollowUp, useRoundActions} from "./round-actions.js";
 import {activateRoundBars} from "./round-bar.js";
+import {activateRoundDrag} from "./round-drag.js";
 import {isNewCypher} from "./rules-edition.js";
+import {activateTrackerData} from "./tracker-data.js";
+import {activateTurnMarkers} from "./turn-marker.js";
 
 export async function initiativeSettings() {
   Hooks.on("renderCombatTracker", renderRoundActions);
+  Hooks.on("renderCombatTracker", activateRoundDrag);
+  activateTrackerData();
+  activateTurnMarkers();
   activateRoundBars();
 
   // In the new Cypher, PCs make a Speed roll with their skill instead of a plain d20 roll

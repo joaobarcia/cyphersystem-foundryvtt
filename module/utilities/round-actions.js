@@ -154,6 +154,12 @@ export async function setRoundAction(combat, combatant, action) {
   ], {combatTurn: plan.turn, turnEvents: plan.combatant != combat.combatant});
 }
 
+// Players choose on the sheets of their characters. The sections show the choices of the others.
+export function canChooseInTracker(combatant) {
+  if (!combatant || combatant.actor?.type == "marker") return false;
+  return game.user.isGM || (combatant.isOwner && combatant.actor?.type != "pc");
+}
+
 // Add the buttons and the sections for First and Last actions to the combat tracker
 export function renderRoundActions(tracker, element) {
   // Not every part of the tracker is always rendered again
@@ -170,10 +176,8 @@ export function renderRoundActions(tracker, element) {
     const combatant = combat.combatants.get(row.dataset.combatantId);
     if (!combatant) continue;
     rows[roundAction(combatant)].push(row);
-    if (hasFollowUp(combatant)) followUps.push({name: combatant.name, img: row.querySelector("img.token-image")?.src});
-    if (combatant.actor?.type == "marker") continue;
-    // Players choose on the sheets of their characters. The sections show the choices of the others.
-    if (!game.user.isGM && (!combatant.isOwner || combatant.actor?.type == "pc")) continue;
+    if (hasFollowUp(combatant)) followUps.push({combatant, name: combatant.name, img: row.querySelector("img.token-image")?.src});
+    if (!canChooseInTracker(combatant)) continue;
     const buttons = ["first", "last"].map(action => actionButton(combat, combatant, action)).filter(button => button);
     row.querySelector(".combatant-controls")?.prepend(...buttons);
   }
@@ -204,8 +208,12 @@ function followUpRow(followUps, active) {
   const row = document.createElement("li");
   row.className = "cypher-follow-up";
   row.classList.toggle("active", active);
-  row.append(...followUps.map(({name, img}) => {
+  row.append(...followUps.map(({combatant, name, img}) => {
     const person = document.createElement("span");
+    person.dataset.combatantId = combatant.id;
+    // With these, clicks and double clicks do the same as on the rows of Foundry
+    person.dataset.action = "activateCombatant";
+    person.classList.toggle("hover", !!combatant.token?.object?.hover);
     if (img) {
       const portrait = document.createElement("img");
       portrait.src = img;

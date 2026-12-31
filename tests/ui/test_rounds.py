@@ -59,6 +59,62 @@ def test(t):
         gm.mouse.move(5, 5)
     t.check("buttons after the start of the encounter", before_start)
 
+    def drag():
+        """The same as the buttons, with the mouse"""
+        row = lambda name: gm_tracker.locator("li.combatant", has_text=name)
+        section = lambda name: gm_tracker.locator(f".cypher-round-section.{name}")
+        start = ["- First actions", "= Actions", "[Friend]", "Ogre", "Tess", "Ninja", "- Last actions"]
+        row("Ninja").drag_to(section("first"))
+        rows(["= First actions", "[Ninja]", "= Actions", "Friend", "Ogre", "Tess", "= Follow-up actions", "after: Ninja", "- Last actions"])
+        row("Ninja").drag_to(row("Ogre"))
+        rows(start)
+        # Below the list is still the last section
+        box, last = row("Ogre").bounding_box(), section("last").bounding_box()
+        gm.mouse.move(box["x"] + 80, box["y"] + 15)
+        gm.mouse.down()
+        gm.mouse.move(box["x"] + 90, box["y"] + 40, steps=4)
+        gm.mouse.move(last["x"] + 80, last["y"] + 120, steps=4)
+        t.wait(200)
+        equal(gm_tracker.locator(".cypher-round-section.target").all_inner_texts(), ["Last actions"])
+        t.shot(gm_tracker, "rounds-drag")
+        gm.mouse.up()
+        rows(["- First actions", "= Actions", "[Friend]", "Tess", "Ninja", "= Last actions", "Ogre"])
+        equal(gm_tracker.locator(".target, .possible, .cypher-dragged").count(), 0)
+        row("Ogre").drag_to(section("normal"))
+        rows(start)
+        # The same section changes nothing
+        row("Tess").drag_to(row("Ninja"))
+        rows(start)
+    t.check("drag combatants to another section", drag)
+
+    def values():
+        """Health, Pools, and wounds, or the buttons with the mouse over the row"""
+        data = lambda page, name: page.locator("#combat li.combatant", has_text=name).locator(".cypher-tracker-data")
+        opacity = lambda locator: locator.evaluate("e => getComputedStyle(e).opacity")
+        gm.evaluate("""async () => {
+            await game.actors.getName('Ogre').update({'system.pools.health': {value: 7, max: 12}});
+            await game.actors.getName('Tess').update({'system.pools.might.value': 3, 'system.combat.wounds.minor.value': 2, 'system.combat.wounds.major.value': 1});
+        }""")
+        gm.mouse.move(5, 5)
+        t.wait()
+        equal(data(gm, "Ogre").inner_text().strip(), "7 / 12")
+        share = t.js("(({value, max}) => Math.round(value / max * 100))(game.actors.getName('Tess').system.pools.might)")
+        width = data(gm, "Tess").locator(".cypher-tracker-bar.might i").evaluate("e => Math.round(parseFloat(e.style.width))")
+        equal(width, share)
+        boxes = data(gm, "Tess").locator(".cypher-tracker-wounds > span").evaluate_all("rows => rows.map(row => row.querySelectorAll('.filled').length)")
+        equal(boxes, [2, 0, 1])
+        equal([opacity(data(gm, "Ogre")), opacity(button(gm, "Ogre", "last")), opacity(data(gm, "Ogre"))], ["1", "1", "0"])
+        gm.mouse.move(5, 5)
+        t.wait(200)
+        equal(opacity(gm_tracker.locator("li.combatant", has_text="Ogre").locator("[data-round-action=last]")), "0")
+        t.shot(gm_tracker, "rounds-values")
+        gm.evaluate("""async () => {
+            await game.actors.getName('Tess').update({'system.combat.wounds.minor.value': 0, 'system.combat.wounds.major.value': 0});
+        }""")
+        t.wait()
+        equal(data(gm, "Tess").locator(".cypher-tracker-wounds i").count(), 0)
+    t.check("values in the tracker", values)
+
     player = t.login("Pat")
     player_tracker = tracker(player)
 
@@ -80,6 +136,11 @@ def test(t):
     def first():
         # Players choose on the sheet
         equal(player_tracker.locator("[data-round-action]").count(), 0)
+        # The health of enemies stays secret, and only the GM can drag
+        names = player_tracker.locator("li.combatant:has(.cypher-tracker-data) .name").all_inner_texts()
+        equal(names, ["Tess"])
+        player_tracker.locator("li.combatant", has_text="Tess").drag_to(player_tracker.locator(".cypher-round-section.first"))
+        rows(["- First actions", "= Actions", "[Friend]", "Ogre", "Tess", "Ninja", "- Last actions"], gm, player)
         open_sheet(player)
         equal(bar(player), ["Combat: Round 1 | Friend’s turn", False, "Action", "First Last"])
         t.shot(player.locator(".cypher-sheet"), "rounds-bar")
@@ -307,7 +368,7 @@ def test(t):
         gm.evaluate("async () => { await ui.combat.render(); }")
         t.wait()
         equal(gm_tracker.locator("[data-round-action]").count(), 0)
-        equal(gm_tracker.locator(".cypher-round-section").count(), 0)
+        equal(gm_tracker.locator(".cypher-round-section, .cypher-tracker-data").count(), 0)
     t.check("no buttons when turned off or with the classic rules", off)
 
 

@@ -5,7 +5,7 @@ import {openCharacterAdvancement} from "/systems/cyphersystem/module/forms/chara
 import {openCharacterBuilder} from "/systems/cyphersystem/module/forms/character-builder-sheet.js";
 
 // Change this to what is being worked on
-const SHOWN = "book";
+const SHOWN = "combat";
 
 const NAME = "New Character";
 
@@ -28,7 +28,7 @@ const OPEN = {
   },
 
   async combat() {
-    await game.actors.getName("Tess").sheet.render({force: true, position: {left: 110, top: 60}});
+    if (game.combat && !game.combat.started) await game.combat.startCombat();
     ui.sidebar.expand();
     ui.combat.activate();
   },
