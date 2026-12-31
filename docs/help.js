@@ -59,6 +59,36 @@ viewer.addEventListener("click", ({target}) => {
   else if (target.matches(".next")) showPicture(shown + 1);
   else viewer.close();
 });
+// On touch screens, the picture follows the finger, and a swipe shows the next one
+const image = viewer.querySelector("img");
+let swipeStart = null;
+let swiped = 0;
+function endSwipe(change) {
+  if (swipeStart === null) return;
+  const from = swiped;
+  swipeStart = null;
+  swiped = 0;
+  image.style.transform = "";
+  if (change) showPicture(shown - Math.sign(from));
+  if (!from || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  // The next picture comes in from the other side. After a short swipe, the same one goes back.
+  const start = change ? -Math.sign(from) * innerWidth : from;
+  image.animate([{transform: `translateX(${start}px)`}, {transform: "none"}], {duration: 200, easing: "ease-out"});
+}
+viewer.addEventListener("touchstart", ({touches}) => {
+  // Two fingers zoom, and one finger moves a zoomed picture
+  if (touches.length > 1 || (visualViewport?.scale ?? 1) > 1.01) endSwipe(false);
+  else swipeStart = touches[0].clientX;
+}, {passive: true});
+viewer.addEventListener("touchmove", event => {
+  if (swipeStart === null) return;
+  swiped = event.touches[0].clientX - swipeStart;
+  image.style.transform = `translateX(${swiped}px)`;
+  // Otherwise, the browser takes it for scrolling and ignores a tap right after it
+  if (event.cancelable && Math.abs(swiped) > 10) event.preventDefault();
+}, {passive: false});
+viewer.addEventListener("touchend", () => endSwipe(Math.abs(swiped) > 50));
+viewer.addEventListener("touchcancel", () => endSwipe(false));
 viewer.addEventListener("close", () => {
   page.inert = false;
   // The styles have different fonts, so the page can be longer or shorter than before
@@ -81,9 +111,13 @@ document.querySelector(".more").addEventListener("click", ({currentTarget: butto
 
 // The chapter in view is marked in the contents
 const chapters = [...document.querySelectorAll("section")];
+const parts = [...document.querySelectorAll("h2.part")];
 function markChapter() {
   const current = chapters.findLast(chapter => chapter.getBoundingClientRect().top < innerHeight / 3) ?? chapters[0];
   for (const link of document.querySelectorAll("nav a")) link.classList.toggle("current", link.hash == `#${current.id}`);
+  // Phones only show the parts
+  const part = parts.findLast(part => part.getBoundingClientRect().top < innerHeight / 3);
+  for (const link of document.querySelectorAll("nav .part")) link.classList.toggle("current-part", link.hash == `#${part?.id}`);
 }
 addEventListener("scroll", markChapter, {passive: true});
 markChapter();

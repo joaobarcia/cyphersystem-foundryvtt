@@ -107,7 +107,7 @@ h1 .logo {
 }
 
 h1 .foundry {
-  height: 20px;
+  height: 17px;
 }
 
 /* Black logos on light styles, and white ones on dark styles */
@@ -526,15 +526,6 @@ dd {
   }
 }
 
-/* The style buttons fit on one line on phones */
-@media (max-width: 480px) {
-  .styles button {
-    padding: 3px 8px;
-    font-size: 12px;
-    white-space: nowrap;
-  }
-}
-
 /* The pictures are smaller than in Foundry. A click shows them in full size. */
 figure a {
   cursor: zoom-in;
@@ -677,15 +668,181 @@ html:has(#viewer[open]) header {
   position: sticky;
 }
 
-/* No space for buttons at the sides */
+/* Phones: the whole screen, and no space for buttons at the sides */
 @media (max-width: 700px) {
+  #viewer {
+    inset: 0;
+    z-index: 2;
+    padding: 12px;
+    overflow: hidden;
+    background: black;
+    touch-action: pinch-zoom;
+  }
+
   #viewer img {
     max-width: 100%;
-    max-height: calc(100dvh - var(--header-height) - 160px);
+    max-height: calc(100dvh - 140px);
   }
 
   #viewer :is(.previous, .next) {
     top: auto;
     bottom: 19px;
+  }
+}
+
+/* Swiping replaces the buttons */
+@media (max-width: 700px) and (hover: none) {
+  #viewer :is(.previous, .next) {
+    display: none;
+  }
+}
+
+/* Phones */
+@media (max-width: 700px) {
+  html {
+    scroll-padding-top: 62px;
+  }
+
+  /* Two rows: the title with the GitHub icon, and the styles */
+  header {
+    justify-content: center;
+    gap: 12px 14px;
+    padding: 14px 10px;
+  }
+
+  .tools {
+    display: contents;
+  }
+
+  .styles {
+    order: 1;
+    flex-basis: 100%;
+    justify-content: center;
+  }
+
+  .styles button {
+    padding: 5px 9px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  h1 {
+    white-space: nowrap;
+  }
+
+  .github span {
+    display: none;
+  }
+
+  .github svg {
+    width: 20px;
+  }
+
+  /* The contents are a bar with the three parts, which stays at the top */
+  .columns {
+    padding-top: 0;
+  }
+
+  nav {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    margin: 0 -17px;
+    border-bottom: 1px solid var(--cypher-line-strong);
+    background: var(--cypher-sheet);
+  }
+
+  nav div {
+    flex: 1;
+  }
+
+  nav a:not(.part) {
+    display: none;
+  }
+
+  nav a.part {
+    padding: 11px 4px 9px;
+    border-bottom: 3px solid transparent;
+    border-left: 0;
+    font-size: 14px;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  nav a.current-part {
+    border-color: var(--cypher-accent-line);
+    color: var(--cypher-text);
+  }
+
+  /* Centered pictures without captions */
+  figcaption,
+  #viewer figcaption {
+    display: none;
+  }
+
+  figure,
+  .pair,
+  .beside,
+  .gallery {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .beside > div {
+    flex-basis: 100%;
+    text-align: left;
+  }
+
+  .beside figure,
+  .pair figure {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+
+  .gallery {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 27px;
+  }
+
+  figure img {
+    margin: 0 auto;
+  }
+}
+
+/* The title and the GitHub icon still fit on one row on narrow phones */
+@media (max-width: 400px) {
+  header {
+    column-gap: 9px;
+  }
+
+  h1 {
+    gap: 5px;
+    font-size: 16px;
+  }
+
+  h1 .logo {
+    height: 22px;
+  }
+
+  h1 .foundry {
+    height: 15px;
+  }
+
+  h1 small {
+    margin-left: 1px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 340px) {
+  h1 {
+    font-size: 14px;
+  }
+
+  .styles button {
+    padding: 5px 7px;
+    font-size: 11px;
   }
 }
