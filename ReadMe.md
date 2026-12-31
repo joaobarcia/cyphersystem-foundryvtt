@@ -79,7 +79,7 @@ If the Cypher System for Foundry VTT makes your games more accessible and fun, I
 - The creatures of the older edition in `content/source/older-creatures/` and `packs/older-creatures` are licensed under the Cypher System Open License. See `content/LICENSE.md`.
 - The other content, of the new Cypher (2026), in `content/source/` and `packs/new-cypher-*` is licensed under the Cypher Open License. See `content/LICENSE.md`.
 - Images present under the `icons/` directory are distributed under the CC BY 3.0 license, except for the “Compatible with Cypher” logos (`icons/background/compatible-cypher-*`), which belong to Monte Cook Games, LLC.
-- The fonts Exo 2, Alegreya, Almendra, and Oxanium in `assets/fonts/` are licensed under the SIL Open Font License. See the `-OFL.txt` files next to them.
+- The fonts in `assets/fonts/` are licensed under the SIL Open Font License, except for Special Elite, which is licensed under the Apache License 2.0. See the license files next to them.
 - The software component of this system is distributed under the MIT license.
 
 ## Cypher System Open License

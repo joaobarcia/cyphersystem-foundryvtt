@@ -165,7 +165,7 @@ export class CypherActorSheetPC extends CypherActorSheet {
     if (context.tabs.tags) {
       if (context.actor.system.settings.general.gameMode === "Strange") {
         context.tabs.tags.icon = "fa-item fa-solid fa-at";
-        context.tabs.tags.toolip = "CYPHERSYSTEM.Recursions";
+        context.tabs.tags.tooltip = "CYPHERSYSTEM.Recursions";
       } else if (!context.actor.system.settings.general.tags.active || context.actor.system.basic.unmaskedForm !== "Mask")
         delete context.tabs.tags;
     }

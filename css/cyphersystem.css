@@ -74,13 +74,6 @@ body {
 }
 
 @font-face {
-  font-family: "Exo 2";
-  src: url(../assets/fonts/Exo2.woff2) format("woff2");
-  font-weight: 100 900;
-  font-display: swap;
-}
-
-@font-face {
   font-family: "Alegreya";
   src: url(../assets/fonts/Alegreya.woff2) format("woff2");
   font-weight: 400 900;
@@ -92,13 +85,6 @@ body {
   font-family: "Almendra";
   src: url(../assets/fonts/Almendra.woff2) format("woff2");
   font-weight: 700;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Oxanium";
-  src: url(../assets/fonts/Oxanium.woff2) format("woff2");
-  font-weight: 200 800;
   font-display: swap;
 }
 
@@ -3353,6 +3339,16 @@ section.cypher-note > p {
     object-position: top;
     mask-image: linear-gradient(to right, transparent, black 20%, black 80%, transparent), linear-gradient(transparent, black 20%, black 80%, transparent);
     mask-composite: intersect;
+  }
+
+  /* The default portrait is white. It's only a placeholder, so it's faint in every style. */
+
+  .cyphersystem .pc-top .profile-img[src$="icons/svg/mystery-man.svg"] {
+    filter: brightness(0) opacity(0.16);
+  }
+
+  &.cypher-dark-ui .cyphersystem .pc-top .profile-img[src$="icons/svg/mystery-man.svg"] {
+    filter: opacity(0.2);
   }
 
   .cyphersystem .pc-top > :not(.profile-img-container),

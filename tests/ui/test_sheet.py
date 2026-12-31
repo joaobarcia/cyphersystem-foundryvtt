@@ -522,5 +522,24 @@ def test(t):
         equal(old.locator("[data-action=recoveryRoll]").count(), 1)
     t.check("classic rules", classic)
 
+    def teen_portrait():
+        t.js("Actor.create({name: 'Teena', type: 'pc', system: {basic: {unmaskedForm: 'Teen'}, settings: {general: {gameMode: 'Unmasked'}}}})")
+        t.wait()
+        t.open_sheet("Teena").locator(".profile-img").click()
+        picker = t.page.locator("#file-picker")
+        picker.locator("input[name=file]").fill("icons/svg/sun.svg")
+        picker.locator("button[type=submit]").click()
+        t.wait(800)
+        equal(t.js("(({img, system}) => [system.teen.basic.img, img])(game.actors.getName('Teena'))"), ["icons/svg/sun.svg", "icons/svg/mystery-man.svg"])
+        t.js("game.actors.getName('Teena').sheet.close({animate: false})")
+    t.check("portrait of a teen character", teen_portrait)
+
+    def recursions():
+        t.js("Actor.create({name: 'Stranger', type: 'pc', system: {settings: {general: {gameMode: 'Strange'}}}})")
+        t.wait()
+        equal(t.open_sheet("Stranger").locator("nav [data-tab=tags]").get_attribute("data-tooltip"), "CYPHERSYSTEM.Recursions")
+        t.js("game.actors.getName('Stranger').sheet.close({animate: false})")
+    t.check("the tab of a Strange character is called Recursions", recursions)
+
 
 run(test)

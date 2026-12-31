@@ -56,7 +56,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
   - The settings of a character are in sections that open and close, and all options have a description. All sheets have the design of the interface style, so the options for custom backgrounds are only for the classic rules.
   - The option to show prices in item descriptions works.
   - Dropping an item on a character opens its tab, scrolls to it, and lets it glow for a moment.
-  - The portrait is bigger and fades into the character sheet.
+  - The portrait is bigger and fades into the character sheet. The default portrait is faint.
   - A click on a wound box also fills the boxes before it.
   - Currencies are a small line above the equipment.
   - Using an artifact rolls for its depletion. A depleted artifact is archived.
@@ -76,6 +76,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Fixed copying an ability as a skill or an attack if its cost isn’t a plain number, such as “3+”.
 - Fixed rolls for teen characters.
 - Fixed the missing button to equip armor for teen characters.
+- Fixed choosing a portrait for teen characters.
+- Fixed the tooltip of the Recursions tab, which was called Tags.
 - Fixed initiative rolls not adding characters to the combat tracker.
 - Fixed the initiative bonus of NPCs, companions, and communities being ignored when rolling in the combat tracker.
 - Fixed accepting and refusing GM intrusions, and the notification for players without an assigned character.
