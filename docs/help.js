@@ -13,8 +13,11 @@ const saved = () => { try { return localStorage.getItem("style"); } catch { retu
 setStyle([new URLSearchParams(location.search).get("style"), saved()].find(style => STYLES.includes(style)) ?? "standard");
 
 document.addEventListener("click", ({target}) => {
-  const style = target.closest("[data-style]")?.dataset.style;
-  if (!style) return;
+  const button = target.closest("[data-style]");
+  if (!button) return;
+  const {style} = button.dataset;
+  // Not there when it's blocked
+  if (button.getAttribute("aria-pressed") != "true") window.goatcounter?.count?.({path: `style-${style}`, title: `Style: ${style}`, event: true});
   setStyle(style);
   if (viewer.open) showPicture(shown);
   try { localStorage.setItem("style", style); } catch { /* not available for local files in some browsers */ }
