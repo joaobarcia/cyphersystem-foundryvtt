@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 ### Added
-- Setting to choose the rules edition: Cypher System (2015–2025) or the new Cypher (2026).
+- Setting to choose the rules edition: Cypher (2026) or the Classic Cypher System (2015–2025).
 - The window to change the rules edition explains what changes. After switching to the new Cypher, a checklist shows what to check in each character, and can set the wounds caused by NPCs from their old damage.
 - New Cypher: block and dodge rolls, armor that eases block rolls and hinders dodge rolls, the expert skill level, a third asset, rallying, treatment, shields, and recoveries that can be used in any order and remove wounds.
 - New Cypher: weapons with standard damage and easement, settings for the weapons and armor a character can freely use, First and Last action labels, starting Pools of 8, resource points, and species.

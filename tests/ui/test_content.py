@@ -278,7 +278,7 @@ def test(t):
         window.locator("nav [data-tab=system], button[data-tab=system]").first.click()
         t.wait()
         groups = window.locator(".cypher-settings")
-        equal(groups.locator("legend").all_inner_texts(), ["New Cypher (2026)", "Other Settings"])
+        equal(groups.locator("legend").all_inner_texts(), ["Cypher (2026)", "Other Settings"])
         equal(groups.first.locator("[name], [data-key]").evaluate_all("list => list.map(e => (e.name || e.dataset.key).split('.')[1])"),
               ["editionChecklistMenu", "genresMenu", "interfaceStyle", "cypherStyle", "useSpecies", "drawCyphers", "sheetCustomizationMenu", "treatmentTime", "roundActions", "skipFollowUp", "showGMBar"])
         t.shot(window, "content-settings")
