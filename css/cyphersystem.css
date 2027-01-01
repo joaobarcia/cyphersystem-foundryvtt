@@ -531,7 +531,8 @@ body {
   font-family: var(--cypher-title-font);
 }
 
-.cypher-dark-ui .builder-tasks a {
+.cypher-dark-ui .builder-tasks a,
+.cypher-dark-ui .builder-content a[target=_blank] {
   text-decoration-color: rgb(255, 255, 255, 0.4);
 }
 
@@ -6027,13 +6028,19 @@ section.cypher-note > p {
   font-weight: bold;
 }
 
-.builder-tasks a {
+.builder-content a[target=_blank] {
+  color: inherit;
+}
+
+.builder-tasks a,
+.builder-content a[target=_blank] {
   text-decoration: underline;
   text-decoration-color: rgb(0, 0, 0, 0.4);
   text-underline-offset: 4px;
 }
 
-.builder-tasks a:hover {
+.builder-tasks a:hover,
+.builder-content a[target=_blank]:hover {
   text-decoration-color: currentcolor;
   text-shadow: none;
 }

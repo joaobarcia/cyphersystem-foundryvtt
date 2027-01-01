@@ -7,6 +7,9 @@ import {openCharacterBuilder} from "/systems/cyphersystem/module/forms/character
 // Change this to what is being worked on
 const SHOWN = "builder";
 
+// The step of the character builder that opens first, here the one with the portraits
+const STEP = "identity";
+
 const NAME = "New Character";
 
 const OPEN = {
@@ -52,7 +55,7 @@ Hooks.once("ready", function () {
 
 // Go back to the same step after the page was loaded again
 Hooks.on("renderCharacterBuilderSheet", function (app, element) {
-  const step = sessionStorage.getItem("dev-step");
+  const step = sessionStorage.getItem("dev-step") ?? STEP;
   if (!app.devStepShown && step) element.querySelector(`.builder-steps [data-step="${step}"]`)?.click();
   else sessionStorage.setItem("dev-step", element.querySelector(".builder-content").dataset.step);
   app.devStepShown = true;

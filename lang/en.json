@@ -902,7 +902,7 @@
   "CYPHERSYSTEM.Builder.MissingName": "Enter a name",
   "CYPHERSYSTEM.Builder.Portrait": "Portrait",
   "CYPHERSYSTEM.Builder.ChoosePortrait": "Choose a Portrait",
-  "CYPHERSYSTEM.Builder.PortraitSources": "Free to use and made without AI, from Pexels and Wikimedia Commons.",
+  "CYPHERSYSTEM.Builder.PortraitSources": "Free to use, from <a href='https://commons.wikimedia.org' target='_blank' rel='noopener'>Wikimedia Commons</a> and <a href='https://www.pexels.com' target='_blank' rel='noopener'>Pexels</a> (claimed to be made without AI).",
   "CYPHERSYSTEM.Builder.PortraitsAll": "All",
   "CYPHERSYSTEM.Builder.PortraitsFantasy": "Fantasy",
   "CYPHERSYSTEM.Builder.PortraitsModern": "Modern",

@@ -224,13 +224,13 @@
           {{/if}}
           {{#if identity.canBrowse}}<button type="button" class="builder-button" data-action="browsePortrait"><i class="fas fa-folder-open"></i> {{localize "CYPHERSYSTEM.Builder.Browse"}}</button>{{/if}}
         </div>
-        <p>{{localize "CYPHERSYSTEM.Builder.PortraitSources"}}{{#unless identity.canChange}} {{localize "CYPHERSYSTEM.Builder.PortraitByGM"}}{{/unless}}</p>
+        <p>{{{localize "CYPHERSYSTEM.Builder.PortraitSources"}}}{{#unless identity.canChange}} {{localize "CYPHERSYSTEM.Builder.PortraitByGM"}}{{/unless}}</p>
         <div class="builder-chips builder-portrait-tags" data-section="portrait-tags">
           {{#each identity.tags as |tag|}}<button type="button" class="builder-option {{#if tag.isChosen}}chosen{{/if}}" aria-pressed="{{tag.isChosen}}" data-action="showPortraits" data-tag="{{tag.value}}">{{localize tag.label}}</button>{{/each}}
         </div>
         <div class="portrait-gallery">
           {{#each identity.portraits as |portrait|}}
-            <button type="button" {{#if portrait.photo}}class="loading"{{/if}} data-action="choosePortrait" data-path="{{portrait.path}}" data-photo="{{portrait.photo}}" data-tags="{{portrait.tags}}" data-tooltip="{{portrait.title}}" aria-label="{{portrait.title}}"><img {{#if portrait.path}}src="{{portrait.path}}"{{/if}} alt="" />{{#if portrait.photo}}<i class="fas fa-spinner fa-spin"></i>{{/if}}</button>
+            <button type="button" {{#if portrait.photo}}class="loading"{{/if}} data-action="choosePortrait" data-path="{{portrait.path}}" data-photo="{{portrait.photo}}" data-tags="{{portrait.tags}}" data-tooltip="{{portrait.title}}" data-tooltip-class="builder-tooltip" aria-label="{{portrait.title}}"><img {{#if portrait.path}}src="{{portrait.path}}"{{/if}} alt="" />{{#if portrait.photo}}<i class="fas fa-spinner fa-spin"></i>{{/if}}</button>
           {{/each}}
         </div>
       {{/if}}

@@ -123,50 +123,63 @@ Unless explicitely mentioned below, all graphics under `icons/` are taken from [
 
 ### Portraits
 
-The portraits in `icons/portraits/` are details of paintings and photos from [Wikimedia Commons](https://commons.wikimedia.org).
+The portraits in `icons/portraits/` are details of paintings from [Wikimedia Commons](https://commons.wikimedia.org).
 
 - Konstantin Makovsky: [Portrait of an Arab](https://commons.wikimedia.org/wiki/File:Konstantin_Makovsky_%E2%80%93_Portrait_of_an_Arab_%281872-1875%29.jpg) (`traveler.webp`), public domain
-- Thomas Lawrence: [George Griffin Stonestreet](https://commons.wikimedia.org/wiki/File:Portrait_of_George_Griffin_Stonesteet.jpg) (`gentleman.webp`), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), photo by Bonhams
-- Johannes Verspronck: [Portrait of a Man](https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man_MET_DP143176.jpg) (`cavalier.webp`), CC0
-- Unknown artist: [Portrait of a Monk in Prayer](https://commons.wikimedia.org/wiki/File:Portrait_of_a_Monk_in_Prayer_MET_DP345572.jpg) (`monk.webp`), CC0
 - Ilya Repin: [Ivan Shishkin](https://commons.wikimedia.org/wiki/File:1876%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D1%85%D1%83%D0%B4%D0%BE%D0%B6%D0%BD%D0%B8%D0%BA%D0%B0_%D0%98.%D0%98.%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD%D0%B0.JPG) (`wild-man.webp`), public domain
 - Ilya Repin: [Self-Portrait](https://commons.wikimedia.org/wiki/File:REPIN_portret_REPIN.jpg) (`artist.webp`), public domain
 - Konstantin Makovsky: [Arab in a Turban](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%90%D1%80%D0%B0%D0%B1_%D0%B2_%D1%87%D0%B0%D0%BB%D0%BC%D0%B5.jpg) (`merchant.webp`), public domain
 - Konstantin Makovsky: [Bedouin](https://commons.wikimedia.org/wiki/File:Makovsky_-_bedouin.jpg) (`nomad.webp`), public domain
-- Konstantin Makovsky: [Cossack](https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D0%BA_%28%D0%9C%D0%B0%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29.jpg) (`cossack.webp`), public domain
 - Konstantin Makovsky: [The Catholic Preacher](https://commons.wikimedia.org/wiki/File:Konstantin_Makovsky_%E2%80%94_The_Catholic_Preacher_%281870%29.jpg) (`preacher.webp`), public domain
 - Konstantin Makovsky: [Portrait of a Lady](https://commons.wikimedia.org/wiki/File:Konstantin_Makovsky_Portrait_of_Lady_1870s.jpg) (`lady.webp`), public domain
-- Konstantin Makovsky: [Princess Zinaida Yusupova](https://commons.wikimedia.org/wiki/File:Makovsky_-_portrait-of-princess-zinaida-yusupova.jpg) (`princess.webp`), public domain
 - John William Waterhouse: [The Crystal Ball](https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Crystal_Ball.JPG) (`sorceress.webp`), public domain
 - Viktor Vasnetsov: [Guard](https://commons.wikimedia.org/wiki/File:Guard_by_V.Vasnetsov_%281914,_Donetsk_museum%29.jpg) (`knight.webp`), public domain
 - John William Waterhouse: [Tristan and Isolde with the Potion](https://commons.wikimedia.org/wiki/File:John_william_waterhouse_tristan_and_isolde_with_the_potion.jpg) (`squire.webp`), public domain
 - Howard Pyle: [The Buccaneer](https://commons.wikimedia.org/wiki/File:Pyle_pirate_handsome.jpg) (`pirate.webp`), public domain
 - John William Waterhouse: [Touchstone, the Jester](https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Touchstone,_The_Jester.jpg) (`jester.webp`), public domain
 - John William Waterhouse: [Cleopatra](https://commons.wikimedia.org/wiki/File:Cleopatra_-_John_William_Waterhouse.jpg) (`queen.webp`), public domain
-- John William Waterhouse: [Circe Offering the Cup to Odysseus](https://commons.wikimedia.org/wiki/File:Circe_Offering_the_Cup_to_Odysseus.jpg) (`enchantress.webp`), public domain
 - Ilya Repin: [Sophie Menter](https://commons.wikimedia.org/wiki/File:1887_Repin_Portrait_S.I._Menter_anagoria.JPG) (`musician.webp`), public domain
-- Alfred T. Palmer: [Welder](https://commons.wikimedia.org/wiki/File:AlfredPalmerTWelder3.jpg) (`welder.webp`), public domain
-- Alfred T. Palmer: [Army Test Pilot](https://commons.wikimedia.org/wiki/File:Army_test_pilot.jpg) (`pilot.webp`), public domain
 
 The gallery also shows photos from [Pexels](https://www.pexels.com), under the [Pexels License](https://www.pexels.com/license/). They aren't part of the system. Foundry loads them from Pexels, crops them, makes them look painted, and saves a chosen one in your world.
 
-- Ahmet Mert: [Ranger](https://www.pexels.com/photo/40627831/) and [Ice Witch](https://www.pexels.com/photo/30486248/)
-- Anya Juárez Tenorio: [Raider](https://www.pexels.com/photo/30572593/)
-- cottonbro studio: [Vigilante](https://www.pexels.com/photo/6203471/), [Alien](https://www.pexels.com/photo/7180666/), [Survivor](https://www.pexels.com/photo/4888457/), and [Scavenger](https://www.pexels.com/photo/4904556/)
-- Cris Ramos: [Fey](https://www.pexels.com/photo/30812828/)
-- Fran Tobi Nagashi: [Dark Elf](https://www.pexels.com/photo/36275685/)
+- Ahmet Mert: [Chieftain](https://www.pexels.com/photo/35248220/) and [Rogue](https://www.pexels.com/photo/38386093/)
+- Aj Collins Artistry: [Wizard](https://www.pexels.com/photo/33006401/)
+- Alex Urezkov: [Shaman](https://www.pexels.com/photo/27581190/)
+- Andrea Mosti: [Champion](https://www.pexels.com/photo/17709922/)
+- Anya Juárez Tenorio: [Raider](https://www.pexels.com/photo/30572593/) and [Veteran](https://www.pexels.com/photo/20893105/)
+- Arian Fernandez: [Bard](https://www.pexels.com/photo/16342010/)
+- Atlantic Ambience: [Firefighter](https://www.pexels.com/photo/13466263/)
+- Breizh Clichés: [Jarl](https://www.pexels.com/photo/19159910/)
+- Christina Petsos: [Goblin](https://www.pexels.com/photo/14017468/)
+- cottonbro studio: [Vigilante](https://www.pexels.com/photo/6203471/), [Alien](https://www.pexels.com/photo/7180666/), [Survivor](https://www.pexels.com/photo/4888457/), [Researcher](https://www.pexels.com/photo/8877104/), and [Agent](https://www.pexels.com/photo/6531724/)
+- creative photographer: [Doctor](https://www.pexels.com/photo/30722678/)
+- Cris Ramos: [Fey](https://www.pexels.com/photo/30812828/) and [Warlord](https://www.pexels.com/photo/30812871/)
+- Deddy Lynn: [Monk](https://www.pexels.com/photo/33752546/) and [Enforcer](https://www.pexels.com/photo/35462651/)
+- EZA HELDER NGAM: [Android](https://www.pexels.com/photo/19316898/)
+- Fernando Cortés: [Viking](https://www.pexels.com/photo/10068852/)
+- Fran Tobi Nagashi: [Elf](https://www.pexels.com/photo/36275690/)
 - Gifty Dzenyo: [Diplomat](https://www.pexels.com/photo/6151982/)
+- GMB VISUALS: [Soldier](https://www.pexels.com/photo/17674653/)
+- Henri Mathieu-Saint-Laurent: [Scholar](https://www.pexels.com/photo/8355223/)
+- Iban Lopez Luna: [Detective](https://www.pexels.com/photo/36745391/)
 - Ivan S: [Mystic](https://www.pexels.com/photo/5514883/)
+- James Bat Barrera: [Samurai](https://www.pexels.com/photo/31971484/)
 - jiang hua: [Cyborg](https://www.pexels.com/photo/27944996/)
-- Maksim Goncharenok: [Druid](https://www.pexels.com/photo/4757976/)
-- Miguel González: [Demon](https://www.pexels.com/photo/18305605/)
-- Mikhail Nilov: [Astronaut](https://www.pexels.com/photo/7661458/), [Mercenary](https://www.pexels.com/photo/8108427/), [Hacker](https://www.pexels.com/photo/8108367/), [Soldier](https://www.pexels.com/photo/8108388/), and [Smuggler](https://www.pexels.com/photo/8107817/)
-- Moe Magners: [Professor](https://www.pexels.com/photo/5330469/)
-- Monstera Production: [Executive](https://www.pexels.com/photo/5273717/)
+- Kindel Media: [Police Officer](https://www.pexels.com/photo/7714752/)
+- Lucas Pezeta: [Druid](https://www.pexels.com/photo/30279985/)
+- Martin.que: [Trickster](https://www.pexels.com/photo/30328716/)
+- Mikhail Nilov: [Astronaut](https://www.pexels.com/photo/7661458/), [Starpilot](https://www.pexels.com/photo/7662473/), [Mercenary](https://www.pexels.com/photo/8108427/), and [Smuggler](https://www.pexels.com/photo/8107817/)
+- Moisés Fonseca: [Seer](https://www.pexels.com/photo/34150174/)
+- Mustafa Husnii: [Journalist](https://www.pexels.com/photo/381843/)
 - Omar Tapia: [Warrior](https://www.pexels.com/photo/29426270/)
-- SLAYTINA: [Warlock](https://www.pexels.com/photo/10848365/)
+- Pavel Danilyuk: [Scientist](https://www.pexels.com/photo/8439003/)
+- Peter Holmboe: [Punk](https://www.pexels.com/photo/18121475/)
+- Recep Fatih KAYA: [Engineer](https://www.pexels.com/photo/15324248/)
+- Riedelmax: [Huntress](https://www.pexels.com/photo/36846148/)
+- Rob Ruth: [Operative](https://www.pexels.com/photo/20468723/)
+- spotlight karlito: [Rapper](https://www.pexels.com/photo/1189428/)
+- Syazani Zahari: [Archmage](https://www.pexels.com/photo/41275498/)
 - Teddy tavan: [Pilgrim](https://www.pexels.com/photo/6582763/)
-- Vika Glitter: [Elf](https://www.pexels.com/photo/10494327/) and [Inventor](https://www.pexels.com/photo/8984030/)
 
 ### Other Graphics
 

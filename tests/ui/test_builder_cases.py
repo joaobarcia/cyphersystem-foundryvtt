@@ -354,7 +354,7 @@ def test(t):
         everything = gallery.locator("button").count()
         pictures = gallery.locator("button img")
         sizes = pictures.evaluate_all("async images => { for (const image of images) await image.decode(); return images.map(image => image.naturalWidth); }")
-        equal(sizes, [280] * len(waiting) + [400] * (everything - len(waiting)))
+        equal(sorted(sizes), [280] * len(waiting) + [400] * (everything - len(waiting)))
         equal(gallery.locator("[data-tooltip$='(Pexels)'], [data-tooltip$='(Wikimedia)']").count(), everything)
         t.shot(window, "portrait-gallery")
         # Each portrait has a tag, and the selector shows only those
@@ -375,7 +375,7 @@ def test(t):
         t.wait()
         equal(gallery.locator("[aria-pressed=true]").evaluate_all("list => list.map(e => e.dataset.photo)"), ["29426270"])
         equal(gallery.locator(".loading").count(), 0)
-        gallery.locator("button").last.click()
+        gallery.locator("button[data-path^='systems/']").last.click()
         t.wait()
         assert "/icons/portraits/" in portrait.get_attribute("src"), "portrait isn't chosen"
         # The last one is far down, and the large version comes into view
