@@ -215,6 +215,7 @@
         <div class="builder-portrait">
           <img src="{{identity.img}}" alt="" />
           <div>
+            <button type="button" class="builder-button" data-action="choosePortrait"><i class="fas fa-image-portrait"></i> {{localize "CYPHERSYSTEM.Builder.ChoosePortrait"}}</button>
             {{#if identity.canUpload}}
               <input type="file" name="portraitFile" accept="image/*" hidden />
               <button type="button" class="builder-button" data-action="uploadPortrait"><i class="fas fa-upload"></i> {{localize "CYPHERSYSTEM.Builder.Upload"}}</button>

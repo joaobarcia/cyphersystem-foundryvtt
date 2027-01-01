@@ -321,6 +321,17 @@ def test(t):
         content.locator("[name=characterName]").press("Tab")
         t.wait()
         equal(sentence(), "Élodie <b> is a Descriptor Species Type who Focus")
+        choose("Choose a Portrait")
+        gallery = page.locator("#cypher-portraits")
+        gallery.wait_for()
+        pictures = gallery.locator(".portrait-gallery img")
+        equal(pictures.evaluate_all("async images => { for (const image of images) await image.decode(); return images.every(image => image.naturalWidth == 400); }"), True)
+        t.shot(gallery, "portrait-gallery")
+        pictures.first.click()
+        gallery.wait_for(state="detached")
+        t.wait()
+        assert "/icons/portraits/" in content.locator(".builder-portrait img").get_attribute("src"), "portrait isn't chosen"
+        t.shot(window, "builder-portrait-chosen")
         content.locator("[name=portraitFile]").set_input_files({"name": "notes.txt", "mimeType": "text/plain", "buffer": b"no"})
         t.wait()
         assert "isn’t a picture" in t.notifications(), "wrong file"
@@ -465,8 +476,8 @@ def test(t):
         own.locator(".builder-steps a", has_text="Name and Portrait").click()
         t.wait()
         # Players can't upload files by default
-        equal(own.locator(".builder-portrait button").count(), 0)
-        assert "Your GM can add a portrait" in own.locator(".builder-portrait").inner_text(), "hint without permission"
+        equal(own.locator(".builder-portrait button").all_inner_texts(), ["Choose a Portrait"])
+        assert "Your GM can add another portrait" in own.locator(".builder-portrait").inner_text(), "hint without permission"
         own.locator(".builder-steps a", has_text="Summary").click()
         t.wait()
         own.locator("button", has_text="Create Character").click()

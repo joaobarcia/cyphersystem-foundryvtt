@@ -5,7 +5,7 @@ import {openCharacterAdvancement} from "/systems/cyphersystem/module/forms/chara
 import {openCharacterBuilder} from "/systems/cyphersystem/module/forms/character-builder-sheet.js";
 
 // Change this to what is being worked on
-const SHOWN = "combat";
+const SHOWN = "builder";
 
 const NAME = "New Character";
 

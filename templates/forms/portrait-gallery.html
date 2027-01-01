@@ -1,0 +1,9 @@
+<div class="edition-body">
+  <div class="edition-content">
+    <div class="portrait-gallery">
+      {{#each portraits as |portrait|}}
+        <button type="button" data-action="choosePortrait" data-path="{{portrait.path}}" data-tooltip="{{portrait.title}}" aria-label="{{portrait.title}}" aria-pressed="{{#if portrait.isChosen}}true{{else}}false{{/if}}"><img src="{{portrait.path}}" alt="" /></button>
+      {{/each}}
+    </div>
+  </div>
+</div>

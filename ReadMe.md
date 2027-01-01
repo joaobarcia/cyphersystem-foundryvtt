@@ -121,6 +121,33 @@ Unless explicitely mentioned below, all graphics under `icons/` are taken from [
 - Skoll ([game-icons.net](https://game-icons.net/))
 - Willdabeast ([http://wjbstories.blogspot.com/](http://wjbstories.blogspot.com/))
 
+### Portraits
+
+The portraits in `icons/portraits/` are details of paintings and photos from [Wikimedia Commons](https://commons.wikimedia.org).
+
+- Konstantin Makovsky: [Portrait of an Arab](https://commons.wikimedia.org/wiki/File:Konstantin_Makovsky_%E2%80%93_Portrait_of_an_Arab_%281872-1875%29.jpg) (`traveler.webp`), public domain
+- Thomas Lawrence: [George Griffin Stonestreet](https://commons.wikimedia.org/wiki/File:Portrait_of_George_Griffin_Stonesteet.jpg) (`gentleman.webp`), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), photo by Bonhams
+- Johannes Verspronck: [Portrait of a Man](https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man_MET_DP143176.jpg) (`cavalier.webp`), CC0
+- Unknown artist: [Portrait of a Monk in Prayer](https://commons.wikimedia.org/wiki/File:Portrait_of_a_Monk_in_Prayer_MET_DP345572.jpg) (`monk.webp`), CC0
+- Ilya Repin: [Ivan Shishkin](https://commons.wikimedia.org/wiki/File:1876%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D1%85%D1%83%D0%B4%D0%BE%D0%B6%D0%BD%D0%B8%D0%BA%D0%B0_%D0%98.%D0%98.%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD%D0%B0.JPG) (`wild-man.webp`), public domain
+- Ilya Repin: [Self-Portrait](https://commons.wikimedia.org/wiki/File:REPIN_portret_REPIN.jpg) (`artist.webp`), public domain
+- Konstantin Makovsky: [Arab in a Turban](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%90%D1%80%D0%B0%D0%B1_%D0%B2_%D1%87%D0%B0%D0%BB%D0%BC%D0%B5.jpg) (`merchant.webp`), public domain
+- Konstantin Makovsky: [Bedouin](https://commons.wikimedia.org/wiki/File:Makovsky_-_bedouin.jpg) (`nomad.webp`), public domain
+- Konstantin Makovsky: [Cossack](https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D0%BA_%28%D0%9C%D0%B0%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29.jpg) (`cossack.webp`), public domain
+- Konstantin Makovsky: [The Catholic Preacher](https://commons.wikimedia.org/wiki/File:Konstantin_Makovsky_%E2%80%94_The_Catholic_Preacher_%281870%29.jpg) (`preacher.webp`), public domain
+- Konstantin Makovsky: [Portrait of a Lady](https://commons.wikimedia.org/wiki/File:Konstantin_Makovsky_Portrait_of_Lady_1870s.jpg) (`lady.webp`), public domain
+- Konstantin Makovsky: [Princess Zinaida Yusupova](https://commons.wikimedia.org/wiki/File:Makovsky_-_portrait-of-princess-zinaida-yusupova.jpg) (`princess.webp`), public domain
+- John William Waterhouse: [The Crystal Ball](https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Crystal_Ball.JPG) (`sorceress.webp`), public domain
+- Viktor Vasnetsov: [Guard](https://commons.wikimedia.org/wiki/File:Guard_by_V.Vasnetsov_%281914,_Donetsk_museum%29.jpg) (`knight.webp`), public domain
+- John William Waterhouse: [Tristan and Isolde with the Potion](https://commons.wikimedia.org/wiki/File:John_william_waterhouse_tristan_and_isolde_with_the_potion.jpg) (`squire.webp`), public domain
+- Howard Pyle: [The Buccaneer](https://commons.wikimedia.org/wiki/File:Pyle_pirate_handsome.jpg) (`pirate.webp`), public domain
+- John William Waterhouse: [Touchstone, the Jester](https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Touchstone,_The_Jester.jpg) (`jester.webp`), public domain
+- John William Waterhouse: [Cleopatra](https://commons.wikimedia.org/wiki/File:Cleopatra_-_John_William_Waterhouse.jpg) (`queen.webp`), public domain
+- John William Waterhouse: [Circe Offering the Cup to Odysseus](https://commons.wikimedia.org/wiki/File:Circe_Offering_the_Cup_to_Odysseus.jpg) (`enchantress.webp`), public domain
+- Ilya Repin: [Sophie Menter](https://commons.wikimedia.org/wiki/File:1887_Repin_Portrait_S.I._Menter_anagoria.JPG) (`musician.webp`), public domain
+- Alfred T. Palmer: [Welder](https://commons.wikimedia.org/wiki/File:AlfredPalmerTWelder3.jpg) (`welder.webp`), public domain
+- Alfred T. Palmer: [Army Test Pilot](https://commons.wikimedia.org/wiki/File:Army_test_pilot.jpg) (`pilot.webp`), public domain
+
 ### Other Graphics
 
 The following graphics are taken from various sources, or have been created specifically for this system.

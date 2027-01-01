@@ -14,6 +14,7 @@ import {drawCyphers, isRequested, redrawCypher, requestCypher, savedCyphers} fro
 import {readBundle} from "../utilities/equipment-bundle.js";
 import {fittingEntries} from "../utilities/genres.js";
 import {abilityTooltip, activateContentPage, itemTooltip, prepareContentPage, showArrows, showLocked} from "./content-page-sheet.js";
+import {PortraitGallery} from "./portrait-gallery.js";
 import {getDialogBackground} from "./sheet-customization.js";
 
 const {ApplicationV2, HandlebarsApplicationMixin} = foundry.applications.api;
@@ -99,6 +100,7 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
       drawCyphers: this.#onDrawCyphers,
       redrawCypher: this.#onRedrawCypher,
       requestCypher: this.#onRequestCypher,
+      choosePortrait: this.#onChoosePortrait,
       uploadPortrait: this.#onUploadPortrait,
       browsePortrait: this.#onBrowsePortrait,
       startOver: this.#onStartOver,
@@ -770,6 +772,16 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
   static #onChooseWeapon(_event, target) {
     this.#build.weapons = toggle(this.#build.weapons, target.dataset.uuid, weaponAmount(this.#build, this.#entries.type));
     this.#change();
+  }
+
+  static #onChoosePortrait() {
+    new PortraitGallery({
+      current: this.#build.img,
+      callback: path => {
+        this.#build.img = path;
+        this.#change();
+      }
+    }).render({force: true});
   }
 
   static #onUploadPortrait() {
