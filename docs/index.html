@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cypher for Foundry: Help</title>
-<meta name="description" content="A game system for Foundry Virtual Tabletop with the new Cypher rules, a character builder, and four interface styles.">
+<meta name="description" content="Play the new Cypher in Foundry. Full compendiums, streamlined interactions, and a character builder, all styled to fit your genre.">
 <!-- The preview when the page is shared. The addresses have to be complete. -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cypher for Foundry">
-<meta property="og:description" content="A game system for Foundry Virtual Tabletop with the new Cypher rules, a character builder, and four interface styles.">
+<meta property="og:description" content="Play the new Cypher in Foundry. Full compendiums, streamlined interactions, and a character builder, all styled to fit your genre.">
 <meta property="og:url" content="https://joaobarcia.github.io/cyphersystem-foundryvtt/docs/">
 <meta property="og:image" content="https://joaobarcia.github.io/cyphersystem-foundryvtt/docs/pictures/share.jpg">
 <meta property="og:image:width" content="1200">
@@ -40,10 +40,11 @@
 <div class="columns">
 <nav aria-label="Contents"><div><a class="part" href="#gms">For GMs</a><a href="#customize">Customize Your World</a><a href="#gm">Cypher GM Tools</a><a href="#loot">Generate Loot</a><a href="#tracker">The combat tracker</a><a href="#settings">All settings</a></div><div><a class="part" href="#players">For players</a><a href="#sheet">The character sheet</a><a href="#roll">Rolling</a><a href="#builder">Building a character</a><a href="#advance">Advancing</a><a href="#combat">Combat</a><a href="#options">Settings of a character</a></div><div><a class="part" href="#everyone">For everyone</a><a href="#rules">Rules</a><a href="#compendiums">Compendiums</a><a href="#faq">Questions</a><a href="#about">About</a></div><p class="version">Beta 0.1.0</p></nav>
 <main>
-<div class="intro"><div><p>New Cypher (2026) Game System for Foundry VTT.</p>
-<p>Build characters step by step, browse the full compendiums, and style it all to fit your genre.</p>
-<p>Compatible with existing worlds for Classic Cypher System (2015–2025).</p>
-<p class="version">Unofficial | Beta 0.1.0 | Foundry v14<span class="phone-only"> | <a class="github" aria-label="GitHub" href="https://github.com/joaobarcia/cyphersystem-foundryvtt" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg><span>GitHub</span></a></span></p></div><img class="logo color" src="../icons/background/compatible-cypher-color.png" alt="Compatible with Cypher"><img class="logo black" src="../icons/background/compatible-cypher-black.png" alt="Compatible with Cypher"><img class="logo white" src="../icons/background/compatible-cypher-white.png" alt="Compatible with Cypher"></div>
+<div class="intro"><h2>Play the new Cypher in Foundry</h2>
+<div><p>Full compendiums, streamlined interactions, and a character builder, all styled to fit your genre. <br>Compatible with existing cyphersystem worlds.</p>
+<div class="small-print"><p class="version">Unofficial · Beta 0.1.0 · Foundry v14<span class="phone-only"> · <a class="github" aria-label="GitHub" href="https://github.com/joaobarcia/cyphersystem-foundryvtt" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg><span>GitHub</span></a></span></p>
+<p class="note"><span class="credit">A fork of Marko Wenzel’s excellent <span class="together">cyphersystem-foundryvtt <a href="#original" title="More info" aria-label="More info about the original project"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.3v3.9M8 4.7v.1"/></svg></a></span></span> <span class="dot">·</span> <span class="credit">Built with the help of AI <a href="#ai" title="More info" aria-label="More info about the use of AI"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.3v3.9M8 4.7v.1"/></svg></a></span></p></div>
+</div><img class="logo color" src="../icons/background/compatible-cypher-color.png" alt="Compatible with Cypher"><img class="logo black" src="../icons/background/compatible-cypher-black.png" alt="Compatible with Cypher"><img class="logo white" src="../icons/background/compatible-cypher-white.png" alt="Compatible with Cypher"></div>
 <h2 class="part" id="gms">For GMs</h2>
 <section id="customize"><h3>Customize Your World</h3>
 <p class="where">Game Settings → Configure Settings → Cypher System</p>
@@ -198,16 +199,16 @@
 </ul>
 <div class="gallery"><figure class=""><a><img data-picture="cypher" width="575" height="675" alt="A cypher. Its name and picture change with the style."></a><figcaption>A cypher. Its name and picture change with the style.</figcaption></figure><figure class=""><a><img data-picture="focus" width="860" height="700" alt="A focus, with the flowchart of its abilities"></a><figcaption>A focus</figcaption></figure><figure class=""><a><img data-picture="creature" width="650" height="700" alt="A creature, with its level, health, damage, and armor"></a><figcaption>A creature</figcaption></figure></div>
 <p>Drag abilities, skills, cyphers, and equipment to a character sheet, or creatures to the map.</p></section>
-<section id="faq"><h3>Questions</h3><details><summary>How does this project relate to Marko Wenzel’s Cypher System?</summary><p>It is built on <a href="https://github.com/mrkwnzl/cyphersystem-foundryvtt" target="_blank" rel="noopener">Cypher System for Foundry VTT</a>, and adds the rules and tools of the new Cypher. The older rules still work. It is a separate project, not an official version of the original.</p></details>
-<details><summary>Was AI used to make this?</summary><p>Yes. Most of the code for the new Cypher, and this page, were written with Claude, an AI assistant. A person decides what is made, and tries it out.</p>
+<section id="faq"><h3>Questions</h3><details name="questions" id="original"><summary>How does this project relate to Marko Wenzel’s Cypher System?</summary><p>It is built on <a href="https://github.com/mrkwnzl/cyphersystem-foundryvtt" target="_blank" rel="noopener">Cypher System for Foundry VTT</a>, and adds the rules and tools of the new Cypher. The older rules still work. It is a separate project, not an official version of the original.</p></details>
+<details name="questions" id="ai"><summary>Was AI used to make this?</summary><p>Yes. Most of the code for the new Cypher, and this page, were written with Claude, an AI assistant. A person decides what is made, and tries it out.</p>
 <p>The rules come from the reference documents of Monte Cook Games. AI also helped with short texts, such as names of cyphers that fit a style, and with the four turn markers on the map. The portraits are photos, and the icons are not made with AI. One table background from the original system is.</p>
 <p>Nothing is sent to an AI while you play.</p></details>
-<details><summary>What happens to my characters when I switch to the new Cypher?</summary><p>They stay. A checklist shows what to look at in each one.</p></details>
-<details><summary>Why are entries missing in the compendiums?</summary><p>They don’t fit the chosen genres. GMs have a button to show everything.</p></details>
-<details><summary>Why does a cypher have a different name than in the rules?</summary><p>The <i>Item Style</i> renames it to fit the genre. The standard style keeps the names.</p></details>
-<details><summary>How do I roll without the window?</summary><p>Turn off <i>Open the Roll Window by Default</i>.</p></details>
-<details><summary>How do players trade items?</summary><p>Right-click an item, or drop it on the other sheet. A GM has to be online.</p></details>
-<details><summary>Which modules work with it?</summary><p>Tested: Bar Brawl, Dice So Nice, Health Estimate, Item Piles, Party Overview, and Token Action HUD Cyphersystem.</p></details>
+<details name="questions"><summary>What happens to my characters when I switch to the new Cypher?</summary><p>They stay. A checklist shows what to look at in each one.</p></details>
+<details name="questions"><summary>Why are entries missing in the compendiums?</summary><p>They don’t fit the chosen genres. GMs have a button to show everything.</p></details>
+<details name="questions"><summary>Why does a cypher have a different name than in the rules?</summary><p>The <i>Item Style</i> renames it to fit the genre. The standard style keeps the names.</p></details>
+<details name="questions"><summary>How do I roll without the window?</summary><p>Turn off <i>Open the Roll Window by Default</i>.</p></details>
+<details name="questions"><summary>How do players trade items?</summary><p>Right-click an item, or drop it on the other sheet. A GM has to be online.</p></details>
+<details name="questions"><summary>Which modules work with it?</summary><p>Tested: Bar Brawl, Dice So Nice, Health Estimate, Item Piles, Party Overview, and Token Action HUD Cyphersystem.</p></details>
 </section>
 <section id="about"><h3>About</h3>
 <p>A free game system for Foundry Virtual Tabletop, based on <a href="https://github.com/mrkwnzl/cyphersystem-foundryvtt" target="_blank" rel="noopener">Cypher System for Foundry VTT</a> by Marko Wenzel.</p>

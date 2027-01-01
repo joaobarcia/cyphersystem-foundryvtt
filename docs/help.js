@@ -72,6 +72,34 @@ document.querySelector(".home").addEventListener("click", event => {
   viewer.close();
   if (location.hash) history.pushState(null, "", location.pathname + location.search);
   scrollTo({top: 0});
+  finishScroll(() => 0);
+});
+
+// Sometimes, a smooth scroll stops before its end. In that case, the page jumps the rest of the way. The position is measured
+// again at the end, because the page can get longer or shorter.
+let stopWaiting;
+function finishScroll(getPosition) {
+  stopWaiting?.abort();
+  if (Math.abs(scrollY - getPosition()) <= 1) return;
+  const waiting = stopWaiting = new AbortController();
+  const finish = () => {
+    if (waiting.signal.aborted) return;
+    waiting.abort();
+    const top = getPosition();
+    if (Math.abs(scrollY - top) > 1) scrollTo({top, behavior: "instant"});
+  };
+  addEventListener("scrollend", finish, {signal: waiting.signal});
+  setTimeout(finish, 1500);
+}
+function getPositionOf(element) {
+  const root = document.documentElement;
+  const top = element.getBoundingClientRect().top + scrollY - parseFloat(getComputedStyle(root).scrollPaddingTop);
+  return Math.max(0, Math.min(top, root.scrollHeight - root.clientHeight));
+}
+document.addEventListener("click", event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+  const target = document.getElementById(event.target.closest("a[href^='#']")?.hash.slice(1));
+  if (target) finishScroll(() => getPositionOf(target));
 });
 
 // A click on a picture shows it in full size below the header, with buttons for the others. The header still works, so that
@@ -81,7 +109,7 @@ const page = document.querySelector(".columns");
 const pictures = [...document.querySelectorAll("[data-picture]")];
 let shown = 0;
 let opened;  // the picture on the page that was clicked, and where it was
-new ResizeObserver(([{target}]) => viewer.style.setProperty("--header-height", `${target.offsetHeight}px`)).observe(document.querySelector("header"));
+new ResizeObserver(([{target}]) => document.documentElement.style.setProperty("--header-height", `${target.offsetHeight}px`)).observe(document.querySelector("header"));
 function showPicture(index) {
   shown = (index + pictures.length) % pictures.length;
   const {src, alt} = pictures[shown];
@@ -152,6 +180,18 @@ document.querySelector(".more").addEventListener("click", ({currentTarget: butto
   button.textContent = open ? "Show fewer" : "Show all";
   for (const entry of button.previousElementSibling.querySelectorAll("li:nth-child(n + 5)")) entry.hidden = !open;
 });
+
+// A link to a question also opens it, even if it's already in the address
+function openQuestion(hash) {
+  const question = document.getElementById(hash.slice(1));
+  if (question?.matches("details")) question.open = true;
+}
+document.addEventListener("click", ({target}) => {
+  const link = target.closest("a[href^='#']");
+  if (link) openQuestion(link.hash);
+});
+addEventListener("hashchange", () => openQuestion(location.hash));
+openQuestion(location.hash);
 
 // The chapter in view is marked in the contents
 const chapters = [...document.querySelectorAll("section")];

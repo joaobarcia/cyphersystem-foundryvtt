@@ -366,27 +366,60 @@ img {
   font-size: 14px;
 }
 
+/* The headline has the whole width, so that it fits on one line in every style. The logo is next to the text. */
 .intro {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  gap: 34px;
-  margin-bottom: 48px;
+  gap: 0 24px;
+  margin-bottom: 61px;
   font-size: 18px;
+}
+
+/* As large as fits on one line in the widest font. In narrow windows, the contents leave less space for it. */
+.intro h2 {
+  grid-column: 1 / -1;
+  font-size: min(38px, 3.9vw);
+  margin-bottom: 14px;
+  color: inherit;
 }
 
 .intro p {
   margin: 0;
 }
 
-.intro p + p {
-  margin-top: 12px;
-}
-
+/* From the capital letters of the first line to the baseline of the last one, without making them higher */
 .intro .logo {
-  flex: none;
-  width: 170px;
+  position: relative;
+  top: 1px;
+  width: 172px;
+  max-width: none;
+  margin: -86px -7px;
   border-radius: 0;
   box-shadow: none;
+}
+
+/* Here, the credits would touch the logo */
+@media (min-width: 901px) and (max-width: 980px) {
+  .credit {
+    display: block;
+  }
+
+  .dot {
+    display: none;
+  }
+}
+
+/* The version and the credits */
+.small-print {
+  margin-top: 20px;
+}
+
+/* One line can reach below the side of the logo, which is round */
+.small-print p {
+  margin: 0;
+  font-size: 12px;
+  white-space: nowrap;
 }
 
 /* Below the introduction, on phones with the link to GitHub from the header. The version is also below the contents. */
@@ -394,6 +427,39 @@ img {
   color: var(--cypher-text-muted);
   font-size: 13px;
   white-space: nowrap;
+}
+
+.note {
+  color: var(--cypher-text-muted);
+  font-size: 13px;
+}
+
+/* The icon never starts a line */
+.together {
+  white-space: nowrap;
+}
+
+/* Icons that lead to the questions, with some space around them to click */
+.note a {
+  display: inline-block;
+  margin: -6px;
+  padding: 6px;
+  color: inherit;
+  /* Centered on the capital letters, in the font of each style */
+  vertical-align: calc((1cap - 14px) / 2);
+}
+
+.note a:is(:hover, :focus-visible) {
+  color: var(--cypher-accent-text);
+}
+
+.note svg {
+  display: block;
+  width: 14px;
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 1.4;
+  stroke-linecap: round;
 }
 
 nav .version {
@@ -513,34 +579,64 @@ dd {
 
 @media (max-width: 900px) {
   html {
-    scroll-padding-top: 14px;
+    scroll-padding-top: calc(var(--header-height, 48px) + 62px);
   }
 
   header {
-    position: static;
-    padding: 17px;
+    padding: 8px 17px;
   }
 
   .columns {
     grid-template-columns: minmax(0, 1fr);
-    gap: 34px;
-    padding: 24px 17px 68px;
+    gap: 24px;
+    padding: 0 17px 68px;
   }
 
+  /* The contents are a bar with the three parts, which stays below the header */
   nav {
-    position: static;
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
-    gap: 19px;
+    position: sticky;
+    top: var(--header-height, 48px);
+    display: flex;
+    justify-content: center;
+    gap: 0;
     max-height: none;
+    margin: 0 -17px;
+    border-bottom: 1px solid var(--cypher-line-strong);
+    background: var(--cypher-sheet);
+  }
+
+  nav div {
+    flex: 1;
+  }
+
+  nav a:not(.part) {
+    display: none;
+  }
+
+  nav a.part {
+    padding: 11px 4px 9px;
+    border-bottom: 3px solid transparent;
+    border-left: 0;
+    font-size: 14px;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  nav a.current-part {
+    border-color: var(--cypher-accent-line);
+    color: var(--cypher-text);
+  }
+
+  nav .version {
+    display: none;
   }
 
   nav div + div {
     margin-top: 0;
   }
 
-  nav .version {
-    margin-top: 0;
+  .intro h2 {
+    font-size: 38px;
   }
 
   .pair,
@@ -736,8 +832,14 @@ html:has(#viewer[open]) header {
     scroll-padding-top: 62px;
   }
 
+  /* Only the contents stay at the top, because there is less space */
+  nav {
+    top: 0;
+  }
+
   /* Two rows: the title, and the styles. The link to GitHub is next to the version instead. */
   header {
+    position: static;
     justify-content: center;
     gap: 12px 14px;
     padding: 14px 17px;
@@ -772,47 +874,8 @@ html:has(#viewer[open]) header {
     vertical-align: bottom;
   }
 
-  /* The contents are a bar with the three parts, which stays at the top */
   .columns {
     gap: 10px;
-    padding-top: 0;
-  }
-
-  nav {
-    position: sticky;
-    top: 0;
-    display: flex;
-    justify-content: center;
-    gap: 0;
-    margin: 0 -17px;
-    border-bottom: 1px solid var(--cypher-line-strong);
-    background: var(--cypher-sheet);
-  }
-
-  nav div {
-    flex: 1;
-  }
-
-  nav a:not(.part) {
-    display: none;
-  }
-
-  nav a.part {
-    padding: 11px 4px 9px;
-    border-bottom: 3px solid transparent;
-    border-left: 0;
-    font-size: 14px;
-    text-align: center;
-    white-space: nowrap;
-  }
-
-  nav a.current-part {
-    border-color: var(--cypher-accent-line);
-    color: var(--cypher-text);
-  }
-
-  nav .version {
-    display: none;
   }
 
   .phone-only {
@@ -821,8 +884,38 @@ html:has(#viewer[open]) header {
 
   /* The logo is above the text */
   .intro {
-    flex-direction: column-reverse;
-    gap: 24px;
+    grid-template-columns: minmax(0, 1fr);
+    font-size: 17px;
+  }
+
+  .intro br {
+    display: none;
+  }
+
+  .intro .logo {
+    order: -1;
+    justify-self: center;
+    top: 0;
+    width: 200px;
+    margin: -14px 0 2px;
+  }
+
+  .intro h2 {
+    font-size: 34px;
+  }
+
+  .small-print p {
+    font-size: 13px;
+    white-space: normal;
+  }
+
+  /* The credits are below each other */
+  .credit {
+    display: block;
+  }
+
+  .dot {
+    display: none;
   }
 
   /* Centered pictures without captions */
