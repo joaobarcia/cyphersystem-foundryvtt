@@ -1,8 +1,14 @@
+const styleMenu = document.querySelector(".style-menu");
 const STYLES = [...document.querySelectorAll(".styles [data-style]")].map(button => button.dataset.style);
 
 function setStyle(style) {
   for (const name of STYLES) document.body.classList.toggle(`cypher-style-${name}`, name == style);
   for (const button of document.querySelectorAll("[data-style]")) button.setAttribute("aria-pressed", button.dataset.style == style);
+  // Phones show its name in the bar
+  const {dataset, textContent} = document.querySelector(`#styles [data-style="${style}"]`);
+  styleMenu.querySelector(".name").textContent = textContent;
+  styleMenu.querySelector(".short-name").textContent = dataset.short ?? textContent;
+  styleMenu.setAttribute("aria-label", `Interface style: ${textContent}`);
   for (const picture of document.querySelectorAll("[data-picture]")) {
     picture.src = picture.parentElement.href = `pictures/${style}/${picture.dataset.picture}.webp`;
   }
@@ -49,12 +55,9 @@ addEventListener("load", async () => {
 });
 
 let chosen;
-document.addEventListener("click", async ({target}) => {
-  const button = target.closest("[data-style]");
-  if (!button) return;
-  const {style} = button.dataset;
+async function chooseStyle(style) {
   // Not there when it's blocked
-  if (button.getAttribute("aria-pressed") != "true") window.goatcounter?.count?.({path: `style-${style}`, title: `Style: ${style}`, event: true});
+  if (!document.body.classList.contains(`cypher-style-${style}`)) window.goatcounter?.count?.({path: `style-${style}`, title: `Style: ${style}`, event: true});
   // On a slow connection, the style changes after a second, even if something is missing
   chosen = style;
   await Promise.race([loadStyle(style), new Promise(resolve => setTimeout(resolve, 1000))]);
@@ -62,10 +65,40 @@ document.addEventListener("click", async ({target}) => {
   setStyle(style);
   if (viewer.open) showPicture(shown);
   try { localStorage.setItem("style", style); } catch { /* not available for local files in some browsers */ }
+}
+document.addEventListener("click", ({target}) => {
+  const button = target.closest("[data-style]");
+  if (button) chooseStyle(button.dataset.style);
 });
 
-// The title leads to the top, without the chapter in the address and without loading the page again
-document.querySelector(".home").addEventListener("click", event => {
+// On phones, two buttons open the contents and the styles. They close after a choice, a tap next to them, or Escape.
+const menus = [...document.querySelectorAll(".phone-bar [aria-controls]")].map(button => ({button, list: document.getElementById(button.getAttribute("aria-controls"))}));
+function toggleMenu({button, list}, open) {
+  button.setAttribute("aria-expanded", open);
+  list.classList.toggle("open", open);
+}
+document.addEventListener("click", event => {
+  const {target} = event;
+  // A tap on the page only closes them, and doesn't open a picture or a link below the finger
+  if (target.closest("main") && menus.some(({list}) => list.classList.contains("open"))) {
+    event.preventDefault();
+    event.stopPropagation();
+  }
+  for (const menu of menus) {
+    const open = menu.list.classList.contains("open");
+    if (menu.button.contains(target)) toggleMenu(menu, !open);
+    else if (open && (target.closest("a, button") || !menu.list.contains(target))) toggleMenu(menu, false);
+  }
+}, {capture: true});
+document.addEventListener("keydown", ({key}) => {
+  const menu = menus.find(({list}) => list.classList.contains("open"));
+  if (key != "Escape" || !menu) return;
+  toggleMenu(menu, false);
+  menu.button.focus();
+});
+
+// The title, or the logos on phones, lead to the top, without the chapter in the address and without loading the page again
+for (const link of document.querySelectorAll(".home")) link.addEventListener("click", event => {
   if (event.ctrlKey || event.metaKey || event.shiftKey) return;
   event.preventDefault();
   opened = null;
@@ -199,7 +232,7 @@ const parts = [...document.querySelectorAll("h2.part")];
 function markChapter() {
   const current = chapters.findLast(chapter => chapter.getBoundingClientRect().top < innerHeight / 3) ?? chapters[0];
   for (const link of document.querySelectorAll("nav a")) link.classList.toggle("current", link.hash == `#${current.id}`);
-  // Phones only show the parts
+  // Tablets only show the parts
   const part = parts.findLast(part => part.getBoundingClientRect().top < innerHeight / 3);
   for (const link of document.querySelectorAll("nav .part")) link.classList.toggle("current-part", link.hash == `#${part?.id}`);
 }

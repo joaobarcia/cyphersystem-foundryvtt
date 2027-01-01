@@ -117,6 +117,62 @@ body:is(.cypher-style-standard, .cypher-style-fantasy) .logo.white {
   display: none;
 }
 
+/* Replaces the title and the tools on phones */
+.phone-bar {
+  display: none;
+}
+
+.phone-bar .home {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+}
+
+.phone-bar img {
+  width: auto;
+  max-width: none;
+  height: 30px;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Plain text with an icon */
+.phone-bar button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 16px;
+}
+
+.phone-bar button:hover {
+  background: none;
+}
+
+.phone-bar svg {
+  flex: none;
+  width: 18px;
+  fill: none;
+  stroke: var(--cypher-accent-text);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.phone-bar .style-menu {
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.short-name {
+  display: none;
+}
+
 .tools {
   display: flex;
   flex-wrap: wrap;
@@ -592,10 +648,27 @@ dd {
     padding: 0 17px 68px;
   }
 
-  /* The contents are a bar with the three parts, which stays below the header */
+  nav .version {
+    display: none;
+  }
+
+  .intro h2 {
+    font-size: 38px;
+  }
+
+  .pair,
+  .beside {
+    flex-wrap: wrap;
+  }
+}
+
+/* Tablets */
+@media (min-width: 741px) and (max-width: 900px) {
+  /* The contents are a bar with the three parts, which stays below the header and above the page */
   nav {
     position: sticky;
     top: var(--header-height, 48px);
+    z-index: 1;
     display: flex;
     justify-content: center;
     gap: 0;
@@ -627,27 +700,19 @@ dd {
     color: var(--cypher-text);
   }
 
-  nav .version {
-    display: none;
-  }
-
   nav div + div {
     margin-top: 0;
-  }
-
-  .intro h2 {
-    font-size: 38px;
-  }
-
-  .pair,
-  .beside {
-    flex-wrap: wrap;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  #contents,
+  header #styles {
+    transition: none;
   }
 }
 
@@ -829,43 +894,118 @@ html:has(#viewer[open]) header {
 /* Phones */
 @media (max-width: 740px) {
   html {
-    scroll-padding-top: 62px;
+    scroll-padding-top: calc(var(--header-height, 54px) + 16px);
   }
 
-  /* Only the contents stay at the top, because there is less space */
-  nav {
-    top: 0;
-  }
-
-  /* Two rows: the title, and the styles. The link to GitHub is next to the version instead. */
+  /* One bar: the contents, the logos, which lead to the top, and the style. The link to GitHub is next to the version instead. */
   header {
-    position: static;
-    justify-content: center;
-    gap: 12px 14px;
-    padding: 14px 17px;
+    display: block;
+    padding: 4px 17px;
   }
 
-  .tools {
+  h1,
+  header .github {
+    display: none;
+  }
+
+  header .tools {
     display: contents;
   }
 
-  .styles {
-    flex-basis: 100%;
-    justify-content: center;
+  /* The styles open below their button, and look like the contents */
+  #styles {
+    position: absolute;
+    top: calc(100% + 2px);  /* below the line of the bar */
+    right: 0;
+    flex-direction: column;
+    min-width: 170px;
+    padding: 10px 10px 14px;
+    border: 1px solid var(--cypher-line-strong);
+    border-width: 0 0 1px 1px;
+    background: var(--cypher-sheet);
+    box-shadow: 0 12px 24px rgb(0 0 0 / 30%);
   }
 
-  .styles button {
-    padding: 5px 9px;
-    font-size: 12px;
-    white-space: nowrap;
+  #styles button {
+    margin: 0;
+    padding: 9px 12px;
+    border: 0;
+    border-left: 2px solid transparent;
+    border-radius: 0;
+    background: none;
+    color: var(--cypher-text-muted);
+    font-size: 15px;
+    text-align: left;
   }
 
-  h1 {
-    white-space: nowrap;
+  #styles [aria-pressed=true] {
+    border-color: var(--cypher-accent-line);
+    color: var(--cypher-text);
   }
 
-  header .github {
-    display: none;
+  /* The logos are in the center of the screen, even though the sides have different widths */
+  .phone-bar {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .menu {
+    justify-self: start;
+  }
+
+  .style-menu {
+    justify-self: end;
+  }
+
+  /* The contents open below the bar, over the page */
+  nav {
+    position: fixed;
+    inset: var(--header-height, 54px) 0 auto;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 10px;
+    max-height: calc(100dvh - var(--header-height, 54px));
+    padding: 12px 10px 18px;
+    border-bottom: 1px solid var(--cypher-line-strong);
+    background: var(--cypher-sheet);
+    box-shadow: 0 12px 24px rgb(0 0 0 / 30%);
+    overscroll-behavior: contain;
+  }
+
+  /* Both unroll from the bar. The space around them is for their shadow. */
+  nav,
+  #styles {
+    visibility: hidden;
+    clip-path: inset(0 -40px 100%);
+    transition: 0.2s ease-out;
+    transition-property: clip-path, visibility;
+  }
+
+  :is(nav, #styles).open {
+    visibility: visible;
+    clip-path: inset(0 -40px -40px);
+  }
+
+  nav div + div {
+    margin-top: 0;
+  }
+
+  nav a {
+    padding: 7px 8px;
+  }
+
+  /* The last part is below the other two */
+  nav div:nth-child(3) {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+  }
+
+  nav div:nth-child(3) .part {
+    grid-column: 1 / -1;
   }
 
   .version .github {
@@ -875,7 +1015,7 @@ html:has(#viewer[open]) header {
   }
 
   .columns {
-    gap: 10px;
+    padding-top: 24px;
   }
 
   .phone-only {
@@ -962,33 +1102,20 @@ html:has(#viewer[open]) header {
   }
 }
 
-/* The title and its logos still fit on one row on narrow phones */
-@media (max-width: 400px) {
-  header {
-    column-gap: 9px;
+/* Science Fiction would push the logos to the side */
+@media (max-width: 389px) {
+  .style-menu .name {
+    display: none;
   }
 
-  h1 {
-    gap: 5px;
-    font-size: 16px;
-  }
-
-  h1 .logo {
-    height: 22px;
-  }
-
-  h1 .foundry {
-    height: 22px;
+  .style-menu .short-name {
+    display: inline;
   }
 }
 
+/* Only the icon of the contents */
 @media (max-width: 340px) {
-  h1 {
-    font-size: 14px;
-  }
-
-  .styles button {
-    padding: 5px 7px;
-    font-size: 11px;
+  .menu span {
+    display: none;
   }
 }
