@@ -81,6 +81,7 @@ import { showChecklistAfterSwitch } from "./forms/edition-checklist-sheet.js";
 import { registerGameSettings } from "./utilities/game-settings.js";
 import { registerHandlebars } from "./utilities/handlebars.js";
 import { gameSockets } from "./utilities/game-sockets.js";
+import { registerPortraitQuery } from "./utilities/portraits.js";
 import { activateAddOns } from "./utilities/add-ons.js";
 import { initiativeSettings } from "./utilities/initiative-settings.js";
 import { dataMigration, dataMigrationPacks } from "./utilities/migration.js";
@@ -106,6 +107,8 @@ import { CypherSystemTokenRuler, CypherSystemToken } from "./utilities/token-rul
 
 Hooks.once("init", async function () {
   console.log("Initializing Cypher System");
+
+  registerPortraitQuery();
 
   const recursionDocumentLinkExceptions = [
     "@macro",

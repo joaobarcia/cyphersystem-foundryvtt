@@ -1,6 +1,7 @@
 """Special cases of the character builder: superheroes, the real world, bundles, genres, and players."""
 
 import os
+import subprocess
 
 from harness import equal, run
 
@@ -13,6 +14,23 @@ def test(t):
     window = page.locator(".builder-window")
     content = window.locator(".builder-content")
     tasks = window.locator(".builder-tasks")
+
+    # Instead of the photos on Pexels, a picture of the same size. The square of the first photo is red.
+    photo = subprocess.run(["convert", "-size", "1600x2000", "xc:blue", "-fill", "red", "-draw", "rectangle 380,240 1259,1119", "jpg:-"], check=True, capture_output=True).stdout
+    def send_photo(route):
+        route.fulfill(body=photo, content_type="image/jpeg", headers={"Access-Control-Allow-Origin": "*"})
+    def use_test_photo(page):
+        page.route("https://images.pexels.com/**", send_photo)
+    use_test_photo(page)
+    # Size of the picture, and the colors of two opposite corners
+    SAVED = """async image => {
+        await image.decode();
+        const canvas = Object.assign(document.createElement("canvas"), {width: image.naturalWidth, height: image.naturalHeight});
+        const context = canvas.getContext("2d");
+        context.drawImage(image, 0, 0);
+        const color = (x, y) => { const [r, g, b] = context.getImageData(x, y, 1, 1).data; return r > 200 && b < 60 ? "red" : "other"; };
+        return [canvas.width, canvas.height, color(4, 4), color(395, 395)];
+    }"""
 
     def open_builder(name):
         t.js("""async name => {
@@ -308,6 +326,10 @@ def test(t):
     def identity():
         """A name and an uploaded portrait, also for the token."""
         open_builder("New Character")
+        # Photos have a spinner while they load
+        waiting = []
+        hold = lambda route: waiting.append(route)
+        page.route("https://images.pexels.com/**", hold)
         step("Name and Portrait")
         field = content.locator("[name=characterName]")
         equal(field.input_value(), "New Character")
@@ -321,16 +343,43 @@ def test(t):
         content.locator("[name=characterName]").press("Tab")
         t.wait()
         equal(sentence(), "Élodie <b> is a Descriptor Species Type who Focus")
-        choose("Choose a Portrait")
-        gallery = page.locator("#cypher-portraits")
-        gallery.wait_for()
-        pictures = gallery.locator(".portrait-gallery img")
-        equal(pictures.evaluate_all("async images => { for (const image of images) await image.decode(); return images.every(image => image.naturalWidth == 400); }"), True)
-        t.shot(gallery, "portrait-gallery")
-        pictures.first.click()
-        gallery.wait_for(state="detached")
+        # Photos had a spinner while they loaded
+        gallery = content.locator(".portrait-gallery")
+        assert len(waiting) == gallery.locator("i:visible").count() > 0, len(waiting)
+        t.shot(window, "portrait-gallery-loading")
+        page.unroute("https://images.pexels.com/**", hold)
+        for route in waiting:
+            send_photo(route)
+        page.wait_for_function("!document.querySelector('.portrait-gallery .loading')", timeout=60000)
+        everything = gallery.locator("button").count()
+        pictures = gallery.locator("button img")
+        sizes = pictures.evaluate_all("async images => { for (const image of images) await image.decode(); return images.map(image => image.naturalWidth); }")
+        equal(sizes, [280] * len(waiting) + [400] * (everything - len(waiting)))
+        equal(gallery.locator("[data-tooltip$='(Pexels)'], [data-tooltip$='(Wikimedia)']").count(), everything)
+        t.shot(window, "portrait-gallery")
+        # Each portrait has a tag, and the selector shows only those
+        seen = {}
+        for tag in ("Fantasy", "Modern", "Sci-Fi"):
+            content.locator(".builder-portrait-tags button", has_text=tag).click()
+            t.wait()
+            seen[tag] = set(gallery.locator("button:visible").evaluate_all("list => list.map(e => e.dataset.tooltip)"))
+            assert 3 < len(seen[tag]) < everything, (tag, len(seen[tag]))
+        equal(len(set.union(*seen.values())), everything)
+        content.locator(".builder-portrait-tags button", has_text="All").click()
         t.wait()
-        assert "/icons/portraits/" in content.locator(".builder-portrait img").get_attribute("src"), "portrait isn't chosen"
+        equal(gallery.locator("button:visible").count(), everything)
+        gallery.locator("[data-photo='29426270']").click()
+        page.wait_for_function("document.querySelector('.builder-portrait img').src.endsWith('/pexels-29426270.webp')")
+        portrait = content.locator(".builder-portrait img")
+        equal(portrait.evaluate(SAVED), [400, 400, "red", "red"])
+        t.wait()
+        equal(gallery.locator("[aria-pressed=true]").evaluate_all("list => list.map(e => e.dataset.photo)"), ["29426270"])
+        equal(gallery.locator(".loading").count(), 0)
+        gallery.locator("button").last.click()
+        t.wait()
+        assert "/icons/portraits/" in portrait.get_attribute("src"), "portrait isn't chosen"
+        # The last one is far down, and the large version comes into view
+        page.wait_for_function("document.querySelector('.builder-content').scrollTop == 0")
         t.shot(window, "builder-portrait-chosen")
         content.locator("[name=portraitFile]").set_input_files({"name": "notes.txt", "mimeType": "text/plain", "buffer": b"no"})
         t.wait()
@@ -473,11 +522,17 @@ def test(t):
         assert after[0] not in before and after[1] == before[1], (before, after)
         equal(gm.locator("#chat .cypher-request-answer").all_inner_texts(), [f"Replaced with {after[0]}", "Declined"])
         equal(own.locator("[data-action=requestCypher]").count(), 2)
+        use_test_photo(t.page)
         own.locator(".builder-steps a", has_text="Name and Portrait").click()
         t.wait()
         # Players can't upload files by default
-        equal(own.locator(".builder-portrait button").all_inner_texts(), ["Choose a Portrait"])
-        assert "Your GM can add another portrait" in own.locator(".builder-portrait").inner_text(), "hint without permission"
+        equal(own.locator(".builder-portrait-heading button").count(), 0)
+        # The GM's browser saves the photo for them
+        own.locator(".portrait-gallery [data-photo='6203471']:not(.loading)").click()
+        t.page.wait_for_function("document.querySelector('.builder-portrait img').src.endsWith('/pexels-6203471.webp')")
+        equal(own.locator(".builder-portrait img").evaluate(SAVED)[:2], [400, 400])
+        equal(t.js("game.users.activeGM.query('cyphersystem.savePhoto', {id: 1}).then(() => 'saved', () => 'refused')"), "refused")
+        assert "Your GM can add another portrait" in own.locator(".builder-content").inner_text(), "hint without permission"
         own.locator(".builder-steps a", has_text="Summary").click()
         t.wait()
         own.locator("button", has_text="Create Character").click()

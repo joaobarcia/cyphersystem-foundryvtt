@@ -148,6 +148,26 @@ The portraits in `icons/portraits/` are details of paintings and photos from [Wi
 - Alfred T. Palmer: [Welder](https://commons.wikimedia.org/wiki/File:AlfredPalmerTWelder3.jpg) (`welder.webp`), public domain
 - Alfred T. Palmer: [Army Test Pilot](https://commons.wikimedia.org/wiki/File:Army_test_pilot.jpg) (`pilot.webp`), public domain
 
+The gallery also shows photos from [Pexels](https://www.pexels.com), under the [Pexels License](https://www.pexels.com/license/). They aren't part of the system. Foundry loads them from Pexels, crops them, makes them look painted, and saves a chosen one in your world.
+
+- Ahmet Mert: [Ranger](https://www.pexels.com/photo/40627831/) and [Ice Witch](https://www.pexels.com/photo/30486248/)
+- Anya Juárez Tenorio: [Raider](https://www.pexels.com/photo/30572593/)
+- cottonbro studio: [Vigilante](https://www.pexels.com/photo/6203471/), [Alien](https://www.pexels.com/photo/7180666/), [Survivor](https://www.pexels.com/photo/4888457/), and [Scavenger](https://www.pexels.com/photo/4904556/)
+- Cris Ramos: [Fey](https://www.pexels.com/photo/30812828/)
+- Fran Tobi Nagashi: [Dark Elf](https://www.pexels.com/photo/36275685/)
+- Gifty Dzenyo: [Diplomat](https://www.pexels.com/photo/6151982/)
+- Ivan S: [Mystic](https://www.pexels.com/photo/5514883/)
+- jiang hua: [Cyborg](https://www.pexels.com/photo/27944996/)
+- Maksim Goncharenok: [Druid](https://www.pexels.com/photo/4757976/)
+- Miguel González: [Demon](https://www.pexels.com/photo/18305605/)
+- Mikhail Nilov: [Astronaut](https://www.pexels.com/photo/7661458/), [Mercenary](https://www.pexels.com/photo/8108427/), [Hacker](https://www.pexels.com/photo/8108367/), [Soldier](https://www.pexels.com/photo/8108388/), and [Smuggler](https://www.pexels.com/photo/8107817/)
+- Moe Magners: [Professor](https://www.pexels.com/photo/5330469/)
+- Monstera Production: [Executive](https://www.pexels.com/photo/5273717/)
+- Omar Tapia: [Warrior](https://www.pexels.com/photo/29426270/)
+- SLAYTINA: [Warlock](https://www.pexels.com/photo/10848365/)
+- Teddy tavan: [Pilgrim](https://www.pexels.com/photo/6582763/)
+- Vika Glitter: [Elf](https://www.pexels.com/photo/10494327/) and [Inventor](https://www.pexels.com/photo/8984030/)
+
 ### Other Graphics
 
 The following graphics are taken from various sources, or have been created specifically for this system.

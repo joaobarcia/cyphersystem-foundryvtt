@@ -13,8 +13,8 @@ import {CYPHER_KINDS, CYPHER_POWERS, cypherKind, cypherPower} from "../utilities
 import {drawCyphers, isRequested, redrawCypher, requestCypher, savedCyphers} from "../utilities/cypher-requests.js";
 import {readBundle} from "../utilities/equipment-bundle.js";
 import {fittingEntries} from "../utilities/genres.js";
+import {isPortrait, photoThumbnail, portraits, PORTRAIT_TAGS, savePhoto} from "../utilities/portraits.js";
 import {abilityTooltip, activateContentPage, itemTooltip, prepareContentPage, showArrows, showLocked} from "./content-page-sheet.js";
-import {PortraitGallery} from "./portrait-gallery.js";
 import {getDialogBackground} from "./sheet-customization.js";
 
 const {ApplicationV2, HandlebarsApplicationMixin} = foundry.applications.api;
@@ -100,6 +100,7 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
       drawCyphers: this.#onDrawCyphers,
       redrawCypher: this.#onRedrawCypher,
       requestCypher: this.#onRequestCypher,
+      showPortraits: this.#onShowPortraits,
       choosePortrait: this.#onChoosePortrait,
       uploadPortrait: this.#onUploadPortrait,
       browsePortrait: this.#onBrowsePortrait,
@@ -285,7 +286,11 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
 
   #prepareIdentity() {
     const [canUpload, canBrowse] = ["FILES_UPLOAD", "FILES_BROWSE"].map(permission => game.user.can(permission));
-    return {name: this.#name, img: this.#build.img ?? this.actor.img, canUpload, canBrowse, canChange: canUpload || canBrowse};
+    // At first, the portraits fit the interface style
+    const style = game.settings.get("cyphersystem", "interfaceStyle");
+    this.#portraitTag ??= style in PORTRAIT_TAGS ? style : "";
+    const tags = Object.entries({"": "CYPHERSYSTEM.Builder.PortraitsAll", ...PORTRAIT_TAGS}).map(([value, label]) => ({value, label, isChosen: value == this.#portraitTag}));
+    return {name: this.#name, img: this.#build.img ?? this.actor.img, canUpload, canBrowse, canChange: canUpload || canBrowse, tags, portraits};
   }
 
   async #preparePowers() {
@@ -514,6 +519,9 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
     for (const chart of content.querySelectorAll(".content-page-chart")) this.#activeCharts.add(chart);
     this.#activateFlowchart(content);
     this.#activateBackgrounds(content);
+    this.#activatePortraits(content);
+    if (this.#showsPortrait) content.scrollTo({top: 0, behavior: "smooth"});
+    this.#showsPortrait = false;
     content.querySelector("[name=characterName]")?.addEventListener("change", (event) => {
       this.#build.name = event.target.value;
       this.#change();
@@ -527,11 +535,32 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
 
   #shownStep = "";
 
-  // The flowchart stays the same element, because a new one would flash with every choice
+  #portraitTag;
+  #isSavingPortrait = false;
+  #showsPortrait = false;  // after choosing one in the gallery, the large version comes into view
+
+  // Photos have a spinner until they are painted. Without internet, only the paintings are there.
+  #activatePortraits(content) {
+    const img = this.#build.img;
+    for (const button of content.querySelectorAll(".portrait-gallery button")) {
+      const {path, photo, tags} = button.dataset;
+      button.hidden = !!this.#portraitTag && !tags.split(",").includes(this.#portraitTag);
+      button.ariaPressed = isPortrait({path, photo}, img);
+      if (button.hidden || !button.classList.contains("loading")) continue;
+      photoThumbnail(Number(photo)).then(address => {
+        button.querySelector("img").src = address;
+        button.classList.remove("loading");
+      }, () => button.remove());
+    }
+  }
+
+  // The flowchart and the portraits stay the same elements, because new ones would flash with every choice
   _syncPartState(partId, newElement, priorElement, state) {
     const [chart, before] = [newElement, priorElement].map(element => element.querySelector(".content-page-chart"));
     const first = element => element?.querySelector("button")?.dataset.uuid;
     if (chart && first(chart) == first(before)) chart.replaceWith(before);
+    const [gallery, galleryBefore] = [newElement, priorElement].map(element => element.querySelector(".portrait-gallery"));
+    if (gallery && galleryBefore) gallery.replaceWith(galleryBefore);
     super._syncPartState(partId, newElement, priorElement, state);
   }
 
@@ -774,14 +803,26 @@ export class CharacterBuilderSheet extends HandlebarsApplicationMixin(Applicatio
     this.#change();
   }
 
-  static #onChoosePortrait() {
-    new PortraitGallery({
-      current: this.#build.img,
-      callback: path => {
-        this.#build.img = path;
-        this.#change();
-      }
-    }).render({force: true});
+  static #onShowPortraits(_event, target) {
+    this.#portraitTag = target.dataset.tag;
+    this.render();
+  }
+
+  // Photos are saved in the world first
+  static async #onChoosePortrait(_event, target) {
+    if (this.#isSavingPortrait) return;
+    let {path} = target.dataset;
+    if (target.dataset.photo) {
+      this.#isSavingPortrait = true;
+      target.classList.add("saving");
+      path = await savePhoto(Number(target.dataset.photo));
+      target.classList.remove("saving");
+      this.#isSavingPortrait = false;
+      if (!path) return ui.notifications.warn(localize("PhotoNotSaved"));
+    }
+    this.#build.img = path;
+    this.#showsPortrait = true;
+    this.#change();
   }
 
   static #onUploadPortrait() {

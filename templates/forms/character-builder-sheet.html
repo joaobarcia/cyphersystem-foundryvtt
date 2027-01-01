@@ -207,22 +207,31 @@
       {{/if}}
 
       {{#if identity}}
-        <h3>{{localize "CYPHERSYSTEM.Name"}}</h3>
-        <div class="builder-profession" data-section="name">
-          <input type="text" name="characterName" value="{{identity.name}}" aria-label="{{localize 'CYPHERSYSTEM.Name'}}" />
-        </div>
-        <h3>{{localize "CYPHERSYSTEM.Builder.Portrait"}}</h3>
-        <div class="builder-portrait">
-          <img src="{{identity.img}}" alt="" />
+        <div class="builder-identity">
+          <div class="builder-portrait"><img src="{{identity.img}}" alt="{{localize 'CYPHERSYSTEM.Builder.Portrait'}}" /></div>
           <div>
-            <button type="button" class="builder-button" data-action="choosePortrait"><i class="fas fa-image-portrait"></i> {{localize "CYPHERSYSTEM.Builder.ChoosePortrait"}}</button>
-            {{#if identity.canUpload}}
-              <input type="file" name="portraitFile" accept="image/*" hidden />
-              <button type="button" class="builder-button" data-action="uploadPortrait"><i class="fas fa-upload"></i> {{localize "CYPHERSYSTEM.Builder.Upload"}}</button>
-            {{/if}}
-            {{#if identity.canBrowse}}<button type="button" class="builder-button" data-action="browsePortrait"><i class="fas fa-folder-open"></i> {{localize "CYPHERSYSTEM.Builder.Browse"}}</button>{{/if}}
-            {{#unless identity.canChange}}<p>{{localize "CYPHERSYSTEM.Builder.PortraitByGM"}}</p>{{/unless}}
+            <h3>{{localize "CYPHERSYSTEM.Name"}}</h3>
+            <div class="builder-profession" data-section="name">
+              <input type="text" name="characterName" value="{{identity.name}}" aria-label="{{localize 'CYPHERSYSTEM.Name'}}" />
+            </div>
           </div>
+        </div>
+        <div class="builder-portrait-heading">
+          <h3>{{localize "CYPHERSYSTEM.Builder.ChoosePortrait"}}</h3>
+          {{#if identity.canUpload}}
+            <input type="file" name="portraitFile" accept="image/*" hidden />
+            <button type="button" class="builder-button" data-action="uploadPortrait"><i class="fas fa-upload"></i> {{localize "CYPHERSYSTEM.Builder.Upload"}}</button>
+          {{/if}}
+          {{#if identity.canBrowse}}<button type="button" class="builder-button" data-action="browsePortrait"><i class="fas fa-folder-open"></i> {{localize "CYPHERSYSTEM.Builder.Browse"}}</button>{{/if}}
+        </div>
+        <p>{{localize "CYPHERSYSTEM.Builder.PortraitSources"}}{{#unless identity.canChange}} {{localize "CYPHERSYSTEM.Builder.PortraitByGM"}}{{/unless}}</p>
+        <div class="builder-chips builder-portrait-tags" data-section="portrait-tags">
+          {{#each identity.tags as |tag|}}<button type="button" class="builder-option {{#if tag.isChosen}}chosen{{/if}}" aria-pressed="{{tag.isChosen}}" data-action="showPortraits" data-tag="{{tag.value}}">{{localize tag.label}}</button>{{/each}}
+        </div>
+        <div class="portrait-gallery">
+          {{#each identity.portraits as |portrait|}}
+            <button type="button" {{#if portrait.photo}}class="loading"{{/if}} data-action="choosePortrait" data-path="{{portrait.path}}" data-photo="{{portrait.photo}}" data-tags="{{portrait.tags}}" data-tooltip="{{portrait.title}}" aria-label="{{portrait.title}}"><img {{#if portrait.path}}src="{{portrait.path}}"{{/if}} alt="" />{{#if portrait.photo}}<i class="fas fa-spinner fa-spin"></i>{{/if}}</button>
+          {{/each}}
         </div>
       {{/if}}
 

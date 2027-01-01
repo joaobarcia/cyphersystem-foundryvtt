@@ -333,7 +333,7 @@ body {
   .items-list .item-header .item-name, .roll-engine-title, .roll-card-title, .content-page-title, .builder-summary-name
 ),
 .cypher-style-scienceFiction .content-page :is(h2, h3),
-.cypher-style-scienceFiction :is(.builder-content, .advance-step) > h3 {
+.cypher-style-scienceFiction :is(.builder-content, .advance-step, .builder-identity > div, .builder-portrait-heading) > h3 {
   text-shadow: 0 0 9px rgb(var(--cypher-glow), 0.55);
 }
 
@@ -6088,7 +6088,7 @@ section.cypher-note > p {
   overflow-y: auto;
 }
 
-.builder-content > h3 {
+:is(.builder-content, .builder-identity > div, .builder-portrait-heading) > h3 {
   margin: 36px 0 12px;
   border: none;
   font-family: var(--cypher-title-font);
@@ -6096,7 +6096,7 @@ section.cypher-note > p {
   font-weight: bold;
 }
 
-.builder-content > h3:first-child {
+:is(.builder-content, .builder-identity > div) > h3:first-child {
   margin-top: 0;
 }
 
@@ -6293,14 +6293,31 @@ section.cypher-note > p {
   margin-left: 0;
 }
 
-.builder-portrait {
+.builder-identity {
   display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.builder-identity > :last-child {
+  flex: 1;
+}
+
+.builder-portrait-heading {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 28px;
+  gap: 12px;
+  margin: 28px 0 12px;
+}
+
+.builder .builder-portrait-heading h3 {
+  flex: 1;
+  margin: 0;
 }
 
 .builder-portrait img {
-  flex: 0 0 220px;
+  display: block;
   width: 220px;
   height: 220px;
   border: none;
@@ -6310,13 +6327,17 @@ section.cypher-note > p {
   object-position: top;
 }
 
+.builder .builder-portrait-tags {
+  margin: 16px 0 20px;
+}
+
 .portrait-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
   gap: 16px;
 }
 
-.edition-window .portrait-gallery button {
+.builder .portrait-gallery button {
   width: 100%;
   height: auto;
   margin: 0;
@@ -6324,26 +6345,54 @@ section.cypher-note > p {
   border: none;
   border-radius: var(--cypher-corner-large);
   background: none;
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+
+.builder .portrait-gallery button[hidden] {
+  display: none;
 }
 
 .portrait-gallery img {
-  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
   width: 100%;
-  aspect-ratio: 1;
+  max-width: none;
   border: none;
-  border-radius: inherit;
 }
 
-.edition-window .portrait-gallery button:is(:hover, :focus-visible, [aria-pressed=true]) {
+.portrait-gallery button i {
+  display: none;
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 1em;
+  height: 1em;
+  line-height: 1;
+  font-size: 24px;
+}
+
+.portrait-gallery button:is(.loading, .saving) i {
+  display: block;
+}
+
+.portrait-gallery button.loading {
+  background: rgb(0 0 0 / 8%);
+}
+
+.portrait-gallery button.loading img {
+  opacity: 0;
+}
+
+.portrait-gallery button.saving img {
+  opacity: 0.35;
+}
+
+.builder .portrait-gallery button:is(:hover, :focus-visible, [aria-pressed=true]) {
   outline: 3px solid var(--cypher-accent);
   outline-offset: 2px;
-}
-
-.builder-portrait > div {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 12px;
 }
 
 .builder-summary-name {
